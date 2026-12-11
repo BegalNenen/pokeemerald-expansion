@@ -1,4 +1,5 @@
 #include "global.h"
+#include "field_move.h"
 #include "main.h"
 #include "bike.h"
 #include "event_data.h"
@@ -1628,6 +1629,8 @@ bool8 PartyHasMonWithSurf(void)
                 return TRUE;
         }
     }
+    if (!TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING) && CanUseHMWithoutMon(FIELD_MOVE_SURF))
+        return TRUE;
     return FALSE;
 }
 

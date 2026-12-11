@@ -191,3 +191,22 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
         .hideIfLocked = TRUE,
     },
 };
+
+#include "item.h"
+
+bool32 CanUseHMWithoutMon(enum FieldMove fieldMove)
+{
+    u16 item;
+
+    switch (fieldMove)
+    {
+    case FIELD_MOVE_CUT: item = ITEM_HM_CUT; break;
+    case FIELD_MOVE_ROCK_SMASH: item = ITEM_HM_ROCK_SMASH; break;
+    case FIELD_MOVE_STRENGTH: item = ITEM_HM_STRENGTH; break;
+    case FIELD_MOVE_SURF: item = ITEM_HM_SURF; break;
+    case FIELD_MOVE_WATERFALL: item = ITEM_HM_WATERFALL; break;
+    case FIELD_MOVE_DIVE: item = ITEM_HM_DIVE; break;
+    default: return FALSE;
+    }
+    return IsFieldMoveUnlocked(fieldMove) && CheckBagHasItem(item, 1);
+}
