@@ -151,4 +151,6 @@ bool32 SetUpFieldMove_RockClimb(void);
 s8 Test_UpdatePartySelectionSingleLayout(s8 slotId, s8 movementDir, bool8 chooseNumber, u8 lastSelectedSlot);
 #endif
 
+void ItemUseCB_ChangeBall(u8 taskId, TaskFunc task);
+
 #endif // GUARD_PARTY_MENU_H
