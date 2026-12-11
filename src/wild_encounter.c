@@ -564,6 +564,11 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
     if (gMapHeader.mapLayoutId != LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS && flags & WILD_CHECK_KEEN_EYE && !IsAbilityAllowingEncounter(level))
         return FALSE;
 
+    if ((wildMonInfo->wildPokemon[wildMonIndex].species == SPECIES_LATIAS
+      || wildMonInfo->wildPokemon[wildMonIndex].species == SPECIES_LATIOS)
+      && !FlagGet(FLAG_BADGE07_GET))
+        return FALSE;
+
     CreateWildMon(wildMonInfo->wildPokemon[wildMonIndex].species, level);
     return TRUE;
 }
