@@ -142,9 +142,6 @@ s32 DoPoisonFieldEffect(void)
         pokemon++;
     }
 
-    // Do screen flash effect
-    if (numFainted != 0 || numPoisoned != 0)
-        FldEffPoison_Start();
 
     if (numFainted != 0)
         return FLDPSN_FNT;

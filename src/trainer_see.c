@@ -1,4 +1,5 @@
 #include "global.h"
+#include "main.h"
 #include "battle_setup.h"
 #include "event_data.h"
 #include "event_object_movement.h"
@@ -476,6 +477,9 @@ static void TrySecondTrainerApproach(u8 *activeObjects, u8 activeObjectsCount, u
 
 bool8 CheckForTrainersWantingBattle(void)
 {
+    if (JOY_HELD(R_BUTTON))
+        return FALSE;
+
     u8 activeObjects[OBJECT_EVENTS_COUNT] = {0};
     u32 activeObjectsCount = 0;
 

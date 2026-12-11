@@ -192,6 +192,7 @@ static bool8 ExtractMonDataToSummaryStruct(struct Pokemon *);
 static void SetDefaultTilemaps(void);
 static void CloseSummaryScreen(u8);
 static void Task_HandleInput(u8);
+static void ShowFriendship(void);
 static void ChangeSummaryPokemon(u8, s8);
 static void Task_ChangeSummaryMon(u8);
 static s8 AdvanceMonIndex(s8);
@@ -1818,6 +1819,11 @@ static void Task_HandleInput(u8 taskId)
             PlaySE(SE_SELECT);
             VarSet(VAR_BXPY_MON_INDEX,sMonSummaryScreen->curMonIndex);
             BeginCloseSummaryScreen(taskId);
+        }
+        else if (JOY_NEW(SELECT_BUTTON) && sMonSummaryScreen->currPageIndex == PSS_PAGE_SKILLS)
+        {
+            PlaySE(SE_SELECT);
+            ShowFriendship();
         }
         else if (DEBUG_POKEMON_SPRITE_VISUALIZER && JOY_NEW(SELECT_BUTTON) && !gMain.inBattle)
         {
@@ -3999,6 +4005,16 @@ static void BufferLeftColumnIvEvStats(void)
     Free(hpIvEvString);
     Free(attackIvEvString);
     Free(defenseIvEvString);
+}
+
+static void ShowFriendship(void)
+{
+    u8 windowId = AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_LEFT);
+
+    ConvertIntToDecimalStringN(gStringVar1, GetMonData(&sMonSummaryScreen->currentMon, MON_DATA_FRIENDSHIP), STR_CONV_MODE_LEFT_ALIGN, 3);
+    FillWindowPixelRect(windowId, PIXEL_FILL(0), 0, 0, 48, 16);
+    PrintTextOnWindow(windowId, gStringVar1, 4, 1, 0, 0);
+    CopyWindowToVram(windowId, COPYWIN_GFX);
 }
 
 static void PrintLeftColumnStats(void)
