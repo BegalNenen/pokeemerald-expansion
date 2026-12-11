@@ -477,7 +477,7 @@ static void TrySecondTrainerApproach(u8 *activeObjects, u8 activeObjectsCount, u
 
 bool8 CheckForTrainersWantingBattle(void)
 {
-    if (JOY_HELD(R_BUTTON))
+    if (JOY_HELD(L_BUTTON))
         return FALSE;
 
     u8 activeObjects[OBJECT_EVENTS_COUNT] = {0};
