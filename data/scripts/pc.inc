@@ -71,3 +71,11 @@ EventScript_AccessPokemonBoxLink::
 	special ShowPokemonStorageSystemPC
 	goto EventScript_TurnOffPC
 	end
+
+EventScript_StartMenuPC::
+	lockall
+	playse SE_PC_LOGIN
+	special ShowPokemonStorageSystemPC
+	waitstate
+	releaseall
+	end
