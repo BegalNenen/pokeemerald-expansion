@@ -234,6 +234,7 @@ void NewGameInitData(void)
     ResetItemFlags();
     ResetDexNav();
     ClearFollowerNPCData();
+    EnableNationalPokedex();
 }
 
 static void ResetMiniGamesRecords(void)
