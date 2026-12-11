@@ -71,3 +71,7 @@ tools/aif2pcm/aif2pcm
 __pycache__
 .map_version
 memory
+build.log
+kategori/
+paket_teks/
+teks_emerald.zip
