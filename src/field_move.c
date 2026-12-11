@@ -201,6 +201,8 @@ bool32 CanUseHMWithoutMon(enum FieldMove fieldMove)
     switch (fieldMove)
     {
     case FIELD_MOVE_CUT: item = ITEM_HM_CUT; break;
+    case FIELD_MOVE_FLY: item = ITEM_HM_FLY; break;
+    case FIELD_MOVE_FLASH: item = ITEM_HM_FLASH; break;
     case FIELD_MOVE_ROCK_SMASH: item = ITEM_HM_ROCK_SMASH; break;
     case FIELD_MOVE_STRENGTH: item = ITEM_HM_STRENGTH; break;
     case FIELD_MOVE_SURF: item = ITEM_HM_SURF; break;

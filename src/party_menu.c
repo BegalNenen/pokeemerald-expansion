@@ -2984,6 +2984,22 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
         }
     }
 
+    // Fly dan Flash tanpa jurus
+    for (j = 0; j != FIELD_MOVES_COUNT; j++)
+    {
+        bool32 sudahAda = FALSE;
+
+        if ((j != FIELD_MOVE_FLY && j != FIELD_MOVE_FLASH) || !CanUseHMWithoutMon(j))
+            continue;
+        for (i = 0; i < sPartyMenuInternal->numActions; i++)
+        {
+            if (sPartyMenuInternal->actions[i] == j + MENU_FIELD_MOVES)
+                sudahAda = TRUE;
+        }
+        if (!sudahAda && sPartyMenuInternal->numActions < 5)
+            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);
+    }
+
     if (!InBattlePike())
     {
         if (GetMonData(&mons[1], MON_DATA_SPECIES) != SPECIES_NONE)
