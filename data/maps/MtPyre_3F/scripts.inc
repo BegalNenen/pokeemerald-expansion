@@ -33,67 +33,67 @@ MtPyre_3F_EventScript_RematchGabrielle::
 	end
 
 MtPyre_3F_Text_WilliamIntro:
-	.string "The rich atmosphere of the mountain\n"
-	.string "has elevated my psychic power!\p"
-	.string "A mere child like you…\n"
-	.string "You dream of winning?$"
+	.string "Suasana gunung yang kaya telah\n"
+	.string "meningkatkan kekuatan psikisku!\p"
+	.string "Anak kecil saja…\n"
+	.string "Berani bermimpi menang?$"
 
 MtPyre_3F_Text_WilliamDefeat:
-	.string "I drown in self-pity…$"
+	.string "Aku tenggelam dalam rasa kasihan\npada diri sendiri…$"
 
 MtPyre_3F_Text_WilliamPostBattle:
-	.string "My psychic powers have surely\n"
-	.string "grown several times, but…$"
+	.string "Kekuatan psikisku pasti sudah\n"
+	.string "naik beberapa kali lipat, tapi…$"
 
 MtPyre_3F_Text_KaylaIntro:
 	.string "Ahahahaha!\p"
-	.string "This is no place for children, least\n"
-	.string "of all you!$"
+	.string "Ini bukan tempat untuk anak-anak,\n"
+	.string "apalagi anak kecil!$"
 
 MtPyre_3F_Text_KaylaDefeat:
-	.string "I lost that cleanly…$"
+	.string "Aku kalah telak…$"
 
 MtPyre_3F_Text_KaylaPostBattle:
-	.string "This means my training is still not\n"
-	.string "enough…\p"
-	.string "I've got to keep working toward the\n"
-	.string "summit…\p"
-	.string "Go, me!$"
+	.string "Artinya latihanku masih belum\n"
+	.string "cukup…\p"
+	.string "Aku harus terus berjuang menuju\n"
+	.string "puncak…\p"
+	.string "Ayo, aku!$"
 
 MtPyre_3F_Text_GabrielleIntro:
-	.string "Why have you come here?$"
+	.string "Kenapa kamu datang ke sini?$"
 
 MtPyre_3F_Text_GabrielleDefeat:
-	.string "That was amazing!\n"
-	.string "You're a very special TRAINER.$"
+	.string "Itu hebat!\n"
+	.string "Kamu TRAINER yang sangat istimewa.$"
 
 MtPyre_3F_Text_GabriellePostBattle:
-	.string "POKéMON no longer of this world.\n"
-	.string "POKéMON that are with you now.\p"
-	.string "And the POKéMON that you will meet\n"
-	.string "in the future…\p"
-	.string "They are all to be equally cherished.\n"
-	.string "Please remember that.$"
+	.string "POKéMON yang tak lagi di dunia ini.\n"
+	.string "POKéMON yang bersamamu sekarang.\p"
+	.string "Dan POKéMON yang akan kamu temui\n"
+	.string "di masa depan…\p"
+	.string "Semuanya harus sama-sama disayangi.\n"
+	.string "Tolong ingat itu.$"
 
 MtPyre_3F_Text_GabrielleRegister:
-	.string "I would like to see your POKéMON\n"
-	.string "when they grow up some more…\p"
-	.string "Please, I need to see your POKéNAV.$"
+	.string "Aku ingin melihat POKéMON-mu\n"
+	.string "saat mereka lebih besar…\p"
+	.string "Tolong, aku perlu lihat POKéNAV-mu.$"
 
 MtPyre_3F_Text_GabrielleRematchIntro:
-	.string "Oh, it's you…\p"
-	.string "Have you come to show me your grown\n"
-	.string "POKéMON?$"
+	.string "Oh, kau rupanya…\p"
+	.string "Kamu datang menunjukkan POKéMON-mu\n"
+	.string "yang sudah besar?$"
 
 MtPyre_3F_Text_GabrielleRematchDefeat:
-	.string "How amazing!\n"
-	.string "You are a special person.$"
+	.string "Hebat sekali!\n"
+	.string "Kamu orang yang istimewa.$"
 
 MtPyre_3F_Text_GabriellePostRematch:
-	.string "POKéMON no longer of this world.\n"
-	.string "POKéMON that are with you now.\p"
-	.string "And the POKéMON that you will meet\n"
-	.string "in the future…\p"
-	.string "They are all to be equally cherished.\n"
-	.string "I see that you've remembered that.$"
+	.string "POKéMON yang tak lagi di dunia ini.\n"
+	.string "POKéMON yang bersamamu sekarang.\p"
+	.string "Dan POKéMON yang akan kamu temui\n"
+	.string "di masa depan…\p"
+	.string "Semuanya harus sama-sama disayangi.\n"
+	.string "Kulihat kau sudah mengingatnya.$"
 

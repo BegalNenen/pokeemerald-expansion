@@ -695,130 +695,130 @@ Route110_TrickHouseEntrance_EventScript_DoHidingSpotSparkle::
 	return
 
 Route110_TrickHouseEntrance_Text_YoureBeingWatched:
-	.string "You're being watched…$"
+	.string "Kau sedang diawasi…$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBeneathDesk:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "beneath this desk? You're sharp!$"
+	.string "Bagaimana kau tahu aku bersembunyi\n"
+	.string "di bawah meja ini? Kau tajam!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBehindTree:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "behind this tree? You're sharp!$"
+	.string "Bagaimana kau tahu aku bersembunyi\n"
+	.string "di balik pohon ini? Kau tajam!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInDresser:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "in this dresser? You're sharp!$"
+	.string "Bagaimana kau tahu aku bersembunyi\n"
+	.string "di lemari pakaian ini? Kau tajam!$"
 
 Route110_TrickHouseEntrance_Text_ConealedBeyondWindow:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "beyond this window? You're sharp!$"
+	.string "Bagaimana kau tahu aku bersembunyi\n"
+	.string "di balik jendela ini? Kau tajam!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInPlanter:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "in this planter? You're sharp!$"
+	.string "Bagaimana kau tahu aku bersembunyi\n"
+	.string "di pot tanaman ini? Kau tajam!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInCupboard:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "in this cupboard? You're sharp!$"
+	.string "Bagaimana kau tahu aku bersembunyi\n"
+	.string "di lemari ini? Kau tajam!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBehindWindow:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "behind this window? You're sharp!$"
+	.string "Bagaimana kau tahu aku bersembunyi\n"
+	.string "di balik jendela ini? Kau tajam!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBeneathCushion:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "beneath this cushion? You're sharp!$"
+	.string "Bagaimana kau tahu aku bersembunyi\n"
+	.string "di bawah bantal ini? Kau tajam!$"
 
 Route110_TrickHouseEntrance_Text_TheyCallMeTrickMaster:
-	.string "Behold!\p"
-	.string "For I am the greatest living mystery\n"
-	.string "of a man in all of HOENN!\l"
-	.string "They call me…\p"
-	.string "The TRICK MASTER!\n"
-	.string "Wahahaha! Glad to meet you!$"
+	.string "Lihatlah!\p"
+	.string "Sebab aku misteri hidup terbesar\n"
+	.string "sebagai pria di seluruh HOENN!\l"
+	.string "Mereka memanggilku…\p"
+	.string "TRICK MASTER!\n"
+	.string "Wahahaha! Senang bertemu kau!$"
 
 Route110_TrickHouseEntrance_Text_ComeToChallengeTrickHouse:
-	.string "You, you've come to challenge\n"
-	.string "my TRICK HOUSE, haven't you?\p"
-	.string "That's why you're here, isn't it?\n"
-	.string "Yes, it is!\p"
-	.string "Consider your challenge accepted!\p"
-	.string "Enter through the scroll there,\n"
-	.string "and let your challenge commence!\p"
-	.string "I shall be waiting in the back!$"
+	.string "Kau, kau datang menantang\n"
+	.string "TRICK HOUSE-ku, bukan?\p"
+	.string "Itu sebabnya kau di sini, kan?\n"
+	.string "Ya, benar!\p"
+	.string "Anggap tantanganmu diterima!\p"
+	.string "Masuk lewat gulungan di sana,\n"
+	.string "dan mulailah tantanganmu!\p"
+	.string "Aku akan menunggu di belakang!$"
 
 Route110_TrickHouseEntrance_Text_ItsAScroll:
-	.string "It's a scroll.$"
+	.string "Itu gulungan.$"
 
 Route110_TrickHouseEntrance_Text_GoInHoleBehindScroll:
-	.string "There is a big hole behind the scroll!\p"
-	.string "Want to go in?$"
+	.string "Ada lubang besar di balik gulungan!\p"
+	.string "Mau masuk?$"
 
 Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote:
-	.string "There is a note affixed to the scroll…\p"
-	.string "“I am leaving on a journey.\n"
-	.string "Don't look for me. TRICK MASTER”$"
+	.string "Ada catatan menempel di gulungan…\p"
+	.string "“Aku pergi dalam perjalanan.\n"
+	.string "Jangan cari aku. TRICK MASTER”$"
 
 Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick:
-	.string "For the next time, I'll use this trick,\n"
-	.string "and that scheme, and those ruses…\p"
-	.string "Mufufufu… If I may say so, it's\n"
-	.string "brilliantly difficult, even for me!$"
+	.string "Lain kali, akan kugunakan trik ini,\n"
+	.string "dan skema itu, dan tipu daya itu…\p"
+	.string "Mufufufu… Kalau boleh kukatakan,\n"
+	.string "ini sangat sulit, bahkan bagiku!$"
 
 Route110_TrickHouseEntrance_Text_InMidstOfDevisingNewChallenges:
-	.string "Hah? What?!\n"
-	.string "Oh, it's you!\p"
-	.string "I'm in the midst of devising new tricky\n"
-	.string "challenges!\p"
-	.string "It's not too much to ask for a bit more\n"
-	.string "time for me to think, is it now?\l"
-	.string "You wouldn't begrudge me that?\l"
-	.string "Come back in a little while!$"
+	.string "Hah? Apa?!\n"
+	.string "Oh, kau rupanya!\p"
+	.string "Aku sedang merancang tantangan\n"
+	.string "penuh trik yang baru!\p"
+	.string "Tidak terlalu banyak meminta sedikit\n"
+	.string "waktu lagi untukku berpikir, kan?\l"
+	.string "Kau tidak akan keberatan, kan?\l"
+	.string "Kembalilah sebentar lagi!$"
 
 Route110_TrickHouseEntrance_Text_YoureHereToAcceptReward:
-	.string "Ah, it's you! You're here to accept the\n"
-	.string "reward from before, isn't that right?\l"
-	.string "Yes, right I am!\p"
-	.string "Here!\n"
-	.string "I'll give it to you now!$"
+	.string "Ah, kau rupanya! Kau datang menerima\n"
+	.string "hadiah sebelumnya, benar begitu?\l"
+	.string "Ya, aku benar!\p"
+	.string "Ini!\n"
+	.string "Akan kuberikan kepada kau sekarang!$"
 
 Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
 	.string "Hah?\n"
-	.string "Did you not come to claim your reward?$"
+	.string "Kau tidak datang mengambil\nhadiahmu?$"
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:
-	.string "MECHADOLL 5 I AM!\n"
-	.string "IF REWARD IS NOT TAKEN BY YOU,\l"
-	.string "THEN TRICK MASTER YOU CANNOT FOLLOW.\p"
-	.string "RED TENT OR BLUE TENT,\n"
-	.string "WHICH DO YOU PREFER?$"
+	.string "MECHADOLL 5 AKU INI!\n"
+	.string "JIKA HADIAH TIDAK KAU AMBIL,\l"
+	.string "MAKA TRICK MASTER TIDAK BISA\nKAU IKUTI.\p"
+	.string "RED TENT ATAU BLUE TENT,\n"
+	.string "MANA YANG KAU SUKAI?$"
 
 Route110_TrickHouseEntrance_Text_ThenFarewell:
-	.string "THEN FAREWELL.$"
+	.string "KALAU BEGITU, SELAMAT TINGGAL.$"
 
 Route110_TrickHouseEntrance_Text_PCFullAgain:
-	.string "YOUR PC STATUS: FULL AGAIN.\n"
-	.string "MEAN, YOU ARE.$"
+	.string "STATUS PC KAU: PENUH LAGI.\n"
+	.string "JAHAT, KAU INI.$"
 
 Route110_TrickHousePuzzle_Text_FoundAScroll:
-	.string "{PLAYER} found a scroll.$"
+	.string "{PLAYER} menemukan gulungan.$"
 
 Route110_TrickHousePuzzle_Text_MemorizedSecretCode:
-	.string "{PLAYER} memorized the secret code\n"
-	.string "written on the scroll.$"
+	.string "{PLAYER} menghafal kode rahasia\n"
+	.string "yang tertulis di gulungan.$"
 
 Route110_TrickHousePuzzle_Text_SecretCodeWrittenOnIt:
-	.string "A secret code is written on it.$"
+	.string "Kode rahasia tertulis di situ.$"
 
 Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere:
-	.string "The door is locked.\p"
-	.string "…On closer inspection, this is written\n"
-	.string "on it: “Write the secret code here.”$"
+	.string "Pintunya terkunci.\p"
+	.string "…Setelah diperiksa, tertulis\n"
+	.string "di situ: “Tulis kode rahasia\ndi sini.”$"

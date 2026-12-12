@@ -324,484 +324,484 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
 {
     [INFO_HARSH_SUNLIGHT] =
     {
-        COMPOUND_STRING("Harsh Sunlight"),
-        COMPOUND_STRING("Boosts the damage dealt by Fire-type moves by 50% and halves the damage dealt by Water-type moves.")
+        COMPOUND_STRING("Sinar Terik"),
+        COMPOUND_STRING("Menaikkan kerusakan jurus tipe Fire\nsebesar 50% dan mengurangi separuh\nkerusakan jurus tipe Water.")
     },
     [INFO_RAIN] =
     {
-        COMPOUND_STRING("Rain"),
-        COMPOUND_STRING("Boosts the damage dealt by Water-type moves by 50% and halves the damage dealt by Fire-type moves.")
+        COMPOUND_STRING("Hujan"),
+        COMPOUND_STRING("Menaikkan kerusakan jurus tipe Water\nsebesar 50% dan mengurangi separuh\nkerusakan jurus tipe Fire.")
     },
     [INFO_SANDSTORM] =
     {
-        COMPOUND_STRING("Sandstorm"),
-        COMPOUND_STRING("Pokémon that are not Rock, Ground, or Steel types take damage equal to 1/16 of their max HP at the end of every turn. Boosts the Sp. Def stats of Rock-type Pokémon by 50%.")
+        COMPOUND_STRING("Badai Pasir"),
+        COMPOUND_STRING("Pokémon yang bukan tipe Rock,\nGround, atau Steel menerima\nkerusakan 1/16 HP maks. di akhir\ntiap giliran. Sp. Def Pokémon tipe\nRock naik 50%.")
     },
     [INFO_SNOW] =
     {
-        COMPOUND_STRING("Snow"),
-        COMPOUND_STRING("Boosts the Defense stats of Ice-type Pokémon by 50%.")
+        COMPOUND_STRING("Salju"),
+        COMPOUND_STRING("Defense Pokémon tipe Ice naik 50%.")
     },
     [INFO_ELECTRIC_TERRAIN] =
     {
         COMPOUND_STRING("Electric Terrain"),
-        COMPOUND_STRING("Pokémon on the ground have the power of their Electric-type moves boosted by 30% and they cannot fall asleep.")
+        COMPOUND_STRING("Pokémon di tanah: kekuatan jurus\ntipe Electric naik 30% dan tak bisa\ntertidur.")
     },
     [INFO_GRASSY_TERRAIN] =
     {
         COMPOUND_STRING("Grassy Terrain"),
-        COMPOUND_STRING("Pokémon on the ground have the power of their Grass-type moves boosted by 30% and they have 1/16 of their max HP restored at the end of every turn.")
+        COMPOUND_STRING("Pokémon di tanah: kekuatan jurus\ntipe Grass naik 30% dan 1/16 HP\nmaks. pulih di akhir tiap giliran.")
     },
     [INFO_MISTY_TERRAIN] =
     {
         COMPOUND_STRING("Misty Terrain"),
-        COMPOUND_STRING("Halves the damage dealt by Dragon-type moves used against Pokémon on the ground. Pokémon on the ground are also immune to status conditions and cannot become confused.")
+        COMPOUND_STRING("Mengurangi separuh kerusakan jurus\ntipe Dragon ke Pokémon di tanah.\nPokémon di tanah juga kebal kondisi\nstatus dan tak bisa bingung.")
     },
     [INFO_TRICK_ROOM] =
     {
         COMPOUND_STRING("Trick Room"),
-        COMPOUND_STRING("Pokémon with lower Speed stats move first.")
+        COMPOUND_STRING("Pokémon dengan Speed lebih rendah\nbergerak duluan.")
     },
     [INFO_MAGIC_ROOM] =
     {
         COMPOUND_STRING("Magic Room"),
-        COMPOUND_STRING("Most held items do not work.")
+        COMPOUND_STRING("Kebanyakan item pegangan tak\nbekerja.")
     },
     [INFO_WONDER_ROOM] =
     {
         COMPOUND_STRING("Wonder Room"),
-        COMPOUND_STRING("Pokémon's Defense and Sp. Def stats are swapped.")
+        COMPOUND_STRING("Defense dan Sp. Def Pokémon\ntertukar.")
     },
     [INFO_CRITICAL_HIT_BOOST] =
     {
-        COMPOUND_STRING("Critical Hit Boost"),
-        COMPOUND_STRING("The Pokémon's attacks are more likely to be critical hits.")
+        COMPOUND_STRING("Peluang Kritis Naik"),
+        COMPOUND_STRING("Serangan Pokémon lebih berpeluang\nmenjadi serangan kritis.")
     },
     [INFO_CONFUSION] =
     {
-        COMPOUND_STRING("Confused"),
-        COMPOUND_STRING("For 1-4 turns, the Pokémon has a 1-in-3 chance of hurting itself.")
+        COMPOUND_STRING("Bingung"),
+        COMPOUND_STRING("Selama 1-4 giliran, Pokémon\nberpeluang 1 dari 3 menyakiti\ndirinya sendiri.")
     },
     [INFO_INFATUATION] =
     {
-        COMPOUND_STRING("Infatuation"),
-        COMPOUND_STRING("The Pokémon has a 50% chance of being unable to use its moves while the Pokémon that gave it the Infatuated status is on the field.")
+        COMPOUND_STRING("Terpikat"),
+        COMPOUND_STRING("Pokémon berpeluang 50% tak bisa\nmemakai jurusnya selama Pokémon yang\nmembuatnya terpikat ada di arena.")
     },
     [INFO_NIGHTMARE] =
     {
         COMPOUND_STRING("Nightmare"),
-        COMPOUND_STRING("The Pokémon will lose HP each turn as long as it is sleeping.")
+        COMPOUND_STRING("Pokémon kehilangan HP tiap giliran\nselama tertidur.")
     },
     [INFO_DROWSY] =
     {
-        COMPOUND_STRING("Drowsy"),
-        COMPOUND_STRING("The Pokémon will fall asleep at the end of the next turn after becoming drowsy.")
+        COMPOUND_STRING("Mengantuk"),
+        COMPOUND_STRING("Pokémon akan tertidur di akhir\ngiliran berikutnya setelah\nmengantuk.")
     },
     [INFO_ENCORE] =
     {
         COMPOUND_STRING("Encore"),
-        COMPOUND_STRING("The Pokémon can only use {STR_VAR_1}.")
+        COMPOUND_STRING("Pokémon hanya bisa memakai {STR_VAR_1}.")
     },
     [INFO_NO_ABILITY] =
     {
-        COMPOUND_STRING("No Ability"),
-        COMPOUND_STRING("The Pokémon's Ability loses its effect.")
+        COMPOUND_STRING("Tanpa Ability"),
+        COMPOUND_STRING("Ability Pokémon kehilangan efeknya.")
     },
     [INFO_TORMENT] =
     {
-        COMPOUND_STRING("Unable to Repeat"),
-        COMPOUND_STRING("The Pokémon cannot use the same move twice in a row.")
+        COMPOUND_STRING("Tak Bisa Mengulang"),
+        COMPOUND_STRING("Pokémon tak bisa memakai jurus yang\nsama dua kali berturut-turut.")
     },
     [INFO_TAILWIND] =
     {
         COMPOUND_STRING("Tailwind"),
-        COMPOUND_STRING("Doubles the Pokémon's Speed stat.")
+        COMPOUND_STRING("Speed Pokémon menjadi dua kali\nlipat.")
     },
     [INFO_LUCKY_CHANT] =
     {
         COMPOUND_STRING("Lucky Chant"),
-        COMPOUND_STRING("The opponent's moves won't result in a critical hit.")
+        COMPOUND_STRING("Jurus lawan tak akan menjadi\nserangan kritis.")
     },
     [INFO_GRUDGE] =
     {
         COMPOUND_STRING("Grudge"),
-        COMPOUND_STRING("If the Pokémon faints as a result of a move, the PP of that move will be reduced to 0.")
+        COMPOUND_STRING("Jika Pokémon pingsan akibat sebuah\njurus, PP jurus itu menjadi 0.")
     },
     [INFO_HEALING_PREVENTED] =
     {
-        COMPOUND_STRING("Healing Prevented"),
-        COMPOUND_STRING("The Pokémon is unable to restore HP through moves, Abilities, or held items.")
+        COMPOUND_STRING("Penyembuhan Dicegah"),
+        COMPOUND_STRING("Pokémon tak bisa memulihkan HP lewat\njurus, Ability, atau item pegangan.")
     },
     [INFO_IDENTIFIED] =
     {
         COMPOUND_STRING("-"),
-        COMPOUND_STRING("The Pokémon will be hit by certain moves that usually wouldn't affect it. If the Pokémon's evasiveness has been boosted, the benefits will be ignored when it is attacked.")
+        COMPOUND_STRING("Pokémon akan terkena jurus tertentu\nyang biasanya tak memengaruhinya.\nJika penghindarannya naik,\nmanfaatnya diabaikan saat diserang.")
     },
     [INFO_MOVE_DISABLED] =
     {
-        COMPOUND_STRING("Move Disabled"),
-        COMPOUND_STRING("{STR_VAR_1} cannot be used.")
+        COMPOUND_STRING("Jurus Dinonaktifkan"),
+        COMPOUND_STRING("{STR_VAR_1} tak bisa dipakai.")
     },
     [INFO_CANT_ESCAPE] =
     {
-        COMPOUND_STRING("Can't Escape"),
-        COMPOUND_STRING("The Pokémon cannot be switched out of battle.")
+        COMPOUND_STRING("Tak Bisa Kabur"),
+        COMPOUND_STRING("Pokémon tak bisa diganti keluar dari\npertarungan.")
     },
     [INFO_LOCK_ON] =
     {
         COMPOUND_STRING("Lock-On"),
-        COMPOUND_STRING("On the next turn after gaining the Locked On status, the Pokémon's move will not miss if targeting the Pokémon that was locked onto.")
+        COMPOUND_STRING("Pada giliran berikutnya setelah\nterkunci, jurus Pokémon tak akan\nmeleset jika menarget Pokémon yang\ndikunci.")
     },
     [INFO_EMBARGO] =
     {
         COMPOUND_STRING("Embargo"),
-        COMPOUND_STRING("The Pokémon cannot use its held item and no items can be used on it.")
+        COMPOUND_STRING("Pokémon tak bisa memakai item\npegangannya dan tak ada item yang\nbisa dipakai padanya.")
     },
     [INFO_CHARGE] =
     {
-        COMPOUND_STRING("Electric Boost"),
-        COMPOUND_STRING("The power of the next Electric-type move used by the Pokémon will be doubled.")
+        COMPOUND_STRING("Dorongan Electric"),
+        COMPOUND_STRING("Kekuatan jurus tipe Electric\nberikutnya yang dipakai Pokémon\nmenjadi dua kali lipat.")
     },
     [INFO_GRAVITY] =
     {
         COMPOUND_STRING("Gravity"),
-        COMPOUND_STRING("Boosts the accuracy of moves by 67%. Pokémon such as Flying types or ones with the Levitate Ability become grounded. Moves that involve flying or leaping cannot be used.")
+        COMPOUND_STRING("Akurasi jurus naik 67%. Pokémon tipe\nFlying atau ber-Ability Levitate\nmenjadi menapak tanah. Jurus terbang\natau melompat tak bisa dipakai.")
     },
     [INFO_MIST] =
     {
         COMPOUND_STRING("Mist"),
-        COMPOUND_STRING("The Pokémon's stats won't be lowered.")
+        COMPOUND_STRING("Stat Pokémon tak akan diturunkan.")
     },
     [INFO_SAFEGUARD] =
     {
         COMPOUND_STRING("Safeguard"),
-        COMPOUND_STRING("The Pokémon is immune to status conditions and cannot become confused.")
+        COMPOUND_STRING("Pokémon kebal kondisi status dan tak\nbisa bingung.")
     },
     [INFO_STEALTH_ROCK] =
     {
         COMPOUND_STRING("Stealth Rock"),
-        COMPOUND_STRING("Pokémon that switch into battle will take damage equal to 1/8 of their max HP. This damage differs depending on the Pokémon's type matchup with the Rock type.")
+        COMPOUND_STRING("Pokémon yang masuk pertarungan\nmenerima kerusakan 1/8 HP maks.\nKerusakan ini berbeda menurut\nkecocokan tipenya dengan tipe Rock.")
     },
     [INFO_STOCKPILING] =
     {
-        COMPOUND_STRING("Stockpiling"),
-        COMPOUND_STRING("The Pokémon's Defense and Sp. Def stats are boosted by 1 stage for each time it has used Stockpile.")
+        COMPOUND_STRING("Menimbun"),
+        COMPOUND_STRING("Defense dan Sp. Def Pokémon naik 1\ntingkat tiap kali memakai Stockpile.")
     },
     [INFO_TAUNT] =
     {
-        COMPOUND_STRING("Taunted"),
-        COMPOUND_STRING("The Pokémon can use only attacks.")
+        COMPOUND_STRING("Diejek"),
+        COMPOUND_STRING("Pokémon hanya bisa memakai serangan.")
     },
     [INFO_TELEKINESIS] =
     {
         COMPOUND_STRING("Telekinesis"),
-        COMPOUND_STRING("Moves used against the Pokémon will hit without fail, except for one-hit KO moves. Also, Ground-type moves won't hit the Pokémon.")
+        COMPOUND_STRING("Jurus yang dipakai ke Pokémon pasti\nkena, kecuali jurus KO sekali pukul.\nJurus tipe Ground juga tak akan\nmengenainya.")
     },
     [INFO_MAGNET_RISE] =
     {
         COMPOUND_STRING("Magnet Rise"),
-        COMPOUND_STRING("The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses.")
+        COMPOUND_STRING("Pokémon melayang dari tanah, kebal\njurus tipe Ground serta status\nSpikes, Toxic Spikes, dan Sticky\nWeb.")
     },
     [INFO_TOXIC_SPIKES] =
     {
         COMPOUND_STRING("Toxic Spikes"),
-        COMPOUND_STRING("Pokémon that switch into battle will be poisoned or, if 2 layers of Toxic Spikes are set, badly poisoned. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
+        COMPOUND_STRING("Pokémon yang masuk pertarungan akan\nteracun atau, jika ada 2 lapis Toxic\nSpikes, terkena racun parah. Pokémon\ntipe Flying atau ber-Ability\nLevitate tak terpengaruh.")
     },
     [INFO_MUD_SPORT] =
     {
         COMPOUND_STRING("Mud Sport"),
-        COMPOUND_STRING("The power of Electric-type moves will be halved.")
+        COMPOUND_STRING("Kekuatan jurus tipe Electric menjadi\nseparuh.")
     },
     [INFO_WISH] =
     {
         COMPOUND_STRING("Wish"),
-        COMPOUND_STRING("At the end of the next turn after the Wish status is activated, the HP of the Pokémon in the affected spot will be restored by 1/2 of the max HP of the Pokémon that caused the status.")
+        COMPOUND_STRING("Di akhir giliran berikutnya setelah\nstatus Wish aktif, HP Pokémon di\nposisi terdampak pulih sebesar 1/2\nHP maks. Pokémon penyebab status\nini.")
     },
     [INFO_STICKY_WEB] =
     {
         COMPOUND_STRING("Sticky Web"),
-        COMPOUND_STRING("Pokémon that switch into battle will have their Speed stats lowered by 1 stage. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
+        COMPOUND_STRING("Speed Pokémon yang masuk pertarungan\nturun 1 tingkat. Pokémon tipe Flying\natau ber-Ability Levitate tak\nterpengaruh.")
     },
     [INFO_INGRAIN] =
     {
-        COMPOUND_STRING("Ingrained"),
-        COMPOUND_STRING("The Pokémon loses 1/4 of its max HP at the end of every turn.")
+        COMPOUND_STRING("Berakar"),
+        COMPOUND_STRING("Pokémon kehilangan 1/4 HP maks. di\nakhir tiap giliran.")
     },
     [INFO_CURSE] =
     {
-        COMPOUND_STRING("Cursed"),
-        COMPOUND_STRING("The Pokémon loses 1/4 of its max HP at the end of every turn.")
+        COMPOUND_STRING("Terkutuk"),
+        COMPOUND_STRING("Pokémon kehilangan 1/4 HP maks. di\nakhir tiap giliran.")
     },
     [INFO_TRICK_OR_TREAT] =
     {
         COMPOUND_STRING("Trick-or-Treating"),
-        COMPOUND_STRING("The Pokémon gains the Ghost type.")
+        COMPOUND_STRING("Pokémon mendapat tipe Ghost.")
     },
     [INFO_LIGHT_SCREEN] =
     {
         COMPOUND_STRING("Light Screen"),
-        COMPOUND_STRING("Halves the damage taken from special moves. In Double Battles, this damage is reduced by 1/3 instead.")
+        COMPOUND_STRING("Mengurangi separuh kerusakan dari\njurus spesial. Di Pertarungan Ganda,\nkerusakan ini berkurang 1/3 saja.")
     },
     [INFO_REFLECT] =
     {
         COMPOUND_STRING("Reflect"),
-        COMPOUND_STRING("Halves the damage taken from physical moves. In Double Battles, this damage is reduced by 1/3 instead.")
+        COMPOUND_STRING("Mengurangi separuh kerusakan dari\njurus fisik. Di Pertarungan Ganda,\nkerusakan ini berkurang 1/3 saja.")
     },
     [INFO_IMPRISON] =
     {
-        COMPOUND_STRING("Sealing Off"),
-        COMPOUND_STRING("Any moves known by the Pokémon that caused this status cannot be used by its opponents.")
+        COMPOUND_STRING("Penyegelan"),
+        COMPOUND_STRING("Jurus yang diketahui Pokémon\npenyebab status ini tak bisa dipakai\nlawannya.")
     },
     [INFO_PERISHING] =
     {
-        COMPOUND_STRING("Perishing"),
-        COMPOUND_STRING("The Pokémon will faint 3 turns after gaining the Perishing status.")
+        COMPOUND_STRING("Hitung Mundur Pingsan"),
+        COMPOUND_STRING("Pokémon akan pingsan 3 giliran\nsetelah mendapat status ini.")
     },
     [INFO_SPIKES] =
     {
         COMPOUND_STRING("Spikes"),
-        COMPOUND_STRING("Pokémon that switch into battle will take damage equal to 1/8 of their max HP. This damage will increase if 2 layers of Spikes are set, and again if 3 layers are set. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
+        COMPOUND_STRING("Pokémon yang masuk pertarungan\nmenerima kerusakan 1/8 HP maks.\nKerusakan bertambah jika ada 2 lapis\nSpikes, dan lagi jika 3 lapis.\nPokémon tipe Flying atau ber-Ability\nLevitate tak terpengaruh.")
     },
     [INFO_WATER_SPORT] =
     {
         COMPOUND_STRING("Water Sport"),
-        COMPOUND_STRING("The power of Fire-type moves will be halved.")
+        COMPOUND_STRING("Kekuatan jurus tipe Fire menjadi\nseparuh.")
     },
     [INFO_DESTINY_BOND] =
     {
-        COMPOUND_STRING("Destiny Bound"),
-        COMPOUND_STRING("If the Pokémon is knocked out by an opponent, that opponent will also be knocked out.")
+        COMPOUND_STRING("Ikatan Takdir"),
+        COMPOUND_STRING("Jika Pokémon dikalahkan lawan, lawan\nitu juga akan kalah.")
     },
     [INFO_FORESTS_CURSE] =
     {
         COMPOUND_STRING("Forest's Curse"),
-        COMPOUND_STRING("The Pokémon gains the Grass type.")
+        COMPOUND_STRING("Pokémon mendapat tipe Grass.")
     },
     [INFO_LEECH_SEED] =
     {
-        COMPOUND_STRING("Leech Seeded"),
-        COMPOUND_STRING("The Pokémon takes damage equal to 1/8 of its max HP at the end of every turn. Whichever Pokémon is in the spot of the Pokémon that caused the Leech Seeded status has its HP restored by the same amount.")
+        COMPOUND_STRING("Terkena Leech Seed"),
+        COMPOUND_STRING("Pokémon menerima kerusakan 1/8 HP\nmaks. di akhir tiap giliran. Pokémon\ndi posisi penyebab status ini HP-nya\npulih sebesar itu juga.")
     },
     [INFO_BOUND] =
     {
-        COMPOUND_STRING("Bound"),
-        COMPOUND_STRING("For 4-5 turns, the Pokémon takes damage equal to 1/8 of its max HP at the end of every turn. It cannot be switched out of battle.")
+        COMPOUND_STRING("Terikat"),
+        COMPOUND_STRING("Selama 4-5 giliran, Pokémon menerima\nkerusakan 1/8 HP maks. di akhir tiap\ngiliran. Ia tak bisa diganti keluar\ndari pertarungan.")
     },
     [INFO_BIDE] =
     {
         COMPOUND_STRING("Bide"),
-        COMPOUND_STRING("The Pokémon endures attacks for two turns, then strikes back to inflict double the damage it has taken.")
+        COMPOUND_STRING("Pokémon menahan serangan selama dua\ngiliran, lalu membalas dengan\nkerusakan dua kali lipat dari yang\nditerimanya.")
     },
     [INFO_RAMPAGING] =
     {
-        COMPOUND_STRING("Rampaging"),
-        COMPOUND_STRING("For 2-3 turns, the Pokémon continues its attack and is unable to take any other actions. After that, it becomes confused.")
+        COMPOUND_STRING("Mengamuk"),
+        COMPOUND_STRING("Selama 2-3 giliran, Pokémon terus\nmenyerang dan tak bisa bertindak\nlain. Setelah itu, ia menjadi\nbingung.")
     },
     [INFO_BADLY_POISONED] =
     {
-        COMPOUND_STRING("Badly Poisoned"),
-        COMPOUND_STRING("The Pokémon takes increasing poison damage at the end of every turn, starting at 1/16 of the Pokémon's max HP, then 2/16, then 3/16, and so on. If the Pokémon switches out and reenters battle, the damage restarts at 1/16 of its max HP.")
+        COMPOUND_STRING("Racun Parah"),
+        COMPOUND_STRING("Pokémon menerima kerusakan racun\nyang bertambah di akhir tiap\ngiliran, mulai 1/16 HP maks., lalu\n2/16, 3/16, dan seterusnya. Jika\ndiganti keluar lalu masuk lagi,\nkerusakan mulai lagi dari 1/16 HP\nmaks.")
     },
     [INFO_FUTURE_ATTACK] =
     {
-        COMPOUND_STRING("Future Attack"),
-        COMPOUND_STRING("The Pokémon in the targeted spot will take damage 2 turns after the Future Attack status is activated.")
+        COMPOUND_STRING("Serangan Masa Depan"),
+        COMPOUND_STRING("Pokémon di posisi target akan\nmenerima kerusakan 2 giliran setelah\nstatus ini aktif.")
     },
     [INFO_UPROAR] =
     {
         COMPOUND_STRING("Uproar"),
-        COMPOUND_STRING("For 3 turns, the Pokémon continues its attack and is unable to take any other actions. During this time, no Pokémon on the field can fall asleep.")
+        COMPOUND_STRING("Selama 3 giliran, Pokémon terus\nmenyerang dan tak bisa bertindak\nlain. Selama itu, tak ada Pokémon di\narena yang bisa tertidur.")
     },
     [INFO_AQUA_RING] =
     {
         COMPOUND_STRING("Aqua Ring"),
-        COMPOUND_STRING("The Pokémon has 1/16 of its max HP restored at the end of every turn.")
+        COMPOUND_STRING("1/16 HP maks. Pokémon pulih di akhir\ntiap giliran.")
     },
     [INFO_AUTOTOMIZE] =
     {
         COMPOUND_STRING("Autotomize"),
-        COMPOUND_STRING("The Pokémon's weight is reduced, and its Speed is sharply increased.")
+        COMPOUND_STRING("Berat Pokémon berkurang, dan\nSpeed-nya naik tajam.")
     },
     [INFO_SMACK_DOWN] =
     {
-        COMPOUND_STRING("Landed"),
-        COMPOUND_STRING("The Pokémon is now grounded and can be affected by Ground-type moves.")
+        COMPOUND_STRING("Mendarat"),
+        COMPOUND_STRING("Pokémon kini menapak tanah dan bisa\nterkena jurus tipe Ground.")
     },
     [INFO_FAIRY_LOCK] =
     {
-        COMPOUND_STRING("Fairy Locked"),
-        COMPOUND_STRING("No Pokémon on the field can be switched out of battle until the end of the next turn after the Fairy Locked status is activated.")
+        COMPOUND_STRING("Terkunci Fairy"),
+        COMPOUND_STRING("Tak ada Pokémon di arena yang bisa\ndiganti keluar sampai akhir giliran\nberikutnya setelah status ini aktif.")
     },
     [INFO_RAINBOW] =
     {
-        COMPOUND_STRING("Rainbow"),
-        COMPOUND_STRING("The additional effects of moves are more likely to occur.")
+        COMPOUND_STRING("Pelangi"),
+        COMPOUND_STRING("Efek tambahan jurus lebih berpeluang\nterjadi.")
     },
     [INFO_SWAMP] =
     {
-        COMPOUND_STRING("Swamp"),
-        COMPOUND_STRING("Speed is reduced by 75% in swampy conditions.")
+        COMPOUND_STRING("Rawa"),
+        COMPOUND_STRING("Speed berkurang 75% dalam kondisi\nberawa.")
     },
     [INFO_SEA_OF_FIRE] =
     {
-        COMPOUND_STRING("Sea of Fire"),
-        COMPOUND_STRING("Pokémon that are not Fire types will take damage every turn.")
+        COMPOUND_STRING("Lautan Api"),
+        COMPOUND_STRING("Pokémon yang bukan tipe Fire akan\nmenerima kerusakan tiap giliran.")
     },
     [INFO_EXTREMELY_HARSH_SUNLIGHT] =
     {
-        COMPOUND_STRING("Extremely Harsh Sunlight"),
-        COMPOUND_STRING("Boosts the power of Fire-type moves and protects Pokémon from Water-type moves.")
+        COMPOUND_STRING("Sinar Sangat Terik"),
+        COMPOUND_STRING("Menaikkan kekuatan jurus tipe Fire\ndan melindungi Pokémon dari jurus\ntipe Water.")
     },
     [INFO_HEAVY_RAIN] =
     {
-        COMPOUND_STRING("Heavy Rain"),
-        COMPOUND_STRING("Boosts the power of Water-type moves and protects Pokémon from Fire-type moves.")
+        COMPOUND_STRING("Hujan Deras"),
+        COMPOUND_STRING("Menaikkan kekuatan jurus tipe Water\ndan melindungi Pokémon dari jurus\ntipe Fire.")
     },
     [INFO_STRONG_WINDS] =
     {
-        COMPOUND_STRING("Strong Winds"),
-        COMPOUND_STRING("The power of moves that are super effective against Flying-type Pokémon is decreased.")
+        COMPOUND_STRING("Angin Kencang"),
+        COMPOUND_STRING("Kekuatan jurus yang sangat efektif\nmelawan Pokémon tipe Flying\nberkurang.")
     },
     [INFO_PSYCHIC_TERRAIN] =
     {
         COMPOUND_STRING("Psychic Terrain"),
-        COMPOUND_STRING("Pokémon on the ground have the power of their Psychic-type moves boosted by 30% and they are immune to priority moves.")
+        COMPOUND_STRING("Pokémon di tanah: kekuatan jurus\ntipe Psychic naik 30% dan kebal\njurus prioritas.")
     },
     [INFO_THROAT_CHOP] =
     {
-        COMPOUND_STRING("Throat Chopped"),
-        COMPOUND_STRING("The Pokémon cannot use any sound-based moves for 2 turns.")
+        COMPOUND_STRING("Tak Bisa Bersuara"),
+        COMPOUND_STRING("Pokémon tak bisa memakai jurus\nberbasis suara selama 2 giliran.")
     },
     [INFO_AURORA_VEIL] =
     {
         COMPOUND_STRING("Aurora Veil"),
-        COMPOUND_STRING("Halves the damage taken from physical and special moves. In Double Battles, this damage is reduced by 1/3 instead.")
+        COMPOUND_STRING("Mengurangi separuh kerusakan dari\njurus fisik dan spesial. Di\nPertarungan Ganda, kerusakan ini\nberkurang 1/3 saja.")
     },
     [INFO_LASER_FOCUS] =
     {
         COMPOUND_STRING("Laser Focus"),
-        COMPOUND_STRING("The next move used will always result in a critical hit.")
+        COMPOUND_STRING("Jurus berikutnya yang dipakai pasti\nmenjadi serangan kritis.")
     },
     [INFO_TAR_SHOT] =
     {
         COMPOUND_STRING("Tar Shot"),
-        COMPOUND_STRING("The Pokémon has been made weaker to Fire-type moves.")
+        COMPOUND_STRING("Pokémon menjadi lebih lemah terhadap\njurus tipe Fire.")
     },
     [INFO_OCTOLOCK] =
     {
         COMPOUND_STRING("Octolock"),
-        COMPOUND_STRING("The Pokémon's Defense and Sp. Def are both lowered with each passing turn.")
+        COMPOUND_STRING("Defense dan Sp. Def Pokémon\nsama-sama turun tiap giliran\nberlalu.")
     },
     [INFO_WIDE_OPEN] =
     {
-        COMPOUND_STRING("Wide Open"),
-        COMPOUND_STRING("Opponents’ moves will not miss the Pokémon and will deal double damage.")
+        COMPOUND_STRING("Terbuka Lebar"),
+        COMPOUND_STRING("Jurus lawan tak akan meleset dari\nPokémon dan memberi kerusakan dua\nkali lipat.")
     },
     // G-Max effects
     [INFO_G_MAX_WILDFIRE] =
     {
         COMPOUND_STRING("G-Max Wildfire"),
-        COMPOUND_STRING("Pokémon that are not Fire types will take damage every turn for four turns.")
+        COMPOUND_STRING("Pokémon yang bukan tipe Fire akan\nmenerima kerusakan tiap giliran\nselama empat giliran.")
     },
     [INFO_G_MAX_VOLCALITH] =
     {
         COMPOUND_STRING("G-Max Volcalith"),
-        COMPOUND_STRING("Pokémon that are not Rock types will take damage every turn for four turns.")
+        COMPOUND_STRING("Pokémon yang bukan tipe Rock akan\nmenerima kerusakan tiap giliran\nselama empat giliran.")
     },
     [INFO_G_MAX_STEELSURGE] =
     {
         COMPOUND_STRING("G-Max Steelsurge"),
-        COMPOUND_STRING("Pokémon that switch into battle will take damage.")
+        COMPOUND_STRING("Pokémon yang masuk pertarungan akan\nmenerima kerusakan.")
     },
     [INFO_G_MAX_VINE_LASH] =
     {
         COMPOUND_STRING("G-Max Vine Lash"),
-        COMPOUND_STRING("Pokémon that are not Grass types will take damage every turn for four turns.")
+        COMPOUND_STRING("Pokémon yang bukan tipe Grass akan\nmenerima kerusakan tiap giliran\nselama empat giliran.")
     },
     [INFO_G_MAX_CANNONADE] =
     {
         COMPOUND_STRING("G-Max Cannonade"),
-        COMPOUND_STRING("Pokémon that are not Water types will take damage every turn for four turns.")
+        COMPOUND_STRING("Pokémon yang bukan tipe Water akan\nmenerima kerusakan tiap giliran\nselama empat giliran.")
     },
     [INFO_FOG] =
     {
-        COMPOUND_STRING("Fog"),
-        COMPOUND_STRING("All moves are less accurate, apart from moves that are always sure to hit.")
+        COMPOUND_STRING("Kabut"),
+        COMPOUND_STRING("Semua jurus kurang akurat, kecuali\njurus yang selalu pasti kena.")
     },
     [INFO_SALT_CURE] =
     {
-        COMPOUND_STRING("Salt Cured"),
-        COMPOUND_STRING("The Pokémon takes damage equal to 1/16 of its max HP at the end of every turn. If the Pokémon is a Steel type or Water type, it takes damage equal to 1/8 of its max HP instead.")
+        COMPOUND_STRING("Terkena Garam"),
+        COMPOUND_STRING("Pokémon menerima kerusakan 1/16 HP\nmaks. di akhir tiap giliran. Jika\ntipe Steel atau Water, kerusakannya\n1/8 HP maks.")
     },
     [INFO_SYRUPY] =
     {
-        COMPOUND_STRING("Syrupy"),
-        COMPOUND_STRING("The Pokémon's Speed stat is lowered by 1 stage at the end of every turn.")
+        COMPOUND_STRING("Berlumur Sirup"),
+        COMPOUND_STRING("Speed Pokémon turun 1 tingkat di\nakhir tiap giliran.")
     },
     [INFO_GOING_ALL_OUT] =
     {
-        COMPOUND_STRING("Going All Out"),
-        COMPOUND_STRING("The Pokémon's Attack and Sp. Atk are both boosted thanks to a Trainer's cheer.")
+        COMPOUND_STRING("Berusaha Penuh"),
+        COMPOUND_STRING("Attack dan Sp. Atk Pokémon sama-sama\nnaik berkat sorakan Trainer.")
     },
     [INFO_HANGING_TOUGH] =
     {
-        COMPOUND_STRING("Hanging Tough"),
-        COMPOUND_STRING("The Pokémon's Defense and Sp. Def are both boosted thanks to a Trainer's cheer.")
+        COMPOUND_STRING("Bertahan Kuat"),
+        COMPOUND_STRING("Defense dan Sp. Def Pokémon\nsama-sama naik berkat sorakan\nTrainer.")
     },
     [INFO_BATTLE_STATE_112] =
     {
         COMPOUND_STRING("-"),
-        COMPOUND_STRING("No description.")
+        COMPOUND_STRING("Tanpa deskripsi.")
     },
     [INFO_RECHARGING] =
     {
-        COMPOUND_STRING("Recharging"),
-        COMPOUND_STRING("The Pokémon cannot take any actions for 1 turn.")
+        COMPOUND_STRING("Mengisi Ulang"),
+        COMPOUND_STRING("Pokémon tak bisa bertindak selama 1\ngiliran.")
     },
     [INFO_CHARGING] =
     {
-        COMPOUND_STRING("Charging"),
-        COMPOUND_STRING("The Pokémon spends 1 turn charging before using a move.")
+        COMPOUND_STRING("Mengisi Daya"),
+        COMPOUND_STRING("Pokémon memakai 1 giliran mengisi\ndaya sebelum memakai jurus.")
     },
     [INFO_SKY_HIGH] =
     {
-        COMPOUND_STRING("Sky-High"), // Fly, Bounce, Sky Drop
-        COMPOUND_STRING("The Pokémon cannot be hit by most moves, excluding moves such as Thunder, Hurricane, and Smack Down. The Pokémon is also unaffected by the terrain.")
+        COMPOUND_STRING("Di Langit"), // Fly, Bounce, Sky Drop
+        COMPOUND_STRING("Pokémon tak bisa terkena kebanyakan\njurus, kecuali jurus seperti\nThunder, Hurricane, dan Smack Down.\nPokémon juga tak terpengaruh medan.")
     },
     [INFO_SUBMERGED] =
     {
-        COMPOUND_STRING("Submerged"), // Dive
-        COMPOUND_STRING("The Pokémon cannot be hit by most moves, but Surf and Whirlpool will hit and will deal double damage. The Pokémon is also unaffected by the terrain.")
+        COMPOUND_STRING("Menyelam"), // Dive
+        COMPOUND_STRING("Pokémon tak bisa terkena kebanyakan\njurus, tetapi Surf dan Whirlpool\nakan kena dan memberi kerusakan dua\nkali lipat. Pokémon juga tak\nterpengaruh medan.")
     },
     [INFO_UNDERGROUND] =
     {
-        COMPOUND_STRING("Underground"), // Dig
-        COMPOUND_STRING("The Pokémon cannot be hit by most moves, but Earthquake will hit and will deal double damage. The Pokémon is also unaffected by the terrain.")
+        COMPOUND_STRING("Di Bawah Tanah"), // Dig
+        COMPOUND_STRING("Pokémon tak bisa terkena kebanyakan\njurus, tetapi Earthquake akan kena\ndan memberi kerusakan dua kali\nlipat. Pokémon juga tak terpengaruh\nmedan.")
     },
     [INFO_CONCEALED] =
     {
-        COMPOUND_STRING("Concealed"), // Shadow Force, Phantom Force
-        COMPOUND_STRING("The Pokémon cannot be hit by moves and is unaffected by the terrain.")
+        COMPOUND_STRING("Bersembunyi"), // Shadow Force, Phantom Force
+        COMPOUND_STRING("Pokémon tak bisa terkena jurus dan\ntak terpengaruh medan.")
     },
     [INFO_MINIMIZED] =
     {
-        COMPOUND_STRING("Minimized"),
-        COMPOUND_STRING("Moves such as Supercell Slam, Body Slam, Dragon Rush, Flying Press, Heat Crash, and Heavy Slam will not miss the Pokémon and will deal double damage.")
+        COMPOUND_STRING("Mengecil"),
+        COMPOUND_STRING("Jurus seperti Supercell Slam, Body\nSlam, Dragon Rush, Flying Press,\nHeat Crash, dan Heavy Slam tak akan\nmeleset dan memberi kerusakan dua\nkali lipat.")
     },
     [INFO_ATK_DEF_SWAPPED] =
     {
-        COMPOUND_STRING("Atk/Def Swapped"), // Power Trick
-        COMPOUND_STRING("The Pokémon's Attack and Defense stats are swapped.")
+        COMPOUND_STRING("Attack/Defense Tertukar"), // Power Trick
+        COMPOUND_STRING("Attack dan Defense Pokémon tertukar.")
     },
     [INFO_FLASH_FIRE] =
     {
         COMPOUND_STRING("Flash Fire"),
-        COMPOUND_STRING("Boosts the power of the Pokémon's Fire-type moves by 50%.")
+        COMPOUND_STRING("Kekuatan jurus tipe Fire Pokémon\nnaik 50%.")
     },
     [INFO_MICLE_BERRY] =
     {
         COMPOUND_STRING("Micle Berry"),
-        COMPOUND_STRING("Boosts the accuracy of the Pokémon's next move by 20%.")
+        COMPOUND_STRING("Akurasi jurus berikutnya Pokémon\nnaik 20%.")
     },
 };
 
@@ -1806,11 +1806,11 @@ static void Detail_RefreshItemAbilityWindow(void)
 static void PrintHeldItemText(struct PrintText text, enum BattlerId battler)
 {
     text.top = 33;
-    text.string = COMPOUND_STRING("Held Item");
+    text.string = COMPOUND_STRING("Item Pegangan");
     PrintTextOnWindow(&text);
 
     enum Item heldItem = gBattleMons[battler].item;
-    const u8 *string = (heldItem != ITEM_NONE) ? GetItemName(heldItem) : COMPOUND_STRING("None");
+    const u8 *string = (heldItem != ITEM_NONE) ? GetItemName(heldItem) : COMPOUND_STRING("TIDAK ADA");
 
     text.font = GetFontIdToFit(string, FONT_SMALL, 0, MAX_VALUE_WIDTH);
     text.top = 43;
@@ -1825,7 +1825,7 @@ static void PrintAbilityText(struct PrintText text, enum BattlerId battler)
     PrintTextOnWindow(&text);
 
     enum Ability ability = gBattleMons[battler].ability;
-    const u8 *string = (ability != ABILITY_NONE) ? gAbilitiesInfo[ability].name : COMPOUND_STRING("None");
+    const u8 *string = (ability != ABILITY_NONE) ? gAbilitiesInfo[ability].name : COMPOUND_STRING("TIDAK ADA");
 
     text.font = GetFontIdToFit(string, FONT_SMALL, 0, MAX_VALUE_WIDTH);
     text.top = 66;
@@ -1917,7 +1917,7 @@ static void Detail_DisplayGimmickIndicator(struct PrintText text)
         text.font = FONT_SMALL_NARROWER;
         text.left = 2;
         text.top = 14;
-        text.string = COMPOUND_STRING("Tera\nType:");
+        text.string = COMPOUND_STRING("Tipe\nTera:");
         PrintTextOnWindow(&text);
         Detail_RefreshTeraTypeIndicator();
     }
@@ -2658,7 +2658,7 @@ static void Detail_DisplayRow(u32 windowId, u32 row, u32 index, u32 fractionYOff
         {
         case INFO_PERISHING:
             str = ConvertIntToDecimalStringN(str, duration.remaining, STR_CONV_MODE_LEFT_ALIGN, 1);
-            StringCopy(str, COMPOUND_STRING(" turns"));
+            StringCopy(str, COMPOUND_STRING(" giliran"));
             break;
         case INFO_STOCKPILING:
         case INFO_TOXIC_SPIKES:
@@ -2729,7 +2729,7 @@ static void Detail_RefreshEffectsWindow(void)
             6, 2, 0, 0,
             sTextColor_BattleInfo_Default,
             TEXT_SKIP_DRAW,
-            COMPOUND_STRING("Active States and Effects")
+            COMPOUND_STRING("Status dan Efek Aktif")
         );
 
     if (sData->activeEffectsCount != 0)
@@ -2839,10 +2839,10 @@ static void Detail_SetDescriptionPlaceholder(enum BattleInfoLabels label)
     switch (label)
     {
     case INFO_ENCORE:
-        StringCopy(gStringVar1, COMPOUND_STRING("its last move"));
+        StringCopy(gStringVar1, COMPOUND_STRING("jurus terakhirnya"));
         break;
     case INFO_MOVE_DISABLED:
-        StringCopy(gStringVar1, COMPOUND_STRING("A move"));
+        StringCopy(gStringVar1, COMPOUND_STRING("Sebuah jurus"));
         break;
     case INFO_G_MAX_WILDFIRE:
         StringCopy(gStringVar1, COMPOUND_STRING("Fire"));

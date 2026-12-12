@@ -38,21 +38,21 @@ BattleFrontier_PokemonCenter_1F_EventScript_Skitty::
 	end
 
 BattleFrontier_PokemonCenter_1F_Text_NeverSeenPokemon:
-	.string "There was someone here using a \n"
-	.string "POKéMON I've never seen before.\p"
-	.string "I never learned about it at\n"
-	.string "TRAINER'S SCHOOL at least.\p"
-	.string "I wonder where you can catch POKéMON\n"
-	.string "like that.$"
+	.string "Ada orang di sini memakai \n"
+	.string "POKéMON yang belum pernah kulihat.\p"
+	.string "Setidaknya aku tak belajar soal itu\n"
+	.string "di TRAINER'S SCHOOL.\p"
+	.string "Di mana POKéMON seperti itu\n"
+	.string "bisa ditangkap ya.$"
 
 BattleFrontier_PokemonCenter_1F_Text_NextStopBattleArena:
-	.string "Okay! Next stop, the BATTLE ARENA!\n"
-	.string "I'd better get the right POKéMON from\l"
-	.string "the PC Storage System.$"
+	.string "Oke! Berikutnya, BATTLE ARENA!\n"
+	.string "Sebaiknya kuambil POKéMON yang tepat\l"
+	.string "dari Sistem Penyimpanan PC.$"
 
 BattleFrontier_PokemonCenter_1F_Text_GoingThroughEveryChallenge:
-	.string "Giggle… I'm going to go through every\n"
-	.string "challenge with just this baby!$"
+	.string "Hihi… Aku akan ikut semua tantangan\n"
+	.string "hanya dengan bayi ini!$"
 
 BattleFrontier_PokemonCenter_1F_Text_Skitty:
 	.string "SKITTY: Mya myaaah!$"

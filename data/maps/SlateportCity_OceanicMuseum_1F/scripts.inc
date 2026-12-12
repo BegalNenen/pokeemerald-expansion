@@ -223,156 +223,156 @@ SlateportCity_OceanicMuseum_1F_Movement_FamiliarGruntExitNorth:
 	step_end
 
 SlateportCity_OceanicMuseum_1F_Text_WouldYouLikeToEnter:
-	.string "Welcome to the OCEANIC MUSEUM.\p"
-	.string "The entrance fee is ¥50.\n"
-	.string "Would you like to enter?$"
+	.string "Selamat datang di OCEANIC MUSEUM.\p"
+	.string "Biaya masuknya ¥50.\n"
+	.string "Apakah kau ingin masuk?$"
 
 SlateportCity_OceanicMuseum_1F_Text_PleaseEnjoyYourself:
-	.string "Please enjoy yourself.$"
+	.string "Silakan menikmati kunjunganmu.$"
 
 SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney:
-	.string "Oh? I'm sorry, but you don't seem to\n"
-	.string "have enough money.$"
+	.string "Oh? Maaf, sepertinya uangmu\n"
+	.string "tidak cukup.$"
 
 SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup:
-	.string "Oh? You're with that group that\n"
-	.string "went in earlier?\p"
-	.string "You're the only one who's late.\n"
-	.string "You'd better go catch up to them!$"
+	.string "Oh? Kau bersama rombongan yang\n"
+	.string "masuk tadi?\p"
+	.string "Hanya kau yang terlambat.\n"
+	.string "Sebaiknya kau segera menyusul!$"
 
 SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll:
-	.string "We, TEAM AQUA, exist for the good\n"
-	.string "of all!$"
+	.string "Kami, TEAM AQUA, ada demi kebaikan\n"
+	.string "semua orang!$"
 
 SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere:
-	.string "We were told to assemble here,\n"
-	.string "so we did, but…\p"
-	.string "Our BOSS, the linchpin, isn't here.$"
+	.string "Kami disuruh berkumpul di sini,\n"
+	.string "jadi kami datang, tapi…\p"
+	.string "BOSS kami, sang pemimpin, tidak ada.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich:
-	.string "If I ripped off the stuff here,\n"
-	.string "would it make me rich?$"
+	.string "Kalau aku mencuri barang di sini,\n"
+	.string "apa aku akan jadi kaya?$"
 
 SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:
-	.string "What I learn here, I can put to use on\n"
-	.string "nefarious deeds…$"
+	.string "Yang kupelajari di sini bisa kupakai\n"
+	.string "untuk perbuatan jahat…$"
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:
-	.string "If our goons didn't bungle things\n"
-	.string "in RUSTBORO, we wouldn't be here!$"
+	.string "Jika anak buah kami tidak gagal\n"
+	.string "di RUSTBORO, kami tidak\nakan di sini!$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:
-	.string "I didn't have ¥50, so it took a long\n"
-	.string "time getting by the receptionist.$"
+	.string "Aku tidak punya ¥50, jadi lama\n"
+	.string "melewati resepsionisnya.$"
 
 SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
-	.string "I want to learn about the sea and\n"
-	.string "use that knowledge for battling.$"
+	.string "Aku ingin belajar tentang laut dan\n"
+	.string "memakai ilmu itu untuk bertarung.$"
 
 SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel:
-	.string "I get all giddy and gooey when\n"
-	.string "I see the sea!\p"
-	.string "For me, CAPT. STERN is the number\n"
-	.string "one role model!$"
+	.string "Aku jadi girang dan lemas setiap\n"
+	.string "melihat laut!\p"
+	.string "Bagiku, CAPT. STERN adalah panutan\n"
+	.string "nomor satu!$"
 
 SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow:
-	.string "The sea is vast without end, and\n"
-	.string "infinitely deep…\p"
-	.string "There must be many POKéMON that\n"
-	.string "we don't know about.$"
+	.string "Laut sangat luas tanpa akhir, dan\n"
+	.string "sangat dalam…\p"
+	.string "Pasti ada banyak POKéMON yang\n"
+	.string "belum kita ketahui.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon:
-	.string "I want a sea POKéMON.\p"
-	.string "I think it would feel cool and nice\n"
-	.string "to hug.$"
+	.string "Aku ingin POKéMON laut.\p"
+	.string "Rasanya pasti sejuk dan enak\n"
+	.string "untuk dipeluk.$"
 
 SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis:
 	.string "Aiyeeeh!\n"
-	.string "What are you doing here?\p"
-	.string "Me? I'm the TEAM AQUA member\n"
-	.string "you thumped before, remember?\l"
-	.string "Back in RUSTURF TUNNEL?\p"
-	.string "Here, take this!\n"
-	.string "You have to forgive me!$"
+	.string "Apa yang kau lakukan di sini?\p"
+	.string "Aku? Aku anggota TEAM AQUA yang\n"
+	.string "pernah kau hajar, ingat?\l"
+	.string "Di RUSTURF TUNNEL dulu?\p"
+	.string "Ini, ambillah!\n"
+	.string "Kau harus memaafkan aku!$"
 
 SlateportCity_OceanicMuseum_1F_Text_HopeINeverSeeYouAgain:
-	.string "That TM, it suits you more than it\n"
-	.string "does me.\p"
-	.string "Hope I never see you again!\n"
+	.string "TM itu, lebih cocok untuk kau\n"
+	.string "daripada aku.\p"
+	.string "Semoga aku tidak bertemu kau lagi!\n"
 	.string "Wahahaha!$"
 
 SlateportCity_OceanicMuseum_1F_Text_YouHaveToTakeThis:
-	.string "Awww, come on!\n"
-	.string "You have to take this and let me go!$"
+	.string "Awww, ayolah!\n"
+	.string "Kau harus ambil ini, lepaskan aku!$"
 
 SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment:
-	.string "A blue fluid is spiraling inside\n"
-	.string "a glass vessel.\p"
-	.string "“This is an experiment to create a\n"
-	.string "WHIRLPOOL artificially using wind.”$"
+	.string "Cairan biru berputar di dalam\n"
+	.string "wadah kaca.\p"
+	.string "“Ini percobaan untuk membuat\n"
+	.string "WHIRLPOOL buatan memakai angin.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_WaterfallExperiment:
-	.string "A red ball is bobbing up and down\n"
-	.string "inside a glass vessel.\p"
-	.string "“This is an experiment simulating a\n"
-	.string "WATERFALL using the ball's buoyancy.”$"
+	.string "Bola merah naik turun di dalam\n"
+	.string "wadah kaca.\p"
+	.string "“Ini percobaan yang meniru\n"
+	.string "WATERFALL memakai daya apung bola.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay:
-	.string "It's a sample of soil from the ocean\n"
-	.string "floor.\p"
-	.string "“Over many years, the remains of\n"
-	.string "life-forms settle at the bottom of\l"
-	.string "the sea, making sedimentary layers.\p"
-	.string "“By analyzing these layers, the\n"
-	.string "ancient past is revealed.”$"
+	.string "Ini sampel tanah dari dasar\n"
+	.string "laut.\p"
+	.string "“Selama bertahun-tahun, sisa\n"
+	.string "makhluk hidup mengendap di dasar\l"
+	.string "laut, membentuk lapisan sedimen.\p"
+	.string "“Dengan menganalisis lapisan ini,\n"
+	.string "masa lalu kuno terungkap.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay:
-	.string "It's a sample of beach sand.\p"
-	.string "“Stones from mountains are washed\n"
-	.string "down by rivers where they are\l"
-	.string "chipped and ground down.\p"
-	.string "“They are reduced to grains and end\n"
-	.string "up as sand on beaches.”$"
+	.string "Ini sampel pasir pantai.\p"
+	.string "“Batu dari gunung terbawa turun\n"
+	.string "oleh sungai, di sana batu itu\l"
+	.string "terpecah dan terkikis.\p"
+	.string "“Batu itu menjadi butiran dan\n"
+	.string "berakhir sebagai pasir di pantai.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:
-	.string "“OCEANIC MINIFACT 1\n"
-	.string "Why is seawater blue?\p"
-	.string "“Light is composed of many colors.\p"
-	.string "“When light passes through water,\n"
-	.string "most kinds of light lose color.\p"
-	.string "“However, blue light retains its\n"
-	.string "color, making the sea appear blue.”$"
+	.string "“MINIFAKTA OSEANIK 1\n"
+	.string "Mengapa air laut biru?\p"
+	.string "“Cahaya terdiri dari banyak warna.\p"
+	.string "“Saat cahaya melewati air,\n"
+	.string "kebanyakan cahaya kehilangan warna.\p"
+	.string "“Namun, cahaya biru tetap\n"
+	.string "berwarna, membuat laut tampak biru.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2:
-	.string "“OCEANIC MINIFACT 2\n"
-	.string "Why is the sea salty?\p"
-	.string "“Seawater contains dissolved salt in\n"
-	.string "the form of sodium and chlorine ions.\p"
-	.string "“These ions leech out of rocks\n"
-	.string "and are carried out to sea by rain.\p"
-	.string "“The concentration of dissolved salt\n"
-	.string "makes the sea salty.”$"
+	.string "“MINIFAKTA OSEANIK 2\n"
+	.string "Mengapa laut asin?\p"
+	.string "“Air laut mengandung garam terlarut\n"
+	.string "berupa ion natrium dan klorin.\p"
+	.string "“Ion-ion ini keluar dari batu\n"
+	.string "dan terbawa ke laut oleh hujan.\p"
+	.string "“Konsentrasi garam terlarut itu\n"
+	.string "membuat laut menjadi asin.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3:
-	.string "“OCEANIC MINIFACT 3\n"
-	.string "Which is bigger? The sea or land?\p"
-	.string "“The sea covers about 70% of\n"
-	.string "the planet, and the rest is land.\p"
-	.string "“The sea is therefore more than twice\n"
-	.string "the size of land.”$"
+	.string "“MINIFAKTA OSEANIK 3\n"
+	.string "Mana lebih besar, laut atau darat?\p"
+	.string "“Laut menutupi sekitar 70%\n"
+	.string "planet ini, sisanya adalah daratan.\p"
+	.string "“Jadi, laut lebih dari dua kali\n"
+	.string "ukuran daratan.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_FossilDisplay:
-	.string "It's a fossil with wavy ridges on it.\p"
-	.string "“Soil on the ocean floor gets scoured\n"
-	.string "by the tide.\p"
-	.string "“The flowing seawater marks the soil\n"
-	.string "with small ridges and valleys.\p"
-	.string "“If this soil becomes fossilized, it is\n"
-	.string "called a ripple mark.”$"
+	.string "Ini fosil dengan tonjolan\nbergelombang.\p"
+	.string "“Tanah di dasar laut terkikis\n"
+	.string "oleh pasang surut.\p"
+	.string "“Air laut yang mengalir menandai\n"
+	.string "tanah dengan tonjolan dan\nlembah kecil.\p"
+	.string "“Jika tanah ini menjadi fosil,\n"
+	.string "disebut tanda riak.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_DepthMeasuringMachine:
-	.string "A strange machine is rotating under\n"
-	.string "a glass dome.\p"
-	.string "Maybe it's for measuring the depth\n"
-	.string "of something…$"
+	.string "Mesin aneh berputar di bawah\n"
+	.string "kubah kaca.\p"
+	.string "Mungkin untuk mengukur kedalaman\n"
+	.string "sesuatu…$"
 

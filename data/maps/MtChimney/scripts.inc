@@ -542,312 +542,312 @@ MtChimney_EventScript_SawyerRematch::
 	end
 
 MtChimney_Text_MeteoriteWillActivateVolcano:
-	.string "The power contained in the METEORITE…\p"
-	.string "By amplifying its power with this\n"
-	.string "machine, MT. CHIMNEY's volcanic\l"
-	.string "activity will instantly intensify…\p"
-	.string "Its energy will grow deep inside\n"
-	.string "the crater and…\l"
+	.string "Kekuatan yang terkandung di\nMETEORITE…\p"
+	.string "Dengan memperkuat kekuatannya\nmemakai mesin ini,\n"
+	.string "aktivitas vulkanik\l"
+	.string "MT. CHIMNEY akan langsung meningkat…\p"
+	.string "Energinya akan tumbuh jauh di dalam\n"
+	.string "kawah dan…\l"
 	.string "Fufufu…$"
 
 MtChimney_Text_MaxieIntro:
 	.string "MAXIE: Hm?\n"
-	.string "Who are you?\p"
+	.string "Siapa kau?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "I'd heard ARCHIE bemoaning a child\n"
-	.string "who's been meddling in TEAM AQUA's\l"
-	.string "affairs.\p"
-	.string "It must be you he meant.\p"
-	.string "Humph! So you're thinking of\n"
-	.string "interfering with us, TEAM MAGMA?\p"
-	.string "Now you listen.\n"
-	.string "Long ago, living things used the\l"
-	.string "land to live and grow.\p"
-	.string "That is why land is all important!\n"
-	.string "It is the cradle of all!\p"
-	.string "That is why TEAM MAGMA is dedicated\n"
-	.string "to the expansion of the land mass.\p"
-	.string "It is for further advancement of\n"
-	.string "humankind and POKéMON!\p"
-	.string "And for that, we need the power of\n"
-	.string "what sleeps within this mountain…\p"
-	.string "Oh! There was no need for you to\n"
-	.string "learn that much.\p"
-	.string "But, no matter!\n"
-	.string "I'll teach you the consequences of\l"
-	.string "meddling in our grand design!$"
+	.string "Aku dengar ARCHIE mengeluhkan anak\n"
+	.string "yang ikut campur dalam urusan\l"
+	.string "TEAM AQUA.\p"
+	.string "Pasti kau yang dia maksud.\p"
+	.string "Hmph! Jadi kau berniat\n"
+	.string "mengganggu kami, TEAM MAGMA?\p"
+	.string "Sekarang dengarkan.\n"
+	.string "Dahulu kala, makhluk hidup memakai\l"
+	.string "daratan untuk hidup dan tumbuh.\p"
+	.string "Itu sebabnya daratan sangat penting!\n"
+	.string "Itu adalah buaian segalanya!\p"
+	.string "Itu sebabnya TEAM MAGMA berdedikasi\n"
+	.string "memperluas daratan.\p"
+	.string "Itu demi kemajuan lebih lanjut\n"
+	.string "manusia dan POKéMON!\p"
+	.string "Dan untuk itu, kami butuh kekuatan\n"
+	.string "yang tidur di dalam gunung ini…\p"
+	.string "Oh! Kau tidak perlu\n"
+	.string "mengetahui sebanyak itu.\p"
+	.string "Tapi, tidak masalah!\n"
+	.string "Akan kuajarkan akibat ikut campur\l"
+	.string "dalam rancangan besar kami!$"
 
 MtChimney_Text_MaxieDefeat:
-	.string "What?!\p"
-	.string "I, MAXIE, was caught off guard?!$"
+	.string "Apa?!\p"
+	.string "Aku, MAXIE, lengah?!$"
 
 MtChimney_Text_MaxieYouHaventSeenLastOfMagma:
-	.string "MAXIE: But, enough.\n"
-	.string "I will back off this time.\p"
-	.string "But don't think that this is the last\n"
-	.string "you've seen of TEAM MAGMA.\p"
+	.string "MAXIE: Tapi, cukup.\n"
+	.string "Aku akan mundur kali ini.\p"
+	.string "Tapi jangan kira ini terakhir kali\n"
+	.string "kau melihat TEAM MAGMA.\p"
 	.string "Fufufu…\p"
-	.string "Even without the METEORITE, if we\n"
-	.string "obtain that ORB… Fufufu…$"
+	.string "Bahkan tanpa METEORITE, kalau kami\n"
+	.string "mendapat ORB itu… Fufufu…$"
 
 MtChimney_Text_TabithaIntro:
 	.string "Hehehe!\p"
-	.string "So you've come all the way here!\p"
-	.string "But you're too late!\n"
-	.string "I've already delivered the METEORITE\l"
-	.string "from METEOR FALLS to the BOSS!$"
+	.string "Jadi kau sampai juga ke sini!\p"
+	.string "Tapi kau terlambat!\n"
+	.string "Aku sudah menyerahkan METEORITE\l"
+	.string "dari METEOR FALLS kepada BOSS!$"
 
 MtChimney_Text_TabithaDefeat:
 	.string "Hehehe…\p"
-	.string "Even though I've lost, if our leader\n"
-	.string "awakens that thing…$"
+	.string "Walaupun aku kalah, kalau pemimpin\n"
+	.string "kami membangkitkan benda itu…$"
 
 MtChimney_Text_TabithaPostBattle:
-	.string "BOSS, hurry!\n"
-	.string "Give it the METEORITE's energy!\p"
+	.string "BOSS, cepat!\n"
+	.string "Beri dia energi METEORITE!\p"
 	.string "Hehehe…$"
 
 MtChimney_Text_Grunt2Intro:
-	.string "We of TEAM MAGMA are working hard for\n"
-	.string "everyone's sake.\p"
-	.string "Like, if that thing's power made more\n"
-	.string "land, there'd be more places to live.\p"
-	.string "Everyone'd be happy!$"
+	.string "Kami TEAM MAGMA bekerja keras demi\n"
+	.string "kebaikan semua orang.\p"
+	.string "Misalnya, kalau kekuatan benda itu\nmenambah daratan,\n"
+	.string "tempat tinggal akan bertambah.\p"
+	.string "Semua orang akan senang!$"
 
 MtChimney_Text_Grunt2Defeat:
-	.string "Hunh?\n"
-	.string "What do you mean I lost?$"
+	.string "Hah?\n"
+	.string "Apa maksudmu aku kalah?$"
 
 MtChimney_Text_Grunt2PostBattle:
-	.string "Our BOSS says, “It will make everyone\n"
-	.string "happy.”\p"
-	.string "But why does everyone keep getting\n"
-	.string "in our way?$"
+	.string "BOSS kami bilang, “Itu akan membuat\n"
+	.string "semua orang senang.”\p"
+	.string "Tapi kenapa semua orang terus\n"
+	.string "menghalangi kami?$"
 
 MtChimney_Text_Grunt1Intro:
-	.string "If there were more land, I'd be able\n"
-	.string "to get a big house of my own!\p"
-	.string "I'm going to build it on hardened lava!$"
+	.string "Kalau daratan bertambah, aku bisa\n"
+	.string "punya rumah besar sendiri!\p"
+	.string "Aku akan membangunnya di lava\nyang mengeras!$"
 
 MtChimney_Text_Grunt1Defeat:
-	.string "My dream of a big house…$"
+	.string "Impian rumah besarku…$"
 
 MtChimney_Text_Grunt1PostBattle:
-	.string "A kid like you, you ought to be\n"
-	.string "splashing about in the waves!$"
+	.string "Anak seperti kau seharusnya\n"
+	.string "bermain air di ombak!$"
 
 MtChimney_Text_TeamAquaAlwaysMessingWithPlans:
-	.string "That annoying TEAM AQUA…\n"
-	.string "They always mess with our plans!$"
+	.string "TEAM AQUA menyebalkan itu…\n"
+	.string "Mereka selalu mengacaukan\nrencana kami!$"
 
 MtChimney_Text_MeteoritesPackAmazingPower:
-	.string "METEORITES pack amazing power!$"
+	.string "METEORITE menyimpan kekuatan\nluar biasa!$"
 
 MtChimney_Text_YouBetterNotMessWithUs:
-	.string "You'd better not mess with us!\p"
-	.string "We're trying to awaken that thing\n"
-	.string "for the benefit of everyone!$"
+	.string "Kau sebaiknya tidak mengganggu kami!\p"
+	.string "Kami berusaha membangkitkan\nbenda itu\n"
+	.string "demi kebaikan semua orang!$"
 
 MtChimney_Text_AquasNameSimilar:
-	.string "We're TEAM MAGMA!\p"
-	.string "They're TEAM AQUA!\p"
-	.string "It totally annoys me that they'd\n"
-	.string "use a name like ours!$"
+	.string "Kami TEAM MAGMA!\p"
+	.string "Mereka TEAM AQUA!\p"
+	.string "Menyebalkan sekali mereka memakai\n"
+	.string "nama seperti nama kami!$"
 
 MtChimney_Text_DouseThemInFire:
-	.string "Yeah!\n"
-	.string "Douse them in fire!$"
+	.string "Ya!\n"
+	.string "Siram mereka dengan api!$"
 
 MtChimney_Text_KeepMakingMoreLand:
-	.string "We're going to keep making more land!$"
+	.string "Kami akan terus menambah daratan!$"
 
 MtChimney_Text_Bufoh:
 	.string "Bufoh!$"
 
 MtChimney_Text_ArchieGoStopTeamMagma:
 	.string "ARCHIE: Grr, {PLAYER}!\n"
-	.string "I should've guessed you'd show up!\p"
-	.string "See for yourself what the fanatics\n"
-	.string "of TEAM MAGMA are up to!\p"
-	.string "They're trying to inject the stolen\n"
-	.string "METEORITE's power into the volcano!\p"
-	.string "Doing something like that will cause\n"
-	.string "the volcano's eruption!$"
+	.string "Sudah kuduga kau akan muncul!\p"
+	.string "Lihat sendiri apa yang dilakukan\n"
+	.string "para fanatik TEAM MAGMA!\p"
+	.string "Mereka berusaha menyuntikkan\nkekuatan\n"
+	.string "METEORITE curian ke gunung berapi!\p"
+	.string "Melakukan hal seperti itu akan\n"
+	.string "menyebabkan letusan gunung berapi!$"
 
 MtChimney_Text_ArchieIHaveMyHandsFull:
 	.string "ARCHIE: Grrr…\p"
-	.string "I want to stop that MAXIE,\n"
-	.string "but I can't!\p"
-	.string "Not when I have my hands full battling\n"
-	.string "three opponents at once!$"
+	.string "Aku ingin menghentikan MAXIE itu,\n"
+	.string "tapi aku tidak bisa!\p"
+	.string "Tidak saat tanganku penuh melawan\n"
+	.string "tiga lawan sekaligus!$"
 
 MtChimney_Text_ArchieThankYou:
 	.string "ARCHIE: {PLAYER}!\n"
-	.string "Thank you!\p"
-	.string "With your help, we thwarted TEAM\n"
-	.string "MAGMA's destructive plan!\p"
-	.string "But… You…\n"
-	.string "Whose side are you on?\p"
-	.string "Ah, it doesn't matter.\p"
-	.string "We will remain vigilant and keep up\n"
-	.string "our pursuit of TEAM MAGMA.\p"
-	.string "{PLAYER}, we shall meet again!$"
+	.string "Terima kasih!\p"
+	.string "Dengan bantuanmu, kami\nmenggagalkan rencana merusak\n"
+	.string "TEAM MAGMA!\p"
+	.string "Tapi… Kau…\n"
+	.string "Kau di pihak siapa?\p"
+	.string "Ah, tidak masalah.\p"
+	.string "Kami akan tetap waspada dan terus\n"
+	.string "mengejar TEAM MAGMA.\p"
+	.string "{PLAYER}, kita akan bertemu lagi!$"
 
 MtChimney_Text_MagmaOutnumbersUs:
-	.string "Darn… TEAM MAGMA outnumbers us!\n"
-	.string "We can't keep up with them!$"
+	.string "Sial… TEAM MAGMA lebih banyak!\n"
+	.string "Kami tidak bisa mengimbangi mereka!$"
 
 MtChimney_Text_LessHabitatForWaterPokemon:
-	.string "If they expand the land, there'll be\n"
-	.string "less habitats for WATER POKéMON!$"
+	.string "Kalau mereka memperluas daratan,\n"
+	.string "habitat POKéMON WATER berkurang!$"
 
 MtChimney_Text_MagmasNameSimilar:
-	.string "We're TEAM AQUA!\p"
-	.string "They're TEAM MAGMA!\p"
-	.string "It burns me up that they'd use such\n"
-	.string "a confusing name!$"
+	.string "Kami TEAM AQUA!\p"
+	.string "Mereka TEAM MAGMA!\p"
+	.string "Membuatku kesal mereka memakai nama\n"
+	.string "yang membingungkan seperti itu!$"
 
 MtChimney_Text_Bushaa:
 	.string "Bushaa!$"
 
 MtChimney_Text_LavaCookiesJust200:
-	.string "LAVA COOKIES are MT. CHIMNEY's local\n"
-	.string "specialty.\p"
-	.string "Try one. It's just ¥200.$"
+	.string "LAVA COOKIES adalah makanan khas\n"
+	.string "MT. CHIMNEY.\p"
+	.string "Coba satu. Harganya hanya ¥200.$"
 
 MtChimney_Text_ThankYouDear:
-	.string "Thank you, dear!$"
+	.string "Terima kasih, sayang!$"
 
 MtChimney_Text_YouveNotGotTheMoney:
-	.string "Oh, dear. You can't buy a thing if\n"
-	.string "you've not got the money.$"
+	.string "Oh, sayang. Kamu nggak bisa beli\n"
+	.string "apa pun kalau kamu nggak punya uang.$"
 
 MtChimney_Text_OhFineThen:
-	.string "Oh, fine then.$"
+	.string "Oh, baiklah kalau begitu.$"
 
 MtChimney_Text_MeteoriteFittedOnMachine:
-	.string "A METEORITE is fitted on a mysterious\n"
-	.string "machine…\p"
-	.string "The machine seems to be storing\n"
-	.string "energy in the METEORITE.$"
+	.string "Sebuah METEORITE terpasang di mesin\n"
+	.string "misterius…\p"
+	.string "Mesin itu tampaknya menyimpan\n"
+	.string "energi di METEORITE.$"
 
 MtChimney_Text_RemoveTheMeteorite:
-	.string "A METEORITE is fitted on a mysterious\n"
-	.string "machine…\p"
-	.string "Do you want to remove the METEORITE?$"
+	.string "Sebuah METEORITE terpasang di mesin\n"
+	.string "misterius…\p"
+	.string "Mau melepas METEORITE itu?$"
 
 MtChimney_Text_PlayerRemovedMeteorite:
-	.string "{PLAYER} removed the METEORITE from\n"
-	.string "the mysterious machine.$"
+	.string "{PLAYER} melepas METEORITE dari\n"
+	.string "mesin misterius itu.$"
 
 MtChimney_Text_PlayerLeftMeteorite:
-	.string "{PLAYER} left the METEORITE where\n"
-	.string "it was.$"
+	.string "{PLAYER} membiarkan METEORITE itu\n"
+	.string "di tempatnya.$"
 
 MtChimney_Text_MachineMakesNoResponse:
-	.string "This mysterious machine…\n"
-	.string "It makes no response whatsoever.$"
+	.string "Mesin misterius ini…\n"
+	.string "Tak ada respons sama sekali.$"
 
 MtChimney_Text_RouteSign:
 	.string "{DOWN_ARROW} JAGGED PATH\n"
-	.string "LAVARIDGE TOWN AHEAD$"
+	.string "LAVARIDGE TOWN DI DEPAN$"
 
 MtChimney_Text_ShelbyIntro:
-	.string "I've been to the hot springs and\n"
-	.string "refreshed my tired bones.\l"
-	.string "Right now I'm feeling strong!$"
+	.string "Aku sudah ke pemandian air panas dan\n"
+	.string "menyegarkan tulangku yang lelah.\l"
+	.string "Sekarang aku merasa kuat!$"
 
 MtChimney_Text_ShelbyDefeat:
-	.string "Oh, my goodness.\n"
-	.string "Now, aren't you something!$"
+	.string "Ya ampun.\n"
+	.string "Kamu hebat sekali!$"
 
 MtChimney_Text_ShelbyPostBattle:
-	.string "Well, well, I've lost. I can't call\n"
-	.string "myself an EXPERT now, can I?$"
+	.string "Wah, wah, aku kalah. Aku nggak bisa\n"
+	.string "menyebut diriku EXPERT lagi, kan?$"
 
 MtChimney_Text_ShelbyRegister:
-	.string "Thank you, child. It was fun, as if\n"
-	.string "I were battling my own grandchild.\p"
-	.string "Please, come see me again for\n"
-	.string "a rematch.$"
+	.string "Terima kasih, Nak. Seru sekali,\n"
+	.string "seperti bertarung dengan cucuku.\p"
+	.string "Tolong datang lagi untuk\n"
+	.string "pertandingan ulang.$"
 
 MtChimney_Text_ShelbyRematchIntro:
-	.string "If you can mesh your heart with those\n"
-	.string "of your POKéMON, why, you should be\l"
-	.string "able to achieve great things.$"
+	.string "Kalau kamu bisa menyatukan hatimu\n"
+	.string "dengan hati POKéMON-mu, kamu pasti\l"
+	.string "bisa mencapai hal-hal hebat.$"
 
 MtChimney_Text_ShelbyRematchDefeat:
-	.string "Oh, my goodness.\n"
-	.string "Now, aren't you something!$"
+	.string "Ya ampun.\n"
+	.string "Kamu hebat sekali!$"
 
 MtChimney_Text_ShelbyPostRematch:
-	.string "Perhaps your heart has become one\n"
-	.string "with the hearts of your POKéMON.$"
+	.string "Mungkin hatimu sudah menyatu\n"
+	.string "dengan hati POKéMON-mu.$"
 
 MtChimney_Text_MelissaIntro:
-	.string "I've got the fire in me, baby.\n"
-	.string "I can't stand it! I have to battle!$"
+	.string "Aku berapi-api, sayang.\n"
+	.string "Aku tidak tahan! Harus bertarung!$"
 
 MtChimney_Text_MelissaDefeat:
-	.string "Ooh, that was a scorching-hot match!$"
+	.string "Ooh, itu pertandingan yang membara!$"
 
 MtChimney_Text_MelissaPostBattle:
-	.string "The heat of MT. CHIMNEY warms\n"
-	.string "me up, baby!$"
+	.string "Panas MT. CHIMNEY menghangatkan\n"
+	.string "aku, sayang!$"
 
 MtChimney_Text_SheilaIntro:
-	.string "I've finally made it to MT. CHIMNEY.\n"
-	.string "I want to make my POKéMON battle!$"
+	.string "Akhirnya aku sampai di MT. CHIMNEY.\n"
+	.string "Aku ingin POKéMON-ku bertarung!$"
 
 MtChimney_Text_SheilaDefeat:
-	.string "The way you battle…\n"
-	.string "It's like a MT. CHIMNEY eruption!$"
+	.string "Gaya bertarung itu…\n"
+	.string "Seperti letusan MT. CHIMNEY!$"
 
 MtChimney_Text_SheilaPostBattle:
-	.string "Like I said, I've finally made it to\n"
-	.string "MT. CHIMNEY. It would be a shame if\l"
-	.string "I only do a little sightseeing…\p"
-	.string "I want to get in some battles and buy\n"
-	.string "COOKIES as souvenirs.$"
+	.string "Seperti kubilang, akhirnya\naku sampai\n"
+	.string "di MT. CHIMNEY. Sayang sekali kalau\l"
+	.string "aku hanya sedikit jalan-jalan…\p"
+	.string "Aku ingin bertarung beberapa\nkali dan\n"
+	.string "membeli COOKIES sebagai oleh-oleh.$"
 
 MtChimney_Text_ShirleyIntro:
-	.string "Since I bathed in the hot springs,\n"
-	.string "I've been feeling great!\l"
-	.string "I'm sure I'm going to win!$"
+	.string "Sejak berendam di pemandian\nair panas,\n"
+	.string "aku merasa hebat!\l"
+	.string "Aku yakin aku akan menang!$"
 
 MtChimney_Text_ShirleyDefeat:
-	.string "Yowch!\n"
-	.string "I'm getting a chill out of the water.$"
+	.string "Aduh!\n"
+	.string "Aku kedinginan karena airnya.$"
 
 MtChimney_Text_ShirleyPostBattle:
-	.string "I'll have to take another dip in the\n"
-	.string "hot springs. Want to join me?\p"
-	.string "Just joking!$"
+	.string "Aku harus berendam lagi di pemandian\n"
+	.string "air panas. Mau ikut?\p"
+	.string "Cuma bercanda!$"
 
 MtChimney_Text_SawyerIntro:
-	.string "This is one fine mountain! Plenty of\n"
-	.string "hot people around for company!$"
+	.string "Ini gunung yang hebat! Banyak orang\n"
+	.string "panas di sekitar sini menemani!$"
 
 MtChimney_Text_SawyerDefeat:
-	.string "Oh, you're a real firebrand, too!$"
+	.string "Oh, berapi-api juga rupanya!$"
 
 MtChimney_Text_SawyerPostBattle:
-	.string "I think I need a dip in LAVARIDGE\n"
-	.string "HOT SPRING with the locals!$"
+	.string "Kurasa aku perlu berendam di\n"
+	.string "LAVARIDGE HOT SPRING bersama\nwarga lokal!$"
 
 MtChimney_Text_SawyerRegister:
-	.string "I like little fireballs like you.\n"
-	.string "Let me register you in my POKéNAV.$"
+	.string "Aku suka bola api kecil yang hebat.\n"
+	.string "Biar kudaftarkan di POKéNAV-ku.$"
 
 MtChimney_Text_SawyerRematchIntro:
-	.string "I'm happily surrounded by hot people\n"
-	.string "around these parts. I won't lose!$"
+	.string "Aku senang dikelilingi orang panas\n"
+	.string "di daerah ini. Aku tidak akan kalah!$"
 
 MtChimney_Text_SawyerRematchDefeat:
-	.string "Gosh, you're still the same\n"
-	.string "firebrand as before!$"
+	.string "Wah, masih tetap berapi-api\n"
+	.string "seperti dulu!$"
 
 MtChimney_Text_SawyerPostRematch:
-	.string "Actually, it really is hot here.\n"
-	.string "I'm overdressed for these parts.$"
+	.string "Sebenarnya, di sini memang panas.\n"
+	.string "Pakaianku terlalu tebal untuk\ndaerah ini.$"

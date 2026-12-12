@@ -323,229 +323,229 @@ BattleFrontier_BattleFactoryLobby_EventScript_ExitRules::
 	end
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForSingleBattle:
-	.string "Where the intelligence of TRAINERS\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the BATTLE FACTORY!\p"
-	.string "I am your guide to the Battle Swap\n"
+	.string "Di sinilah kecerdasan TRAINER\n"
+	.string "diuji!\p"
+	.string "Selamat datang di BATTLE FACTORY!\p"
+	.string "Saya pemandu Anda di Battle Swap\n"
 	.string "Single Tournament.$"
 
 BattleFrontier_BattleFactoryLobby_Text_TakeSinglesChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Swap Single challenge?$"
+	.string "Maukah Anda mengikuti tantangan\n"
+	.string "Battle Swap Single?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge:
-	.string "The Battle Swap Single Tournament\n"
-	.string "is a SINGLE BATTLE competition using\l"
-	.string "only rental POKéMON.\p"
-	.string "First, you will be loaned three\n"
-	.string "POKéMON specifically for this event.\p"
-	.string "Using the supplied rental POKéMON,\n"
-	.string "you must conduct a SINGLE BATTLE.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental POKéMON.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win seven times in\l"
-	.string "a row, you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save, you will be\n"
-	.string "disqualified from your challenge.$"
+	.string "Turnamen Battle Swap Single adalah\n"
+	.string "kompetisi SINGLE BATTLE yang hanya\l"
+	.string "memakai POKéMON sewaan.\p"
+	.string "Pertama, Anda akan dipinjamkan tiga\n"
+	.string "POKéMON khusus untuk acara ini.\p"
+	.string "Dengan POKéMON sewaan itu,\n"
+	.string "Anda harus bertarung SINGLE BATTLE.\p"
+	.string "Jika menang, Anda boleh menukar\n"
+	.string "satu POKéMON sewaan Anda.\p"
+	.string "Ulangi siklus bertarung dan\n"
+	.string "menukar--jika menang tujuh kali\l"
+	.string "beruntun, Anda dapat Poin Battle.\p"
+	.string "Jika ingin menghentikan tantangan,\n"
+	.string "silakan simpan permainan.\p"
+	.string "Jika tidak disimpan, Anda akan\n"
+	.string "didiskualifikasi dari tantangan.$"
 
 BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit:
-	.string "We look forward to your next visit.$"
+	.string "Kami menanti kunjungan Anda lagi.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode:
-	.string "Which level do you wish to challenge?\n"
-	.string "Level 50 or Open Level?$"
+	.string "Level mana yang ingin Anda tantang?\n"
+	.string "Level 50 atau Open Level?$"
 
 BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge:
-	.string "Before you begin your challenge,\n"
-	.string "I need to save the game. Is that okay?$"
+	.string "Sebelum tantangan dimulai, saya\n"
+	.string "perlu menyimpan permainan. Boleh?$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping:
-	.string "Okay, I will hold your POKéMON for\n"
-	.string "safekeeping while you compete.$"
+	.string "Baik, saya akan menyimpan POKéMON\n"
+	.string "Anda selama Anda bertanding.$"
 
 BattleFrontier_BattleFactoryLobby_Text_StepThisWay:
-	.string "Please step this way.$"
+	.string "Silakan lewat sini.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults:
-	.string "Thank you for participating!\p"
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.\p"
-	.string "I must also save the event results.\n"
-	.string "Please wait.$"
+	.string "Terima kasih sudah berpartisipasi!\p"
+	.string "Saya kembalikan POKéMON Anda dan\n"
+	.string "mengambil POKéMON sewaan kami.\p"
+	.string "Saya juga harus menyimpan hasil\n"
+	.string "acara. Mohon tunggu.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReturnMons:
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.$"
+	.string "Saya kembalikan POKéMON Anda dan\n"
+	.string "mengambil POKéMON sewaan kami.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins:
-	.string "Congratulations! You've won seven\n"
-	.string "straight Battle Swap matches!$"
+	.string "Selamat! Anda menang tujuh kali\n"
+	.string "beruntun di Battle Swap!$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak:
-	.string "In recognition of your 7-win streak,\n"
-	.string "we award you these Battle Point(s).$"
+	.string "Atas 7 kemenangan beruntun Anda,\n"
+	.string "kami beri Poin Battle ini.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints:
 	.string "Oh, oh, oh!\p"
-	.string "Your Battle Points are maxed.\p"
-	.string "Please come back after using\n"
-	.string "some Battle Points.$"
+	.string "Poin Battle Anda sudah penuh.\p"
+	.string "Silakan kembali setelah memakai\n"
+	.string "sebagian Poin Battle.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume:
-	.string "We've been waiting for you!\p"
-	.string "Before we resume your challenge,\n"
-	.string "I must save the game.$"
+	.string "Kami sudah menunggu Anda!\p"
+	.string "Sebelum tantangan dilanjutkan,\n"
+	.string "saya harus menyimpan permainan.$"
 
 BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting:
-	.string "I'm sorry to say this, but you didn't\n"
-	.string "save before you quit playing last time.\p"
-	.string "As a result, you have been disqualified\n"
-	.string "from your challenge.$"
+	.string "Maaf, tetapi Anda tidak menyimpan\n"
+	.string "sebelum berhenti bermain lalu.\p"
+	.string "Akibatnya, Anda didiskualifikasi\n"
+	.string "dari tantangan ini.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WellReturnMons:
-	.string "We'll return your personal POKéMON.$"
+	.string "Kami kembalikan POKéMON Anda.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} menerima hadiah\n"
 	.string "{STR_VAR_1}.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle:
-	.string "Where the intelligence of TRAINERS\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the BATTLE FACTORY!\p"
-	.string "I am your guide to the Battle Swap\n"
+	.string "Di sinilah kecerdasan TRAINER\n"
+	.string "diuji!\p"
+	.string "Selamat datang di BATTLE FACTORY!\p"
+	.string "Saya pemandu Anda di Battle Swap\n"
 	.string "Double Tournament.$"
 
 BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Swap Double challenge?$"
+	.string "Maukah Anda mengikuti tantangan\n"
+	.string "Battle Swap Double?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge:
-	.string "The Battle Swap Double Tournament\n"
-	.string "is a DOUBLE BATTLE competition using\l"
-	.string "only rental POKéMON.\p"
-	.string "First, you will be loaned three\n"
-	.string "POKéMON specifically for this event.\p"
-	.string "Using the supplied rental POKéMON,\n"
-	.string "you must conduct a DOUBLE BATTLE.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental POKéMON.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win seven times in\l"
-	.string "a row, you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "Turnamen Battle Swap Double adalah\n"
+	.string "kompetisi DOUBLE BATTLE yang hanya\l"
+	.string "memakai POKéMON sewaan.\p"
+	.string "Pertama, Anda akan dipinjamkan tiga\n"
+	.string "POKéMON khusus untuk acara ini.\p"
+	.string "Dengan POKéMON sewaan itu,\n"
+	.string "Anda harus bertarung DOUBLE BATTLE.\p"
+	.string "Jika menang, Anda boleh menukar\n"
+	.string "satu POKéMON sewaan Anda.\p"
+	.string "Ulangi siklus bertarung dan\n"
+	.string "menukar--jika menang tujuh kali\l"
+	.string "beruntun, Anda dapat Poin Battle.\p"
+	.string "Jika ingin menghentikan tantangan,\n"
+	.string "silakan simpan permainan.\p"
+	.string "Jika tidak disimpan dulu,\n"
+	.string "Anda akan didiskualifikasi.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead:
-	.string "Congratulations for defeating\n"
-	.string "the FACTORY HEAD and winning\l"
-	.string "seven matches in a row!$"
+	.string "Selamat atas kemenangan melawan\n"
+	.string "FACTORY HEAD dan tujuh kemenangan\l"
+	.string "beruntun!$"
 
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints:
-	.string "In recognition of your wealth of\n"
-	.string "knowledge and keen intelligence,\l"
-	.string "we award you these Battle Point(s).$"
+	.string "Atas kekayaan pengetahuan dan\n"
+	.string "kecerdasan tajam Anda, kami beri\l"
+	.string "Poin Battle ini.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave:
-	.string "Let me exchange your POKéMON\n"
-	.string "for our rental POKéMON.\p"
-	.string "I need to save the battle data,\n"
-	.string "so please wait.$"
+	.string "Biar saya tukar POKéMON Anda\n"
+	.string "dengan POKéMON sewaan kami.\p"
+	.string "Saya perlu menyimpan data battle,\n"
+	.string "jadi mohon tunggu.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch:
-	.string "Would you like to record your last\n"
-	.string "BATTLE FACTORY match on your\l"
+	.string "Maukah Anda mencatat pertandingan\n"
+	.string "BATTLE FACTORY terakhir Anda di\l"
 	.string "FRONTIER PASS?$"
 
 BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves:
-	.string "Hi!\n"
-	.string "You, there!\p"
-	.string "Are you thinking that the events here\n"
-	.string "are easy since you don't need to have\l"
-	.string "a raised team of POKéMON?\p"
-	.string "I wouldn't be too sure about winning\n"
-	.string "that easily.\p"
-	.string "If you don't have thorough knowledge\n"
-	.string "about POKéMON and their moves,\l"
-	.string "it will be tough to keep winning.$"
+	.string "Hai!\n"
+	.string "Hei, yang di sana!\p"
+	.string "Apa acara di sini terasa mudah\n"
+	.string "karena tak perlu membawa tim\l"
+	.string "POKéMON hasil latihan?\p"
+	.string "Jangan terlalu yakin bisa menang\n"
+	.string "semudah itu.\p"
+	.string "Tanpa pengetahuan mendalam soal\n"
+	.string "POKéMON dan jurusnya, akan sulit\l"
+	.string "terus menang.$"
 
 BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon:
-	.string "I swapped for a weak POKéMON…\n"
-	.string "I thought it was a good kind to have…\p"
-	.string "They wiped the floor with us…$"
+	.string "Aku menukar POKéMON yang lemah…\n"
+	.string "Kupikir itu jenis yang bagus…\p"
+	.string "Kami dihajar habis-habisan…$"
 
 BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons:
-	.string "Things haven't been going my way\n"
-	.string "at all.\p"
-	.string "You need to check your opponent's\n"
-	.string "POKéMON during battle to see if\l"
-	.string "they're any good.$"
+	.string "Semua tak berjalan sesuai\n"
+	.string "keinginanku sama sekali.\p"
+	.string "Perlu memeriksa POKéMON lawan\n"
+	.string "saat battle untuk menilai\l"
+	.string "kualitasnya.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints:
-	.string "You know how the staff here give you\n"
-	.string "a few hints about your next opponent?\p"
-	.string "Well, I'm a full-grown man, but I have\n"
-	.string "trouble figuring out their hints.$"
+	.string "Kau tahu, staf di sini memberi\n"
+	.string "petunjuk soal lawan berikutnya?\p"
+	.string "Aku ini laki-laki dewasa, tapi aku\n"
+	.string "sulit memahami petunjuk mereka.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried:
-	.string "Like, I'm really tough, but I get bored\n"
-	.string "really easily, so I just kept swapping\l"
-	.string "and battling over and over.\p"
-	.string "So anyway, when I kept entering\n"
-	.string "Battle Swap events, I noticed they\l"
-	.string "varied the rental POKéMON.$"
+	.string "Aku ini sangat kuat, tapi cepat\n"
+	.string "bosan, jadi aku terus menukar dan\l"
+	.string "bertarung lagi dan lagi.\p"
+	.string "Jadi, saat terus ikut acara\n"
+	.string "Battle Swap, aku sadar POKéMON\l"
+	.string "sewaannya berganti-ganti.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RulesAreListed:
-	.string "The Battle Swap rules are listed.$"
+	.string "Aturan Battle Swap tertera di sini.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "Judul mana yang ingin dibaca?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules:
-	.string "In a Battle Swap event, you may use\n"
-	.string "only three POKéMON.\p"
-	.string "Whether you are renting or swapping,\n"
-	.string "your team may not have two or more\l"
-	.string "of the same POKéMON.$"
+	.string "Dalam acara Battle Swap, hanya\n"
+	.string "tiga POKéMON yang boleh dipakai.\p"
+	.string "Baik menyewa maupun menukar,\n"
+	.string "tim tak boleh punya dua atau lebih\l"
+	.string "POKéMON yang sama.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules:
-	.string "You may swap POKéMON only with\n"
-	.string "the TRAINER you have just defeated.\p"
-	.string "You may swap for only those POKéMON\n"
-	.string "used by the beaten TRAINER.$"
+	.string "POKéMON hanya boleh ditukar dengan\n"
+	.string "TRAINER yang baru saja dikalahkan.\p"
+	.string "Hanya POKéMON yang dipakai TRAINER\n"
+	.string "yang kalah yang boleh ditukar.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules:
-	.string "After every battle you win, you may\n"
-	.string "swap for one of your defeated\l"
-	.string "opponent's POKéMON.\p"
-	.string "You will not be able to swap POKéMON\n"
-	.string "with the seventh TRAINER in the event.$"
+	.string "Setiap kali menang battle, satu\n"
+	.string "POKéMON lawan yang kalah boleh\l"
+	.string "ditukar.\p"
+	.string "POKéMON tak bisa ditukar dengan\n"
+	.string "TRAINER ketujuh dalam acara ini.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules:
-	.string "There are two key points to be aware\n"
-	.string "of when swapping POKéMON.\p"
-	.string "First, when swapping, you can't check\n"
-	.string "the stats of the POKéMON you are\l"
-	.string "about to receive.\p"
-	.string "Second, the POKéMON on your team\n"
-	.string "are lined up in sequence, depending on\l"
-	.string "the order in which you rented them.\p"
-	.string "This sequence remains unchanged\n"
-	.string "even when swaps are made.$"
+	.string "Ada dua hal penting yang perlu\n"
+	.string "diperhatikan saat menukar POKéMON.\p"
+	.string "Pertama, saat menukar, stat\n"
+	.string "POKéMON yang akan diterima tak\l"
+	.string "bisa diperiksa.\p"
+	.string "Kedua, POKéMON dalam tim berbaris\n"
+	.string "berurutan, sesuai urutan saat\l"
+	.string "disewa.\p"
+	.string "Urutan ini tetap tak berubah\n"
+	.string "meski ada pertukaran.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules:
-	.string "In the Open Level, the rental POKéMON\n"
-	.string "and the opposing TRAINERS' POKéMON\l"
-	.string "are all Level 100.$"
+	.string "Di Open Level, POKéMON sewaan\n"
+	.string "dan POKéMON TRAINER lawan\l"
+	.string "semuanya Level 100.$"

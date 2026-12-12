@@ -270,32 +270,32 @@ PlayersHouse_2F_EventScript_GameCube::
 	end
 
 PlayersHouse_2F_Text_ClockIsStopped:
-	.string "The clock is stopped…\p"
-	.string "Better set it and start it!$"
+	.string "Jamnya berhenti…\p"
+	.string "Sebaiknya atur dan nyalakan!$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
-	.string "MOM: {PLAYER}, how do you like your\n"
-	.string "new room?\p"
-	.string "Good! Everything's put away neatly!\p"
-	.string "They finished moving everything in\n"
-	.string "downstairs, too.\p"
-	.string "POKéMON movers are so convenient!\p"
-	.string "Oh, you should make sure that\n"
-	.string "everything's all there on your desk.$"
+	.string "IBU: {PLAYER}, bagaimana kamar\n"
+	.string "barumu?\p"
+	.string "Bagus! Semuanya tertata rapi!\p"
+	.string "Mereka juga selesai memindahkan\n"
+	.string "semuanya di lantai bawah.\p"
+	.string "POKéMON pengangkut praktis sekali!\p"
+	.string "Oh, pastikan semua barangmu\n"
+	.string "sudah ada di mejamu.$"
 
 PlayersHouse_2F_Text_Notebook:
-	.string "{PLAYER} flipped open the notebook.\p"
-	.string "ADVENTURE RULE NO. 1\n"
-	.string "Open the MENU with START.\p"
-	.string "ADVENTURE RULE NO. 2\n"
-	.string "Record your progress with SAVE.\p"
-	.string "The remaining pages are blank…$"
+	.string "{PLAYER} membuka buku catatan itu.\p"
+	.string "ATURAN PETUALANGAN NO. 1\n"
+	.string "Buka MENU dengan START.\p"
+	.string "ATURAN PETUALANGAN NO. 2\n"
+	.string "Catat kemajuanmu dengan SAVE.\p"
+	.string "Halaman sisanya kosong…$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "{REGION} region map.$"
+	.string "{PLAYER} melihat lebih dekat\n"
+	.string "peta wilayah {REGION}.$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
-	.string "It's a Nintendo GameCube.\p"
-	.string "A Game Boy Advance is connected to\n"
-	.string "serve as the Controller.$"
+	.string "Ini Nintendo GameCube.\p"
+	.string "Game Boy Advance terhubung untuk\n"
+	.string "menjadi pengendalinya.$"

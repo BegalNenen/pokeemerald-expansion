@@ -63,41 +63,41 @@ VerdanturfTown_FriendshipRatersHouse_EventScript_Pikachu::
 	end
 
 VerdanturfTown_FriendshipRatersHouse_Text_SeeHowMuchPokemonLikesYou:
-	.string "Let me see your POKéMON.\n"
-	.string "I'll check to see how much it likes you.\p"
+	.string "Biar kulihat POKéMON kamu.\n"
+	.string "Akan kuperiksa seberapa ia\nsuka padamu.\p"
 	.string "Oh.\n"
-	.string "Your POKéMON…$"
+	.string "POKéMON kamu…$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou:
-	.string "It adores you.\n"
-	.string "It can't possibly love you any more.\l"
-	.string "I even feel happy seeing it.$"
+	.string "Ia memujamu.\n"
+	.string "Ia nggak mungkin lebih sayang lagi.\l"
+	.string "Aku ikut senang melihatnya.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy:
-	.string "It seems to be very happy.\n"
-	.string "It obviously likes you a whole lot.$"
+	.string "Ia tampak sangat bahagia.\n"
+	.string "Jelas ia sangat menyukaimu.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot:
-	.string "It likes you quite a lot.\n"
-	.string "It seems to want to be babied a little.$"
+	.string "Ia cukup menyukaimu.\n"
+	.string "Ia tampaknya ingin sedikit dimanja.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_GettingUsedToYou:
-	.string "It's getting used to you.\n"
-	.string "It seems to believe in you.$"
+	.string "Ia mulai terbiasa denganmu.\n"
+	.string "Ia tampaknya percaya padamu.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_NotUsedToYou:
-	.string "It's not very used to you yet.\n"
-	.string "It neither loves nor hates you.$"
+	.string "Ia belum terlalu terbiasa denganmu.\n"
+	.string "Ia nggak sayang, nggak benci juga.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryWary:
-	.string "It's very wary.\n"
-	.string "It has scary viciousness in its eyes.\l"
-	.string "It doesn't like you much at all.$"
+	.string "Ia sangat waspada.\n"
+	.string "Di matanya ada keganasan seram.\l"
+	.string "Ia nggak terlalu menyukaimu.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou:
-	.string "This is a little hard for me to say…\p"
-	.string "Your POKéMON simply detests you.\n"
-	.string "Doesn't that make you uncomfortable?$"
+	.string "Ini sedikit sulit kukatakan…\p"
+	.string "POKéMON kamu sungguh membencimu.\n"
+	.string "Apa itu nggak membuatmu risih?$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_Pikachu:
 	.string "PIKACHU: Pika pika!$"

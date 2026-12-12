@@ -120,30 +120,30 @@ BattleFrontier_BattlePalaceCorridor_Movement_AttendantEnterBattleRoom:
 	step_end
 
 BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame:
-	.string "People and POKéMON, they are but\n"
-	.string "the same…\p"
-	.string "Their individual nature makes them\n"
-	.string "good at certain things, and not good\l"
-	.string "at others.$"
+	.string "Manusia dan POKéMON, mereka\n"
+	.string "sebenarnya sama…\p"
+	.string "Sifat masing-masing membuat mereka\n"
+	.string "mahir dalam hal tertentu, dan tak\l"
+	.string "mahir dalam hal lain.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes:
-	.string "Rather than trying to make a POKéMON\n"
-	.string "do what it dislikes, try to let it do\l"
-	.string "what it likes and is good at doing.\p"
-	.string "Put yourself in the POKéMON's position\n"
-	.string "and consider what moves it would like.$"
+	.string "Daripada memaksa POKéMON melakukan\n"
+	.string "yang tak disukainya, biarkan ia\l"
+	.string "melakukan yang disukai dan mahir.\p"
+	.string "Tempatkan diri pada posisi POKéMON\n"
+	.string "dan pikirkan jurus yang disukainya.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered:
-	.string "A POKéMON's nature is a remarkable\n"
-	.string "thing…\p"
-	.string "Some POKéMON behave in a completely\n"
-	.string "different way when they are cornered.$"
+	.string "Sifat POKéMON itu hal yang\n"
+	.string "luar biasa…\p"
+	.string "Beberapa POKéMON bersikap sangat\n"
+	.string "berbeda saat terdesak.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature:
-	.string "Are you beginning to understand how\n"
-	.string "a POKéMON's nature makes it behave?$"
+	.string "Apa sudah mulai paham bagaimana\n"
+	.string "sifat POKéMON memengaruhi sikapnya?$"
 
 BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons:
-	.string "Ah… I see a strong, heartfelt bond\n"
-	.string "between you and your POKéMON…$"
+	.string "Ah… Ada ikatan hati yang kuat\n"
+	.string "dengan POKéMON itu…$"
 

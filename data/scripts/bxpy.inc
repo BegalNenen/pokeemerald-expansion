@@ -60,30 +60,30 @@ BXPY_Script_CheckErrors_16:
 
 
 DebugBXPY_Text_0:
-	.string "yes$"
+	.string "ya$"
 
 BXPY_Script_CheckErrors_Text_0:
-	.string "You have too many Pokemon in your\n"
-	.string "party. You cannot have more than\l"
-	.string "{STR_VAR_1}.$"
+	.string "POKéMON dalam tim Anda terlalu\n"
+	.string "banyak. Jumlahnya tidak boleh\l"
+	.string "lebih dari {STR_VAR_1}.$"
 
 BXPY_Script_CheckErrors_Text_1:
-	.string "You must have {STR_VAR_1} healthy\n"
-	.string "Pokemon in your party to battle!$"
+	.string "Anda harus punya {STR_VAR_1} POKéMON\n"
+	.string "sehat dalam tim untuk bertarung!$"
 
 BXPY_Script_CheckErrors_Text_2:
-	.string "All of the Pokemon in your party must be\n"
-	.string "of unique species.\l"
+	.string "Semua POKéMON dalam tim Anda harus\n"
+	.string "berbeda spesies.\l"
 	.string "{STR_VAR_1}\l"
-	.string "appear more than once.$"
+	.string "muncul lebih dari sekali.$"
 
 BXPY_Script_CheckErrors_Text_3:
-	.string "All of the held items in your party must\n"
-	.string "be unique.\l"
+	.string "Semua item bawaan dalam tim Anda\n"
+	.string "harus berbeda.\l"
 	.string "{STR_VAR_1}\l"
-	.string "appear more than once.$"
+	.string "muncul lebih dari sekali.$"
 
 BXPY_Script_CheckErrors_Text_4:
-	.string "Some Pokemon are restricted from\n"
-	.string "entering. You cannot bring\l"
+	.string "Ada POKéMON yang dilarang\n"
+	.string "ikut. Anda tidak boleh membawa\l"
 	.string "{STR_VAR_1}.$"

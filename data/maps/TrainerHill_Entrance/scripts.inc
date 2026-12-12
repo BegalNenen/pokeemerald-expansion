@@ -287,164 +287,164 @@ TrainerHill_Entrance_Pokemart_Expanded:
 	pokemartlistend
 
 TrainerHill_Entrance_Text_StillGettingReady:
-	.string "This is the TRAINER HILL where\n"
-	.string "you may enjoy tag battles with many\l"
-	.string "TRAINERS.\p"
-	.string "Unfortunately, we're still getting\n"
-	.string "things ready. Please come back later!$"
+	.string "Ini TRAINER HILL, tempat kau\n"
+	.string "bisa menikmati pertarungan tag\l"
+	.string "bersama banyak TRAINER.\p"
+	.string "Sayangnya, kami masih menyiapkan\n"
+	.string "semuanya. Mohon kembali nanti!$"
 
 TrainerHill_Entrance_Text_WelcomeToTrainerHill:
-	.string "Welcome!\p"
-	.string "This is the TRAINER HILL where\n"
-	.string "you may enjoy tag battles with many\l"
-	.string "TRAINERS!$"
+	.string "Selamat datang!\p"
+	.string "Ini TRAINER HILL, tempat kau\n"
+	.string "bisa menikmati pertarungan tag\l"
+	.string "bersama banyak TRAINER!$"
 
 TrainerHill_Entrance_Text_SaveGameBeforeEnter:
-	.string "Is this your first visit here?\p"
-	.string "Before you enter, please save\n"
-	.string "your game.$"
+	.string "Apakah ini kunjungan pertamamu?\p"
+	.string "Sebelum masuk, silakan simpan\n"
+	.string "permainanmu.$"
 
 TrainerHill_Entrance_Text_TrainersUpToFloorX:
-	.string "Let's see…\n"
-	.string "The TRAINERS here now are…\p"
-	.string "Up to floor no. {STR_VAR_1}.$"
+	.string "Coba aku lihat…\n"
+	.string "TRAINER yang ada sekarang…\p"
+	.string "Sampai lantai no. {STR_VAR_1}.$"
 
 TrainerHill_Entrance_Text_TrainersInEveryRoom:
-	.string "Let's see…\n"
-	.string "The TRAINERS here now are…\p"
-	.string "There appear to be TRAINERS gathered\n"
-	.string "in every room.$"
+	.string "Coba aku lihat…\n"
+	.string "TRAINER yang ada sekarang…\p"
+	.string "Sepertinya ada TRAINER berkumpul\n"
+	.string "di setiap ruangan.$"
 
 TrainerHill_Entrance_Text_LikeToChallengeTrainers:
-	.string "Would you like to challenge the\n"
-	.string "waiting TRAINERS?$"
+	.string "Apakah kau ingin menantang\n"
+	.string "TRAINER yang menunggu?$"
 
 TrainerHill_Entrance_Text_TimeProgessGetSetGo:
-	.string "I will time your progress.\n"
-	.string "Best of luck!\p"
-	.string "On your marks…\p"
-	.string "Get set…\p"
-	.string "Go!$"
+	.string "Aku akan mencatat waktumu.\n"
+	.string "Semoga berhasil!\p"
+	.string "Bersiap di posisi…\p"
+	.string "Siap…\p"
+	.string "Mulai!$"
 
 TrainerHill_Entrance_Text_PleaseVisitUsAgain:
-	.string "Please do visit us again!$"
+	.string "Silakan berkunjung lagi!$"
 
 TrainerHill_Entrance_Text_TooBadTremendousEffort:
-	.string "That was too bad.\p"
-	.string "I think you put in a tremendous\n"
-	.string "effort in your battling.\p"
-	.string "Please come back and try again!$"
+	.string "Sayang sekali.\p"
+	.string "Menurutku, usahamu dalam\n"
+	.string "pertarungan sangat luar biasa.\p"
+	.string "Silakan kembali dan coba lagi!$"
 
 TrainerHill_Entrance_Text_HopeYouGiveItYourBest:
-	.string "I hope you give it your best.$"
+	.string "Kuharap kau memberikan yang\nterbaik.$"
 
 TrainerHill_Entrance_Text_MovedReceptionHereForSwitch:
-	.string "When the TRAINERS switch places,\n"
-	.string "the movement can be hectic.\p"
-	.string "To avoid the stampede, we moved\n"
-	.string "the reception counter here.\p"
-	.string "I'm sorry for the inconvenience.$"
+	.string "Saat para TRAINER berganti tempat,\n"
+	.string "pergerakannya bisa kacau.\p"
+	.string "Untuk menghindari desakan, meja\n"
+	.string "resepsionis dipindahkan ke sini.\p"
+	.string "Maaf atas ketidaknyamanannya.$"
 
 TrainerHill_Entrance_Text_ThankYouForPlaying:
-	.string "Thank you for playing!$"
+	.string "Terima kasih sudah bermain!$"
 
 TrainerHill_Entrance_Text_ExplainTrainerHill:
-	.string "Here at the TRAINER HILL, we conduct\n"
-	.string "an event called the Time Attack.\p"
-	.string "It is a race that measures how long\n"
-	.string "you take to reach our owner on\l"
-	.string "the rooftop from this counter.\p"
-	.string "The fastest times are posted on\n"
-	.string "the Time Board--try competing with\l"
-	.string "your friends.\p"
-	.string "In TRAINER battles along the way,\n"
-	.string "neither Exp. Points nor money will\l"
-	.string "be awarded.$"
+	.string "Di TRAINER HILL ini, diadakan\n"
+	.string "acara bernama Time Attack.\p"
+	.string "Ini lomba yang mengukur berapa lama\n"
+	.string "waktu untuk mencapai pemilik di\l"
+	.string "atap dari meja ini.\p"
+	.string "Waktu tercepat dipasang di\n"
+	.string "Papan Waktu--cobalah bersaing dengan\l"
+	.string "teman-teman.\p"
+	.string "Dalam pertarungan TRAINER di jalan,\n"
+	.string "Poin Exp. maupun uang tak akan\l"
+	.string "diberikan.$"
 
 @ Unused
 TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon:
-	.string "Oh, I'm sorry, but you appear to have\n"
-	.string "only one POKéMON with you.\p"
-	.string "You will need at least two POKéMON\n"
-	.string "to enter this event.$"
+	.string "Oh, maaf, tetapi sepertinya kau\n"
+	.string "hanya membawa satu POKéMON.\p"
+	.string "Kau memerlukan setidaknya dua\n"
+	.string "POKéMON untuk mengikuti acara ini.$"
 
 TrainerHill_Roof_Text_YouFinallyCameBravo:
 	.string "Hm! Hm!\p"
-	.string "You finally came!\n"
-	.string "Yes, you have arrived!\p"
-	.string "Wait! Don't say it!\n"
-	.string "I know why you came all the way\l"
-	.string "here by yourself!\p"
-	.string "You wanted to see me, the owner\n"
-	.string "of the TRAINER HILL, because…\p"
-	.string "You want to form a tag team with me!\n"
+	.string "Kau akhirnya datang!\n"
+	.string "Ya, kau sudah tiba!\p"
+	.string "Tunggu! Jangan katakan!\n"
+	.string "Aku tahu kenapa kau jauh-jauh datang\l"
+	.string "ke sini sendirian!\p"
+	.string "Kau ingin menemuiku, pemilik\n"
+	.string "TRAINER HILL, karena…\p"
+	.string "Kau ingin jadi tim tag denganku!\n"
 	.string "Wa-hoo!\p"
-	.string "…Uh?\n"
-	.string "That's not it?\p"
-	.string "Anyway, I watched you on your way up.\n"
-	.string "Marvelous battling! Bravo, indeed!$"
+	.string "…Eh?\n"
+	.string "Bukan itu?\p"
+	.string "Pokoknya, aku mengawasi kau\lsaat naik.\n"
+	.string "Pertarungan luar biasa! Bravo!$"
 
 TrainerHill_Roof_Text_HaveTheMostMarvelousGift:
-	.string "For a marvelous someone like you,\n"
-	.string "I have the most marvelous gift!$"
+	.string "Untuk orang luar biasa seperti kau,\n"
+	.string "aku punya hadiah paling luar biasa!$"
 
 TrainerHill_Roof_Text_FullUpBeBackLaterForThis:
-	.string "Oh, no, full up with things!\n"
-	.string "You'll be back later for this!$"
+	.string "Oh, tidak, barangmu sudah penuh!\n"
+	.string "Kau akan kembali lagi untuk ini!$"
 
 TrainerHill_Roof_Text_GotHereMarvelouslyQuickly:
-	.string "Oh, hold on here! Did you possibly get\n"
-	.string "here marvelously quickly?\p"
-	.string "How splendid! You needn't have\n"
-	.string "hurried so to see me!\p"
-	.string "That is so delightful. I'll have the Time\n"
-	.string "Board at the reception updated!$"
+	.string "Oh, tunggu dulu! Apa kau sampai di\n"
+	.string "sini dengan sangat cepat?\p"
+	.string "Sungguh hebat! Kau tidak perlu\n"
+	.string "terburu-buru menemuiku!\p"
+	.string "Itu sangat menyenangkan. Aku akan\n"
+	.string "memperbarui Papan Waktu di resepsi!$"
 
 TrainerHill_Roof_Text_YouWerentVeryQuick:
-	.string "But, oh…\n"
-	.string "You weren't very quick getting here.$"
+	.string "Tapi, oh…\n"
+	.string "Kau tidak terlalu cepat sampai sini.$"
 
 TrainerHill_Roof_Text_ArriveZippierNextTime:
-	.string "Perhaps it would please me more if you\n"
-	.string "arrived zippier next time.\p"
-	.string "Then, I should be pleased to form\n"
-	.string "a tag team with you!\p"
-	.string "Until we meet again, amigo!$"
+	.string "Aku mungkin lebih senang jika kau\n"
+	.string "tiba lebih cepat lain kali.\p"
+	.string "Lalu, aku akan senang membentuk\n"
+	.string "tim tag denganmu!\p"
+	.string "Sampai jumpa lagi, amigo!$"
 
 @ Unused
 TrainerHill_Roof_Text_BuiltTrainerHillToFindPartner:
-	.string "I had the TRAINER HILL built for but\n"
-	.string "one reason and one only!\p"
-	.string "To find the most suitable partner\n"
-	.string "with whom I may form a tag team!$"
+	.string "Aku membangun TRAINER HILL hanya\n"
+	.string "karena satu alasan saja!\p"
+	.string "Untuk menemukan pasangan terbaik\n"
+	.string "untuk membentuk tim tag bersamaku!$"
 
 TrainerHill_Entrance_Text_ChallengeTime:
-	.string "{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} sec.$"
+	.string "{STR_VAR_1} mnt. {STR_VAR_2}.{STR_VAR_3} dtk.$"
 
 TrainerHill_Entrance_Text_WhatSortOfTrainersAreAhead:
-	.string "Who knows what sort of TRAINERS\n"
-	.string "and POKéMON combos are ahead?\p"
-	.string "All I know is that I'll knock aside\n"
-	.string "anyone that stands in my way!$"
+	.string "Siapa tahu kombinasi TRAINER dan\n"
+	.string "POKéMON macam apa yang menanti?\p"
+	.string "Yang kutahu, aku akan menyingkirkan\n"
+	.string "siapa pun yang menghalangi jalanku!$"
 
 TrainerHill_Entrance_Text_CantWaitToTestTheWaters:
-	.string "I heard tough TRAINERS come to this\n"
-	.string "TRAINER HILL from all over.\p"
-	.string "I can't wait to test the waters!\p"
-	.string "I'll knock aside anyone that stands\n"
-	.string "in my way!$"
+	.string "Kudengar TRAINER tangguh datang ke\n"
+	.string "TRAINER HILL ini dari mana-mana.\p"
+	.string "Aku tak sabar menguji kemampuan!\p"
+	.string "Aku akan menyingkirkan siapa pun\n"
+	.string "yang menghalangi jalanku!$"
 
 TrainerHill_Entrance_Text_FriendsTryingToReachTimeBoardTop:
-	.string "Do you see the Time Board over there?\p"
-	.string "My friends and I are trying to see who\n"
-	.string "can reach the top in the least time.$"
+	.string "Lihat Papan Waktu di sana?\p"
+	.string "Aku dan teman-temanku berlomba siapa\n"
+	.string "yang paling cepat mencapai puncak.$"
 
 TrainerHill_Entrance_Text_DoYouKnowWhenTheyOpen:
-	.string "Do you know when they're opening\n"
-	.string "this place up?\p"
-	.string "I'm waiting here to be the first\n"
-	.string "challenger ever!$"
+	.string "Tahu kapan tempat ini akan\n"
+	.string "dibuka?\p"
+	.string "Aku menunggu di sini untuk jadi\n"
+	.string "penantang pertama!$"
 
 TrainerHill_Elevator_Text_ReturnToReception:
-	.string "Would you like to return to\n"
-	.string "the reception counter?$"
+	.string "Kembali ke\n"
+	.string "meja resepsionis?$"

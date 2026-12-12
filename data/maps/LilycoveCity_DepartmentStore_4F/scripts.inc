@@ -51,18 +51,18 @@ LilycoveCity_DepartmentStore_4F_Pokemart_DefenseTMs:
 
 LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM:
 	.string "Hmm…\p"
-	.string "An attacking move…\n"
-	.string "Or a defensive move…\p"
-	.string "It's no easy matter to decide which TM\n"
-	.string "moves should be taught to POKéMON…$"
+	.string "Jurus menyerang…\n"
+	.string "Atau jurus bertahan…\p"
+	.string "Tak mudah memutuskan jurus TM\n"
+	.string "apa yang diajarkan ke POKéMON…$"
 
 LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
-	.string "There are so many different kinds of\n"
-	.string "TM moves.\p"
-	.string "A catalog I read said there are fifty\n"
-	.string "different kinds.$"
+	.string "Ada banyak sekali jenis jurus\n"
+	.string "TM.\p"
+	.string "Katalog yang kubaca bilang ada\n"
+	.string "lima puluh jenis berbeda.$"
 
 LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves:
-	.string "I'd like to get all the different TMs,\n"
-	.string "but a POKéMON learns only four moves.$"
+	.string "Aku ingin semua TM berbeda,\n"
+	.string "tapi POKéMON hanya belajar\nempat jurus.$"
 

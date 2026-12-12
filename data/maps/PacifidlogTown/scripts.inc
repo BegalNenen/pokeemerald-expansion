@@ -28,27 +28,27 @@ PacifidlogTown_EventScript_TownSign::
 	end
 
 PacifidlogTown_Text_FastRunningCurrent:
-	.string "The sea between PACIFIDLOG and\n"
-	.string "SLATEPORT has a fast-running tide.\p"
-	.string "If you decide to SURF, you could end\n"
-	.string "up swept away somewhere else.$"
+	.string "Laut antara PACIFIDLOG dan\n"
+	.string "SLATEPORT berarus deras.\p"
+	.string "Kalau memutuskan SURF, bisa saja\n"
+	.string "terseret ke tempat lain.$"
 
 PacifidlogTown_Text_NeatHousesOnWater:
-	.string "See, isn't it neat?\n"
-	.string "These houses are on water!\p"
-	.string "I was born here!$"
+	.string "Lihat, keren, kan?\n"
+	.string "Rumah-rumah ini di atas air!\p"
+	.string "Aku lahir di sini!$"
 
 PacifidlogTown_Text_SkyPillarTooScary:
-	.string "The SKY PILLAR?\p"
-	.string "…Oh, you must mean that tall, tall\n"
-	.string "tower a little further out.\p"
-	.string "If you asked me, I wouldn't climb it.\n"
-	.string "It's too scary to get up that high.\p"
-	.string "Life at sea level in PACIFIDLOG,\n"
-	.string "that suits me fine.$"
+	.string "SKY PILLAR?\p"
+	.string "…Oh, maksudmu menara sangat tinggi\n"
+	.string "sedikit jauh di sana itu.\p"
+	.string "Kalau ditanya, aku tidak akan naik.\n"
+	.string "Terlalu menakutkan setinggi itu.\p"
+	.string "Hidup setinggi permukaan laut di\n"
+	.string "PACIFIDLOG, itu cocok untukku.$"
 
 PacifidlogTown_Text_TownSign:
 	.string "PACIFIDLOG TOWN\p"
-	.string "“Where the morning sun smiles upon\n"
-	.string "the waters.”$"
+	.string "“Tempat matahari pagi tersenyum\n"
+	.string "pada perairan.”$"
 

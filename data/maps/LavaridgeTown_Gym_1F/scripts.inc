@@ -180,219 +180,219 @@ LavaridgeTown_Gym_1F_EventScript_GymStatue::
 	end
 
 LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
-	.string "Hey, how's it going, CHAMPION-\n"
-	.string "bound {PLAYER}?\p"
-	.string "LAVARIDGE's GYM LEADER FLANNERY\n"
-	.string "uses FIRE-type POKéMON.\p"
-	.string "Her passion for POKéMON burns stronger\n"
-	.string "and hotter than a volcano.\p"
-	.string "Don't get too close to her--you'll burn!\n"
-	.string "Hose her down with water and then\l"
-	.string "go for it!$"
+	.string "Hei, bagaimana kabarmu, calon\n"
+	.string "CHAMPION {PLAYER}?\p"
+	.string "FLANNERY, LEADER GYM LAVARIDGE,\n"
+	.string "memakai POKéMON tipe FIRE.\p"
+	.string "Hasratnya pada POKéMON lebih kuat\n"
+	.string "dan lebih panas dari gunung berapi.\p"
+	.string "Jangan dekat-dekat--kau terbakar!\n"
+	.string "Siram dia dengan air, lalu\l"
+	.string "maju terus!$"
 
 LavaridgeTown_Gym_1F_Text_GymGuidePostVictory:
-	.string "Yow! That was a scorching-hot battle!$"
+	.string "Yow! Pertarungan tadi panas sekali!$"
 
 LavaridgeTown_Gym_1F_Text_ColeIntro:
 	.string "Owowowowow!\n"
-	.string "Yikes, it's hot!$"
+	.string "Aduh, panasnya!$"
 
 LavaridgeTown_Gym_1F_Text_ColeDefeat:
-	.string "I'm blinded by sweat in my eyes…$"
+	.string "Mataku silau kena keringat…$"
 
 LavaridgeTown_Gym_1F_Text_ColePostBattle:
-	.string "Being buried in hot sand promotes\n"
-	.string "circulation.\p"
-	.string "It's effective for healing pain in\n"
-	.string "your joints.$"
+	.string "Terkubur pasir panas melancarkan\n"
+	.string "peredaran darah.\p"
+	.string "Ampuh untuk menyembuhkan nyeri\n"
+	.string "di sendi.$"
 
 LavaridgeTown_Gym_1F_Text_AxleIntro:
-	.string "I'm trying to relieve my stress.\n"
-	.string "Don't come along and stress me out!$"
+	.string "Aku sedang menghilangkan stres.\n"
+	.string "Jangan datang dan membuatku stres!$"
 
 LavaridgeTown_Gym_1F_Text_AxleDefeat:
-	.string "I hope FLANNERY flames you good!$"
+	.string "Semoga FLANNERY membakar habis!$"
 
 LavaridgeTown_Gym_1F_Text_AxlePostBattle:
-	.string "Haaah… Whew…\p"
-	.string "If you spend too much time buried in\n"
-	.string "hot sand, it tuckers you out…$"
+	.string "Haaah… Fiuh…\p"
+	.string "Kalau terlalu lama terkubur di\n"
+	.string "pasir panas, badan jadi lemas…$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganIntro:
-	.string "You must be getting tired by now.\n"
-	.string "You'd like to rest in the hot sand,\l"
-	.string "wouldn't you?\p"
-	.string "But you should know that maintaining\n"
-	.string "your willpower is an important ability\l"
-	.string "for all TRAINERS.$"
+	.string "Pasti sudah lelah sekarang.\n"
+	.string "Ingin istirahat di pasir panas,\l"
+	.string "kan?\p"
+	.string "Tapi ketahuilah, menjaga tekad\n"
+	.string "adalah kemampuan penting\l"
+	.string "bagi semua TRAINER.$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganDefeat:
-	.string "Play with fire, and be burned…$"
+	.string "Bermain api, akan terbakar…$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganPostBattle:
-	.string "Your skill is real…\n"
-	.string "But our LEADER FLANNERY is strong.\p"
-	.string "If you don't watch yourself, you'll be\n"
-	.string "burned seriously.$"
+	.string "Kemampuan yang nyata…\n"
+	.string "Tapi LEADER kami FLANNERY kuat.\p"
+	.string "Kalau tak waspada, bisa terbakar\n"
+	.string "parah.$"
 
 LavaridgeTown_Gym_1F_Text_GeraldIntro:
-	.string "Can your POKéMON withstand\n"
-	.string "392-degree heat?$"
+	.string "Bisakah POKéMON itu menahan\n"
+	.string "panas 392 derajat?$"
 
 LavaridgeTown_Gym_1F_Text_GeraldDefeat:
-	.string "It didn't burn hotly enough…$"
+	.string "Apinya tak cukup membara…$"
 
 LavaridgeTown_Gym_1F_Text_GeraldPostBattle:
-	.string "The temperature of magma is\n"
-	.string "392 degrees.\p"
-	.string "Your POKéMON beat me, so they should\n"
-	.string "easily survive in magma.$"
+	.string "Suhu magma adalah\n"
+	.string "392 derajat.\p"
+	.string "POKéMON itu mengalahkanku, jadi\n"
+	.string "pasti bisa bertahan di magma.$"
 
 LavaridgeTown_Gym_1F_Text_DanielleIntro:
 	.string "Um…\n"
-	.string "Okay, I'll battle with you.$"
+	.string "Oke, aku akan bertarung denganmu.$"
 
 LavaridgeTown_Gym_1F_Text_DanielleDefeat:
-	.string "Oh, but you're too strong.$"
+	.string "Oh, tapi kamu terlalu kuat.$"
 
 LavaridgeTown_Gym_1F_Text_DaniellePostBattle:
-	.string "I'm going to be a pretty and strong\n"
-	.string "TRAINER just like FLANNERY.$"
+	.string "Aku akan jadi TRAINER cantik dan\n"
+	.string "kuat seperti FLANNERY.$"
 
 LavaridgeTown_Gym_B1F_Text_JaceIntro:
-	.string "Come on, get with it!\n"
-	.string "Let's go before my feelings cool!$"
+	.string "Ayo, semangat!\n"
+	.string "Ayo sebelum perasaanku mendingin!$"
 
 LavaridgeTown_Gym_B1F_Text_JaceDefeat:
-	.string "It's so hot, and yet my heart is\n"
-	.string "clutched by ice…$"
+	.string "Panas sekali, tapi hatiku\n"
+	.string "dicengkeram es…$"
 
 LavaridgeTown_Gym_B1F_Text_JacePostBattle:
-	.string "The way the battling spirit burns\n"
-	.string "within you, you may stand a chance\l"
-	.string "against our LEADER.$"
+	.string "Dengan semangat membara seperti itu,\n"
+	.string "mungkin ada peluang melawan\l"
+	.string "LEADER kami.$"
 
 LavaridgeTown_Gym_B1F_Text_JeffIntro:
-	.string "See how the flames blaze wildly?\n"
-	.string "They flare in anticipation of my win!$"
+	.string "Lihat api berkobar liar?\n"
+	.string "Menyala menanti kemenanganku!$"
 
 LavaridgeTown_Gym_B1F_Text_JeffDefeat:
-	.string "Something didn't go right.$"
+	.string "Ada yang tak beres.$"
 
 LavaridgeTown_Gym_B1F_Text_JeffPostBattle:
-	.string "Well, so what? I say so what?\n"
-	.string "I can walk on hot coals barefoot!\p"
-	.string "…Don't even think about trying it!$"
+	.string "Yah, lalu kenapa? Kubilang kenapa?\n"
+	.string "Aku bisa jalan di bara api\ntanpa alas kaki!\p"
+	.string "…Jangan coba-coba melakukannya!$"
 
 LavaridgeTown_Gym_B1F_Text_EliIntro:
-	.string "As much as I love mountains,\n"
-	.string "I especially love volcanoes.$"
+	.string "Sebesar cintaku pada gunung,\n"
+	.string "aku terutama cinta gunung berapi.$"
 
 LavaridgeTown_Gym_B1F_Text_EliDefeat:
-	.string "Well, it seems to me I lost without\n"
-	.string "ever being in control.$"
+	.string "Yah, sepertinya aku kalah tanpa\n"
+	.string "pernah mengendalikan keadaan.$"
 
 LavaridgeTown_Gym_B1F_Text_EliPostBattle:
-	.string "I stay here because I became a fan\n"
-	.string "of FLANNERY's power.\p"
+	.string "Aku di sini karena jadi penggemar\n"
+	.string "kekuatan FLANNERY.\p"
 	.string "Hehehehe.$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryIntro:
-	.string "Welcome… No, wait.\p"
-	.string "Puny TRAINER, how good to see you've\n"
-	.string "made it here!\p"
-	.string "I have been entrusted with the…\n"
-	.string "No, wait.\p"
-	.string "I am FLANNERY, and I'm the GYM\n"
-	.string "LEADER here!\p"
+	.string "Selamat datang… Eh, tunggu.\p"
+	.string "TRAINER kecil, senang melihat kau\n"
+	.string "berhasil sampai di sini!\p"
+	.string "Aku dipercayakan dengan…\n"
+	.string "Eh, tunggu.\p"
+	.string "Aku FLANNERY, dan aku LEADER\n"
+	.string "GYM di sini!\p"
 	.string "Uh…\n"
-	.string "Dare not underestimate me, though\l"
-	.string "I have been LEADER only a short time!\p"
-	.string "With skills inherited from my grand-\n"
-	.string "father, I shall, uh…demonstrate the\l"
-	.string "hot moves we have honed on this land!$"
+	.string "Jangan remehkan aku, meski aku\l"
+	.string "baru sebentar jadi LEADER!\p"
+	.string "Dengan keahlian warisan kakekku,\n"
+	.string "aku akan, uh… menunjukkan jurus\l"
+	.string "panas yang kami asah di tanah ini!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
 	.string "Oh…\n"
-	.string "I guess I was trying too hard…\p"
-	.string "I… I've only recently become\n"
-	.string "a GYM LEADER.\p"
-	.string "I tried too hard to be someone\n"
-	.string "I'm not.\p"
-	.string "I have to do things my natural way. If\n"
-	.string "I don't, my POKéMON will be confused.\p"
-	.string "Thanks for teaching me that.\n"
-	.string "For that, you deserve this.$"
+	.string "Kurasa aku terlalu berusaha…\p"
+	.string "Aku… aku baru saja menjadi\n"
+	.string "KETUA GYM.\p"
+	.string "Aku berusaha terlalu keras jadi\n"
+	.string "bukan diriku.\p"
+	.string "Aku harus jadi diriku sendiri. Kalau\n"
+	.string "tidak, POKéMON-ku akan bingung.\p"
+	.string "Terima kasih, kau mengajariku.\n"
+	.string "Untuk itu, kau pantas mendapat ini.$"
 
 LavaridgeTown_Gym_1F_Text_ReceivedHeatBadge:
-	.string "{PLAYER} received the HEAT BADGE\n"
-	.string "from FLANNERY.$"
+	.string "{PLAYER} menerima HEAT BADGE\n"
+	.string "dari FLANNERY.$"
 
 LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis:
-	.string "If you have a HEAT BADGE, all POKéMON\n"
-	.string "up to Level 50, even those you get in\l"
-	.string "trades from other people, will obey\l"
-	.string "you completely.\p"
-	.string "And, it lets POKéMON use the HM move\n"
-	.string "STRENGTH outside of battle.\p"
-	.string "This is a token of my appreciation.\n"
-	.string "Don't be shy about taking it!$"
+	.string "Kalau kau punya HEAT BADGE, semua\n"
+	.string "POKéMON sampai Level 50, bahkan\l"
+	.string "yang kau dapat dari tukar-menukar,\l"
+	.string "akan mematuhi kau sepenuhnya.\p"
+	.string "Dan, POKéMON bisa memakai jurus\n"
+	.string "HM STRENGTH di luar pertarungan.\p"
+	.string "Ini tanda terima kasihku.\n"
+	.string "Jangan malu mengambilnya!$"
 
 LavaridgeTown_Gym_1F_Text_ExplainOverheat:
-	.string "That TM50 contains OVERHEAT.\p"
-	.string "That move inflicts serious damage on\n"
-	.string "the opponent.\p"
-	.string "But it also sharply cuts the SP. ATK\n"
-	.string "of the POKéMON using it. It might not\l"
-	.string "be suitable for longer battles.$"
+	.string "TM50 itu berisi OVERHEAT.\p"
+	.string "Jurus itu memberi kerusakan besar\n"
+	.string "pada lawan.\p"
+	.string "Tapi juga menurunkan tajam SP. ATK\n"
+	.string "POKéMON pemakainya. Mungkin tidak\l"
+	.string "cocok untuk pertarungan panjang.$"
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
-	.string "Registered GYM LEADER FLANNERY\n"
-	.string "in the POKéNAV.$"
+	.string "KETUA GYM FLANNERY terdaftar\n"
+	.string "di POKéNAV.$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostBattle:
-	.string "Your power reminds me of someone…\p"
-	.string "Oh! I know! You battle like NORMAN,\n"
-	.string "the GYM LEADER of PETALBURG.$"
+	.string "Kekuatanmu mengingatkanku\npada seseorang…\p"
+	.string "Oh! Aku tahu! Kau bertarung seperti\n"
+	.string "NORMAN, KETUA GYM PETALBURG.$"
 
 LavaridgeTown_Gym_1F_Text_GymStatue:
 	.string "LAVARIDGE TOWN POKéMON GYM$"
 
 LavaridgeTown_Gym_1F_Text_GymStatueCertified:
 	.string "LAVARIDGE TOWN POKéMON GYM\p"
-	.string "FLANNERY'S CERTIFIED TRAINERS:\n"
+	.string "TRAINER BERSERTIFIKAT FLANNERY:\n"
 	.string "{PLAYER}$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:
-	.string "FLANNERY: Losing a battle isn't going\n"
-	.string "to deflate me.\p"
-	.string "I love POKéMON.\n"
-	.string "I love to battle.\l"
-	.string "And… I love this GYM!\p"
-	.string "Let's exchange superhot moves\n"
-	.string "in another battle!$"
+	.string "FLANNERY: Kalah bertarung tidak akan\n"
+	.string "membuatku lesu.\p"
+	.string "Aku cinta POKéMON.\n"
+	.string "Aku cinta bertarung.\l"
+	.string "Dan… aku cinta GYM ini!\p"
+	.string "Ayo bertukar jurus superpanas\n"
+	.string "dalam pertarungan lain!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat:
-	.string "Whew!\n"
-	.string "On the verge of eruption!$"
+	.string "Fiuh!\n"
+	.string "Hampir meletus!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostRematch:
-	.string "FLANNERY: I lost the match,\n"
-	.string "but I'm completely satisfied.\p"
-	.string "It's not often I get to enjoy a battle\n"
-	.string "this heated.\p"
-	.string "Let's have another one like this\n"
-	.string "again sometime!$"
+	.string "FLANNERY: Aku kalah pertandingan,\n"
+	.string "tapi aku benar-benar puas.\p"
+	.string "Jarang aku bisa menikmati\n"
+	.string "pertarungan sepanas ini.\p"
+	.string "Ayo lakukan lagi seperti ini\n"
+	.string "lain kali!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
-	.string "FLANNERY: Losing a battle isn't going\n"
-	.string "to deflate me.\p"
-	.string "I love POKéMON.\n"
-	.string "I love to battle.\l"
-	.string "And… I love this GYM!\p"
-	.string "Let's exchange superhot moves\n"
-	.string "in another battle!\p"
-	.string "Oh, wait. Do you only have one POKéMON\n"
-	.string "that can battle?\p"
-	.string "I hate to say this, but when you come\n"
-	.string "see me, bring at least two POKéMON.$"
+	.string "FLANNERY: Kalah bertarung tidak akan\n"
+	.string "membuatku lesu.\p"
+	.string "Aku cinta POKéMON.\n"
+	.string "Aku cinta bertarung.\l"
+	.string "Dan… aku cinta GYM ini!\p"
+	.string "Ayo bertukar jurus superpanas\n"
+	.string "dalam pertarungan lain!\p"
+	.string "Oh, tunggu. Kau hanya punya satu\n"
+	.string "POKéMON yang bisa bertarung?\p"
+	.string "Aku tidak suka mengatakannya, tapi\n"
+	.string "kalau datang, bawa minimal\ndua POKéMON.$"

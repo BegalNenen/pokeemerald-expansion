@@ -1,19 +1,19 @@
 const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     [EC_INDEX(EC_WORD_I_CHOOSE_YOU)] =
     {
-        .text = COMPOUND_STRING("I CHOOSE YOU"),
+        .text = COMPOUND_STRING("KUPILIH KAU"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_BAG),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_GOTCHA)] =
     {
-        .text = COMPOUND_STRING("GOTCHA"),
+        .text = COMPOUND_STRING("DAPAT!"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CENTER),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TRADE)] =
     {
-        .text = COMPOUND_STRING("TRADE"),
+        .text = COMPOUND_STRING("TUKAR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_EGG),
         .enabled = TRUE,
     },
@@ -25,25 +25,25 @@ const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     },
     [EC_INDEX(EC_WORD_EVOLVE)] =
     {
-        .text = COMPOUND_STRING("EVOLVE"),
+        .text = COMPOUND_STRING("EVOLUSI"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_ENCYCLOPEDIA),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ENCYCLOPEDIA)] =
     {
-        .text = COMPOUND_STRING("ENCYCLOPEDIA"),
+        .text = COMPOUND_STRING("ENSIKLOPEDIA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_EVOLVE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_NATURE)] =
     {
-        .text = COMPOUND_STRING("NATURE"),
+        .text = COMPOUND_STRING("SIFAT"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FLAME),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CENTER)] =
     {
-        .text = COMPOUND_STRING("CENTER"),
+        .text = COMPOUND_STRING("PUSAT"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GET),
         .enabled = TRUE,
     },
@@ -55,13 +55,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     },
     [EC_INDEX(EC_WORD_LINK)] =
     {
-        .text = COMPOUND_STRING("LINK"),
+        .text = COMPOUND_STRING("TAUTAN"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GOTCHA),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SP_ABILITY)] =
     {
-        .text = COMPOUND_STRING("SP. ABILITY"),
+        .text = COMPOUND_STRING("ABILITY KHUSUS"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GREEN),
         .enabled = TRUE,
     },
@@ -73,7 +73,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     },
     [EC_INDEX(EC_WORD_VERSION)] =
     {
-        .text = COMPOUND_STRING("VERSION"),
+        .text = COMPOUND_STRING("VERSI"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_LEAF),
         .enabled = TRUE,
     },
@@ -91,7 +91,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     },
     [EC_INDEX(EC_WORD_GET)] =
     {
-        .text = COMPOUND_STRING("GET"),
+        .text = COMPOUND_STRING("DAPAT"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_NATURE),
         .enabled = TRUE,
     },
@@ -127,7 +127,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     },
     [EC_INDEX(EC_WORD_BAG)] =
     {
-        .text = COMPOUND_STRING("BAG"),
+        .text = COMPOUND_STRING("TAS"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SAPPHIRE),
         .enabled = TRUE,
     },

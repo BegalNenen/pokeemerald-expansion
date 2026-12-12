@@ -51,69 +51,69 @@ AquaHideout_1F_EventScript_Grunt1Defeated::
 	end
 
 AquaHideout_1F_Text_OurBossIsSnatchingSomething:
-	.string "What? What? What do you want with \n"
+	.string "Apa? Apa? Apa maumu dengan\n"
 	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here! He's gone off to\n"
-	.string "snatch something important!\p"
+	.string "BOSS kami tidak di sini! Dia pergi\n"
+	.string "merebut sesuatu yang penting!\p"
 	.string "… …\n"
-	.string "Where did he go?\p"
-	.string "Wahaha! Do you really think I'd tell\n"
-	.string "you something that crucial?$"
+	.string "Ke mana dia pergi?\p"
+	.string "Wahaha! Kau kira aku akan\n"
+	.string "memberitahumu hal sepenting itu?$"
 
 AquaHideout_1F_Text_WhereMightMagmaHideoutBe:
-	.string "What? What?\n"
-	.string "Are you a TEAM MAGMA grunt?\p"
-	.string "I hear that TEAM MAGMA is trying to\n"
-	.string "awaken an awesome POKéMON at their\l"
-	.string "HIDEOUT.\p"
-	.string "But where might their HIDEOUT be?$"
+	.string "Apa? Apa?\n"
+	.string "Apa kau kroco TEAM MAGMA?\p"
+	.string "Kudengar TEAM MAGMA mencoba\n"
+	.string "membangunkan POKéMON hebat di\l"
+	.string "MARKAS mereka.\p"
+	.string "Tapi di mana MARKAS mereka?$"
 
 AquaHideout_1F_Text_BossWentToJackASubmarine:
-	.string "What? What? What do you want with \n"
+	.string "Apa? Apa? Apa maumu dengan\n"
 	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here!\n"
-	.string "He's gone off to jack a submarine!\p"
+	.string "BOSS kami tidak di sini!\n"
+	.string "Dia pergi merebut kapal selam!\p"
 	.string "… …\n"
-	.string "Where did he go?\p"
-	.string "Wahaha! Do you really think I'd tell\n"
-	.string "you something that crucial?$"
+	.string "Ke mana dia pergi?\p"
+	.string "Wahaha! Kau kira aku akan\n"
+	.string "memberitahumu hal sepenting itu?$"
 
 AquaHideout_1F_Text_BossIsOnRoute122:
-	.string "What? What? What do you want with \n"
+	.string "Apa? Apa? Apa maumu dengan\n"
 	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here! He's on his way to\n"
-	.string "MT. PYRE on ROUTE 122!\p"
+	.string "BOSS kami tidak di sini! Dia menuju\n"
+	.string "MT. PYRE di ROUTE 122!\p"
 	.string "… …\n"
-	.string "Why did he go?\p"
-	.string "Wahaha! Do you really think I'd tell\n"
-	.string "you something that crucial?$"
+	.string "Kenapa dia pergi?\p"
+	.string "Wahaha! Kau kira aku akan\n"
+	.string "memberitahumu hal sepenting itu?$"
 
 AquaHideout_1F_Text_TeamMagmaAtMtChimney:
-	.string "What? What?\n"
-	.string "Are you a TEAM MAGMA grunt?\p"
-	.string "I hear that TEAM MAGMA is after\n"
-	.string "an awesome POKéMON at MT. CHIMNEY.\p"
-	.string "But what is that POKéMON like?$"
+	.string "Apa? Apa?\n"
+	.string "Apa kau kroco TEAM MAGMA?\p"
+	.string "Kudengar TEAM MAGMA mengincar\n"
+	.string "POKéMON hebat di MT. CHIMNEY.\p"
+	.string "Tapi seperti apa POKéMON itu?$"
 
 AquaHideout_1F_Text_BossIsInSlateportCity:
-	.string "What? What? What do you want with\n"
+	.string "Apa? Apa? Apa maumu dengan\n"
 	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here!\n"
-	.string "He's on his way to SLATEPORT CITY!\p"
+	.string "BOSS kami tidak di sini!\n"
+	.string "Dia menuju SLATEPORT CITY!\p"
 	.string "… …\n"
-	.string "Why did he go?\p"
-	.string "Wahaha! Do you really think I'd tell\n"
-	.string "you something that crucial?$"
+	.string "Kenapa dia pergi?\p"
+	.string "Wahaha! Kau kira aku akan\n"
+	.string "memberitahumu hal sepenting itu?$"
 
 AquaHideout_1F_Text_Grunt1Intro:
 	.string "Ayiyiyi!\n"
-	.string "Suspicious character spotted!$"
+	.string "Orang mencurigakan terlihat!$"
 
 AquaHideout_1F_Text_Grunt1Defeat:
 	.string "Grrrrr…\n"
-	.string "I lost it!$"
+	.string "Aku kalah!$"
 
 AquaHideout_1F_Text_Grunt1PostBattle:
-	.string "I took the loss for the TEAM,\n"
-	.string "but I did my job…$"
+	.string "Aku kalah demi TEAM, tapi aku sudah\n"
+	.string "melakukan tugasku…$"
 

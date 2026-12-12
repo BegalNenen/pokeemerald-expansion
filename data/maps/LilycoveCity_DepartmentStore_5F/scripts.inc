@@ -142,19 +142,19 @@ LilycoveCity_DepartmentStore_5F_EventScript_LittleGirl::
 	end
 
 LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
-	.string "This place is full of cute DOLLS.\p"
-	.string "I should buy some for me, instead of\n"
-	.string "just for my children.$"
+	.string "Tempat ini penuh DOLLS lucu.\p"
+	.string "Sebaiknya kubeli untukku, bukan\n"
+	.string "hanya untuk anak-anakku.$"
 
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
-	.string "I'm not big enough to raise POKéMON,\n"
-	.string "so I'm getting a cute DOLL instead.$"
+	.string "Aku belum cukup besar merawat\n"
+	.string "POKéMON, jadi aku dapat DOLL\nlucu saja.$"
 
 LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere:
-	.string "They sell many cute MATS here.\p"
-	.string "I wonder which one I should get?\n"
-	.string "Maybe I'll buy them all…$"
+	.string "Mereka menjual banyak MATS lucu\ndi sini.\p"
+	.string "Kubeli yang mana ya?\n"
+	.string "Mungkin kubeli semuanya…$"
 
 LilycoveCity_DepartmentStore_5F_Text_ClosedRooftopForWeather:
-	.string "I think they closed the rooftop\n"
-	.string "because the weather is wild today.$"
+	.string "Kurasa atap ditutup karena\n"
+	.string "cuaca buruk hari ini.$"

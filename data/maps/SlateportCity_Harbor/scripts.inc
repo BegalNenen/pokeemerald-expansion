@@ -380,160 +380,160 @@ SlateportCity_Harbor_EventScript_TradedScanner::
 	end
 
 SlateportCity_Harbor_Text_FerryServiceUnavailable:
-	.string "I beg your pardon?\n"
-	.string "You're looking for a ship?\p"
-	.string "I'm sorry, the ferry service isn't\n"
-	.string "available at present…$"
+	.string "Maaf, apa tadi?\n"
+	.string "Kau mencari kapal?\p"
+	.string "Maaf, layanan feri tidak\n"
+	.string "tersedia saat ini…$"
 
 SlateportCity_Harbor_Text_MayISeeYourTicket:
-	.string "Hello, are you here for the ferry?\n"
-	.string "May I see your TICKET?$"
+	.string "Halo, kau mau naik feri?\n"
+	.string "Boleh aku lihat TICKET-mu?$"
 
 SlateportCity_Harbor_Text_YouMustHaveTicket:
-	.string "{PLAYER} doesn't have the TICKET…\p"
-	.string "I'm terribly sorry.\p"
-	.string "You must have a TICKET to board\n"
-	.string "the ferry.$"
+	.string "{PLAYER} tak punya TICKET…\p"
+	.string "Aku sungguh minta maaf.\p"
+	.string "Kau harus punya TICKET untuk\n"
+	.string "naik feri.$"
 
 SlateportCity_Harbor_Text_FlashedTicketWhereTo:
-	.string "{PLAYER} flashed the TICKET.\p"
-	.string "Perfect! That's all you need!\p"
-	.string "And where would you like to go?$"
+	.string "{PLAYER} menunjukkan TICKET.\p"
+	.string "Sempurna! Itu yang kau perlukan!\p"
+	.string "Kau mau pergi ke mana?$"
 
 SlateportCity_Harbor_Text_SailAnotherTime:
-	.string "Please sail with us another time!$"
+	.string "Silakan berlayar lain kali!$"
 
 SlateportCity_Harbor_Text_LilycoveItIs:
-	.string "LILYCOVE CITY it is, then!$"
+	.string "Baik, LILYCOVE CITY, ya!$"
 
 SlateportCity_Harbor_Text_BattleFrontierItIs:
-	.string "BATTLE FRONTIER it is, then!$"
+	.string "Baik, BATTLE FRONTIER, ya!$"
 
 SlateportCity_Harbor_Text_PleaseBoardFerry:
-	.string "Please board the ferry and wait for\n"
-	.string "departure.$"
+	.string "Silakan naik feri dan tunggu\n"
+	.string "keberangkatan.$"
 
 SlateportCity_Harbor_Text_WhereWouldYouLikeToGo:
-	.string "Then, where would you like to go?$"
+	.string "Jadi, kau mau pergi ke mana?$"
 
 SlateportCity_Harbor_Text_LoveToGoDeepUnderwaterSomeday:
-	.string "A journey to the bottom of the sea…\n"
-	.string "I wonder what it'd be like?\p"
-	.string "I'd love to go deep underwater like\n"
-	.string "that someday.$"
+	.string "Perjalanan ke dasar laut…\n"
+	.string "Kira-kira seperti apa, ya?\p"
+	.string "Aku ingin pergi jauh ke bawah laut\n"
+	.string "suatu hari nanti.$"
 
 SlateportCity_Harbor_Text_AbnormalWeather:
-	.string "For a ship to sail safely, we need to\n"
-	.string "know about the weather!\p"
-	.string "Speaking of weather, I heard something\n"
-	.string "from a guy at the WEATHER INSTITUTE.\p"
-	.string "He was saying abnormal weather has\n"
-	.string "been reported all over the place!\p"
-	.string "You should visit the WEATHER INSTITUTE\n"
-	.string "and ask around!$"
+	.string "Agar kapal berlayar aman, kita\n"
+	.string "harus tahu cuacanya!\p"
+	.string "Soal cuaca, aku dengar sesuatu\n"
+	.string "dari orang di WEATHER INSTITUTE.\p"
+	.string "Katanya cuaca abnormal dilaporkan\n"
+	.string "di mana-mana!\p"
+	.string "Kau harus kunjungi WEATHER INSTITUTE\n"
+	.string "dan bertanya-tanya!$"
 
 SlateportCity_Harbor_Text_SubTooSmallForMe:
-	.string "I wanted to go with CAPT. STERN on\n"
-	.string "the ocean floor exploration.\p"
-	.string "But the sub's too small for me.\p"
-	.string "If I squeezed in, there wouldn't be\n"
-	.string "any room for the CAPTAIN…$"
+	.string "Aku ingin ikut CAPT. STERN\n"
+	.string "menjelajahi dasar laut.\p"
+	.string "Tapi kapal selamnya terlalu kecil.\p"
+	.string "Kalau aku masuk, tidak ada ruang\n"
+	.string "untuk KAPTEN…$"
 
 SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
-	.string "CAPT. STERN: Those thugs…\p"
-	.string "They're the same lot who tried to rob\n"
-	.string "the DEVON GOODS at the MUSEUM.$"
+	.string "CAPT. STERN: Para penjahat itu…\p"
+	.string "Mereka kelompok yang mencoba\n"
+	.string "mencuri DEVON GOODS di MUSEUM.$"
 
 SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
 	.string "ARCHIE: Oh?\n"
-	.string "Not you again…\p"
-	.string "You are tenacious to track us here,\n"
-	.string "that much I will give you.\p"
-	.string "But now…\n"
-	.string "No one can stop us! No one!\p"
-	.string "Or, will you follow us back to our\n"
-	.string "HIDEOUT in LILYCOVE CITY?\p"
+	.string "Kau lagi…\p"
+	.string "Kau gigih melacak kami sampai sini,\n"
+	.string "itu kuakui.\p"
+	.string "Tapi sekarang…\n"
+	.string "Tidak ada yang bisa\nmenghentikan kami!\p"
+	.string "Atau, kau akan mengikuti kami ke\n"
+	.string "HIDEOUT kami di LILYCOVE CITY?\p"
 	.string "Fwahahahaha…$"
 
 SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
-	.string "CAPT. STERN: Why…\p"
-	.string "Why would TEAM AQUA steal my\n"
-	.string "SUBMARINE EXPLORER 1?\p"
-	.string "They can't be after the slumbering\n"
-	.string "POKéMON at the bottom of the sea…\p"
-	.string "But even if I were to chase them,\n"
-	.string "I don't stand a chance against them…$"
+	.string "CAPT. STERN: Kenapa…\p"
+	.string "Kenapa TEAM AQUA mencuri\n"
+	.string "SUBMARINE EXPLORER 1-ku?\p"
+	.string "Mereka tidak mungkin mengincar\n"
+	.string "POKéMON yang tidur di dasar laut…\p"
+	.string "Tapi meski aku mengejar mereka,\n"
+	.string "aku tidak akan menang\nmelawan mereka…$"
 
 SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 	.string "CAPT. STERN: Oh, {PLAYER}{KUN}…\p"
-	.string "Okay… So TEAM AQUA left before you\n"
-	.string "could stop them…\p"
-	.string "Oh, no, don't blame yourself.\n"
-	.string "You're not responsible for this.\p"
-	.string "Trying to catch a submarine…\n"
-	.string "It's impossible for most people.\p"
-	.string "You would need a POKéMON that knows\n"
-	.string "how to DIVE…\p"
-	.string "Perhaps if you went out to\n"
+	.string "Oke… Jadi TEAM AQUA pergi sebelum\n"
+	.string "kau bisa menghentikan mereka…\p"
+	.string "Oh, jangan salahkan dirimu.\n"
+	.string "Ini bukan tanggung jawabmu.\p"
+	.string "Mencoba menangkap kapal selam…\n"
+	.string "Itu mustahil bagi kebanyakan orang.\p"
+	.string "Kau butuh POKéMON yang tahu\n"
+	.string "cara DIVE…\p"
+	.string "Mungkin kalau kau pergi ke\n"
 	.string "MOSSDEEP CITY…\p"
-	.string "A lot of divers live out there, so\n"
-	.string "someone might teach you…$"
+	.string "Banyak penyelam tinggal di sana,\n"
+	.string "jadi mungkin ada yang mengajarimu…$"
 
 SlateportCity_Harbor_Text_NeedDiveToCatchSub:
-	.string "CAPT. STERN: Trying to catch a\n"
-	.string "submarine… It's impossible.\p"
-	.string "You would need a POKéMON that knows\n"
-	.string "how to DIVE…\p"
-	.string "Perhaps if you went out to\n"
+	.string "CAPT. STERN: Mencoba menangkap\n"
+	.string "kapal selam… Itu mustahil.\p"
+	.string "Kau butuh POKéMON yang tahu\n"
+	.string "cara DIVE…\p"
+	.string "Mungkin kalau kau pergi ke\n"
 	.string "MOSSDEEP CITY…\p"
-	.string "A lot of divers live out there, so\n"
-	.string "someone might teach you…$"
+	.string "Banyak penyelam tinggal di sana,\n"
+	.string "jadi mungkin ada yang mengajarimu…$"
 
 SlateportCity_Harbor_Text_WontBeLongBeforeWeFinishFerry:
-	.string "CAPT. STERN: Oh, yes.\n"
-	.string "MR. BRINEY came to our SHIPYARD.\p"
-	.string "It won't be long now before we finish\n"
-	.string "making the ferry!$"
+	.string "CAPT. STERN: Oh, ya.\n"
+	.string "MR. BRINEY datang ke SHIPYARD kami.\p"
+	.string "Tidak lama lagi kami selesai\n"
+	.string "membuat ferinya!$"
 
 SlateportCity_Harbor_Text_FinishedMakingFerry:
 	.string "CAPT. STERN: {PLAYER}{KUN}!\p"
-	.string "We finally finished making the ferry\n"
+	.string "Kami akhirnya selesai membuat feri\n"
 	.string "S.S. TIDAL!\p"
-	.string "We couldn't have done it without\n"
-	.string "your friend MR. BRINEY.\p"
-	.string "Please go for a short cruise on it!$"
+	.string "Kami tidak bisa melakukannya tanpa\n"
+	.string "temanmu, MR. BRINEY.\p"
+	.string "Silakan berlayar sebentar dengannya!$"
 
 SlateportCity_Harbor_Text_WouldYouTradeScanner:
 	.string "CAPT. STERN: Oh?\n"
-	.string "{PLAYER}{KUN}, that item you have…\p"
-	.string "That's a SCANNER! That would sure\n"
-	.string "help us on our explorations.\p"
-	.string "{PLAYER}{KUN}, would you trade your\n"
-	.string "SCANNER for something?\p"
-	.string "Like, say, a DEEPSEATOOTH or\n"
-	.string "a DEEPSEASCALE that I have?$"
+	.string "{PLAYER}{KUN}, item yang kau bawa…\p"
+	.string "Itu SCANNER! Itu pasti membantu\n"
+	.string "penjelajahan kami.\p"
+	.string "{PLAYER}{KUN}, mau tukar SCANNER-mu\n"
+	.string "dengan sesuatu?\p"
+	.string "Misalnya DEEPSEATOOTH atau\n"
+	.string "DEEPSEASCALE yang aku punya?$"
 
 SlateportCity_Harbor_Text_IfYouWantToTradeLetMeKnow:
-	.string "CAPT. STERN: Are you certain?\n"
-	.string "It's useless to you, {PLAYER}{KUN}…\p"
-	.string "Well, okay, then. If you want to trade\n"
-	.string "your SCANNER, let me know.$"
+	.string "CAPT. STERN: Kau yakin?\n"
+	.string "Itu tidak berguna untuk kau, {PLAYER}{KUN}…\p"
+	.string "Baiklah. Kalau kau mau tukar\n"
+	.string "SCANNER-mu, beri tahu aku.$"
 
 SlateportCity_Harbor_Text_TradeForDeepSeaTooth:
-	.string "CAPT. STERN: So you'll trade it for\n"
-	.string "my DEEPSEATOOTH?$"
+	.string "CAPT. STERN: Jadi kau tukar dengan\n"
+	.string "DEEPSEATOOTH-ku?$"
 
 SlateportCity_Harbor_Text_TradeForDeepSeaScale:
-	.string "CAPT. STERN: So you'll trade it for\n"
-	.string "my DEEPSEASCALE?$"
+	.string "CAPT. STERN: Jadi kau tukar dengan\n"
+	.string "DEEPSEASCALE-ku?$"
 
 SlateportCity_Harbor_Text_WhichOneDoYouWant:
-	.string "CAPT. STERN: Which one do you want?$"
+	.string "CAPT. STERN: Kau mau yang mana?$"
 
 SlateportCity_Harbor_Text_HandedScannerToStern:
-	.string "{PLAYER} handed the SCANNER to\n"
+	.string "{PLAYER} menyerahkan SCANNER ke\n"
 	.string "CAPT. STERN.$"
 
 SlateportCity_Harbor_Text_ThisWillHelpResearch:
-	.string "CAPT. STERN: Thanks, {PLAYER}{KUN}!\n"
-	.string "This will help our research a lot!$"
+	.string "CAPT. STERN: Terima kasih, {PLAYER}{KUN}!\n"
+	.string "Ini sangat membantu penelitian kami!$"

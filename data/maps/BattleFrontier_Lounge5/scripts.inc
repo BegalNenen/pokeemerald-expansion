@@ -43,83 +43,83 @@ BattleFrontier_Lounge5_EventScript_LittleBoy::
 
 BattleFrontier_Lounge5_Text_NatureGirlGreeting::
 	.string "Ehehe!\n"
-	.string "I can tell what POKéMON are thinking!\p"
-	.string "Please!\n"
-	.string "Can I see your POKéMON?$"
+	.string "Aku bisa tahu pikiran POKéMON!\p"
+	.string "Tolong!\n"
+	.string "Boleh aku lihat POKéMON kamu?$"
 
 BattleFrontier_Lounge5_Text_NatureGirlNoneShown::
-	.string "Boo!\n"
-	.string "Cheapie!$"
+	.string "Huuh!\n"
+	.string "Pelit!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighAttackLow::
 	.string "Hmhm…\p"
-	.string "This one says it likes to battle!\n"
-	.string "It will battle even if it has a lot\l"
-	.string "of ouchies!$"
+	.string "Yang ini bilang dia suka bertarung!\n"
+	.string "Dia bertarung meski banyak\l"
+	.string "yang sakit!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighDefenseLow::
 	.string "Hmhm…\p"
-	.string "This one says it likes to battle!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will worry about itself!$"
+	.string "Yang ini bilang dia suka bertarung!\n"
+	.string "Tapi kalau yang sakit cukup banyak,\l"
+	.string "dia akan khawatir soal dirinya!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighSupportLow::
 	.string "Hmhm…\p"
-	.string "This one says it likes to battle!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will turn sneaky!$"
+	.string "Yang ini bilang dia suka bertarung!\n"
+	.string "Tapi kalau yang sakit cukup banyak,\l"
+	.string "dia akan jadi licik!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighAttackLow::
 	.string "Hmhm…\p"
-	.string "This one says it looks after itself!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will hit back!$"
+	.string "Yang ini bilang dia jaga dirinya!\n"
+	.string "Tapi kalau yang sakit cukup banyak,\l"
+	.string "dia akan balas memukul!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighDefenseLow::
 	.string "Hmhm…\p"
-	.string "This one says it looks after itself!\n"
-	.string "It says it worries about itself whether\l"
-	.string "or not it has a lot of ouchies!$"
+	.string "Yang ini bilang dia jaga dirinya!\n"
+	.string "Katanya dia khawatir soal dirinya\l"
+	.string "meski banyak yang sakit atau nggak!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighSupportLow::
 	.string "Hmhm…\p"
-	.string "This one says it looks after itself!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will turn sneaky!$"
+	.string "Yang ini bilang dia jaga dirinya!\n"
+	.string "Tapi kalau yang sakit cukup banyak,\l"
+	.string "dia akan jadi licik!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighAttackLow::
 	.string "Hmhm…\p"
-	.string "This one says it likes to be sneaky!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will hit back!$"
+	.string "Yang ini bilang dia suka jadi licik!\n"
+	.string "Tapi kalau yang sakit cukup banyak,\l"
+	.string "dia akan balas memukul!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighDefenseLow::
 	.string "Hmhm…\p"
-	.string "This one says it likes to be sneaky!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will worry about itself!$"
+	.string "Yang ini bilang dia suka jadi licik!\n"
+	.string "Tapi kalau yang sakit cukup banyak,\l"
+	.string "dia akan khawatir soal dirinya!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighSupportLow::
 	.string "Hmhm…\p"
-	.string "This one says it likes to be sneaky!\n"
-	.string "It says it likes to be sneaky even\l"
-	.string "if it has a lot of ouchies!$"
+	.string "Yang ini bilang dia suka jadi licik!\n"
+	.string "Katanya dia tetap suka jadi licik\l"
+	.string "meski banyak yang sakit!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlEgg::
-	.string "That's silly! An EGG is asleep!\n"
-	.string "I can't talk to it!$"
+	.string "Itu konyol! EGG sedang tidur!\n"
+	.string "Aku nggak bisa bicara dengannya!$"
 
 BattleFrontier_Lounge5_Text_LadyClaimsSheUnderstandsPokemon::
-	.string "How charming!\n"
-	.string "That little lady claims she can\l"
-	.string "understand POKéMON!$"
+	.string "Menawan sekali!\n"
+	.string "Nona kecil itu mengaku bisa\l"
+	.string "memahami POKéMON!$"
 
 BattleFrontier_Lounge5_Text_GirlSayingSomethingProfound::
-	.string "I have this feeling that the little girl\n"
-	.string "is saying something profound.$"
+	.string "Aku merasa gadis kecil itu\n"
+	.string "mengatakan sesuatu yang mendalam.$"
 
 BattleFrontier_Lounge5_Text_GirlPlaysAtRedHouseALot::
-	.string "I know something!\p"
-	.string "That little girl plays at the red house\n"
-	.string "a lot!$"
+	.string "Aku tahu sesuatu!\p"
+	.string "Gadis kecil itu sering main di rumah\n"
+	.string "merah!$"
 

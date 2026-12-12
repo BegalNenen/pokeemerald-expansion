@@ -49,13 +49,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_COLOR)] =
     {
-        .text = COMPOUND_STRING("COLOR"),
+        .text = COMPOUND_STRING("WARNA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CHLOROPHYLL),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ALT_COLOR)] =
     {
-        .text = COMPOUND_STRING("ALT. COLOR"),
+        .text = COMPOUND_STRING("WARNA ALT."),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CLEAR_BODY),
         .enabled = TRUE,
     },
@@ -67,13 +67,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_BEAUTIFUL)] =
     {
-        .text = COMPOUND_STRING("BEAUTIFUL"),
+        .text = COMPOUND_STRING("CANTIK"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_COLOR),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BEAUTY)] =
     {
-        .text = COMPOUND_STRING("BEAUTY"),
+        .text = COMPOUND_STRING("KECANTIKAN"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_COLOR_CHANGE),
         .enabled = TRUE,
     },
@@ -109,13 +109,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_SMART)] =
     {
-        .text = COMPOUND_STRING("SMART"),
+        .text = COMPOUND_STRING("CERDAS"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CUTENESS),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SMARTNESS)] =
     {
-        .text = COMPOUND_STRING("SMARTNESS"),
+        .text = COMPOUND_STRING("KECERDASAN"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_DAMP),
         .enabled = TRUE,
     },
@@ -127,13 +127,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_COOL)] =
     {
-        .text = COMPOUND_STRING("COOL"),
+        .text = COMPOUND_STRING("KEREN"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_DRAGON),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_COOLNESS)] =
     {
-        .text = COMPOUND_STRING("COOLNESS"),
+        .text = COMPOUND_STRING("KEKERENAN"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_DRIZZLE),
         .enabled = TRUE,
     },
@@ -145,13 +145,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_CUTE)] =
     {
-        .text = COMPOUND_STRING("CUTE"),
+        .text = COMPOUND_STRING("LUCU"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_EARLY_BIRD),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CUTENESS)] =
     {
-        .text = COMPOUND_STRING("CUTENESS"),
+        .text = COMPOUND_STRING("KELUCUAN"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_EFFECT_SPORE),
         .enabled = TRUE,
     },
@@ -301,19 +301,19 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_TYPE)] =
     {
-        .text = COMPOUND_STRING("TYPE"),
+        .text = COMPOUND_STRING("TIPE"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_LIQUID_OOZE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TOUGH)] =
     {
-        .text = COMPOUND_STRING("TOUGH"),
+        .text = COMPOUND_STRING("TANGGUH"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MAGMA_ARMOR),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TOUGHNESS)] =
     {
-        .text = COMPOUND_STRING("TOUGHNESS"),
+        .text = COMPOUND_STRING("KETANGGUHAN"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MAGNET_PULL),
         .enabled = TRUE,
     },
@@ -445,7 +445,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_SHINE)] =
     {
-        .text = COMPOUND_STRING("SHINE"),
+        .text = COMPOUND_STRING("KILAU"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SAND_STREAM),
         .enabled = TRUE,
     },
@@ -619,7 +619,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_PATTERN)] =
     {
-        .text = COMPOUND_STRING("PATTERN"),
+        .text = COMPOUND_STRING("POLA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_VOLT_ABSORB),
         .enabled = TRUE,
     },

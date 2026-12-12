@@ -1,282 +1,282 @@
 // fallback
 const u8 gFallbackPokedexText[] = _(
-    "This is a newly discovered Pokémon.\n"
-    "It is currently under investigation.\n"
-    "No detailed information is available\n"
-    "at this time.");
+    "Pokémon yang baru ditemukan ini.\n"
+    "Sedang dalam penyelidikan.\n"
+    "Belum ada informasi rinci\n"
+    "untuk saat ini.");
 
 // Gen 1 families
 const u8 gRaticateAlolaPokedexText[] = _(
-    "It forms a group of Rattata, which it \n"
-    "assumes command of. Each group\n"
-    "has its own territory, and disputes\n"
-    "over food happen often.");
+    "Ia membentuk kelompok Rattata dan\n"
+    "memimpinnya. Tiap kelompok punya\n"
+    "wilayah sendiri, dan perebutan\n"
+    "makanan sering terjadi.");
 
 const u8 gPichuPokedexText[] = _(
-    "It is still inept at retaining electricity.\n"
-    "When it is startled, it discharges power\n"
-    "accidentally. It gets better at holding\n"
-    "power as it grows older.");
+    "Ia belum pandai menahan listrik.\n"
+    "Saat terkejut, ia melepaskan daya\n"
+    "tanpa sengaja. Ia makin pandai\n"
+    "menahan daya saat bertambah tua.");
 
 const u8 gPikachuPokedexText[] = _(
-    "It stores electricity in the electric sacs\n"
-    "on its cheeks. When it releases pent-up\n"
-    "energy in a burst, the electric power is\n"
-    "equal to a lightning bolt.");
+    "Ia menyimpan listrik di kantong\n"
+    "listrik di pipinya. Saat melepaskan\n"
+    "energi terpendam sekaligus, daya\n"
+    "listriknya setara sambaran petir.");
 
 const u8 gMarowakAlolaPokedexText[] = _(
-    "The cursed flames that light up the bone\n"
-    "carried by this Pokémon are said\n"
-    "to cause both mental and physical\n"
-    "pain that will never fade.");
+    "Api terkutuk pada tulang yang\n"
+    "dibawa Pokémon ini dikatakan\n"
+    "menimbulkan sakit jiwa dan raga\n"
+    "yang tak akan pernah hilang.");
 
 const u8 gEeveePokedexText[] = _(
-    "An Eevee has an unstable genetic makeup\n"
-    "that suddenly mutates due to its\n"
-    "environment. Radiation from various\n"
-    "Stones causes this Pokémon to evolve.");
+    "Eevee punya susunan genetik tak\n"
+    "stabil yang tiba-tiba bermutasi\n"
+    "karena lingkungan. Radiasi dari\n"
+    "berbagai Stone memicu evolusinya.");
 
 // Gen 2 families
 const u8 gUnownPokedexText[] = _(
-    "This Pokémon is shaped like ancient text\n"
-    "characters. Although research is ongoing,\n"
-    "it is a mystery as to which came first,\n"
-    "the ancient writings or the various Unown.");
+    "Pokémon ini berbentuk seperti aksara\n"
+    "kuno. Meski penelitian berlanjut,\n"
+    "masih misteri mana yang lebih dulu,\n"
+    "tulisan kuno atau berbagai Unown.");
 
 // Gen 4 families
 const u8 gMothimPokedexText[] = _(
-    "It does not keep a nest. While it\n"
-    "loves floral honey, it won't gather\n"
-    "any itself. Instead, it plots to steal\n"
-    "honey collected by Combee.");
+    "Ia tak membuat sarang. Meski suka\n"
+    "madu bunga, ia tak mengumpulkannya\n"
+    "sendiri. Sebaliknya, ia berencana\n"
+    "mencuri madu kumpulan Combee.");
 
 const u8 gArceusPokedexText[] = _(
-    "It is told in mythology that this Pokémon\n"
-    "emerged from an egg and shaped all there\n"
-    "is in this world, before the universe\n"
-    "even existed.");
+    "Dalam mitologi diceritakan Pokémon\n"
+    "ini muncul dari telur dan membentuk\n"
+    "segalanya di dunia ini, sebelum\n"
+    "alam semesta bahkan ada.");
 
 // Gen 5 families
 const u8 gGenesectPokedexText[] = _(
-    "Over 300 million years ago, it was\n"
-    "feared as the strongest of hunters.\n"
-    "Team Plasma altered it and attached\n"
-    "a cannon to its back.");
+    "Lebih dari 300 juta tahun lalu, ia\n"
+    "ditakuti sebagai pemburu terkuat.\n"
+    "Team Plasma mengubahnya dan\n"
+    "memasang meriam di punggungnya.");
 
 // Gen 6 families
 const u8 gGreninjaPokedexText[] = _(
-    "It appears and vanishes with a ninja's\n"
-    "grace. It toys with its enemies using\n"
-    "swift movements, while slicing them with\n"
-    "throwing stars made of compressed water.");
+    "Ia muncul dan lenyap seanggun ninja.\n"
+    "Ia mempermainkan musuh dengan\n"
+    "gerakan cepat, sambil mengiris\n"
+    "mereka memakai bintang air padat.");
 
 const u8 gScatterbugPokedexText[] = _(
-    "When under attack from bird Pokémon,\n"
-    "it spews a poisonous black powder that\n"
-    "causes paralysis on contact. Scatterbug\n"
-    "can live in any region or climate.");
+    "Saat diserang Pokémon burung,\n"
+    "ia menyemburkan bubuk hitam beracun\n"
+    "yang melumpuhkan saat bersentuhan.\n"
+    "Scatterbug bisa hidup di mana pun.");
 
 const u8 gSpewpaPokedexText[] = _(
-    "It lives hidden within thicket shadows.\n"
-    "When predators attack, it quickly bristles\n"
-    "the fur covering its body in an effort to\n"
-    "threaten them.");
+    "Ia hidup tersembunyi di bayangan\n"
+    "semak. Saat predator menyerang, ia\n"
+    "cepat menegakkan bulu di tubuhnya\n"
+    "untuk mengancam mereka.");
 
 const u8 gFurfrouPokedexText[] = _(
-    "Trimming its fluffy fur not only makes\n"
-    "it more elegant but also increases the\n"
-    "swiftness of its movements. These\n"
-    "Pokémon were the guardians of kings.");
+    "Memangkas bulu lebatnya bukan hanya\n"
+    "membuatnya lebih anggun, tapi juga\n"
+    "menambah kelincahan geraknya.\n"
+    "Pokémon ini dulu penjaga raja.");
 
 const u8 gXerneasPokedexText[] = _(
-    "Legends say that when the horns on\n"
-    "its head shine in seven colors, it is\n"
-    "sharing everlasting life. It slept for a\n"
-    "thousand years in the form of a tree");
+    "Legenda berkata saat tanduk di\n"
+    "kepalanya bersinar tujuh warna, ia\n"
+    "membagikan hidup abadi. Ia tidur\n"
+    "seribu tahun dalam wujud pohon");
 
 const u8 gZygarde50PokedexText[] = _(
-    "It's said to be monitoring the ecosystem\n"
-    "from deep in the caves where it lives.\n"
-    "There are rumors that even greater power\n"
-    "lies hidden within its cells.");
+    "Dikatakan ia memantau ekosistem\n"
+    "dari dalam gua tempat ia tinggal.\n"
+    "Ada rumor kekuatan yang lebih besar\n"
+    "tersembunyi di dalam sel-selnya.");
 
 const u8 gZygarde10PokedexText[] = _(
-    "This is Zygarde when about 10% of\n"
-    "its pieces have been assembled. It\n"
-    "leaps at its opponent's chest and\n"
-    "sinks its sharp fangs into them.");
+    "Ini Zygarde saat sekitar 10%\n"
+    "bagiannya terkumpul. Ia melompat\n"
+    "ke dada lawannya dan menancapkan\n"
+    "taring tajamnya ke mereka.");
 
 // Gen 7 families
 const u8 gGumshoosPokedexText[] = _(
-    "When it finds a trace of its prey, it\n"
-    "patiently stakes out the location...\n"
-    "but as it's diurnal, it's always snoozing\n"
-    "by nightfall.");
+    "Saat menemukan jejak mangsanya, ia\n"
+    "sabar mengintai lokasinya...\n"
+    "tapi karena aktif siang hari, ia\n"
+    "selalu tertidur saat malam tiba.");
 
 const u8 gVikavoltPokedexText[] = _(
-    "It concentrates electrical energy within\n"
-    "its large jaws and uses it to zap its foes.\n"
-    "It overwhelms bird Pokémon with shocking\n"
-    "beams of electrical energy.");
+    "Ia memusatkan energi listrik di\n"
+    "rahang besarnya dan menyengat musuh.\n"
+    "Ia mengalahkan Pokémon burung dengan\n"
+    "sinar listrik yang mengejutkan.");
 
 const u8 gRibombeePokedexText[] = _(
-    "Ribombee rolls up pollen into puffs.\n"
-    "It makes many different varieties, some\n"
-    "used as food and others used in battle.\n"
-    "They are sometimes sold as supplements.");
+    "Ribombee menggulung serbuk sari\n"
+    "jadi gumpalan berbagai jenis.\n"
+    "Sebagian dimakan, sebagian untuk\n"
+    "bertarung, kadang dijual suplemen.");
 
 const u8 gRockruffPokedexText[] = _(
-    "This Pokémon has lived with people since\n"
-    "times long ago. It can sense when its\n"
-    "Trainer is in the dumps and will stick\n"
-    "close by its Trainer's side.");
+    "Pokémon ini hidup bersama manusia\n"
+    "sejak lama. Ia bisa merasakan saat\n"
+    "Trainer-nya sedang sedih dan akan\n"
+    "terus berada di sisi Trainer-nya.");
 
 const u8 gAraquanidPokedexText[] = _(
-    "Despite what its appearance suggests,\n"
-    "it cares for others. If it finds vulnerable,\n"
-    "weak Pokémon, it protectively brings\n"
-    "them into its water bubble.");
+    "Meski penampilannya tak begitu,\n"
+    "ia peduli pada yang lain. Jika ia\n"
+    "menemukan Pokémon lemah, ia akan\n"
+    "membawanya aman ke gelembung airnya.");
 
 const u8 gLurantisPokedexText[] = _(
-    "It requires a lot of effort to maintain\n"
-    "Lurantis's vivid coloring, but some\n"
-    "collectors enjoy this work and treat it\n"
-    "as their hobby.");
+    "Perlu banyak usaha menjaga warna\n"
+    "cerah Lurantis, tapi sebagian\n"
+    "kolektor menikmati pekerjaan ini\n"
+    "dan menjadikannya hobi mereka.");
 
 const u8 gSalazzlePokedexText[] = _(
-    "For some reason, only females have\n"
-    "been found. It creates a reverse harem of\n"
-    "male Salandit to live with. Its poisonous\n"
-    "gas is filled with pheromones.");
+    "Entah kenapa, hanya betina yang\n"
+    "ditemukan. Ia hidup bersama harem\n"
+    "terbalik Salandit jantan. Gas\n"
+    "beracunnya dipenuhi feromon.");
 
 const u8 gSilvallyNormalPokedexText[] = _(
-    "Its trust in its partner awakens it.\n"
-    "This Pokémon is capable of changing its\n"
-    "type by equipping special memories, a\n"
-    "trait that is well displayed in battle.");
+    "Kepercayaannya pada pasangannya\n"
+    "membangkitkannya. Pokémon ini bisa\n"
+    "mengubah tipenya memakai memori\n"
+    "khusus, terlihat saat bertarung.");
 
 const u8 gSilvallyMemoryPokedexText[] = _(
-    "Upon awakening, its RKS System is\n"
-    "activated. By employing specific\n"
-    "memories, this Pokémon can adapt its\n"
-    "type to confound its enemies.");
+    "Saat terbangun, RKS System-nya\n"
+    "aktif. Dengan memakai memori\n"
+    "tertentu, Pokémon ini bisa mengubah\n"
+    "tipenya untuk membingungkan musuh.");
 
 const u8 gMiniorMeteorPokedexText[] = _(
-    "Originally making its home in the ozone\n"
-    "layer, it hurtles to the ground when the\n"
-    "shell encasing its body grows too heavy.\n"
-    "It was born from mutated nanoparticles.");
+    "Awalnya tinggal di lapisan ozon, ia\n"
+    "meluncur ke tanah saat cangkangnya\n"
+    "terlalu berat. Ia lahir dari\n"
+    "nanopartikel yang bermutasi.");
 
 const u8 gMiniorCorePokedexText[] = _(
-    "If its core stays exposed, it will\n"
-    "soon die off. It's possible that it\n"
-    "may survive if it's put into a Poké Ball\n"
-    "quickly enough.");
+    "Jika intinya tetap terbuka, ia akan\n"
+    "segera mati. Ia mungkin bisa\n"
+    "bertahan jika cepat dimasukkan\n"
+    "ke Poké Ball.");
 
 const u8 gTogedemaruPokedexText[] = _(
-    "The spiny fur on its back is normally\n"
-    "at rest. When this Pokémon becomes\n"
-    "agitated, its fur stands on end and stabs\n"
-    "into its attackers.");
+    "Bulu berduri di punggungnya\n"
+    "biasanya diam. Saat Pokémon ini\n"
+    "gelisah, bulunya berdiri dan\n"
+    "menusuk para penyerangnya.");
 
 const u8 gMimikyuDisguisedPokedexText[] = _(
-    "A lonely Pokémon, it hides its terrifying\n"
-    "appearance beneath an old rag so it can\n"
-    "get closer to people and other Pokémon.\n"
-    "Its actual appearance is unknown.");
+    "Pokémon kesepian ini menyembunyikan\n"
+    "wujud menakutkannya di balik kain\n"
+    "tua agar dekat dengan manusia dan\n"
+    "Pokémon lain. Wujud aslinya misteri.");
 
 const u8 gMimikyuBustedPokedexText[] = _(
-    "After going to all the effort of\n"
-    "disguising itself, its neck was\n"
-    "broken. Whatever is inside is probably\n"
-    "unharmed, but it's still feeling sad.");
+    "Setelah susah payah menyamar,\n"
+    "lehernya patah. Apa pun di dalamnya\n"
+    "mungkin tak terluka, tapi ia tetap\n"
+    "merasa sedih.");
 
 const u8 gKommoOPokedexText[] = _(
-    "Its rigid scales function as offense and\n"
-    "defense. In the past, its scales were\n"
-    "processed and used to make weapons\n"
-    "and other valuable commodities.");
+    "Sisik kakunya berfungsi menyerang\n"
+    "dan bertahan. Dulu, sisiknya diolah\n"
+    "dan dipakai membuat senjata serta\n"
+    "barang berharga lainnya.");
 
 // Gen 8 families
 const u8 gAlcremieVanillaCreamPokedexText[] = _(
-    "If Alcremie is content, the secreted cream\n"
-    "from its hands becomes sweeter and richer.\n"
-    "When it trusts a Trainer, it will treat\n"
-    "them to berries it's decorated with cream.");
+    "Jika Alcremie senang, krim yang\n"
+    "dikeluarkan tangannya lebih manis\n"
+    "dan kaya. Saat memercayai Trainer,\n"
+    "ia suguhkan beri berlapis krim.");
 
 const u8 gAlcremieRubyCreamPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "sweet and tart flavor. This is\n"
-    "because of the way its cells\n"
-    "spontaneously shifted during evolution.");
+    "Begitu berevolusi, rasanya jadi\n"
+    "manis dan asam. Ini karena selnya\n"
+    "berubah secara spontan selama\n"
+    "proses evolusi.");
 
 const u8 gAlcremieMatchaCreamPokedexText[] = _(
-    "The moment it evolved, it took on\n"
-    "an aromatic flavor. This is because\n"
-    "of the way its cells spontaneously\n"
-    "shifted during evolution.");
+    "Begitu berevolusi, rasanya jadi\n"
+    "aromatik. Ini karena selnya\n"
+    "berubah secara spontan selama\n"
+    "proses evolusi.");
 
 const u8 gAlcremieMintCreamPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "refreshing flavor. This is because\n"
-    "of the way its cells spontaneously\n"
-    "shifted during evolution.");
+    "Begitu berevolusi, rasanya jadi\n"
+    "menyegarkan. Ini karena selnya\n"
+    "berubah secara spontan selama\n"
+    "proses evolusi.");
 
 const u8 gAlcremieLemonCreamPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "sour flavor. This is because of the\n"
-    "way its cells spontaneously shifted\n"
-    "during evolution.");
+    "Begitu berevolusi, rasanya jadi\n"
+    "asam. Ini karena selnya\n"
+    "berubah secara spontan selama\n"
+    "proses evolusi.");
 
 const u8 gAlcremieSaltedCreamPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "salty flavor. This is because of the\n"
-    "way its cells spontaneously shifted\n"
-    "during evolution.");
+    "Begitu berevolusi, rasanya jadi\n"
+    "asin. Ini karena selnya\n"
+    "berubah secara spontan selama\n"
+    "proses evolusi.");
 
 const u8 gAlcremieRubySwirlPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "mixed flavor. This is because of the\n"
-    "way its cells spontaneously shifted\n"
-    "during evolution.");
+    "Begitu berevolusi, rasanya jadi\n"
+    "campuran. Ini karena selnya\n"
+    "berubah secara spontan selama\n"
+    "proses evolusi.");
 
 const u8 gAlcremieCaramelSwirlPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "bitter flavor. This is because of\n"
-    "the way its cells spontaneously\n"
-    "shifted during evolution.");
+    "Begitu berevolusi, rasanya jadi\n"
+    "pahit. Ini karena selnya\n"
+    "berubah secara spontan selama\n"
+    "proses evolusi.");
 
 const u8 gAlcremieRainbowSwirlPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "complex flavor. This is because of\n"
-    "the way its cells spontaneously\n"
-    "shifted during evolution.");
+    "Begitu berevolusi, rasanya jadi\n"
+    "kompleks. Ini karena selnya\n"
+    "berubah secara spontan selama\n"
+    "proses evolusi.");
 
 const u8 gToxtricityGigantamaxPokedexText[] = _(
-    "Out of control after its own\n"
-    "poison penetrated its brain, it tears\n"
-    "across the land in a rampage,\n"
-    "contaminating the earth with toxic sweat.");
+    "Di luar kendali setelah racunnya\n"
+    "sendiri masuk ke otaknya, ia\n"
+    "mengamuk melintasi daratan,\n"
+    "tanah tercemar keringat beracunnya.");
 
 // Gen 9 families
 const u8 gOgerponTealMaskPokedexText[] = _(
-    "This Pokémon's type changes based on\n"
-    "which mask it's wearing. It confounds\n"
-    "its enemies with nimble movements\n"
-    "and kicks.");
+    "Tipe Pokémon ini berubah sesuai\n"
+    "topengnya. Ia membingungkan musuh\n"
+    "dengan gerakan lincah dan\n"
+    "tendangannya.");
 
 const u8 gOgerponWellspringMaskPokedexText[] = _(
-    "This form excels in both attack\n"
-    "and defense. It ceaselessly unleashes\n"
-    "moves like a spring gushes water.");
+    "Wujud ini unggul menyerang dan\n"
+    "bertahan. Ia terus melancarkan jurus\n"
+    "seperti mata air menyemburkan air.");
 
 const u8 gOgerponHearthflameMaskPokedexText[] = _(
-    "This form is the most aggressive,\n"
-    "bombarding enemies with the intensity\n"
-    "of flames blazing within a hearth.");
+    "Wujud ini paling agresif,\n"
+    "menghujani musuh seintens\n"
+    "api yang berkobar di perapian.");
 
 const u8 gOgerponCornerstoneMaskPokedexText[] = _(
-    "In this form, it draws on the power\n"
-    "of stone. Its body is rock-solid,\n"
-    "protecting it from all manner of\n"
-    "attacks.");
+    "Dalam wujud ini, ia memakai kekuatan\n"
+    "batu. Tubuhnya sekeras batu,\n"
+    "melindunginya dari segala macam\n"
+    "serangan.");

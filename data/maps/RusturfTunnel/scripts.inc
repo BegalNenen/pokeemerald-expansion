@@ -417,109 +417,109 @@ RusturfTunnel_EventScript_Mike::
 	end
 
 RusturfTunnel_Text_ComeAndGetSome:
-	.string "What, are you coming?\n"
-	.string "Come and get some, then!$"
+	.string "Apa, kau datang?\n"
+	.string "Kalau begitu, majulah!$"
 
 RusturfTunnel_Text_Peeko:
 	.string "PEEKO: Pii pihyoh!$"
 
 RusturfTunnel_Text_GruntIntro:
-	.string "Grah, keelhaul it all!\p"
-	.string "That hostage POKéMON turned out to\n"
-	.string "be worthless!\p"
-	.string "And to think I made a getaway…\n"
-	.string "In this tunnel to nowhere!\p"
-	.string "Hey! You!\n"
-	.string "So you want to battle me?$"
+	.string "Grah, terkutuk semuanya!\p"
+	.string "POKéMON sandera itu ternyata\n"
+	.string "tidak berguna!\p"
+	.string "Dan kupikir aku sudah kabur…\n"
+	.string "Ke terowongan antah-berantah ini!\p"
+	.string "Hei! Kau!\n"
+	.string "Jadi kau ingin melawanku?$"
 
 RusturfTunnel_Text_GruntDefeat:
-	.string "Urrrggh! My career in crime comes to\n"
-	.string "a dead end!$"
+	.string "Urrrggh! Karier kriminalku sampai\n"
+	.string "di jalan buntu!$"
 
 RusturfTunnel_Text_GruntTakePackage:
-	.string "This is plain not right…\p"
-	.string "The BOSS told me this would be a\n"
-	.string "slick-and-easy job to pull.\p"
-	.string "All I had to do was steal some package\n"
-	.string "from DEVON.\p"
-	.string "Tch!\n"
-	.string "You want it back that badly, take it!$"
+	.string "Ini benar-benar tidak benar…\p"
+	.string "BOSS bilang ini pekerjaan yang\n"
+	.string "mulus dan mudah dilakukan.\p"
+	.string "Aku hanya harus mencuri paket\n"
+	.string "dari DEVON.\p"
+	.string "Cih!\n"
+	.string "Kau sangat ingin itu kembali, ambil!$"
 
 RusturfTunnel_Text_PeekoGladToSeeYouSafe:
 	.string "PEEKO!\n"
-	.string "Am I glad to see you're safe!$"
+	.string "Aku senang melihatmu selamat!$"
 
 RusturfTunnel_Text_ThankYouLetsGoHomePeeko:
-	.string "PEEKO owes her life to you!\p"
-	.string "They call me MR. BRINEY.\n"
-	.string "And, you are?\p"
+	.string "PEEKO berutang nyawa pada kau!\p"
+	.string "Namaku MR. BRINEY.\n"
+	.string "Dan, kau siapa?\p"
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
-	.string "Ah, so you are {PLAYER}{KUN}!\n"
-	.string "I sincerely thank you!\p"
-	.string "Now, if there's anything that troubles\n"
-	.string "you, don't hesitate to tell me!\p"
-	.string "You can usually find me in my cottage\n"
-	.string "by the sea near PETALBURG WOODS.\p"
-	.string "Come, PEEKO, we should make our way\n"
-	.string "home.\p"
+	.string "Ah, jadi kau {PLAYER}{KUN}!\n"
+	.string "Aku sungguh berterima kasih!\p"
+	.string "Nah, kalau ada yang mengganggu kau,\n"
+	.string "jangan ragu memberi tahuku!\p"
+	.string "Kau bisa menemuiku di pondokku\n"
+	.string "di tepi laut dekat PETALBURG WOODS.\p"
+	.string "Ayo, PEEKO, kita pulang\n"
+	.string "ke rumah.\p"
 	.string "PEEKO: Pihyoh!$"
 
 RusturfTunnel_Text_WhyCantTheyKeepDigging:
 	.string "… …\p"
-	.string "Why can't they keep digging?\n"
-	.string "Is the bedrock too hard?\p"
-	.string "My beloved awaits me in VERDANTURF\n"
-	.string "TOWN just beyond here…\p"
-	.string "If RUSTBORO and VERDANTURF were\n"
-	.string "joined by this tunnel, I could visit\l"
-	.string "her every day…\p"
-	.string "But this…\n"
-	.string "What am I to do?$"
+	.string "Kenapa mereka tidak bisa\nterus menggali?\n"
+	.string "Apa batuan dasarnya terlalu keras?\p"
+	.string "Kekasihku menungguku di VERDANTURF\n"
+	.string "TOWN tepat di seberang sini…\p"
+	.string "Kalau RUSTBORO dan VERDANTURF\n"
+	.string "terhubung terowongan ini, aku bisa\l"
+	.string "mengunjunginya setiap hari…\p"
+	.string "Tapi ini…\n"
+	.string "Apa yang harus kulakukan?$"
 
 RusturfTunnel_Text_ToGetToVerdanturf:
-	.string "To get from RUSTBORO to VERDANTURF,\n"
-	.string "you need to go to DEWFORD, then pass\l"
-	.string "through SLATEPORT and MAUVILLE…$"
+	.string "Untuk dari RUSTBORO ke VERDANTURF,\n"
+	.string "kau harus ke DEWFORD, lalu lewat\l"
+	.string "SLATEPORT dan MAUVILLE…$"
 
 RusturfTunnel_Text_YouShatteredBoulderTakeHM:
-	.string "Wow! You shattered that boulder\n"
-	.string "blocking the way.\p"
-	.string "To show you how much I appreciate it,\n"
-	.string "I'd like you to have this HM.$"
+	.string "Wah! Kau menghancurkan batu besar\n"
+	.string "yang menghalangi jalan.\p"
+	.string "Untuk menunjukkan terima kasihku,\n"
+	.string "aku ingin kau menerima HM ini.$"
 
 RusturfTunnel_Text_ExplainStrength:
-	.string "That HM contains STRENGTH.\p"
-	.string "If a muscular POKéMON were to learn\n"
-	.string "that, it would be able to move even\l"
-	.string "large boulders.$"
+	.string "HM itu berisi STRENGTH.\p"
+	.string "Kalau POKéMON berotot mempelajari\n"
+	.string "itu, ia akan bisa memindahkan\l"
+	.string "batu besar sekalipun.$"
 
 RusturfTunnel_Text_WandaReunion:
 	.string "WANDA!\n"
-	.string "Now I can see you anytime!\p"
-	.string "WANDA: That's…wonderful.\p"
-	.string "Please, take some rest at my home.$"
+	.string "Sekarang aku bisa menemuimu\nkapan pun!\p"
+	.string "WANDA: Itu… luar biasa.\p"
+	.string "Tolong, beristirahatlah di rumahku.$"
 
 RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
-	.string "On the other side of this rock…\n"
-	.string "My boyfriend is there.\p"
-	.string "He… He's not just digging the tunnel\n"
-	.string "to come see me.\p"
-	.string "He works his hands raw and rough\n"
-	.string "for the benefit of everyone.$"
+	.string "Di sisi lain batu ini…\n"
+	.string "Pacarku ada di sana.\p"
+	.string "Ia… Ia nggak hanya\nmenggali terowongan\n"
+	.string "untuk datang menemuiku.\p"
+	.string "Ia bekerja sampai tangannya kasar\n"
+	.string "demi kepentingan semua orang.$"
 
 RusturfTunnel_Text_MikeIntro:
-	.string "What do you call a wild man up in the\n"
-	.string "mountains? A mountain man, right?\p"
-	.string "So why don't they call a POKéMON in\n"
-	.string "the mountains a mountain POKéMON?$"
+	.string "Apa sebutan untuk pria liar di\n"
+	.string "pegunungan? Manusia gunung, kan?\p"
+	.string "Jadi kenapa POKéMON di gunung tidak\n"
+	.string "disebut POKéMON gunung?$"
 
 RusturfTunnel_Text_MikeDefeat:
-	.string "My POKéMON…\n"
-	.string "Ran out of power…$"
+	.string "POKéMON-ku…\n"
+	.string "Kehabisan tenaga…$"
 
 RusturfTunnel_Text_MikePostBattle:
-	.string "They halted development here to\n"
-	.string "protect POKéMON, right?\l"
-	.string "There's a feel-good story!$"
+	.string "Pembangunan di sini dihentikan\n"
+	.string "untuk melindungi POKéMON, kan?\l"
+	.string "Itu kisah yang mengharukan!$"
 

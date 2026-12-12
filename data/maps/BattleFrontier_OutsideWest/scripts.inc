@@ -299,219 +299,219 @@ BattleFrontier_OutsideWest_EventScript_PokefanF::
 	end
 
 BattleFrontier_OutsideWest_Text_BattleDomeSign:
-	.string "This is the BATTLE DOME!\n"
-	.string "Your path to the invincible superstar!$"
+	.string "Ini BATTLE DOME!\n"
+	.string "Jalan ke superstar tak terkalahkan!$"
 
 BattleFrontier_OutsideWest_Text_BattleFactorySign:
-	.string "This is the BATTLE FACTORY!\n"
-	.string "Seek out the toughest POKéMON!$"
+	.string "Ini BATTLE FACTORY!\n"
+	.string "Carilah POKéMON terkuat!$"
 
 BattleFrontier_OutsideWest_Text_BattlePikeSign:
-	.string "This is the BATTLE PIKE!\n"
-	.string "Choose one of three paths!$"
+	.string "Ini BATTLE PIKE!\n"
+	.string "Pilih satu dari tiga jalan!$"
 
 BattleFrontier_OutsideWest_Text_ThisIsBattleTower:
-	.string "This is the BATTLE TOWER.\p"
-	.string "TRAINERS bring their best-raised\n"
-	.string "POKéMON for elimination-style matches.$"
+	.string "Ini BATTLE TOWER.\p"
+	.string "TRAINER membawa POKéMON terlatih\n"
+	.string "terbaik untuk laga eliminasi.$"
 
 BattleFrontier_OutsideWest_Text_MayISeeYourTicket:
-	.string "Hello, are you here for the ferry?\n"
-	.string "May I see your TICKET?$"
+	.string "Halo, kau naik feri?\n"
+	.string "Boleh aku lihat TICKET-mu?$"
 
 BattleFrontier_OutsideWest_Text_MustHaveTicketToBoard:
-	.string "{PLAYER} doesn't have the TICKET…\p"
-	.string "I'm terribly sorry.\p"
-	.string "You must have a TICKET to board\n"
-	.string "the ferry.$"
+	.string "{PLAYER} tak punya TICKET…\p"
+	.string "Aku mohon maaf.\p"
+	.string "Kau harus punya TICKET untuk naik\n"
+	.string "feri.$"
 
 BattleFrontier_OutsideWest_Text_WhereWouldYouLikeToGo:
-	.string "{PLAYER} flashed the TICKET.\p"
-	.string "Perfect! That's all you need!\p"
-	.string "And where would you like to go?$"
+	.string "{PLAYER} menunjukkan TICKET.\p"
+	.string "Sempurna! Itu saja cukup!\p"
+	.string "Lalu, kau mau pergi ke mana?$"
 
 BattleFrontier_OutsideWest_Text_SlateportItIs:
-	.string "SLATEPORT CITY it is, then!$"
+	.string "SLATEPORT CITY, ya!$"
 
 BattleFrontier_OutsideWest_Text_LilycoveItIs:
-	.string "LILYCOVE CITY it is, then!$"
+	.string "LILYCOVE CITY, ya!$"
 
 BattleFrontier_OutsideWest_Text_SailWithUsAnotherTime:
-	.string "Please sail with us another time!$"
+	.string "Silakan naik lagi lain kali!$"
 
 BattleFrontier_OutsideWest_Text_PleaseBoardFerry:
-	.string "Please board the ferry and wait for\n"
-	.string "departure.$"
+	.string "Silakan naik feri dan tunggu\n"
+	.string "keberangkatan.$"
 
 BattleFrontier_OutsideWest_Text_ThenWhereWouldYouLikeToGo:
-	.string "Then, where would you like to go?$"
+	.string "Lalu, kau mau pergi ke mana?$"
 
 BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends:
-	.string "I'm the best out of all my friends.\n"
-	.string "But here…\l"
-	.string "I've been useless!$"
+	.string "Aku terbaik di antara teman-temanku.\n"
+	.string "Tapi di sini…\l"
+	.string "Aku tak berguna!$"
 
 BattleFrontier_OutsideWest_Text_CantFindBattleTower:
-	.string "I want to go to the BATTLE TOWER,\n"
-	.string "but I can't find it even though I have\l"
-	.string "a map of the BATTLE FRONTIER.\p"
-	.string "This place is just too big!$"
+	.string "Aku ingin ke BATTLE TOWER, tapi tak\n"
+	.string "bisa menemukannya walau punya peta\l"
+	.string "BATTLE FRONTIER.\p"
+	.string "Tempat ini terlalu besar!$"
 
 BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere:
-	.string "I wanted to take a challenge as soon\n"
-	.string "as I arrived here.\p"
-	.string "But on the way, I got seasick…\n"
+	.string "Aku ingin ikut tantangan segera\n"
+	.string "setelah tiba di sini.\p"
+	.string "Tapi di perjalanan, aku mabuk laut…\n"
 	.string "Urrrrp…$"
 
 BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere:
-	.string "It's not as if just anyone can come\n"
-	.string "here, you know?\p"
-	.string "Only those TRAINERS who've been\n"
-	.string "recognized as tough are brought here.\p"
-	.string "That's why many TRAINERS don't even\n"
-	.string "know about the BATTLE FRONTIER.$"
+	.string "Bukan sembarang orang bisa datang\n"
+	.string "ke sini, tahu?\p"
+	.string "Hanya TRAINER yang diakui tangguh\n"
+	.string "yang dibawa ke sini.\p"
+	.string "Karena itu banyak TRAINER bahkan\n"
+	.string "tak tahu soal BATTLE FRONTIER.$"
 
 BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons:
-	.string "Hey, bro…\p"
-	.string "Are you sure we can make challenges\n"
-	.string "even if we don't have any POKéMON?$"
+	.string "Hei, Kak…\p"
+	.string "Apa kita benar bisa ikut tantangan\n"
+	.string "walau nggak punya POKéMON?$"
 
 BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons:
 	.string "Uh…\n"
-	.string "I'm sure it'll be okay.\p"
-	.string "I think…\p"
-	.string "But remember that big scary guy?\n"
-	.string "He said, “I'll lend you POKéMON!”$"
+	.string "Pasti nggak apa-apa.\p"
+	.string "Kurasa…\p"
+	.string "Tapi ingat pria besar seram itu?\n"
+	.string "Dia bilang, “Aku pinjamkan POKéMON!”$"
 
 BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons:
-	.string "That's the BATTLE FACTORY.\n"
-	.string "You can rent strong POKéMON there.\p"
-	.string "But it makes me wonder.\n"
-	.string "Who's raising those rental POKéMON?$"
+	.string "Itu BATTLE FACTORY.\n"
+	.string "Di sana bisa sewa POKéMON kuat.\p"
+	.string "Tapi aku jadi bertanya-tanya.\n"
+	.string "Siapa yang merawat POKéMON sewaan?$"
 
 BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper:
-	.string "I'm scared of going into the BATTLE\n"
-	.string "PIKE because of SEVIPER…\p"
-	.string "B-but I came all the way here, so I will\n"
-	.string "try to conquer everything!\l"
-	.string "…Shudder…$"
+	.string "Aku takut masuk ke BATTLE\n"
+	.string "PIKE karena SEVIPER…\p"
+	.string "T-tapi aku sudah jauh-jauh ke sini,\n"
+	.string "jadi kucoba taklukkan semuanya!\l"
+	.string "…Menggigil…$"
 
 BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors:
-	.string "Let's play rock, paper, scissors!\n"
-	.string "One, two, three!\p"
+	.string "Ayo main batu, gunting, kertas!\n"
+	.string "Satu, dua, tiga!\p"
 	.string "… … … … … …$"
 
 BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge:
-	.string "Yay! I won!\n"
-	.string "I will take the BATTLE PIKE challenge!$"
+	.string "Hore! Aku menang!\n"
+	.string "Aku ikut tantangan BATTLE PIKE!$"
 
 BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge:
-	.string "Oh, no…\n"
-	.string "I lost.\p"
-	.string "I guess I'm not very lucky today.\n"
-	.string "I'll put off my BATTLE PIKE challenge\l"
-	.string "until tomorrow.$"
+	.string "Oh, nggak…\n"
+	.string "Aku kalah.\p"
+	.string "Hari ini aku kurang beruntung.\n"
+	.string "Tantangan BATTLE PIKE-ku kutunda\l"
+	.string "sampai besok.$"
 
 BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling:
-	.string "I believe I'm the only person here who,\n"
-	.string "for some unknown reason, would choose\l"
-	.string "fishing over battling.\p"
-	.string "Huh? You can't catch anything here?\n"
-	.string "That's disappointing…$"
+	.string "Kurasa cuma aku di sini yang entah\n"
+	.string "kenapa, lebih memilih memancing\l"
+	.string "daripada bertarung.\p"
+	.string "Hah? Tak bisa menangkap apa pun?\n"
+	.string "Mengecewakan…$"
 
 BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol:
-	.string "Today, I'm going to keep battling, no\n"
-	.string "matter what, until I get a Symbol.$"
+	.string "Hari ini aku terus bertarung,\n"
+	.string "apa pun, sampai dapat Simbol.$"
 
 BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome:
-	.string "Oh? You're off to challenge\n"
-	.string "the BATTLE DOME?\p"
-	.string "I'll wish you the best of luck.\n"
-	.string "Let us both win our way up and meet\l"
-	.string "in challenges.$"
+	.string "Oh? Mau menantang\n"
+	.string "BATTLE DOME?\p"
+	.string "Kudoakan semoga beruntung.\n"
+	.string "Mari sama-sama menang dan bertemu\l"
+	.string "di tantangan.$"
 
 BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa:
-	.string "Grandpa, over here!\n"
-	.string "The BATTLE DOME is here!\l"
-	.string "Go get 'em, Grandpa!$"
+	.string "Kakek, di sini!\n"
+	.string "BATTLE DOME-nya di sini!\l"
+	.string "Ayo, Kakek!$"
 
 BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe:
-	.string "Ah, so this here is the BATTLE DOME?\n"
-	.string "I won't let GENTLEMEN beat me!\p"
-	.string "But where is the entrance?$"
+	.string "Ah, jadi ini BATTLE DOME?\n"
+	.string "Aku tidak kalah dari GENTLEMAN!\p"
+	.string "Tapi di mana pintu masuknya?$"
 
 BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo:
-	.string "There used to be nothing here not all\n"
-	.string "that long ago.\p"
-	.string "But, now look at this place! Amazing!\n"
-	.string "I'll bring my mother out to see this.$"
+	.string "Dulu tak ada apa-apa di sini,\n"
+	.string "belum lama ini.\p"
+	.string "Tapi lihat sekarang! Hebat!\n"
+	.string "Akan kuajak ibu melihat ini.$"
 
 BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier:
-	.string "I've finally arrived at the BATTLE\n"
+	.string "Akhirnya aku tiba di BATTLE\n"
 	.string "FRONTIER!\p"
-	.string "I'm sure to grab attention with\n"
-	.string "my looks and ability!$"
+	.string "Pasti aku menarik perhatian dengan\n"
+	.string "penampilan dan kemampuanku!$"
 
 BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople:
-	.string "Munch, munch…\p"
-	.string "It looks like this square's filled with\n"
-	.string "tough people.\p"
-	.string "Munch, munch…$"
+	.string "Kunyah, kunyah…\p"
+	.string "Sepertinya alun-alun ini penuh\n"
+	.string "orang tangguh.\p"
+	.string "Kunyah, kunyah…$"
 
 BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike:
-	.string "Crunch, munch…\p"
-	.string "A while back, I met this older girl\n"
-	.string "at the BATTLE PIKE.\p"
-	.string "She had these eyes that were scary\n"
-	.string "in a real ornery way.\p"
-	.string "Crunch, munch…\p"
-	.string "She got all furious: “Will you quit\n"
-	.string "eating!” Then she whaled on me.\p"
-	.string "It was a hair-raising kind of\n"
-	.string "scary experience, sure enough.\p"
-	.string "Crunch, munch…$"
+	.string "Krenyes, kunyah…\p"
+	.string "Dulu aku bertemu kakak perempuan\n"
+	.string "di BATTLE PIKE.\p"
+	.string "Matanya menakutkan dengan cara\n"
+	.string "yang sangat galak.\p"
+	.string "Krenyes, kunyah…\p"
+	.string "Dia marah besar: “Berhenti makan!”\n"
+	.string "Lalu dia menghajarku.\p"
+	.string "Itu pengalaman menakutkan yang\n"
+	.string "membuat bulu kuduk berdiri.\p"
+	.string "Krenyes, kunyah…$"
 
 BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet:
-	.string "Huh? Will you listen to yourself?\n"
-	.string "That's nothing!\p"
-	.string "Why, the last time I cheered for him,\n"
-	.string "our eyes met and sparks flew!$"
+	.string "Hah? Kamu dengar omonganmu sendiri?\n"
+	.string "Itu bukan apa-apa!\p"
+	.string "Terakhir kali aku menyemangatinya,\n"
+	.string "mata kami bertemu dan ada percikan!$"
 
 BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering:
-	.string "Whaaaaaat?!\n"
+	.string "Apaaaa?!\n"
 	.string "Pfft!\p"
-	.string "That only happened because\n"
-	.string "I happened to be sitting next to you!\p"
-	.string "The DOME ACE only looked our way\n"
-	.string "because my cheering was so loud!$"
+	.string "Itu cuma terjadi karena aku\n"
+	.string "kebetulan duduk di sebelah kamu!\p"
+	.string "DOME ACE hanya melihat ke arah kami\n"
+	.string "karena sorakanku sangat keras!$"
 
 BattleFrontier_OutsideWest_Text_DomeAceIsMine:
-	.string "Oh, shush!\n"
-	.string "Keep that racket down!\p"
-	.string "You fair-weather fans should stick\n"
-	.string "to cheering for some GYM LEADER!\p"
-	.string "The DOME ACE is mine!\n"
-	.string "The only idol for me!$"
+	.string "Oh, diam!\n"
+	.string "Kecilkan keributan itu!\p"
+	.string "Penggemar musiman harusnya\n"
+	.string "menyemangati KETUA GYM saja!\p"
+	.string "DOME ACE itu milikku!\n"
+	.string "Satu-satunya idola untukku!$"
 
 BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers:
-	.string "Those people squabbling over there…\p"
-	.string "It's hard to believe, but they once\n"
-	.string "were TRAINERS, and good ones, too.\p"
-	.string "They used to be incredibly tough,\n"
-	.string "and they were famous, too.\p"
-	.string "But they were obliterated by this\n"
-	.string "certain TRAINER at a tournament.\p"
-	.string "They were so thoroughly whipped,\n"
-	.string "they became smitten by the TRAINER.\p"
-	.string "Now they're just fans of the TRAINER.\n"
-	.string "They go cheer for their idol at the\l"
-	.string "BATTLE DOME every day now.$"
+	.string "Orang yang bertengkar di sana…\p"
+	.string "Sulit dipercaya, tapi dulu mereka\n"
+	.string "TRAINER, dan yang hebat pula.\p"
+	.string "Dulu mereka sangat tangguh,\n"
+	.string "dan terkenal juga.\p"
+	.string "Tapi mereka dihancurkan TRAINER\n"
+	.string "tertentu di turnamen.\p"
+	.string "Mereka begitu telak dikalahkan,\n"
+	.string "sampai jatuh hati pada TRAINER itu.\p"
+	.string "Kini mereka cuma penggemar TRAINER.\n"
+	.string "Mereka menyemangati idolanya di\l"
+	.string "BATTLE DOME setiap hari sekarang.$"
 
 BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier:
-	.string "I heard a rumor that someone saw\n"
-	.string "a POKéMON with an unusually long tail\l"
-	.string "somewhere in the BATTLE FRONTIER.\p"
-	.string "It must be adorable. I'm sure of it…\p"
-	.string "Oh, challenges can wait. I feel driven\n"
-	.string "to find the delightful creature!$"
+	.string "Kudengar rumor ada yang melihat\n"
+	.string "POKéMON berekor sangat panjang di\l"
+	.string "suatu tempat di BATTLE FRONTIER.\p"
+	.string "Pasti menggemaskan. Aku yakin…\p"
+	.string "Oh, tantangan bisa menunggu. Aku\n"
+	.string "ingin menemukan makhluk lucu itu!$"
 

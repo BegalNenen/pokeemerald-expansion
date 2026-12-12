@@ -88,72 +88,72 @@ AquaHideout_B2F_EventScript_Grunt8::
 
 AquaHideout_B2F_Text_MattIntro:
 	.string "Hehehe…\p"
-	.string "Got here already, did you?\n"
-	.string "We underestimated you!\p"
-	.string "But this is it!\p"
-	.string "I'm a cut above the GRUNTS you've seen\n"
-	.string "so far.\p"
-	.string "I'm not stalling for time.\n"
-	.string "I'm going to pulverize you!$"
+	.string "Sudah sampai sini, ya?\n"
+	.string "Kami meremehkanmu!\p"
+	.string "Tapi sampai di sini saja!\p"
+	.string "Aku lebih hebat dari para KROCO\n"
+	.string "yang sudah kau temui.\p"
+	.string "Aku tidak mengulur waktu.\n"
+	.string "Aku akan menghancurkanmu!$"
 
 AquaHideout_B2F_Text_MattDefeat:
 	.string "Hehehe…\n"
-	.string "So, I lost, too…$"
+	.string "Jadi, aku juga kalah…$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
 	.string "Hehehe!\p"
-	.string "While I was toying with you, our BOSS\n"
-	.string "got through his preparations!$"
+	.string "Selagi aku mempermainkanmu, BOSS\n"
+	.string "kami menyelesaikan persiapannya!$"
 
 AquaHideout_B2F_Text_MattPostBattle:
 	.string "Hehehe!\p"
-	.string "Our BOSS has already gone on his way to\n"
-	.string "some cave under the sea!\p"
-	.string "If you're going to give chase, you'd\n"
-	.string "better search the big, wide sea beyond\l"
+	.string "BOSS kami sudah pergi ke suatu\n"
+	.string "gua di bawah laut!\p"
+	.string "Kalau kau mau mengejar, sebaiknya\n"
+	.string "cari di laut luas di luar\l"
 	.string "LILYCOVE.\p"
-	.string "But will you find it then?\n"
+	.string "Tapi apa kau akan menemukannya?\n"
 	.string "Hehehe!$"
 
 AquaHideout_B2F_Text_Grunt4Intro:
-	.string "Wahahah, I grew weary of waiting!\n"
-	.string "You owe me a battle, too!$"
+	.string "Wahahah, aku bosan menunggu!\n"
+	.string "Kau juga berutang pertarungan\npadaku!$"
 
 AquaHideout_B2F_Text_Grunt4Defeat:
-	.string "Tired of waiting…\n"
-	.string "Lost and dazed…$"
+	.string "Bosan menunggu…\n"
+	.string "Kalah dan linglung…$"
 
 AquaHideout_B2F_Text_Grunt4PostBattle:
 	.string "BOSS…\n"
-	.string "Is this good enough?$"
+	.string "Apa ini sudah cukup?$"
 
 AquaHideout_B2F_Text_Grunt6Intro:
-	.string "Warp panels, the HIDEOUT's pride\n"
-	.string "and joy!\p"
-	.string "You're clueless about where you are,\n"
-	.string "aren't you?\p"
-	.string "Fluster and tire out the enemy, then\n"
-	.string "lower the boom! That's our plan!$"
+	.string "Panel warp, kebanggaan dan\n"
+	.string "kegembiraan MARKAS!\p"
+	.string "Kau tidak tahu di mana kau berada,\n"
+	.string "bukan?\p"
+	.string "Buat musuh bingung dan lelah, lalu\n"
+	.string "hajar! Itu rencana kami!$"
 
 AquaHideout_B2F_Text_Grunt6Defeat:
-	.string "What's wrong with you?\n"
-	.string "You're not tired at all!$"
+	.string "Ada apa denganmu?\n"
+	.string "Kau sama sekali tidak lelah!$"
 
 AquaHideout_B2F_Text_Grunt6PostBattle:
-	.string "That reminds me… I can't remember\n"
-	.string "where I put the MASTER BALL.\p"
-	.string "If I fail to guard it, our BOSS will\n"
-	.string "chew me out…$"
+	.string "Ngomong-ngomong… Aku lupa di mana\n"
+	.string "kutaruh MASTER BALL.\p"
+	.string "Kalau aku gagal menjaganya, BOSS\n"
+	.string "akan memarahiku…$"
 
 AquaHideout_B2F_Text_Grunt8Intro:
-	.string "When I joined TEAM AQUA, the first\n"
-	.string "thing I had to learn was how these\l"
-	.string "warp panels connected.$"
+	.string "Saat aku gabung TEAM AQUA, hal\n"
+	.string "pertama yang harus kupelajari\l"
+	.string "cara panel warp ini terhubung.$"
 
 AquaHideout_B2F_Text_Grunt8Defeat:
-	.string "I was too occupied thinking about\n"
-	.string "the warp panels…$"
+	.string "Aku terlalu sibuk memikirkan\n"
+	.string "panel warp…$"
 
 AquaHideout_B2F_Text_Grunt8PostBattle:
-	.string "I'll have to learn about how I can\n"
-	.string "battle more effectively…$"
+	.string "Aku harus belajar cara bertarung\n"
+	.string "lebih efektif…$"

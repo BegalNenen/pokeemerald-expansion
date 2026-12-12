@@ -101,12 +101,12 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .objEventGfx = OBJ_EVENT_GFX_ANABEL,
         .isFemale = TRUE,
         .lostTexts = {
-            COMPOUND_STRING("Okay, I understand…"), //Silver
-            COMPOUND_STRING("Thank you…")           //Gold
+            COMPOUND_STRING("Baik, aku paham…"), //Silver
+            COMPOUND_STRING("Terima kasih…")           //Gold
         },
         .wonTexts = {
-            COMPOUND_STRING("It's very disappointing…"), //Silver
-            COMPOUND_STRING("I'm terribly sorry…")       //Gold
+            COMPOUND_STRING("Sangat mengecewakan…"), //Silver
+            COMPOUND_STRING("Aku sangat menyesal…")       //Gold
         },
         .battledBit = {1 << 0, 1 << 1},
         .streakAppearances = {35, 70, 35, 1},
@@ -128,9 +128,9 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Ahahaha! Aren't you embarrassed?\n"
+                "Ahahaha! Kau tidak malu?\n"
                 "Everyone's watching!"),                              //Silver
-            COMPOUND_STRING("My DOME ACE title isn't just for show!") //Gold
+            COMPOUND_STRING("Gelar DOME ACE-ku bukan hiasan!") //Gold
         },
         .battledBit = {1 << 2, 1 << 3},
         .streakAppearances = {4, 9, 5, 0},
@@ -152,7 +152,7 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Your POKéMON are wimpy because\n"
+                "POKéMON-mu lemah karena\n"
                 "you're wimpy as a TRAINER!"),           //Silver
             COMPOUND_STRING(
                 "Gwahahaha!\n"
@@ -170,15 +170,15 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .isFemale = TRUE,
         .lostTexts = {
             COMPOUND_STRING(
-                "No way!\n"
+                "Tak mungkin!\n"
                 "Good job!"),        //Silver
             COMPOUND_STRING(
-                "Huh?\n"
+                "Hah?\n"
                 "Are you serious?!") //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Oh, come on!\n"
+                "Ayolah!\n"
                 "You have to try harder than that!"), //Silver
             COMPOUND_STRING(
                 "Heheh!\n"
@@ -196,16 +196,16 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .isFemale = FALSE,
         .lostTexts = {
             COMPOUND_STRING(
-                "Good job!\n"
+                "Kerja bagus!\n"
                 "You know what you're doing!"),    //Silver
-            COMPOUND_STRING("What happened here?") //Gold
+            COMPOUND_STRING("Apa yang terjadi di sini?") //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Way to work!\n"
+                "Hebat sekali!\n"
                 "That was a good lesson, eh?"), //Silver
             COMPOUND_STRING(
-                "Hey, hey, hey!\n"
+                "Hei, hei, hei!\n"
                 "You're finished already?")     //Gold
         },
         .battledBit = {1 << 8, 1 << 9},
@@ -220,7 +220,7 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .isFemale = TRUE,
         .lostTexts = {
             COMPOUND_STRING("Urk…"), //Silver
-            COMPOUND_STRING("Darn!") //Gold
+            COMPOUND_STRING("Sial!") //Gold
         },
         .wonTexts = {
             COMPOUND_STRING("Humph…"), //Silver
@@ -238,18 +238,18 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .isFemale = FALSE,
         .lostTexts = {
             COMPOUND_STRING(
-                "That's it! You've done great!\n"
+                "Itu dia! Kau hebat sekali!\n"
                 "You've worked hard for this!"), //Silver
             COMPOUND_STRING(
-                "That's it! You've done it!\n"
+                "Itu dia! Kau berhasil!\n"
                 "You kept working for this!")    //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Hey! What's wrong with you!\n"
+                "Hei! Ada apa denganmu!\n"
                 "Let's see some effort! Get up!"),       //Silver
             COMPOUND_STRING(
-                "Hey! Don't you give up now!\n"
+                "Hei! Jangan menyerah sekarang!\n"
                 "Get up! Don't lose faith in yourself!") //Gold
         },
         .battledBit = {1 << 12, 1 << 13},

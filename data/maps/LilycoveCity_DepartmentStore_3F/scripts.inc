@@ -55,18 +55,18 @@ LilycoveCity_DepartmentStore_3F_EventScript_Woman::
 	end
 
 LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon:
-	.string "For quickly toughening up POKéMON,\n"
-	.string "items are the best.\p"
-	.string "PROTEIN boosts ATTACK,\n"
-	.string "and CALCIUM raises SP. ATK.$"
+	.string "Untuk cepat menguatkan POKéMON,\n"
+	.string "item yang terbaik.\p"
+	.string "PROTEIN menaikkan ATTACK,\n"
+	.string "dan CALCIUM menaikkan SP. ATK.$"
 
 LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance:
-	.string "I want my POKéMON to have more\n"
-	.string "endurance.\p"
-	.string "I'm trying to decide whether to raise\n"
-	.string "DEFENSE with IRON, or SP. DEF with ZINC.$"
+	.string "Aku ingin POKéMON-ku lebih\n"
+	.string "tahan lama.\p"
+	.string "Aku memutuskan menaikkan DEFENSE\n"
+	.string "dengan IRON, atau SP. DEF\ndengan ZINC.$"
 
 LilycoveCity_DepartmentStore_3F_Text_GaveCarbosToSpeedUpMon:
-	.string "I gave a CARBOS to my POKéMON,\n"
-	.string "and its SPEED went up.$"
+	.string "Kuberikan CARBOS ke POKéMON-ku,\n"
+	.string "dan SPEED-nya naik.$"
 

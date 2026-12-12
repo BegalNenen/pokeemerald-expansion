@@ -924,472 +924,472 @@ BattleFrontier_BattleTowerLobby_EventScript_ExitRules::
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_DirectYouToBattleRoom:
-	.string "I'll direct you to your BATTLE ROOM now.$"
+	.string "Saya antar Anda ke BATTLE ROOM\nAnda sekarang.$"
 
 BattleFrontier_BattleTowerLobby_Text_DidntSaveBeforeQuitting:
-	.string "Excuse me!\p"
-	.string "You didn't save before you quit your\n"
-	.string "challenge last time.\p"
-	.string "Because of that, your challenge so far\n"
-	.string "has been disqualified. Sorry!$"
+	.string "Permisi!\p"
+	.string "Anda tidak menyimpan sebelum keluar\n"
+	.string "dari tantangan terakhir kali.\p"
+	.string "Karena itu, tantangan Anda\n"
+	.string "sejauh ini didiskualifikasi. Maaf!$"
 
 BattleFrontier_BattleTowerLobby_Text_CongratsBeatenSeven:
-	.string "Congratulations!\n"
-	.string "You've beaten all seven TRAINERS!\p"
+	.string "Selamat!\n"
+	.string "Anda mengalahkan ketujuh TRAINER!\p"
 	.string "$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_EarnedFabulousPrize:
-	.string "For beating seven TRAINERS in a row,\n"
-	.string "you have earned this fabulous prize!\p"
+	.string "Karena mengalahkan tujuh TRAINER\n"
+	.string "beruntun, hadiah ini untuk Anda!\p"
 	.string "$"
 
 BattleFrontier_BattleTowerLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} menerima hadiah\n"
 	.string "{STR_VAR_1}.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_BagFullMakeRoom:
-	.string "Oh, your BAG appears to be full.\p"
-	.string "Please make room in your BAG, then come\n"
-	.string "see me.$"
+	.string "Oh, TAS Anda tampaknya penuh.\p"
+	.string "Tolong buat ruang di TAS Anda, lalu\n"
+	.string "temui saya.$"
 
 BattleFrontier_BattleTowerLobby_Text_ThankYouForPlaying:
-	.string "Thank you for playing!\p"
+	.string "Terima kasih sudah bermain!\p"
 	.string "$"
 
 BattleFrontier_BattleTowerLobby_Text_RecordWillBeSaved:
-	.string "Your record will be saved.\n"
-	.string "Please wait.$"
+	.string "Rekor Anda akan disimpan.\n"
+	.string "Mohon tunggu.$"
 
 BattleFrontier_BattleTowerLobby_Text_WeveBeenWaitingForYou:
-	.string "We've been waiting for you!\p"
+	.string "Kami sudah menunggu Anda!\p"
 	.string "$"
 
 BattleFrontier_BattleTowerLobby_Text_ProgressWillBeSaved:
-	.string "Before entering a BATTLE ROOM, your\n"
-	.string "progress will be saved. Please wait.$"
+	.string "Sebelum masuk BATTLE ROOM, progres\n"
+	.string "Anda akan disimpan. Mohon tunggu.$"
 
 BattleFrontier_BattleTowerLobby_Text_AboutToFace50thTrainer:
-	.string "You're finally about to face the\n"
-	.string "50th TRAINER.\p"
-	.string "From here on, every time you beat seven\n"
-	.string "TRAINERS in a row, your POKéMON will\l"
-	.string "receive a commemorative RIBBON.\p"
-	.string "Good luck!$"
+	.string "Anda akhirnya akan menghadapi\n"
+	.string "TRAINER ke-50.\p"
+	.string "Mulai sekarang, tiap mengalahkan\n"
+	.string "tujuh TRAINER beruntun, POKéMON\l"
+	.string "Anda menerima RIBBON peringatan.\p"
+	.string "Semangat!$"
 
 BattleFrontier_BattleTowerLobby_Text_HereAreSomeRibbons:
-	.string "Here are some RIBBONS for beating\n"
-	.string "seven tough TRAINERS in a row.\p"
-	.string "{PLAYER} received some RIBBONS!$"
+	.string "Ini RIBBON untuk kemenangan atas\n"
+	.string "tujuh TRAINER tangguh beruntun.\p"
+	.string "{PLAYER} menerima beberapa RIBBON!$"
 
 BattleFrontier_BattleTowerLobby_Text_PutRibbonOnMons:
-	.string "{PLAYER} put the RIBBONS on\n"
-	.string "the challenger POKéMON.$"
+	.string "{PLAYER} memasangkan RIBBON pada\n"
+	.string "POKéMON penantang.$"
 
 BattleFrontier_BattleTowerLobby_Text_DescribeFeelingsAboutBattleTower:
-	.string "Excuse me, do you have a moment?\p"
-	.string "Can you describe your feelings when\n"
-	.string "you're about to begin a BATTLE TOWER\l"
-	.string "match, or when you've either won or\l"
-	.string "lost a match?$"
+	.string "Permisi, ada waktu sebentar?\p"
+	.string "Bisakah diceritakan perasaan saat\n"
+	.string "akan memulai pertandingan BATTLE\l"
+	.string "TOWER, atau saat menang atau\l"
+	.string "kalah dalam pertandingan?$"
 
 BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouBegin:
-	.string "Okay, what are your feelings when\n"
-	.string "you're about to begin a match?$"
+	.string "Baik, bagaimana perasaan saat\n"
+	.string "akan memulai pertandingan?$"
 
 BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouveWon:
-	.string "What do you feel when you've won\n"
-	.string "a match?$"
+	.string "Apa yang dirasakan saat\n"
+	.string "memenangkan pertandingan?$"
 
 BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouveLost:
-	.string "Can I hear about your feelings when\n"
-	.string "you have lost a match?$"
+	.string "Bolehkah mendengar perasaan saat\n"
+	.string "kalah dalam pertandingan?$"
 
 BattleFrontier_BattleTowerLobby_Text_DontThinkMuchAboutIt:
-	.string "Oh, so you don't think much about it?\n"
-	.string "You're one cool customer.$"
+	.string "Oh, jadi tak terlalu dipikirkan?\n"
+	.string "Sungguh orang yang tenang.$"
 
 BattleFrontier_BattleTowerLobby_Text_ChangedYourMind:
-	.string "Hunh? You changed your mind?\n"
-	.string "I guess you're fickle.$"
+	.string "Hah? Berubah pikiran?\n"
+	.string "Ternyata plin-plan juga.$"
 
 BattleFrontier_BattleTowerLobby_Text_ThatsHowYouFeel:
-	.string "Okay, so that's how you feel?\n"
-	.string "That's quite original.\p"
-	.string "Thanks!$"
+	.string "Baik, jadi begitu perasaannya?\n"
+	.string "Itu cukup unik.\p"
+	.string "Terima kasih!$"
 
 BattleFrontier_BattleTowerLobby_Text_WinsInRowRecorded:
-	.string "The number of matches you win in a row\n"
-	.string "is recorded.\p"
-	.string "I'd better not get beaten in\n"
-	.string "an embarrassing way!$"
+	.string "Jumlah pertandingan yang dimenangkan\n"
+	.string "beruntun akan dicatat.\p"
+	.string "Sebaiknya jangan sampai kalah\n"
+	.string "dengan cara memalukan!$"
 
 BattleFrontier_BattleTowerLobby_Text_CanLeaveUntilLossOrSevenWins:
-	.string "Once you've entered the BATTLE TOWER,\n"
-	.string "you can't leave until you either lose\l"
-	.string "or you beat seven TRAINERS in a row.\p"
-	.string "You'd best be certain that you're up\n"
-	.string "to the challenge.$"
+	.string "Setelah masuk BATTLE TOWER,\n"
+	.string "tak bisa keluar sampai kalah atau\l"
+	.string "mengalahkan tujuh TRAINER beruntun.\p"
+	.string "Sebaiknya pastikan dulu sanggup\n"
+	.string "menghadapi tantangannya.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_DoubleBattleRoomConstruction:
-	.string "Welcome to the BATTLE TOWER\n"
+	.string "Selamat datang di BATTLE TOWER\n"
 	.string "DOUBLE BATTLE CORNER!\p"
-	.string "Unfortunately, the BATTLE ROOMS\n"
-	.string "are still under construction.\p"
-	.string "Please come back when the work\n"
-	.string "is completed.$"
+	.string "Sayangnya, BATTLE ROOM masih\n"
+	.string "dalam pembangunan.\p"
+	.string "Silakan kembali setelah\n"
+	.string "pekerjaannya selesai.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_MultiBattleRoomConstruction:
-	.string "Welcome to the BATTLE TOWER\n"
+	.string "Selamat datang di BATTLE TOWER\n"
 	.string "MULTI BATTLE CORNER!\p"
-	.string "Unfortunately, the BATTLE ROOMS\n"
-	.string "are still under construction.\p"
-	.string "Please come back when the work\n"
-	.string "is completed.$"
+	.string "Sayangnya, BATTLE ROOM masih\n"
+	.string "dalam pembangunan.\p"
+	.string "Silakan kembali setelah\n"
+	.string "pekerjaannya selesai.$"
 
 BattleFrontier_BattleTowerLobby_Text_LookForwardToAnotherChallenge:
-	.string "We look forward to seeing you on\n"
-	.string "another challenge!$"
+	.string "Kami menanti tantangan Anda\n"
+	.string "berikutnya!$"
 
 BattleFrontier_BattleTowerLobby_Text_WhichLevelMode:
-	.string "The BATTLE ROOM offers two levels\n"
-	.string "of challenge, Level 50 and Open Level.\l"
-	.string "Which is your choice?$"
+	.string "BATTLE ROOM menawarkan dua tingkat\n"
+	.string "tantangan, Level 50 dan Open Level.\l"
+	.string "Mana pilihan Anda?$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectMons:
-	.string "Please select the POKéMON you wish\n"
-	.string "to enter.$"
+	.string "Silakan pilih POKéMON yang ingin\n"
+	.string "Anda masukkan.$"
 
 BattleFrontier_BattleTowerLobby_Text_OkayToSaveBeforeEntering:
-	.string "Before entering a BATTLE ROOM, your\n"
-	.string "progress must be saved. Is that okay?$"
+	.string "Sebelum masuk BATTLE ROOM, progres\n"
+	.string "Anda harus disimpan. Boleh?$"
 
 BattleFrontier_BattleTowerLobby_Text_ShowYouToBattleRoom:
-	.string "I will now show you to the\n"
+	.string "Saya akan mengantar Anda ke\n"
 	.string "{STR_VAR_1} BATTLE ROOM.$"
 
 BattleFrontier_BattleTowerLobby_Text_RecordLastMatch:
-	.string "Shall I record your last BATTLE TOWER\n"
-	.string "match on your FRONTIER PASS?$"
+	.string "Bolehkah saya mencatat laga\n"
+	.string "BATTLE TOWER Anda di FRONTIER PASS?$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50:
-	.string "Excuse me!\p"
-	.string "You don't have {STR_VAR_2} eligible POKéMON.\p"
-	.string "You must have {STR_VAR_2} different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Permisi!\p"
+	.string "Anda tidak punya {STR_VAR_2} POKéMON\nmemenuhi syarat.\p"
+	.string "Anda harus membawa {STR_VAR_2} POKéMON\n"
+	.string "berbeda, Level 50 ke bawah,\nuntuk masuk.\p"
+	.string "Mereka juga harus memegang jenis\n"
+	.string "item yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsEnd:
-	.string "Please come see me when you are ready.$"
+	.string "Silakan temui saya bila Anda siap.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Excuse me!\p"
-	.string "You don't have {STR_VAR_2} eligible POKéMON.\p"
-	.string "You must have {STR_VAR_2} different POKéMON\n"
-	.string "to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Permisi!\p"
+	.string "Anda tidak punya {STR_VAR_2} POKéMON\nmemenuhi syarat.\p"
+	.string "Anda harus membawa {STR_VAR_2} POKéMON\n"
+	.string "berbeda untuk masuk.\p"
+	.string "Mereka juga harus memegang jenis\n"
+	.string "item yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Singles:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible POKéMON.\p"
-	.string "You must have three different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Permisi!\p"
+	.string "Anda tidak punya tiga POKéMON\nmemenuhi syarat.\p"
+	.string "Anda harus membawa tiga POKéMON\n"
+	.string "berbeda, Level 50 ke bawah,\nuntuk masuk.\p"
+	.string "Mereka juga harus memegang jenis\n"
+	.string "item yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible POKéMON.\p"
-	.string "You must have three different POKéMON\n"
-	.string "to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Permisi!\p"
+	.string "Anda tidak punya tiga POKéMON\nmemenuhi syarat.\p"
+	.string "Anda harus membawa tiga POKéMON\n"
+	.string "berbeda untuk masuk.\p"
+	.string "Mereka juga harus memegang jenis\n"
+	.string "item yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Doubles:
-	.string "Excuse me!\p"
-	.string "You don't have four eligible POKéMON.\p"
-	.string "You must have four different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Permisi!\p"
+	.string "Anda tidak punya empat POKéMON\nmemenuhi syarat.\p"
+	.string "Anda harus membawa empat POKéMON\n"
+	.string "berbeda, Level 50 ke bawah,\nuntuk masuk.\p"
+	.string "Mereka juga harus memegang jenis\n"
+	.string "item yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles:
-	.string "Excuse me!\p"
-	.string "You don't have four eligible POKéMON.\p"
-	.string "You must have four different POKéMON\n"
-	.string "to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Permisi!\p"
+	.string "Anda tidak punya empat POKéMON\nmemenuhi syarat.\p"
+	.string "Anda harus membawa empat POKéMON\n"
+	.string "berbeda untuk masuk.\p"
+	.string "Mereka juga harus memegang jenis\n"
+	.string "item yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Multis:
-	.string "Excuse me!\p"
-	.string "You don't have two eligible POKéMON.\p"
-	.string "You must have two different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Permisi!\p"
+	.string "Anda tidak punya dua POKéMON\nmemenuhi syarat.\p"
+	.string "Anda harus membawa dua POKéMON\n"
+	.string "berbeda, Level 50 ke bawah,\nuntuk masuk.\p"
+	.string "Mereka juga harus memegang jenis\n"
+	.string "item yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenMultis:
-	.string "Excuse me!\p"
-	.string "You don't have two eligible POKéMON.\p"
-	.string "You must have two different POKéMON\n"
-	.string "to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Permisi!\p"
+	.string "Anda tidak punya dua POKéMON\nmemenuhi syarat.\p"
+	.string "Anda harus membawa dua POKéMON\n"
+	.string "berbeda untuk masuk.\p"
+	.string "Mereka juga harus memegang jenis\n"
+	.string "item yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomSingleBattle:
-	.string "Where the talents of TRAINERS\n"
-	.string "are put to the test!\p"
-	.string "Welcome to the BATTLE TOWER!\p"
-	.string "I am your guide to the SINGLE\n"
-	.string "BATTLE ROOMS.$"
+	.string "Tempat bakat para TRAINER\n"
+	.string "diuji!\p"
+	.string "Selamat datang di BATTLE TOWER!\p"
+	.string "Saya pemandu Anda ke SINGLE\n"
+	.string "BATTLE ROOM.$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeSinglesChallenge:
-	.string "Would you like to take the SINGLE\n"
-	.string "BATTLE ROOM challenge?$"
+	.string "Maukah Anda mengambil tantangan\n"
+	.string "SINGLE BATTLE ROOM?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainSinglesChallenge:
-	.string "The BATTLE TOWER's SINGLE BATTLE\n"
-	.string "ROOMS are facilities for conducting\l"
-	.string "SINGLE BATTLES with three POKéMON.\p"
-	.string "There are many SINGLE BATTLE ROOMS\n"
-	.string "in the BATTLE TOWER for team battles.\p"
-	.string "In each of the SINGLE BATTLE ROOMS,\n"
-	.string "seven TRAINERS await your challenge.\p"
-	.string "If you manage to defeat all seven,\n"
-	.string "you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "SINGLE BATTLE ROOM di BATTLE TOWER\n"
+	.string "adalah fasilitas SINGLE BATTLE\l"
+	.string "dengan tiga POKéMON.\p"
+	.string "Ada banyak SINGLE BATTLE ROOM\n"
+	.string "di BATTLE TOWER untuk laga tim.\p"
+	.string "Di tiap SINGLE BATTLE ROOM,\n"
+	.string "tujuh TRAINER menanti Anda.\p"
+	.string "Jika berhasil mengalahkan\n"
+	.string "ketujuhnya, Anda dapat Poin Battle.\p"
+	.string "Jika Anda ingin berhenti menantang,\n"
+	.string "silakan simpan game.\p"
+	.string "Jika tidak menyimpan sebelum\n"
+	.string "berhenti, Anda didiskualifikasi.$"
 
 BattleFrontier_BattleTowerLobby_Text_SelectThreeMons:
-	.string "Now please select the three POKéMON\n"
-	.string "that are to be entered.$"
+	.string "Sekarang silakan pilih tiga\n"
+	.string "POKéMON yang akan dimasukkan.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeDoubleBattle:
-	.string "Where the talents of TRAINERS\n"
-	.string "are put to the test!\p"
-	.string "Welcome to the BATTLE TOWER!\p"
-	.string "I am your guide to the DOUBLE\n"
-	.string "BATTLE ROOMS.$"
+	.string "Tempat bakat para TRAINER\n"
+	.string "diuji!\p"
+	.string "Selamat datang di BATTLE TOWER!\p"
+	.string "Saya pemandu Anda ke DOUBLE\n"
+	.string "BATTLE ROOM.$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeDoublesChallenge:
-	.string "Would you like to take the DOUBLE\n"
-	.string "BATTLE ROOM challenge?$"
+	.string "Maukah Anda mengambil tantangan\n"
+	.string "DOUBLE BATTLE ROOM?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainDoublesChallenge:
-	.string "The BATTLE TOWER's DOUBLE BATTLE\n"
-	.string "ROOMS are facilities for conducting\l"
-	.string "DOUBLE BATTLES with four POKéMON.\p"
-	.string "There are many DOUBLE BATTLE ROOMS\n"
-	.string "in the BATTLE TOWER for team battles.\p"
-	.string "In each of the DOUBLE BATTLE ROOMS,\n"
-	.string "seven TRAINERS await your challenge.\p"
-	.string "If you manage to defeat all seven,\n"
-	.string "you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "DOUBLE BATTLE ROOM di BATTLE TOWER\n"
+	.string "adalah fasilitas DOUBLE BATTLE\l"
+	.string "dengan empat POKéMON.\p"
+	.string "Ada banyak DOUBLE BATTLE ROOM\n"
+	.string "di BATTLE TOWER untuk laga tim.\p"
+	.string "Di tiap DOUBLE BATTLE ROOM,\n"
+	.string "tujuh TRAINER menanti Anda.\p"
+	.string "Jika berhasil mengalahkan\n"
+	.string "ketujuhnya, Anda dapat Poin Battle.\p"
+	.string "Jika Anda ingin berhenti menantang,\n"
+	.string "silakan simpan game.\p"
+	.string "Jika tidak menyimpan sebelum\n"
+	.string "berhenti, Anda didiskualifikasi.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectFourMons:
-	.string "Now please select the four POKéMON\n"
-	.string "that are to be entered.$"
+	.string "Sekarang silakan pilih empat\n"
+	.string "POKéMON yang akan dimasukkan.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeMultiBattle:
-	.string "Where the talents of TRAINERS\n"
-	.string "are put to the test!\p"
-	.string "Welcome to the BATTLE TOWER!\p"
-	.string "I am your guide to the MULTI\n"
-	.string "BATTLE ROOMS.$"
+	.string "Tempat bakat para TRAINER\n"
+	.string "diuji!\p"
+	.string "Selamat datang di BATTLE TOWER!\p"
+	.string "Saya pemandu Anda ke MULTI\n"
+	.string "BATTLE ROOM.$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeMultisChallenge:
-	.string "Would you like to take the MULTI\n"
-	.string "BATTLE ROOM challenge?$"
+	.string "Maukah Anda mengambil tantangan\n"
+	.string "MULTI BATTLE ROOM?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge:
-	.string "The BATTLE TOWER's MULTI BATTLE\n"
-	.string "ROOMS are facilities for conducting\l"
-	.string "MULTI BATTLES.\p"
-	.string "For MULTI BATTLES, you must partner\n"
-	.string "with a TRAINER in the TOWER and enter\l"
-	.string "with two POKéMON each.\p"
-	.string "Inside the TOWER is a room named\n"
-	.string "the BATTLE SALON where you may meet\l"
-	.string "other TRAINERS.\p"
-	.string "There, you must find a TRAINER to act\n"
-	.string "as your partner in MULTI BATTLES.\p"
-	.string "Once you have partnered up, you will\n"
-	.string "be shown to a MULTI BATTLE ROOM.\p"
-	.string "In the MULTI BATTLE ROOM, seven\n"
-	.string "tag teams await your challenge.\p"
-	.string "If you manage to defeat all seven\n"
-	.string "teams, you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "MULTI BATTLE ROOM di BATTLE TOWER\n"
+	.string "adalah fasilitas untuk mengadakan\l"
+	.string "MULTI BATTLE.\p"
+	.string "Untuk MULTI BATTLE, Anda harus\n"
+	.string "berpasangan dengan TRAINER di TOWER\l"
+	.string "masing-masing dua POKéMON.\p"
+	.string "Di dalam TOWER ada ruangan bernama\n"
+	.string "BATTLE SALON, tempat bertemu\l"
+	.string "TRAINER lain.\p"
+	.string "Di sana, Anda harus mencari TRAINER\n"
+	.string "sebagai partner MULTI BATTLE.\p"
+	.string "Setelah berpasangan, Anda akan\n"
+	.string "diantar ke MULTI BATTLE ROOM.\p"
+	.string "Di MULTI BATTLE ROOM, tujuh\n"
+	.string "tag team menanti tantangan Anda.\p"
+	.string "Jika berhasil mengalahkan\n"
+	.string "ketujuh tim, Anda dapat Poin Battle.\p"
+	.string "Jika Anda ingin berhenti menantang,\n"
+	.string "silakan simpan game.\p"
+	.string "Jika tidak menyimpan sebelum\n"
+	.string "berhenti, Anda didiskualifikasi.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons:
-	.string "Now please select the two POKéMON\n"
-	.string "that are to be entered.$"
+	.string "Sekarang silakan pilih dua\n"
+	.string "POKéMON yang akan dimasukkan.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeLinkMultiBattle:
-	.string "Where the talents of TRAINERS\n"
-	.string "are put to the test!\p"
-	.string "Welcome to the BATTLE TOWER!\p"
-	.string "I am your guide to the LINK MULTI\n"
-	.string "BATTLE ROOMS.$"
+	.string "Tempat bakat para TRAINER\n"
+	.string "diuji!\p"
+	.string "Selamat datang di BATTLE TOWER!\p"
+	.string "Saya pemandu Anda ke LINK MULTI\n"
+	.string "BATTLE ROOM.$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeLinkMultisChallenge:
-	.string "Would you like to take the LINK MULTI\n"
-	.string "BATTLE ROOM challenge?$"
+	.string "Maukah Anda mengambil tantangan\n"
+	.string "LINK MULTI BATTLE ROOM?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainLinkMultisChallenge:
-	.string "The BATTLE TOWER's MULTI BATTLE\n"
-	.string "ROOMS are facilities for conducting\l"
-	.string "MULTI BATTLES with a friend.\p"
-	.string "You must link with your friend using\n"
-	.string "Wireless Adapters or a Game Boy\l"
-	.string "Advance Game Link cable.\p"
-	.string "You must partner with your friend and\n"
-	.string "enter two different kinds of POKéMON.\p"
-	.string "There are many MULTI BATTLE ROOMS\n"
-	.string "in the BATTLE TOWER for team battles.\p"
-	.string "In a MULTI BATTLE ROOM, seven\n"
-	.string "tag teams await you and your friend\l"
-	.string "to make a tag-team challenge.\p"
-	.string "If you manage to defeat all seven\n"
-	.string "teams, you will earn Battle Points.\p"
-	.string "Please beware that unlike other ROOMS,\n"
-	.string "you may not interrupt your challenge.\p"
-	.string "Once you start, you must battle seven\n"
-	.string "MULTI BATTLES in a row nonstop.$"
+	.string "MULTI BATTLE ROOM di BATTLE TOWER\n"
+	.string "adalah fasilitas MULTI BATTLE\l"
+	.string "bersama teman.\p"
+	.string "Anda harus terhubung dengan teman\n"
+	.string "memakai Wireless Adapter atau kabel\l"
+	.string "Game Link Game Boy Advance.\p"
+	.string "Anda harus berpasangan dengan teman\n"
+	.string "dan masuk dengan dua POKéMON\nberbeda.\p"
+	.string "Ada banyak MULTI BATTLE ROOM\n"
+	.string "di BATTLE TOWER untuk laga tim.\p"
+	.string "Di MULTI BATTLE ROOM, tujuh\n"
+	.string "tag team menanti Anda dan teman\l"
+	.string "untuk tantangan tag team.\p"
+	.string "Jika berhasil mengalahkan\n"
+	.string "ketujuh tim, Anda dapat Poin Battle.\p"
+	.string "Harap diingat, berbeda dari ROOM\n"
+	.string "lain, Anda tidak bisa berhenti.\p"
+	.string "Setelah mulai, Anda harus bertarung\n"
+	.string "tujuh MULTI BATTLE tanpa henti.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons2:
-	.string "Now please select the two POKéMON\n"
-	.string "that are to be entered.$"
+	.string "Sekarang silakan pilih dua\n"
+	.string "POKéMON yang akan dimasukkan.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_ChoseSameMonAsFriend:
-	.string "You have chosen the same kind of\n"
-	.string "POKéMON as your friend.\p"
-	.string "Please choose two POKéMON different\n"
-	.string "from your friend's, match the level\l"
-	.string "you wish to enter, and register again.$"
+	.string "Anda memilih jenis POKéMON yang\n"
+	.string "sama dengan teman Anda.\p"
+	.string "Silakan pilih dua POKéMON berbeda\n"
+	.string "dari teman Anda, samakan level yang\l"
+	.string "ingin dimasuki, lalu daftar lagi.$"
 
 BattleFrontier_BattleTowerLobby_Text_LinkMultiOnlyForTwoPlayers:
-	.string "The LINK MULTI BATTLE ROOM challenge\n"
-	.string "is only for two linked players.$"
+	.string "Tantangan LINK MULTI BATTLE ROOM\n"
+	.string "hanya untuk dua pemain terhubung.$"
 
 BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMon:
-	.string "Your friend has also selected\n"
-	.string "the POKéMON {STR_VAR_1}.$"
+	.string "Teman Anda juga memilih\n"
+	.string "POKéMON {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMons:
-	.string "Your friend has also selected the\n"
-	.string "POKéMON {STR_VAR_1} and {STR_VAR_2}.$"
+	.string "Teman Anda juga memilih\n"
+	.string "POKéMON {STR_VAR_1} dan {STR_VAR_2}.$"
 
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlMode:
-	.string "Your friend has chosen a different\n"
-	.string "battle level.$"
+	.string "Teman Anda memilih level\n"
+	.string "pertarungan yang berbeda.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMon:
-	.string "Your friend has chosen a different\n"
-	.string "battle level.\p"
-	.string "Your friend has also selected\n"
-	.string "the POKéMON {STR_VAR_1}.$"
+	.string "Teman Anda memilih level\n"
+	.string "pertarungan yang berbeda.\p"
+	.string "Teman Anda juga memilih\n"
+	.string "POKéMON {STR_VAR_1}.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMons:
-	.string "Your friend has chosen a different\n"
-	.string "battle level.\p"
-	.string "Your friend has also selected the\n"
-	.string "POKéMON {STR_VAR_1} and {STR_VAR_2}.$"
+	.string "Teman Anda memilih level\n"
+	.string "pertarungan yang berbeda.\p"
+	.string "Teman Anda juga memilih\n"
+	.string "POKéMON {STR_VAR_1} dan {STR_VAR_2}.$"
 
 BattleFrontier_BattleTowerLobby_Text_ChooseDifferentMonsMatchLvlMode:
-	.string "Please choose two POKéMON different\n"
-	.string "from your friend's, match the level\l"
-	.string "you wish to enter, and register again.$"
+	.string "Silakan pilih dua POKéMON berbeda\n"
+	.string "dari teman Anda, samakan level yang\l"
+	.string "ingin dimasuki, lalu daftar lagi.$"
 
 BattleFrontier_BattleTowerLobby_Text_SaveGameBeforeShowingIn:
-	.string "I will save the game before\n"
-	.string "showing you in. Please wait.$"
+	.string "Saya simpan game sebelum\n"
+	.string "mengantar Anda masuk. Mohon tunggu.$"
 
 BattleFrontier_BattleTowerLobby_Text_CongratsDefeatedMaiden:
-	.string "Congratulations!\n"
-	.string "You have defeated the SALON MAIDEN\l"
-	.string "and swept seven TRAINERS!$"
+	.string "Selamat!\n"
+	.string "Anda mengalahkan SALON MAIDEN dan\l"
+	.string "menyapu bersih tujuh TRAINER!$"
 
 BattleFrontier_BattleTowerLobby_Text_AwardYouTheseBattlePoints:
-	.string "In recognition of your infinite talent,\n"
-	.string "we award you these Battle Point(s).$"
+	.string "Sebagai pengakuan bakat tanpa batas\n"
+	.string "Anda, kami beri Poin Battle ini.$"
 
 BattleFrontier_Text_ObtainedXBattlePoints:
-	.string "{PLAYER} obtained {STR_VAR_1} Battle Point(s).$"
+	.string "{PLAYER} memperoleh {STR_VAR_1} Poin Battle.$"
 
 BattleFrontier_BattleTowerLobby_Text_RulesAreListed:
-	.string "The BATTLE TOWER rules are listed.$"
+	.string "Peraturan BATTLE TOWER tercantum.$"
 
 BattleFrontier_BattleTowerLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "Judul mana yang ingin dibaca?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainTowerRules:
-	.string "The BATTLE TOWER is a facility where\n"
-	.string "four types of battles are waged--\l"
+	.string "BATTLE TOWER adalah fasilitas\n"
+	.string "tempat empat jenis pertarungan--\l"
 	.string "SINGLE BATTLE, DOUBLE BATTLE, MULTI\l"
-	.string "BATTLE, and LINK MULTI BATTLE.\p"
-	.string "For each of these types, there are\n"
-	.string "separate BATTLE ROOMS.\p"
-	.string "Please speak with a guide offering\n"
-	.string "the type of battle you wish to enter.$"
+	.string "BATTLE, dan LINK MULTI BATTLE.\p"
+	.string "Untuk tiap jenis, ada\n"
+	.string "BATTLE ROOM tersendiri.\p"
+	.string "Silakan bicara dengan pemandu\n"
+	.string "jenis pertarungan yang diinginkan.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMonRules:
-	.string "Depending on the BATTLE ROOM you are\n"
-	.string "entering, you will be required to take\l"
-	.string "a certain number of POKéMON.\p"
-	.string "The SINGLE BATTLE mode requires\n"
-	.string "three POKéMON.\p"
-	.string "The DOUBLE BATTLE mode requires four,\n"
-	.string "and the MULTI modes both require two.$"
+	.string "Tergantung BATTLE ROOM yang\n"
+	.string "dimasuki, jumlah POKéMON yang\l"
+	.string "dibawa akan ditentukan.\p"
+	.string "Mode SINGLE BATTLE memerlukan\n"
+	.string "tiga POKéMON.\p"
+	.string "Mode DOUBLE BATTLE memerlukan empat,\n"
+	.string "dan mode MULTI masing-masing dua.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainSalonRules:
-	.string "The BATTLE SALON is where you must\n"
-	.string "find a partner to form a tag team for\l"
-	.string "the MULTI BATTLE ROOM challenge.\p"
-	.string "Choose the best partner for you by\n"
-	.string "examining other TRAINERS'\l"
-	.string "POKéMON and their moves.\p"
-	.string "You may choose a new tag partner\n"
-	.string "after winning seven straight matches.$"
+	.string "BATTLE SALON adalah tempat mencari\n"
+	.string "partner untuk membentuk tag team\l"
+	.string "tantangan MULTI BATTLE ROOM.\p"
+	.string "Pilih partner terbaik dengan\n"
+	.string "memeriksa POKéMON TRAINER lain\l"
+	.string "dan jurusnya.\p"
+	.string "Partner tag baru bisa dipilih\n"
+	.string "setelah menang tujuh laga beruntun.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMultiLinkRules:
-	.string "The LINK MULTI BATTLE Mode is for two\n"
-	.string "friends to mount a challenge together.\p"
-	.string "You and your friend must be linked with\n"
-	.string "Wireless Adapters or a GBA Game Link\l"
-	.string "cable.\p"
-	.string "You must choose two POKéMON at\n"
-	.string "the registration counter.\p"
-	.string "These POKéMON must be different\n"
-	.string "from those of your friend.\p"
-	.string "You may not interrupt this challenge\n"
-	.string "in the middle, unlike other modes.$"
+	.string "Mode LINK MULTI BATTLE untuk dua\n"
+	.string "teman yang menantang bersama.\p"
+	.string "Keduanya harus terhubung dengan\n"
+	.string "Wireless Adapter atau kabel GBA\l"
+	.string "Game Link.\p"
+	.string "Dua POKéMON harus dipilih di\n"
+	.string "loket pendaftaran.\p"
+	.string "POKéMON ini harus berbeda\n"
+	.string "dari POKéMON teman.\p"
+	.string "Tantangan ini tak bisa dihentikan\n"
+	.string "di tengah jalan, beda mode lain.$"

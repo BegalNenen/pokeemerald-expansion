@@ -340,151 +340,151 @@ MossdeepCity_SpaceCenter_2F_EventScript_BrendanRayquazaCall::
 	return
 
 MossdeepCity_SpaceCenter_2F_Text_MossdeepIdealForRockets:
-	.string "MOSSDEEP has mainly sunny weather,\n"
-	.string "and its winds are stable.\p"
-	.string "It's an ideal location for launching\n"
-	.string "rockets.$"
+	.string "MOSSDEEP kebanyakan cerah,\n"
+	.string "dan anginnya stabil.\p"
+	.string "Ini lokasi ideal untuk meluncurkan\n"
+	.string "roket.$"
 
 MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel:
-	.string "Why would TEAM MAGMA want to steal\n"
-	.string "our rocket fuel in the first place?$"
+	.string "Kenapa TEAM MAGMA ingin mencuri\n"
+	.string "bahan bakar roket kami?$"
 
 MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
-	.string "If only I was a little younger, I would\n"
-	.string "have liked being an astronaut…\p"
-	.string "No… It's not too late!\n"
-	.string "I can and will try!$"
+	.string "Kalau saja aku sedikit lebih muda,\n"
+	.string "aku ingin jadi astronaut…\p"
+	.string "Tidak… Belum terlambat!\n"
+	.string "Aku bisa dan akan mencoba!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis:
-	.string "If TEAM MAGMA takes the rocket fuel,\n"
-	.string "I won't be able to go to space!\p"
-	.string "They can't be allowed to get away\n"
-	.string "with such an outrage!$"
+	.string "Kalau TEAM MAGMA mengambil bahan\n"
+	.string "bakar, aku tak bisa ke angkasa!\p"
+	.string "Mereka tak boleh lolos dari\n"
+	.string "perbuatan keterlaluan itu!$"
 
 MossdeepCity_SpaceCenter_2F_Text_WishOrdinaryPeopleCouldGoIntoSpace:
-	.string "I wish ordinary people could go into\n"
-	.string "space one day…$"
+	.string "Aku berharap orang biasa bisa ke\n"
+	.string "luar angkasa suatu hari…$"
 
 MossdeepCity_SpaceCenter_2F_Text_DoesMagmaWantToGoToSpace:
 	.string "TEAM MAGMA…\n"
-	.string "Do they want to go to space, too?$"
+	.string "Mereka juga ingin ke angkasa?$"
 
 MossdeepCity_SpaceCenter_2F_Text_YoureOutnumberedTakeUsOn:
-	.string "What's wrong with you?\p"
-	.string "You're outnumbered three to one,\n"
-	.string "but you still want to take us on?$"
+	.string "Ada apa dengan kau?\p"
+	.string "Kau kalah jumlah tiga lawan satu,\n"
+	.string "tapi masih mau melawan kami?$"
 
 MossdeepCity_SpaceCenter_2F_Text_GoodAnswer:
-	.string "Good answer!\n"
-	.string "That's what a smart person'll do!$"
+	.string "Jawaban bagus!\n"
+	.string "Itu yang dilakukan orang pintar!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Intro:
-	.string "A reckless go-getter, are you?\n"
-	.string "Okay, I'll go first!$"
+	.string "Kau nekat, ya?\n"
+	.string "Oke, aku duluan!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Defeat:
-	.string "I lost!\n"
-	.string "But!$"
+	.string "Aku kalah!\n"
+	.string "Tapi!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Intro:
-	.string "It's too soon to be relieved!\n"
-	.string "I'm up next!$"
+	.string "Terlalu cepat untuk lega!\n"
+	.string "Aku berikutnya!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Defeat:
-	.string "I lost, too!\n"
-	.string "But!$"
+	.string "Aku juga kalah!\n"
+	.string "Tapi!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Intro:
-	.string "I bet you want to take a break.\n"
-	.string "But I'm not about to let you do that!$"
+	.string "Kau pasti ingin istirahat.\n"
+	.string "Tapi aku tidak akan membiarkannya!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Defeat:
-	.string "We should've taken a break…\n"
-	.string "That's what we should've done…$"
+	.string "Harusnya kami istirahat…\n"
+	.string "Itulah yang harusnya kami lakukan…$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6PostBattle:
-	.string "Three of us here, and look at the sorry\n"
-	.string "mess we got ourselves into.$"
+	.string "Kami bertiga di sini, dan lihat\n"
+	.string "kekacauan yang kami buat.$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7PostBattle:
-	.string "We three losing like this…\n"
-	.string "We look worse than usual by triple!$"
+	.string "Kami bertiga kalah begini…\n"
+	.string "Kami terlihat tiga kali lebih buruk!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle:
-	.string "Are we being useful to our leader\n"
-	.string "at all?$"
+	.string "Apa kami berguna bagi pemimpin\n"
+	.string "kami sama sekali?$"
 
 MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
 	.string "Hehehe!\p"
-	.string "We come all the way here to get some\n"
-	.string "fuel, and we're interfered with again!\p"
-	.string "If you're going to mess with us too,\n"
-	.string "we'll take care of you at the same time!$"
+	.string "Kami jauh-jauh ke sini untuk bahan\n"
+	.string "bakar, dan diganggu lagi!\p"
+	.string "Kalau kau juga mau mengganggu kami,\n"
+	.string "kami akan mengurus kau sekalian!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere:
-	.string "MAXIE: Clear out of the way!\n"
-	.string "Don't you dare interfere!$"
+	.string "MAXIE: Minggir dari jalan!\n"
+	.string "Jangan berani mengganggu!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel:
 	.string "STEVEN: TEAM MAGMA…\p"
-	.string "What's the point of stealing rocket\n"
-	.string "fuel?$"
+	.string "Apa gunanya mencuri bahan bakar\n"
+	.string "roket?$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano:
-	.string "MAXIE: Fufufu… Since you're so\n"
-	.string "curious, you deserve an explanation.\p"
-	.string "We're going to jettison the entire\n"
-	.string "load into MT. CHIMNEY!\p"
-	.string "With GROUDON gone, we have no need\n"
-	.string "for that slag heap of a mountain!\p"
-	.string "So we'll use the fuel's power to make\n"
-	.string "the volcano erupt!\p"
-	.string "It will be savage!$"
+	.string "MAXIE: Fufufu… Karena kau begitu\n"
+	.string "penasaran, akan kujelaskan.\p"
+	.string "Kami akan membuang seluruh muatan\n"
+	.string "ke MT. CHIMNEY!\p"
+	.string "Dengan GROUDON pergi, kami tidak\n"
+	.string "butuh gunung tumpukan ampas itu!\p"
+	.string "Jadi kami akan memakai kekuatan\n"
+	.string "bahan bakar untuk meletuskan gunung!\p"
+	.string "Itu akan dahsyat!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle:
 	.string "STEVEN: {PLAYER}{KUN}!\n"
-	.string "You're going to help me?\p"
-	.string "Let's go into battle together!\n"
-	.string "Are you ready?$"
+	.string "Kau akan membantu aku?\p"
+	.string "Mari bertarung bersama!\n"
+	.string "Kau siap?$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly:
-	.string "STEVEN: Then, hurry!\n"
-	.string "Get ready quickly!$"
+	.string "STEVEN: Kalau begitu, cepat!\n"
+	.string "Bersiaplah dengan cepat!$"
 
 MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
-	.string "All I want…\n"
-	.string "I just want to expand the land mass…$"
+	.string "Yang kuinginkan…\n"
+	.string "Aku hanya ingin memperluas daratan…$"
 
 MossdeepCity_SpaceCenter_Text_TabithaDefeat:
-	.string "I'm with our leader…$"
+	.string "Aku bersama pemimpin kami…$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
-	.string "MAXIE: We failed to make the volcano\n"
-	.string "erupt…\p"
-	.string "We failed to control GROUDON after\n"
-	.string "we had awoken it…\p"
-	.string "Is our goal to expand the land\n"
-	.string "misguided?\p"
+	.string "MAXIE: Kami gagal meletuskan\n"
+	.string "gunung itu…\p"
+	.string "Kami gagal mengendalikan GROUDON\n"
+	.string "setelah membangunkannya…\p"
+	.string "Apa tujuan kami memperluas daratan\n"
+	.string "salah arah?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "If…\n"
-	.string "If we, TEAM MAGMA, are wrong…\l"
+	.string "Kalau…\n"
+	.string "Kalau kami, TEAM MAGMA, salah…\l"
 	.string "… … … … … …\p"
-	.string "Then might TEAM AQUA's goal to expand\n"
-	.string "the sea also be equally misguided?$"
+	.string "Lalu mungkinkah tujuan TEAM AQUA\n"
+	.string "memperluas laut juga sama salahnya?$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp:
-	.string "MAXIE: All right…\n"
-	.string "We will give up on the fuel…\p"
-	.string "There appear to be more important\n"
-	.string "matters that I must examine…$"
+	.string "MAXIE: Baiklah…\n"
+	.string "Kami akan menyerah soal bahan bakar…\p"
+	.string "Tampaknya ada hal lebih penting\n"
+	.string "yang harus kuperiksa…$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
-	.string "STEVEN: Whew, that was too tense.\n"
-	.string "{PLAYER}{KUN}, thank you.\p"
-	.string "I have something to give you as\n"
-	.string "thanks for your support.\p"
-	.string "Please come see me at home\n"
-	.string "after this.\p"
-	.string "Oh, yes, I don't live in RUSTBORO CITY.\n"
-	.string "I live right here on this island.$"
+	.string "STEVEN: Fiuh, menegangkan sekali.\n"
+	.string "{PLAYER}{KUN}, terima kasih.\p"
+	.string "Aku punya sesuatu untuk kau\n"
+	.string "sebagai ucapan terima kasih.\p"
+	.string "Silakan temui aku di rumah\n"
+	.string "setelah ini.\p"
+	.string "Oh ya, aku tidak di RUSTBORO CITY.\n"
+	.string "Aku tinggal di pulau ini.$"

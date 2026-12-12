@@ -995,62 +995,62 @@ Route104_EventScript_Darian::
 	end
 
 Route104_Text_BrineyLivesInSeasideCottage:
-	.string "That seaside cottage is where\n"
-	.string "MR. BRINEY lives.\p"
-	.string "He was once a mighty sailor who never\n"
-	.string "feared the sea, however stormy.$"
+	.string "Pondok tepi laut itu tempat\n"
+	.string "MR. BRINEY tinggal.\p"
+	.string "Dulu ia pelaut tangguh yang\n"
+	.string "nggak takut laut sebadai apa pun.$"
 
 Route104_Text_WhatsItLikeAtBottomOfSea:
-	.string "The sea, huh?\p"
-	.string "I wonder what it's like at the bottom\n"
-	.string "of the sea?$"
+	.string "Laut, ya?\p"
+	.string "Aku penasaran, seperti apa di\n"
+	.string "dasar laut?$"
 
 Route104_Text_ThrowBallAtWeakenedPokemon:
-	.string "If you're going to throw a POKé BALL,\n"
-	.string "weaken the wild POKéMON first.\p"
-	.string "It will be easier to catch if it's been\n"
-	.string "poisoned, burned, or lulled to sleep.$"
+	.string "Kalau mau melempar POKé BALL,\n"
+	.string "lemahkan dulu POKéMON liarnya.\p"
+	.string "Lebih mudah ditangkap kalau sudah\n"
+	.string "diracun, dibakar, atau ditidurkan.$"
 
 Route104_Text_OnlyThrowBallAtWildPokemon:
-	.string "You're a thief if you try to steal\n"
-	.string "someone else's POKéMON.\p"
-	.string "You should throw POKé BALLS only at\n"
-	.string "wild POKéMON.$"
+	.string "Kamu pencuri kalau mencoba\n"
+	.string "mencuri POKéMON orang lain.\p"
+	.string "Lempar POKé BALL hanya pada\n"
+	.string "POKéMON liar.$"
 
 Route104_Text_ImNotATrainer:
-	.string "Oh, no, I'm not a TRAINER.\p"
-	.string "But that's right, if TRAINERS lock eyes,\n"
-	.string "it's a challenge to battle.\p"
-	.string "If you don't want to battle, stay out\n"
-	.string "of their sight.$"
+	.string "Oh, bukan, aku bukan TRAINER.\p"
+	.string "Tapi benar, kalau mata TRAINER\n"
+	.string "bertemu, itu tantangan bertarung.\p"
+	.string "Kalau kamu nggak mau bertarung,\n"
+	.string "hindari pandangan mereka.$"
 
 Route104_Text_LikeFillingMouthWithSeedsTakeThis:
-	.string "I like filling my mouth with seeds,\n"
-	.string "then spitting them out fast!\p"
-	.string "You can have this, so you try it out!\p"
-	.string "Use it on a POKéMON, and it will learn\n"
-	.string "a move for firing seeds rapidly.$"
+	.string "Aku suka mengisi mulutku dengan\n"
+	.string "biji, lalu menyemburkannya cepat!\p"
+	.string "Ini untukmu, jadi cobalah!\p"
+	.string "Pakai pada POKéMON, ia akan\n"
+	.string "belajar jurus menembak biji cepat.$"
 
 Route104_Text_TMsAreOneTimeUse:
-	.string "A word of advice!\p"
-	.string "A TM, TECHNICAL MACHINE, is good only\n"
-	.string "for one-time use.\p"
-	.string "Once you use it, it's gone.\n"
-	.string "Think twice before using it!$"
+	.string "Sedikit saran!\p"
+	.string "TM, TECHNICAL MACHINE, hanya\n"
+	.string "bisa dipakai sekali.\p"
+	.string "Sekali dipakai, habis.\n"
+	.string "Pikir dua kali sebelum memakainya!$"
 
 Route104_Text_DontNeedThisTakeIt:
-	.string "This FLOWER SHOP started selling\n"
-	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping.\p"
-	.string "I don't need this WHITE HERB anymore.\n"
-	.string "Would you take it, please?$"
+	.string "FLOWER SHOP ini mulai menjual\n"
+	.string "bibit tanaman belakangan ini.\p"
+	.string "Aku senang sekali, sampai belanja\n"
+	.string "berlebihan.\p"
+	.string "Aku nggak butuh WHITE HERB ini lagi.\n"
+	.string "Maukah kamu mengambilnya?$"
 
 Route104_Text_FlowerShopSellingSaplings:
-	.string "This FLOWER SHOP started selling\n"
-	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping. Where should I put them?$"
+	.string "FLOWER SHOP ini mulai menjual\n"
+	.string "bibit tanaman belakangan ini.\p"
+	.string "Aku senang sekali, sampai belanja\n"
+	.string "berlebihan. Di mana kutaruh?$"
 
 Route104_Text_MrBrineysCottage:
 	.string "MR. BRINEY'S COTTAGE$"
@@ -1067,102 +1067,102 @@ Route104_Text_PrettyPetalFlowShop:
 	.string "PRETTY PETAL FLOWER SHOP$"
 
 Route104_Text_TrainerTipsDoubleBattles:
-	.string "TRAINER TIPS\p"
-	.string "In the HOENN region there are pairs\n"
-	.string "of TRAINERS who challenge others\l"
-	.string "for 2-on-2 POKéMON battles called\l"
-	.string "DOUBLE BATTLES.\p"
-	.string "In a DOUBLE BATTLE, the TRAINER must\n"
-	.string "send out two POKéMON, the one at the\l"
-	.string "left of the list and the top one.\l"
-	.string "Watch how POKéMON are lined up.$"
+	.string "TIPS TRAINER\p"
+	.string "Di wilayah HOENN ada pasangan\n"
+	.string "TRAINER yang menantang orang lain\l"
+	.string "dalam pertarungan POKéMON 2 lawan 2\l"
+	.string "bernama DOUBLE BATTLE.\p"
+	.string "Dalam DOUBLE BATTLE, TRAINER harus\n"
+	.string "mengeluarkan dua POKéMON, yang di\l"
+	.string "kiri daftar dan yang paling atas.\l"
+	.string "Perhatikan susunan POKéMON.$"
 
 Route104_Text_MayWeShouldRegister:
-	.string "MAY: Oh, hi, {PLAYER}{KUN}!\p"
-	.string "DEVON upgraded your POKéNAV with\n"
-	.string "the MATCH CALL system, huh?\p"
-	.string "We should register each other so we\n"
-	.string "can get in contact anytime.$"
+	.string "MAY: Oh, hai, {PLAYER}{KUN}!\p"
+	.string "DEVON meningkatkan POKéNAV-mu\n"
+	.string "dengan sistem MATCH CALL, ya?\p"
+	.string "Kita harus saling mendaftar agar\n"
+	.string "bisa berhubungan kapan saja.$"
 
 Route104_Text_RegisteredMay:
-	.string "{PLAYER} registered MAY\n"
-	.string "in the POKéNAV.$"
+	.string "{PLAYER} mendaftarkan MAY\n"
+	.string "di POKéNAV.$"
 
 Route104_Text_MayHowsYourPokedex:
-	.string "MAY: Oh, by the way, {PLAYER}{KUN},\n"
-	.string "how's your POKéDEX coming along?$"
+	.string "MAY: Oh, ngomong-ngomong, {PLAYER}{KUN},\n"
+	.string "bagaimana POKéDEX-mu?$"
 
 Route104_Text_MayMinesDecentLetsBattle:
-	.string "Mine's looking pretty decent.\n"
-	.string "So…\l"
-	.string "How about a little battle?$"
+	.string "Punyaku sudah lumayan bagus.\n"
+	.string "Jadi…\l"
+	.string "Bagaimana kalau bertarung sebentar?$"
 
 Route104_Text_MayHaventRaisedPokemon:
-	.string "MAY: Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "POKéMON very much?\p"
-	.string "That's not very good for a TRAINER!$"
+	.string "MAY: Oh, ada apa?\p"
+	.string "Kamu belum banyak menangkap atau\n"
+	.string "membesarkan POKéMON-mu, ya?\p"
+	.string "Itu kurang baik untuk TRAINER!$"
 
 Route104_Text_MayLetsBattle:
-	.string "MAY: So, what do you think?\n"
-	.string "How about a little battle here?$"
+	.string "MAY: Jadi, bagaimana menurutmu?\n"
+	.string "Bagaimana kalau bertarung di sini?$"
 
 Route104_Text_MayIntro:
-	.string "MAY: You just became a TRAINER,\n"
-	.string "{PLAYER}{KUN}. I'm not going to lose!$"
+	.string "MAY: Kamu baru jadi TRAINER,\n"
+	.string "{PLAYER}{KUN}. Aku nggak akan kalah!$"
 
 Route104_Text_MayDefeat:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "Wah!\n"
+	.string "Kamu lebih hebat dari dugaanku!$"
 
 Route104_Text_MayPostBattle:
-	.string "MAY: I can tell you've gotten pretty\n"
-	.string "good with the way you handle POKéMON.\p"
-	.string "But instead of only making them\n"
-	.string "battle, you should be like MR. BRINEY.\p"
-	.string "It's important to become friends with\n"
-	.string "POKéMON, too.$"
+	.string "MAY: Kelihatan kamu sudah cukup\n"
+	.string "mahir menangani POKéMON.\p"
+	.string "Tapi selain membuat mereka\n"
+	.string "bertarung, contohlah MR. BRINEY.\p"
+	.string "Penting juga berteman dengan\n"
+	.string "POKéMON.$"
 
 Route104_Text_BrendanWeShouldRegister:
-	.string "BRENDAN: Oh, hey, {PLAYER}!\p"
-	.string "Cool, you had DEVON install the MATCH\n"
-	.string "CALL system on your POKéNAV!\p"
-	.string "Let's register each other in our\n"
-	.string "POKéNAVS so we can keep in touch.$"
+	.string "BRENDAN: Oh, hai, {PLAYER}!\p"
+	.string "Keren, DEVON memasang sistem\n"
+	.string "MATCH CALL di POKéNAV-mu!\p"
+	.string "Ayo saling mendaftar di\n"
+	.string "POKéNAV kita agar tetap terhubung.$"
 
 Route104_Text_RegisteredBrendan:
-	.string "{PLAYER} registered BRENDAN\n"
-	.string "in the POKéNAV.$"
+	.string "{PLAYER} mendaftarkan BRENDAN\n"
+	.string "di POKéNAV.$"
 
 Route104_Text_BrendanHowsYourPokedex:
-	.string "BRENDAN: {PLAYER}, how's your POKéDEX?\n"
-	.string "Have you filled in any pages yet?$"
+	.string "BRENDAN: {PLAYER}, bagaimana POKéDEX-mu?\n"
+	.string "Sudah mengisi halamannya?$"
 
 Route104_Text_BrendanDoingGreatLetsBattle:
-	.string "Me, I'm doing great!\p"
-	.string "Want to check out how good I am with\n"
-	.string "a battle?$"
+	.string "Kalau aku, hebat sekali!\p"
+	.string "Mau melihat kehebatanku lewat\n"
+	.string "pertarungan?$"
 
 Route104_Text_BrendanNoConfidence:
-	.string "BRENDAN: What's the matter? Don't have\n"
-	.string "any confidence in your POKéMON?$"
+	.string "BRENDAN: Ada apa? Kamu nggak\n"
+	.string "percaya diri pada POKéMON-mu?$"
 
 Route104_Text_BrendanLetsBattle:
-	.string "BRENDAN: What's up?\n"
-	.string "Want to have a battle with me?$"
+	.string "BRENDAN: Ada apa?\n"
+	.string "Mau bertarung denganku?$"
 
 Route104_Text_BrendanIntro:
-	.string "BRENDAN: I know you just became\n"
-	.string "a TRAINER, but I won't go easy!$"
+	.string "BRENDAN: Aku tahu kamu baru\n"
+	.string "jadi TRAINER, tapi aku\nnggak akan lunak!$"
 
 Route104_Text_BrendanDefeat:
 	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "Kamu cukup hebat.$"
 
 Route104_Text_BrendanPostBattle:
-	.string "BRENDAN: You've gotten pretty decent\n"
-	.string "at handling POKéMON.\p"
-	.string "But, you know, you shouldn't just be\n"
-	.string "making POKéMON battle.\p"
-	.string "Like MR. BRINEY, it's important to\n"
-	.string "become friends with your POKéMON.$"
+	.string "BRENDAN: Kamu sudah cukup mahir\n"
+	.string "menangani POKéMON.\p"
+	.string "Tapi, kamu nggak seharusnya hanya\n"
+	.string "membuat POKéMON bertarung.\p"
+	.string "Seperti MR. BRINEY, penting untuk\n"
+	.string "berteman dengan POKéMON-mu.$"

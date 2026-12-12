@@ -41,37 +41,37 @@ FortreeCity_House1_EventScript_Zigzagoon::
 	end
 
 FortreeCity_House1_Text_YouWillTradeWontYou:
-	.string "Wrooooaaar! I need it!\n"
-	.string "I have to get me a {STR_VAR_1}!\l"
-	.string "I'll do anything for it!\p"
-	.string "…Uh… Did you hear that?\n"
-	.string "My shout from the bottom of my heart?\p"
-	.string "Having heard that, you will trade\n"
-	.string "your {STR_VAR_1} for my {STR_VAR_2},\l"
-	.string "won't you?$"
+	.string "Wrooooaaar! Aku membutuhkannya!\n"
+	.string "Aku harus mendapatkan {STR_VAR_1}!\l"
+	.string "Aku akan melakukan apa pun!\p"
+	.string "…Eh… Apa terdengar?\n"
+	.string "Teriakanku dari lubuk hati?\p"
+	.string "Setelah mendengarnya, maukah\n"
+	.string "menukar {STR_VAR_1} dengan {STR_VAR_2}-ku,\l"
+	.string "ya?$"
 
 FortreeCity_House1_Text_MonYouTakeCare:
-	.string "Oh, yeah, right on!\p"
-	.string "{STR_VAR_1}, welcome!\n"
-	.string "{STR_VAR_2}, you take care!$"
+	.string "Oh, ya, mantap!\p"
+	.string "{STR_VAR_1}, selamat datang!\n"
+	.string "{STR_VAR_2}, jaga dirimu!$"
 
 FortreeCity_House1_Text_ThisIsntAMon:
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "Eh, tidak, sepertinya bukan.\n"
+	.string "Itu bukan {STR_VAR_1}.$"
 
 FortreeCity_House1_Text_YouWontTradeMe:
-	.string "No? You won't trade me?\n"
-	.string "Even after I bared my heart to you?$"
+	.string "Tidak? Tidak mau menukar denganku?\n"
+	.string "Padahal hatiku sudah kubuka?$"
 
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
-	.string "I'm going to make VOLBEAT super\n"
-	.string "strong from this moment on!\p"
-	.string "I hope you do the same with PLUSLE!$"
+	.string "Aku akan membuat VOLBEAT sangat\n"
+	.string "kuat mulai sekarang!\p"
+	.string "Semoga PLUSLE juga jadi kuat!$"
 
 FortreeCity_House1_Text_TradingMemoriesWithOthers:
-	.string "Trading POKéMON with others…\p"
-	.string "It's as if you're trading your own\n"
-	.string "memories with other people.$"
+	.string "Menukar POKéMON dengan orang lain…\p"
+	.string "Rasanya seperti menukar kenangan\n"
+	.string "sendiri dengan orang lain.$"
 
 FortreeCity_House1_Text_Zigzagoon:
 	.string "ZIGZAGOON: Gumomoh?$"

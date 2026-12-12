@@ -905,112 +905,112 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	return
 
 LittlerootTown_Text_OurNewHomeLetsGoInside:
-	.string "MOM: {PLAYER}, we're here, honey!\p"
-	.string "It must be tiring riding with our things\n"
-	.string "in the moving truck.\p"
-	.string "Well, this is LITTLEROOT TOWN.\p"
-	.string "How do you like it?\n"
-	.string "This is our new home!\p"
-	.string "It has a quaint feel, but it seems to be\n"
-	.string "an easy place to live, don't you think?\p"
-	.string "And, you get your own room, {PLAYER}!\n"
-	.string "Let's go inside.$"
+	.string "IBU: {PLAYER}, kita sudah sampai, sayang!\p"
+	.string "Pasti melelahkan naik truk pindahan\n"
+	.string "bersama barang-barang kita.\p"
+	.string "Nah, ini LITTLEROOT TOWN.\p"
+	.string "Bagaimana menurutmu?\n"
+	.string "Ini rumah baru kita!\p"
+	.string "Terasa bersahaja, tapi sepertinya\n"
+	.string "nyaman ditinggali, ya?\p"
+	.string "Dan kamu dapat kamar sendiri, {PLAYER}!\n"
+	.string "Ayo masuk.$"
 
 LittlerootTown_Text_WaitPlayer:
-	.string "MOM: Wait, {PLAYER}!$"
+	.string "IBU: Tunggu, {PLAYER}!$"
 
 LittlerootTown_Text_WearTheseRunningShoes:
-	.string "MOM: {PLAYER}! {PLAYER}! Did you\n"
-	.string "introduce yourself to PROF. BIRCH?\p"
-	.string "Oh! What an adorable POKéMON!\n"
-	.string "You got it from PROF. BIRCH. How nice!\p"
-	.string "You're your father's child, all right.\n"
-	.string "You look good together with POKéMON!\p"
-	.string "Here, honey! If you're going out on an\n"
-	.string "adventure, wear these RUNNING SHOES.\p"
-	.string "They'll put a zip in your step!$"
+	.string "IBU: {PLAYER}! {PLAYER}! Sudahkah kamu\n"
+	.string "memperkenalkan diri ke PROF. BIRCH?\p"
+	.string "Oh! POKéMON-nya lucu sekali!\n"
+	.string "Dari PROF. BIRCH ya? Senangnya!\p"
+	.string "Kamu memang anak ayahmu.\n"
+	.string "Kamu cocok bersama POKéMON!\p"
+	.string "Ini, sayang! Kalau mau pergi\n"
+	.string "berpetualang, pakai RUNNING SHOES.\p"
+	.string "Langkahmu jadi makin ringan!$"
 
 LittlerootTown_Text_SwitchShoesWithRunningShoes:
-	.string "{PLAYER} switched shoes with the\n"
+	.string "{PLAYER} mengganti sepatunya dengan\n"
 	.string "RUNNING SHOES.$"
 
 LittlerootTown_Text_ExplainRunningShoes:
-	.string "MOM: {PLAYER}, those shoes came with\n"
-	.string "instructions.\p"
-	.string "“Press the B Button while wearing these\n"
-	.string "RUNNING SHOES to run extra-fast!\p"
-	.string "“Slip on these RUNNING SHOES and race\n"
-	.string "in the great outdoors!”$"
+	.string "IBU: {PLAYER}, sepatu itu disertai\n"
+	.string "petunjuk pemakaian.\p"
+	.string "“Tekan Tombol B saat memakai\n"
+	.string "RUNNING SHOES untuk berlari cepat!\p"
+	.string "“Pakai RUNNING SHOES dan berlarilah\n"
+	.string "di alam terbuka!”$"
 
 LittlerootTown_Text_ComeHomeIfAnythingHappens:
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
-	.string "To think that you have your very own\n"
-	.string "POKéMON now…\l"
-	.string "Your father will be overjoyed.\p"
-	.string "…But please be careful.\n"
-	.string "If anything happens, you can come home.\p"
-	.string "Go on, go get them, honey!$"
+	.string "Nggak kusangka sekarang kamu punya\n"
+	.string "POKéMON sendiri…\l"
+	.string "Ayahmu pasti sangat gembira.\p"
+	.string "…Tapi hati-hati, ya.\n"
+	.string "Kalau ada apa-apa, pulanglah.\p"
+	.string "Ayo, berangkatlah, sayang!$"
 
 LittlerootTown_Text_CanUsePCToStoreItems:
-	.string "If you use a PC, you can store items\n"
-	.string "and POKéMON.\p"
-	.string "The power of science is staggering!$"
+	.string "Kalau pakai PC, kamu bisa menyimpan\n"
+	.string "item dan POKéMON.\p"
+	.string "Kekuatan sains memang menakjubkan!$"
 
 LittlerootTown_Text_BirchSpendsDaysInLab:
-	.string "PROF. BIRCH spends days in his LAB\n"
-	.string "studying, then he'll suddenly go out in\l"
-	.string "the wild to do more research…\p"
-	.string "When does PROF. BIRCH spend time\n"
-	.string "at home?$"
+	.string "PROF. BIRCH lama belajar di LAB-nya\n"
+	.string "lalu tiba-tiba pergi ke alam liar\l"
+	.string "untuk meneliti lagi…\p"
+	.string "Kapan PROF. BIRCH punya waktu\n"
+	.string "di rumah?$"
 
 LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut:
 	.string "Um, um, um!\p"
-	.string "If you go outside and go in the grass,\n"
-	.string "wild POKéMON will jump out!$"
+	.string "Kalau kamu keluar dan masuk rumput,\n"
+	.string "POKéMON liar akan melompat keluar!$"
 
 LittlerootTown_Text_DangerousIfYouDontHavePokemon:
-	.string "It's dangerous if you don't have\n"
-	.string "your own POKéMON.$"
+	.string "Berbahaya kalau kamu nggak punya\n"
+	.string "POKéMON sendiri.$"
 
 LittlerootTown_Text_CanYouGoSeeWhatsHappening:
-	.string "Um, hi!\p"
-	.string "There are scary POKéMON outside!\n"
-	.string "I can hear their cries!\p"
-	.string "I want to go see what's going on,\n"
-	.string "but I don't have any POKéMON…\p"
-	.string "Can you go see what's happening\n"
-	.string "for me?$"
+	.string "Um, hai!\p"
+	.string "Ada POKéMON menakutkan di luar!\n"
+	.string "Aku bisa dengar suara mereka!\p"
+	.string "Aku ingin lihat apa yang terjadi,\n"
+	.string "tapi aku nggak punya POKéMON…\p"
+	.string "Bisakah kamu melihat apa yang\n"
+	.string "terjadi untukku?$"
 
 LittlerootTown_Text_YouSavedBirch:
-	.string "You saved PROF. BIRCH!\n"
-	.string "I'm so glad!$"
+	.string "Kamu menyelamatkan PROF. BIRCH!\n"
+	.string "Aku senang sekali!$"
 
 LittlerootTown_Text_GoodLuckCatchingPokemon:
-	.string "Are you going to catch POKéMON?\n"
-	.string "Good luck!$"
+	.string "Kamu mau menangkap POKéMON?\n"
+	.string "Semoga berhasil!$"
 
 LittlerootTown_Text_TownSign:
 	.string "LITTLEROOT TOWN\n"
-	.string "“A town that can't be shaded any hue.”$"
+	.string "“Kota tak bisa diwarnai apa pun.”$"
 
 LittlerootTown_Text_ProfBirchsLab:
 	.string "PROF. BIRCH'S POKéMON LAB$"
 
 LittlerootTown_Text_PlayersHouse:
-	.string "{PLAYER}'s HOUSE$"
+	.string "RUMAH {PLAYER}$"
 
 LittlerootTown_Text_ProfBirchsHouse:
-	.string "PROF. BIRCH'S HOUSE$"
+	.string "RUMAH PROF. BIRCH$"
 
 LittlerootTown_Text_BirchSomethingToShowYouAtLab:
-	.string "PROF. BIRCH: Well, well, {PLAYER}{KUN}!\n"
-	.string "That was good work out there!\p"
-	.string "I knew there was something special\n"
-	.string "about you when I first saw you,\l"
-	.string "but I never expected this.\p"
-	.string "Oh, yes. Do you still have the POKéDEX\n"
-	.string "I gave you?\p"
-	.string "I have something to show you.\n"
-	.string "Let's go to my LAB.$"
+	.string "PROF. BIRCH: Wah, wah, {PLAYER}{KUN}!\n"
+	.string "Kerjamu tadi bagus sekali!\p"
+	.string "Aku tahu ada sesuatu yang istimewa\n"
+	.string "dari kau sejak pertama melihat kau,\l"
+	.string "tapi aku tidak menyangka ini.\p"
+	.string "Oh, ya. POKéDEX yang kuberikan\n"
+	.string "masih kau bawa?\p"
+	.string "Ada yang ingin kutunjukkan pada kau.\n"
+	.string "Ayo ke LAB-ku.$"
 

@@ -859,8 +859,8 @@ void SetMonFormPSS(struct BoxPokemon *boxMon, enum FormChanges method);
 void SetMonFormPSS_ItemHold(struct BoxPokemon *boxMon);
 void UpdateSpeciesSpritePSS(struct BoxPokemon *boxmon);
 
-static const u8 gText_JustOnePkmn[] = _("There is just one POKéMON with you.");
-static const u8 gText_PartyFull[] = _("Your party is full!");
+static const u8 gText_JustOnePkmn[] = _("Hanya ada satu POKéMON bersamamu.");
+static const u8 gText_PartyFull[] = _("Tim kamu penuh!");
 static const u8 gText_Box[] = _("BOX");
 
 struct {
@@ -868,11 +868,11 @@ struct {
     const u8 *desc;
 } static const sMainMenuTexts[OPTIONS_COUNT] =
 {
-    [OPTION_WITHDRAW]   = {COMPOUND_STRING("WITHDRAW POKéMON"), COMPOUND_STRING("Move POKéMON stored in BOXES to\nyour party.")},
-    [OPTION_DEPOSIT]    = {COMPOUND_STRING("DEPOSIT POKéMON"),  COMPOUND_STRING("Store POKéMON in your party in BOXES.")},
-    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("MOVE POKéMON"),     COMPOUND_STRING("Organize the POKéMON in BOXES and\nin your party.")},
-    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("MOVE ITEMS"),       COMPOUND_STRING("Move items held by any POKéMON\nin a BOX or your party.")},
-    [OPTION_EXIT]       = {COMPOUND_STRING("SEE YA!"),          COMPOUND_STRING("Return to the previous menu.")}
+    [OPTION_WITHDRAW]   = {COMPOUND_STRING("AMBIL POKéMON"), COMPOUND_STRING("Pindahkan POKéMON di BOX\nke tim kamu.")},
+    [OPTION_DEPOSIT]    = {COMPOUND_STRING("SIMPAN POKéMON"),  COMPOUND_STRING("Simpan POKéMON di tim kamu ke BOX.")},
+    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("PINDAH POKéMON"),     COMPOUND_STRING("Atur POKéMON di BOX dan\ndi tim kamu.")},
+    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("PINDAH ITEM"),       COMPOUND_STRING("Pindahkan item pegangan POKéMON\ndi BOX atau tim kamu.")},
+    [OPTION_EXIT]       = {COMPOUND_STRING("SAMPAI JUMPA!"),          COMPOUND_STRING("Kembali ke menu sebelumnya.")}
 };
 
 static const struct WindowTemplate sWindowTemplate_MainMenu =
@@ -1045,42 +1045,42 @@ static const struct SpriteTemplate sSpriteTemplate_DisplayMon =
     .oam = &sOamData_DisplayMon,
 };
 
-static const u8 gText_PkmnIsSelected[] = _("{DYNAMIC 0} is selected.");
+static const u8 gText_PkmnIsSelected[] = _("{DYNAMIC 0} dipilih.");
 
 static const struct StorageMessage sMessages[] =
 {
-    [MSG_EXIT_BOX]               = {COMPOUND_STRING("Exit from the BOX?"),             MSG_VAR_NONE},
-    [MSG_WHAT_YOU_DO]            = {COMPOUND_STRING("What do you want to do?"),        MSG_VAR_NONE},
-    [MSG_PICK_A_THEME]           = {COMPOUND_STRING("Please pick a theme."),           MSG_VAR_NONE},
-    [MSG_PICK_A_WALLPAPER]       = {COMPOUND_STRING("Pick the wallpaper."),            MSG_VAR_NONE},
+    [MSG_EXIT_BOX]               = {COMPOUND_STRING("Keluar dari BOX?"),             MSG_VAR_NONE},
+    [MSG_WHAT_YOU_DO]            = {COMPOUND_STRING("Kamu mau melakukan apa?"),        MSG_VAR_NONE},
+    [MSG_PICK_A_THEME]           = {COMPOUND_STRING("Pilih tema, ya."),           MSG_VAR_NONE},
+    [MSG_PICK_A_WALLPAPER]       = {COMPOUND_STRING("Pilih latarnya."),            MSG_VAR_NONE},
     [MSG_IS_SELECTED]            = {gText_PkmnIsSelected,                              MSG_VAR_MON_NAME_1},
-    [MSG_JUMP_TO_WHICH_BOX]      = {COMPOUND_STRING("Jump to which BOX?"),             MSG_VAR_NONE},
-    [MSG_DEPOSIT_IN_WHICH_BOX]   = {COMPOUND_STRING("Deposit in which BOX?"),          MSG_VAR_NONE},
-    [MSG_WAS_DEPOSITED]          = {COMPOUND_STRING("{DYNAMIC 0} was deposited."),     MSG_VAR_MON_NAME_1},
-    [MSG_BOX_IS_FULL]            = {COMPOUND_STRING("The BOX is full."),               MSG_VAR_NONE},
-    [MSG_RELEASE_POKE]           = {COMPOUND_STRING("Release this POKéMON?"),          MSG_VAR_NONE},
-    [MSG_WAS_RELEASED]           = {COMPOUND_STRING("{DYNAMIC 0} was released."),      MSG_VAR_RELEASE_MON_1},
-    [MSG_BYE_BYE]                = {COMPOUND_STRING("Bye-bye, {DYNAMIC 0}!"),          MSG_VAR_RELEASE_MON_3},
-    [MSG_MARK_POKE]              = {COMPOUND_STRING("Mark your POKéMON."),             MSG_VAR_NONE},
-    [MSG_LAST_POKE]              = {COMPOUND_STRING("That's your last POKéMON!"),      MSG_VAR_NONE},
+    [MSG_JUMP_TO_WHICH_BOX]      = {COMPOUND_STRING("Lompat ke BOX mana?"),             MSG_VAR_NONE},
+    [MSG_DEPOSIT_IN_WHICH_BOX]   = {COMPOUND_STRING("Simpan di BOX mana?"),          MSG_VAR_NONE},
+    [MSG_WAS_DEPOSITED]          = {COMPOUND_STRING("{DYNAMIC 0} disimpan."),     MSG_VAR_MON_NAME_1},
+    [MSG_BOX_IS_FULL]            = {COMPOUND_STRING("BOX-nya penuh."),               MSG_VAR_NONE},
+    [MSG_RELEASE_POKE]           = {COMPOUND_STRING("Lepas POKéMON ini?"),          MSG_VAR_NONE},
+    [MSG_WAS_RELEASED]           = {COMPOUND_STRING("{DYNAMIC 0} dilepas."),      MSG_VAR_RELEASE_MON_1},
+    [MSG_BYE_BYE]                = {COMPOUND_STRING("Dadah, {DYNAMIC 0}!"),          MSG_VAR_RELEASE_MON_3},
+    [MSG_MARK_POKE]              = {COMPOUND_STRING("Tandai POKéMON kamu."),             MSG_VAR_NONE},
+    [MSG_LAST_POKE]              = {COMPOUND_STRING("Itu POKéMON terakhirmu!"),      MSG_VAR_NONE},
     [MSG_PARTY_FULL]             = {gText_YourPartysFull,                              MSG_VAR_NONE},
-    [MSG_HOLDING_POKE]           = {COMPOUND_STRING("You're holding a POKéMON!"),      MSG_VAR_NONE},
-    [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Which one will you take?"),       MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("You can't release an EGG."),      MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("Can't release a fused POKéMON."), MSG_VAR_NONE},
-    [MSG_CONTINUE_BOX]           = {COMPOUND_STRING("Continue BOX operations?"),       MSG_VAR_NONE},
-    [MSG_CAME_BACK]              = {COMPOUND_STRING("{DYNAMIC 0} came back!"),         MSG_VAR_MON_NAME_1},
-    [MSG_WORRIED]                = {COMPOUND_STRING("Was it worried about you?"),      MSG_VAR_NONE},
+    [MSG_HOLDING_POKE]           = {COMPOUND_STRING("Kamu sedang memegang POKéMON!"),      MSG_VAR_NONE},
+    [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Mana yang akan kamu ambil?"),       MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("Kamu tak bisa melepas TELUR."),      MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("Tak bisa melepas POKéMON gabungan."), MSG_VAR_NONE},
+    [MSG_CONTINUE_BOX]           = {COMPOUND_STRING("Lanjut operasi BOX?"),       MSG_VAR_NONE},
+    [MSG_CAME_BACK]              = {COMPOUND_STRING("{DYNAMIC 0} kembali!"),         MSG_VAR_MON_NAME_1},
+    [MSG_WORRIED]                = {COMPOUND_STRING("Apa ia mengkhawatirkanmu?"),      MSG_VAR_NONE},
     [MSG_SURPRISE]               = {COMPOUND_STRING("… … … … !"),                      MSG_VAR_NONE},
-    [MSG_PLEASE_REMOVE_MAIL]     = {COMPOUND_STRING("Please remove the MAIL."),        MSG_VAR_NONE},
+    [MSG_PLEASE_REMOVE_MAIL]     = {COMPOUND_STRING("Lepas SURAT-nya dulu, ya."),        MSG_VAR_NONE},
     [MSG_IS_SELECTED2]           = {gText_PkmnIsSelected,                              MSG_VAR_ITEM_NAME},
-    [MSG_GIVE_TO_MON]            = {COMPOUND_STRING("GIVE to a POKéMON?"),             MSG_VAR_NONE},
-    [MSG_PLACED_IN_BAG]          = {COMPOUND_STRING("Placed item in the BAG."),        MSG_VAR_ITEM_NAME},
-    [MSG_BAG_FULL]               = {COMPOUND_STRING("The BAG is full."),               MSG_VAR_NONE},
-    [MSG_PUT_IN_BAG]             = {COMPOUND_STRING("Put this item in the BAG?"),      MSG_VAR_NONE},
-    [MSG_ITEM_IS_HELD]           = {COMPOUND_STRING("{DYNAMIC 0} is now held."),       MSG_VAR_ITEM_NAME},
-    [MSG_CHANGED_TO_ITEM]        = {COMPOUND_STRING("Changed to {DYNAMIC 0}."),        MSG_VAR_ITEM_NAME},
-    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("MAIL can't be stored!"),          MSG_VAR_NONE},
+    [MSG_GIVE_TO_MON]            = {COMPOUND_STRING("BERI ke POKéMON?"),             MSG_VAR_NONE},
+    [MSG_PLACED_IN_BAG]          = {COMPOUND_STRING("Item dimasukkan ke TAS."),        MSG_VAR_ITEM_NAME},
+    [MSG_BAG_FULL]               = {COMPOUND_STRING("TAS-nya penuh."),               MSG_VAR_NONE},
+    [MSG_PUT_IN_BAG]             = {COMPOUND_STRING("Masukkan item ini ke TAS?"),      MSG_VAR_NONE},
+    [MSG_ITEM_IS_HELD]           = {COMPOUND_STRING("{DYNAMIC 0} kini dipegang."),       MSG_VAR_ITEM_NAME},
+    [MSG_CHANGED_TO_ITEM]        = {COMPOUND_STRING("Diganti menjadi {DYNAMIC 0}."),        MSG_VAR_ITEM_NAME},
+    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("SURAT tak bisa disimpan!"),          MSG_VAR_NONE},
 };
 
 static const struct WindowTemplate sYesNoWindowTemplate =
@@ -8079,50 +8079,50 @@ static void InitMenu(void)
     sStorage->menuWindow.baseBlock = 92;
 }
 
-static const u8 gPCText_Give[] = _("GIVE");
+static const u8 gPCText_Give[] = _("BERI");
 
 static const u8 *const sMenuTexts[] =
 {
-    [MENU_CANCEL]     = COMPOUND_STRING("CANCEL"),
-    [MENU_STORE]      = COMPOUND_STRING("STORE"),
-    [MENU_WITHDRAW]   = COMPOUND_STRING("WITHDRAW"),
-    [MENU_MOVE]       = COMPOUND_STRING("MOVE"),
-    [MENU_SHIFT]      = COMPOUND_STRING("SHIFT"),
-    [MENU_PLACE]      = COMPOUND_STRING("PLACE"),
-    [MENU_SUMMARY]    = COMPOUND_STRING("SUMMARY"),
-    [MENU_RELEASE]    = COMPOUND_STRING("RELEASE"),
-    [MENU_MARK]       = COMPOUND_STRING("MARK"),
-    [MENU_JUMP]       = COMPOUND_STRING("JUMP"),
-    [MENU_WALLPAPER]  = COMPOUND_STRING("WALLPAPER"),
-    [MENU_NAME]       = COMPOUND_STRING("NAME"),
-    [MENU_TAKE]       = COMPOUND_STRING("TAKE"),
+    [MENU_CANCEL]     = COMPOUND_STRING("BATAL"),
+    [MENU_STORE]      = COMPOUND_STRING("SIMPAN"),
+    [MENU_WITHDRAW]   = COMPOUND_STRING("AMBIL"),
+    [MENU_MOVE]       = COMPOUND_STRING("PINDAH"),
+    [MENU_SHIFT]      = COMPOUND_STRING("GESER"),
+    [MENU_PLACE]      = COMPOUND_STRING("TARUH"),
+    [MENU_SUMMARY]    = COMPOUND_STRING("RINGKASAN"),
+    [MENU_RELEASE]    = COMPOUND_STRING("LEPAS"),
+    [MENU_MARK]       = COMPOUND_STRING("TANDAI"),
+    [MENU_JUMP]       = COMPOUND_STRING("LOMPAT"),
+    [MENU_WALLPAPER]  = COMPOUND_STRING("LATAR"),
+    [MENU_NAME]       = COMPOUND_STRING("NAMA"),
+    [MENU_TAKE]       = COMPOUND_STRING("AMBIL"),
     [MENU_GIVE]       = gPCText_Give,
     [MENU_GIVE_2]     = gPCText_Give,
-    [MENU_SWITCH]     = COMPOUND_STRING("SWITCH"),
-    [MENU_BAG]        = COMPOUND_STRING("BAG"),
+    [MENU_SWITCH]     = COMPOUND_STRING("TUKAR"),
+    [MENU_BAG]        = COMPOUND_STRING("TAS"),
     [MENU_INFO]       = COMPOUND_STRING("INFO"),
-    [MENU_SCENERY_1]  = COMPOUND_STRING("SCENERY 1"),
-    [MENU_SCENERY_2]  = COMPOUND_STRING("SCENERY 2"),
-    [MENU_SCENERY_3]  = COMPOUND_STRING("SCENERY 3"),
-    [MENU_ETCETERA]   = COMPOUND_STRING("ETCETERA"),
-    [MENU_FRIENDS]    = COMPOUND_STRING("FRIENDS"),
-    [MENU_FOREST]     = COMPOUND_STRING("FOREST"),
-    [MENU_CITY]       = COMPOUND_STRING("CITY"),
-    [MENU_DESERT]     = COMPOUND_STRING("DESERT"),
-    [MENU_SAVANNA]    = COMPOUND_STRING("SAVANNA"),
-    [MENU_CRAG]       = COMPOUND_STRING("CRAG"),
-    [MENU_VOLCANO]    = COMPOUND_STRING("VOLCANO"),
-    [MENU_SNOW]       = COMPOUND_STRING("SNOW"),
-    [MENU_CAVE]       = COMPOUND_STRING("CAVE"),
-    [MENU_BEACH]      = COMPOUND_STRING("BEACH"),
-    [MENU_SEAFLOOR]   = COMPOUND_STRING("SEAFLOOR"),
-    [MENU_RIVER]      = COMPOUND_STRING("RIVER"),
-    [MENU_SKY]        = COMPOUND_STRING("SKY"),
-    [MENU_POLKADOT]   = COMPOUND_STRING("POLKA-DOT"),
+    [MENU_SCENERY_1]  = COMPOUND_STRING("PEMANDANGAN 1"),
+    [MENU_SCENERY_2]  = COMPOUND_STRING("PEMANDANGAN 2"),
+    [MENU_SCENERY_3]  = COMPOUND_STRING("PEMANDANGAN 3"),
+    [MENU_ETCETERA]   = COMPOUND_STRING("LAIN-LAIN"),
+    [MENU_FRIENDS]    = COMPOUND_STRING("TEMAN"),
+    [MENU_FOREST]     = COMPOUND_STRING("HUTAN"),
+    [MENU_CITY]       = COMPOUND_STRING("KOTA"),
+    [MENU_DESERT]     = COMPOUND_STRING("GURUN"),
+    [MENU_SAVANNA]    = COMPOUND_STRING("SABANA"),
+    [MENU_CRAG]       = COMPOUND_STRING("TEBING"),
+    [MENU_VOLCANO]    = COMPOUND_STRING("GUNUNG API"),
+    [MENU_SNOW]       = COMPOUND_STRING("SALJU"),
+    [MENU_CAVE]       = COMPOUND_STRING("GUA"),
+    [MENU_BEACH]      = COMPOUND_STRING("PANTAI"),
+    [MENU_SEAFLOOR]   = COMPOUND_STRING("DASAR LAUT"),
+    [MENU_RIVER]      = COMPOUND_STRING("SUNGAI"),
+    [MENU_SKY]        = COMPOUND_STRING("LANGIT"),
+    [MENU_POLKADOT]   = COMPOUND_STRING("POLKADOT"),
     [MENU_POKECENTER] = COMPOUND_STRING("POKéCENTER"),
-    [MENU_MACHINE]    = COMPOUND_STRING("MACHINE"),
-    [MENU_SIMPLE]     = COMPOUND_STRING("SIMPLE"),
-    [MENU_SELECT]     = COMPOUND_STRING("SELECT"),
+    [MENU_MACHINE]    = COMPOUND_STRING("MESIN"),
+    [MENU_SIMPLE]     = COMPOUND_STRING("POLOS"),
+    [MENU_SELECT]     = COMPOUND_STRING("PILIH"),
 };
 
 static void SetMenuText(u8 textId)

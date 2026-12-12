@@ -39,20 +39,20 @@ VerdanturfTown_Mart_EventScript_Lass::
 	end
 
 VerdanturfTown_Mart_Text_XSpecialIsCrucial:
-	.string "For any POKéMON match, X SPECIAL\n"
-	.string "is crucial.\p"
-	.string "It jacks up the power of some moves\n"
-	.string "even though it's only for one battle.$"
+	.string "Untuk pertandingan POKéMON apa pun,\n"
+	.string "X SPECIAL sangat penting.\p"
+	.string "Item ini menaikkan kekuatan jurus\n"
+	.string "tertentu meski hanya satu laga.$"
 
 VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent:
-	.string "They don't seem to sell any winning\n"
-	.string "strategy guides for the BATTLE TENT…\p"
-	.string "It seems one must rely on one's\n"
-	.string "own wits after all…$"
+	.string "Sepertinya tidak ada yang menjual\n"
+	.string "buku strategi menang BATTLE TENT…\p"
+	.string "Sepertinya tetap harus mengandalkan\n"
+	.string "akal sendiri…$"
 
 VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon:
-	.string "The NEST BALL works better on\n"
-	.string "weakened POKéMON.\p"
-	.string "VERDANTURF is the only place you can\n"
-	.string "buy it.$"
+	.string "NEST BALL lebih ampuh pada\n"
+	.string "POKéMON yang dilemahkan.\p"
+	.string "VERDANTURF satu-satunya tempat\n"
+	.string "membelinya.$"
 

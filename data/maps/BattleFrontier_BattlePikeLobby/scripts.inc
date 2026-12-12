@@ -271,166 +271,166 @@ BattleFrontier_BattlePike_EventScript_CloseCurtain::
 	return
 
 BattleFrontier_BattlePikeLobby_Text_WelcomeToBattlePike:
-	.string "Where the luck of TRAINERS\n"
-	.string "is put to the test…\p"
-	.string "Welcome to the BATTLE PIKE…\p"
-	.string "I am your guide to the BATTLE PIKE…$"
+	.string "Di sinilah keberuntungan TRAINER\n"
+	.string "diuji…\p"
+	.string "Selamat datang di BATTLE PIKE…\p"
+	.string "Saya pemandu Anda di BATTLE PIKE…$"
 
 BattleFrontier_BattlePikeLobby_Text_TakeChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Choice challenge?$"
+	.string "Apakah Anda ingin mengikuti\n"
+	.string "tantangan Battle Choice?$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainBattlePike:
-	.string "Here we conduct an event we call\n"
-	.string "the Battle Choice.\p"
-	.string "The Battle Choice rules are very\n"
-	.string "simple…\p"
-	.string "Choose one of three paths and make\n"
-	.string "your way to the goal room at the end\l"
-	.string "of the BATTLE PIKE. It's that simple.\p"
-	.string "However, what happens on the chosen\n"
-	.string "path depends entirely on the luck\l"
-	.string "of the challenger…\p"
-	.string "If you reach the goal, you will be\n"
-	.string "rewarded with Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please have a word with\l"
-	.string "our staff in the big rooms on the way.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "Di sini kami mengadakan acara yang\n"
+	.string "kami sebut Battle Choice.\p"
+	.string "Aturan Battle Choice sangatlah\n"
+	.string "sederhana…\p"
+	.string "Pilih satu dari tiga jalur dan\n"
+	.string "menujulah ke ruang tujuan di ujung\l"
+	.string "BATTLE PIKE. Sesederhana itu.\p"
+	.string "Namun, apa yang terjadi di jalur\n"
+	.string "pilihan sepenuhnya bergantung pada\l"
+	.string "keberuntungan penantang…\p"
+	.string "Jika Anda sampai di tujuan, Anda\n"
+	.string "akan diberi hadiah Poin Battle.\p"
+	.string "Jika Anda ingin menghentikan\n"
+	.string "tantangan, silakan bicara dengan\l"
+	.string "staf kami di ruang besar di jalan.\p"
+	.string "Jika tidak menyimpan sebelum\n"
+	.string "berhenti, Anda didiskualifikasi.$"
 
 BattleFrontier_BattlePikeLobby_Text_LookForwardToSeeingYou:
-	.string "We look forward to seeing you\n"
-	.string "on another occasion…$"
+	.string "Kami menantikan kedatangan Anda\n"
+	.string "di lain kesempatan…$"
 
 BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode:
-	.string "You have the choice of two courses,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which will you challenge?$"
+	.string "Anda dapat memilih dua jalur,\n"
+	.string "Level 50 dan Open Level.\l"
+	.string "Jalur mana yang akan Anda ikuti?$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50:
-	.string "I beg your pardon, but…\p"
-	.string "You do not have three eligible\n"
-	.string "POKéMON for the Battle Choice event.\p"
-	.string "You must have three different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Mohon maaf, tetapi…\p"
+	.string "Anda tidak memiliki tiga POKéMON\n"
+	.string "yang layak untuk Battle Choice.\p"
+	.string "Anda harus membawa tiga POKéMON\n"
+	.string "berbeda, Level 50 ke bawah.\p"
+	.string "Mereka juga harus memegang item\n"
+	.string "dengan jenis yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsEnd:
-	.string "Please come see me when\n"
-	.string "you are ready…$"
+	.string "Silakan temui saya lagi bila\n"
+	.string "Anda sudah siap…$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "I beg your pardon, but…\p"
-	.string "You do not have three eligible\n"
-	.string "POKéMON for the Battle Choice event.\p"
-	.string "You must have three different\n"
-	.string "POKéMON to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
+	.string "Mohon maaf, tetapi…\p"
+	.string "Anda tidak memiliki tiga POKéMON\n"
+	.string "yang layak untuk Battle Choice.\p"
+	.string "Anda harus membawa tiga POKéMON\n"
+	.string "berbeda untuk dapat masuk.\p"
+	.string "Mereka juga harus memegang item\n"
+	.string "dengan jenis yang berbeda.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons:
-	.string "Please choose the three POKéMON\n"
-	.string "you wish to enter in the challenge…$"
+	.string "Silakan pilih tiga POKéMON yang\n"
+	.string "ingin Anda ikutkan dalam tantangan…$"
 
 BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge:
-	.string "Before starting your Battle Choice\n"
-	.string "challenge, I must save the game.\l"
-	.string "Is that acceptable?$"
+	.string "Sebelum memulai tantangan Battle\n"
+	.string "Choice Anda, saya harus menyimpan\l"
+	.string "game. Apakah Anda setuju?$"
 
 BattleFrontier_BattlePikeLobby_Text_StepThisWay:
-	.string "Please step this way…$"
+	.string "Silakan lewat sini…$"
 
 BattleFrontier_BattlePikeLobby_Text_ChallengeEndedRecordResults:
-	.string "Your challenge has ended…\p"
-	.string "I shall record your results.\n"
-	.string "Please wait…$"
+	.string "Tantangan Anda telah berakhir…\p"
+	.string "Saya akan mencatat hasil Anda.\n"
+	.string "Mohon tunggu…$"
 
 BattleFrontier_BattlePikeLobby_Text_PossessLuckInAbundance:
-	.string "You have completed the challenge…\p"
-	.string "I must say… You seem to possess luck\n"
-	.string "in abundance…$"
+	.string "Anda telah menyelesaikan tantangan…\p"
+	.string "Harus saya katakan… Keberuntungan\n"
+	.string "Anda sungguh melimpah…$"
 
 BattleFrontier_BattlePikeLobby_Text_ShallRecordResults:
-	.string "I shall record your results.\n"
-	.string "Please wait…$"
+	.string "Saya akan mencatat hasil Anda.\n"
+	.string "Mohon tunggu…$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints2:
-	.string "To commemorate your completion of\n"
-	.string "the Battle Choice challenge, we award\l"
-	.string "you these Battle Point(s)…$"
+	.string "Atas keberuntungan luar biasa Anda,\n"
+	.string "kami memberi Anda Poin Battle ini…\l"
+	.string "sebagai kenang-kenangan tantangan…$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_ReachedBattlePointLimit:
-	.string "You appear to have reached the limit\n"
-	.string "for Battle Points…\p"
-	.string "Please exchange some Battle Points\n"
-	.string "for prizes, then return…$"
+	.string "Anda tampaknya telah mencapai batas\n"
+	.string "Poin Battle…\p"
+	.string "Silakan tukarkan sebagian Poin\n"
+	.string "Battle dengan hadiah, lalu kembali…$"
 
 BattleFrontier_BattlePikeLobby_Text_FailedToSaveBeforeQuitting:
-	.string "I beg your pardon, but…\p"
-	.string "You failed to save before you quit\n"
-	.string "your challenge the last time.\p"
-	.string "Because of that, your challenge so far\n"
-	.string "has been disqualified. I am sorry…$"
+	.string "Mohon maaf, tetapi…\p"
+	.string "Anda tidak menyimpan sebelum\n"
+	.string "mengakhiri tantangan terakhir kali.\p"
+	.string "Karena itu, tantangan Anda sejauh\n"
+	.string "ini didiskualifikasi. Maafkan saya…$"
 
 BattleFrontier_BattlePikeLobby_Text_SnatchedVictoryFromQueen:
-	.string "Congratulations…\p"
-	.string "You have snatched victory from the\n"
-	.string "PIKE QUEEN and cleared the event…$"
+	.string "Selamat…\p"
+	.string "Anda telah merebut kemenangan dari\n"
+	.string "PIKE QUEEN dan menyelesaikan acara…$"
 
 BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints:
-	.string "In recognition of your amazing luck,\n"
-	.string "we award you these Battle Point(s)…$"
+	.string "Atas keberuntungan luar biasa Anda,\n"
+	.string "kami memberi Anda Poin Battle ini…$"
 
 BattleFrontier_BattlePikeLobby_Text_OneRoomAwayFromGoal:
-	.string "Arrgh! I blew my chance!\n"
-	.string "I was one room away from the goal!\p"
-	.string "In this place, you'd better watch out\n"
-	.string "for poison, freezing, and so on.$"
+	.string "Aduh! Kesempatanku terbuang!\n"
+	.string "Aku tinggal satu ruang dari tujuan!\p"
+	.string "Di tempat ini, hati-hati dengan\n"
+	.string "racun, beku, dan sebagainya.$"
 
 BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer:
-	.string "I've completed the challenge 10 times\n"
-	.string "now, but I've never had to battle\l"
-	.string "a TRAINER once.$"
+	.string "Aku sudah menyelesaikan tantangan\n"
+	.string "ini 10 kali, tapi belum pernah\l"
+	.string "melawan TRAINER sekali pun.$"
 
 BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere:
-	.string "Listen! Listen!\p"
-	.string "Don't you think that the special\n"
-	.string "abilities of POKéMON will be useful\l"
-	.string "here?$"
+	.string "Dengar! Dengar!\p"
+	.string "Bukankah kemampuan khusus\n"
+	.string "POKéMON akan berguna\l"
+	.string "di tempat ini?$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose:
-	.string "What is this weird place?\n"
-	.string "I can't figure it out at all!\p"
-	.string "I've taken the challenge a bunch\n"
-	.string "of times, but all I ever do is run into\l"
-	.string "TRAINERS whichever path I choose.$"
+	.string "Tempat aneh apa ini?\n"
+	.string "Aku sama sekali tak paham!\p"
+	.string "Aku sudah ikut tantangan ini\n"
+	.string "berkali-kali, tapi selalu bertemu\l"
+	.string "TRAINER jalur mana pun kupilih.$"
 
 BattleFrontier_BattlePikeLobby_Text_RulesAreListed:
-	.string "The Battle Choice's rules are listed.$"
+	.string "Aturan Battle Choice tercantum.$"
 
 BattleFrontier_BattlePikeLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "Judul mana yang ingin dibaca?$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainPokenavBagRules:
-	.string "The BAG and POKéNAV may not be used\n"
-	.string "during a Battle Choice challenge.$"
+	.string "TAS dan POKéNAV tak boleh dipakai\n"
+	.string "selama tantangan Battle Choice.$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainHeldItemRules:
-	.string "During a Battle Choice challenge,\n"
-	.string "any BERRY or HERB held by POKéMON\l"
-	.string "will be effective only once.$"
+	.string "Selama tantangan Battle Choice,\n"
+	.string "BERRY atau HERB yang dipegang\l"
+	.string "POKéMON hanya berlaku sekali.$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainMonOrderRules:
-	.string "During a Battle Choice challenge,\n"
-	.string "the sequence of POKéMON cannot be\l"
-	.string "changed.\p"
-	.string "The sequence must be set before\n"
-	.string "starting your challenge.$"
+	.string "Selama tantangan Battle Choice,\n"
+	.string "urutan POKéMON tak dapat\l"
+	.string "diubah.\p"
+	.string "Urutan harus ditetapkan sebelum\n"
+	.string "tantangan dimulai.$"
 

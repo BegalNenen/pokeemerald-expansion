@@ -54,15 +54,15 @@ FortreeCity_DecorationShop_PokemartDecor_Chairs:
 	pokemartlistend
 
 FortreeCity_DecorationShop_Text_MerchandiseSentToPC:
-	.string "Merchandise you buy here is sent to\n"
-	.string "your own PC.\p"
-	.string "That's fantastic! I wish they could\n"
-	.string "also deliver me home like that.$"
+	.string "Barang yang dibeli di sini dikirim\n"
+	.string "ke PC masing-masing.\p"
+	.string "Itu hebat! Andai aku juga bisa\n"
+	.string "dikirim pulang seperti itu.$"
 
 FortreeCity_DecorationShop_Text_BuyingDeskForDolls:
-	.string "I'm buying a pretty desk and I'm\n"
-	.string "putting my cute DOLLS on it.\p"
-	.string "If I don't, when I decorate my\n"
-	.string "SECRET BASE, my DOLLS will get\l"
-	.string "dirty or poked with splinters.$"
+	.string "Aku membeli meja yang cantik dan\n"
+	.string "menaruh DOLLS lucuku di atasnya.\p"
+	.string "Kalau nggak, saat aku menghias\n"
+	.string "MARKAS RAHASIA-ku, DOLLS-ku akan\l"
+	.string "kotor atau tertusuk serpihan kayu.$"
 

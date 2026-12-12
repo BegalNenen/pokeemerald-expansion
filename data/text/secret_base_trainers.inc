@@ -1,286 +1,286 @@
 SecretBase_Text_Trainer0Intro:
-	.string "Have you made a SECRET BASE already?\p"
-	.string "I went here, there, everywhere before\n"
-	.string "choosing this place.\p"
-	.string "Since you're already here, how would\n"
-	.string "you like to battle?$"
+	.string "Sudah membuat MARKAS RAHASIA?\p"
+	.string "Aku ke sana kemari dulu sebelum\n"
+	.string "memilih tempat ini.\p"
+	.string "Karena sudah di sini, bagaimana\n"
+	.string "kalau bertarung?$"
 
 SecretBase_Text_Trainer0AcceptBattle:
-	.string "Okay!\n"
-	.string "Here we come!$"
+	.string "Oke!\n"
+	.string "Kami datang!$"
 
 SecretBase_Text_Trainer0DeclineBattle:
-	.string "Hunh?\n"
-	.string "Oh, you can't now…$"
+	.string "Hah?\n"
+	.string "Oh, sekarang tak bisa…$"
 
 SecretBase_Text_Trainer0Defeated::
-	.string "Waaargh! You're too strong!\n"
-	.string "About me losing… Please keep it secret!$"
+	.string "Waaargh! Terlalu kuat!\n"
+	.string "Soal kekalahanku… Rahasiakan ya!$"
 
 SecretBase_Text_Trainer0PostBattle:
-	.string "What do you think of my SECRET BASE?\n"
-	.string "Come visit me again tomorrow.$"
+	.string "Bagaimana MARKAS RAHASIA-ku?\n"
+	.string "Datang lagi besok ya.$"
 
 SecretBase_Text_Trainer0PreChampion:
-	.string "Have you made a SECRET BASE already?\p"
-	.string "I went here, there, everywhere before\n"
-	.string "choosing this place.\p"
-	.string "Feel free to hang out!$"
+	.string "Sudah membuat MARKAS RAHASIA?\p"
+	.string "Aku ke sana kemari dulu sebelum\n"
+	.string "memilih tempat ini.\p"
+	.string "Silakan santai saja!$"
 
 SecretBase_Text_Trainer5Intro:
-	.string "There're a lot of places where\n"
-	.string "you can make a SECRET BASE.\p"
-	.string "But I like this spot best.\n"
-	.string "Don't you think it's nice?\p"
-	.string "Oh, would you like to have a battle?$"
+	.string "Ada banyak tempat untuk membuat\n"
+	.string "MARKAS RAHASIA.\p"
+	.string "Tapi aku paling suka tempat ini.\n"
+	.string "Bagus, kan?\p"
+	.string "Oh, mau bertarung?$"
 
 SecretBase_Text_Trainer5AcceptBattle:
-	.string "Okay, here goes!$"
+	.string "Oke, mulai!$"
 
 SecretBase_Text_Trainer5DeclineBattle:
 	.string "Oh…\n"
-	.string "You can't now, okay.$"
+	.string "Sekarang tak bisa, oke.$"
 
 SecretBase_Text_Trainer5Defeated::
-	.string "Hmmm… It's our loss…\n"
-	.string "But don't tell anyone!\l"
-	.string "It's a confidential secret!$"
+	.string "Hmmm… Kami kalah…\n"
+	.string "Tapi jangan beri tahu siapa pun!\l"
+	.string "Ini rahasia besar!$"
 
 SecretBase_Text_Trainer5PostBattle:
-	.string "If you're in this area again,\n"
-	.string "I hope you'll visit me.$"
+	.string "Kalau ke daerah ini lagi,\n"
+	.string "semoga mampir menemuiku.$"
 
 SecretBase_Text_Trainer5PreChampion:
-	.string "There're a lot of places where you can\n"
-	.string "make a SECRET BASE.\p"
-	.string "But I like this spot best.\n"
-	.string "Don't you think it's nice?$"
+	.string "Ada banyak tempat untuk membuat\n"
+	.string "MARKAS RAHASIA.\p"
+	.string "Tapi aku paling suka tempat ini.\n"
+	.string "Bagus, kan?$"
 
 SecretBase_Text_Trainer1Intro:
-	.string "This is a popular spot.\n"
-	.string "It's always taken.\p"
-	.string "Oh! Were you thinking about\n"
-	.string "taking this spot, too?\p"
-	.string "I'll tell you what, you can have this\n"
-	.string "spot if you can beat me.$"
+	.string "Ini tempat populer.\n"
+	.string "Selalu sudah ditempati.\p"
+	.string "Oh! Sedang mengincar\n"
+	.string "tempat ini juga?\p"
+	.string "Begini saja, tempat ini boleh\n"
+	.string "diambil kalau bisa mengalahkanku.$"
 
 SecretBase_Text_Trainer1AcceptBattle:
-	.string "Okay!\n"
-	.string "I'm going to defend my SECRET BASE!$"
+	.string "Oke!\n"
+	.string "Aku pertahankan MARKAS RAHASIA-ku!$"
 
 SecretBase_Text_Trainer1DeclineBattle:
-	.string "Hunh? Is that right?\n"
-	.string "You're not interested in this spot?$"
+	.string "Hah? Benarkah?\n"
+	.string "Tak tertarik tempat ini?$"
 
 SecretBase_Text_Trainer1Defeated::
-	.string "I can't keep going!\n"
-	.string "I surrender!$"
+	.string "Aku tak bisa lanjut!\n"
+	.string "Aku menyerah!$"
 
 SecretBase_Text_Trainer1PostBattle:
-	.string "Okay, when I move one day,\n"
-	.string "this place will be yours!$"
+	.string "Oke, suatu hari saat aku pindah,\n"
+	.string "tempat ini akan bebas!$"
 
 SecretBase_Text_Trainer1PreChampion:
-	.string "This is a popular spot.\n"
-	.string "It's always taken.\p"
-	.string "I waited a long time for it to open.\n"
-	.string "I finally got to use it!$"
+	.string "Ini tempat populer.\n"
+	.string "Selalu sudah ditempati.\p"
+	.string "Aku menunggu lama sampai kosong.\n"
+	.string "Akhirnya bisa memakainya!$"
 
 SecretBase_Text_Trainer6Intro:
-	.string "Welcome to my POKéMON LAB.\p"
-	.string "I carry out research on battling in\n"
-	.string "secrecy.\p"
-	.string "Would you like to see how strong I am?$"
+	.string "Selamat datang di LAB POKéMON-ku.\p"
+	.string "Aku meneliti pertarungan secara\n"
+	.string "rahasia.\p"
+	.string "Mau lihat seberapa kuat aku?$"
 
 SecretBase_Text_Trainer6AcceptBattle:
-	.string "I'm going to go all out!$"
+	.string "Aku akan berusaha maksimal!$"
 
 SecretBase_Text_Trainer6DeclineBattle:
 	.string "Oh.\n"
-	.string "Some other time, then!$"
+	.string "Lain kali saja!$"
 
 SecretBase_Text_Trainer6Defeated::
-	.string "Hmm… I've still got lots to learn.\n"
-	.string "I have to study some more.$"
+	.string "Hmm… Masih banyak yang kupelajari.\n"
+	.string "Aku harus belajar lagi.$"
 
 SecretBase_Text_Trainer6PostBattle:
-	.string "Thanks for battling with me.\n"
-	.string "Please come back again tomorrow.$"
+	.string "Terima kasih sudah bertarung.\n"
+	.string "Silakan datang lagi besok.$"
 
 SecretBase_Text_Trainer6PreChampion:
-	.string "Welcome to my POKéMON LAB.\p"
-	.string "I carry out research on battling in\n"
-	.string "secrecy.$"
+	.string "Selamat datang di LAB POKéMON-ku.\p"
+	.string "Aku meneliti pertarungan secara\n"
+	.string "rahasia.$"
 
 SecretBase_Text_Trainer2Intro:
-	.string "A big mansion is nice, but I like this\n"
-	.string "sort of place more.\p"
-	.string "I like it because all kinds of people\n"
-	.string "come visit me.\p"
-	.string "So, how would you like a battle?$"
+	.string "Rumah besar memang bagus, tapi\n"
+	.string "aku lebih suka tempat seperti ini.\p"
+	.string "Aku suka karena bermacam orang\n"
+	.string "datang mengunjungiku.\p"
+	.string "Jadi, bagaimana kalau bertarung?$"
 
 SecretBase_Text_Trainer2AcceptBattle:
-	.string "That's the way!$"
+	.string "Nah, begitu!$"
 
 SecretBase_Text_Trainer2DeclineBattle:
-	.string "When you're ready, give me a shout!$"
+	.string "Kalau sudah siap, panggil aku!$"
 
 SecretBase_Text_Trainer2Defeated::
-	.string "Aww! Done in!\n"
-	.string "But it's still fun to battle!$"
+	.string "Aduh! Kalah!\n"
+	.string "Tapi bertarung tetap seru!$"
 
 SecretBase_Text_Trainer2PostBattle:
-	.string "Well, anyway, I should go buy some\n"
-	.string "decorations and furniture.\p"
-	.string "I want my SECRET BASE to be a place\n"
-	.string "other people can enjoy.$"
+	.string "Yah, aku sebaiknya membeli\n"
+	.string "dekorasi dan perabot.\p"
+	.string "Aku ingin MARKAS RAHASIA-ku jadi\n"
+	.string "tempat yang dinikmati orang lain.$"
 
 SecretBase_Text_Trainer2PreChampion:
-	.string "A big mansion is nice, but I like this\n"
-	.string "sort of place more.\p"
-	.string "I like it because all kinds of people\n"
-	.string "come visit me.$"
+	.string "Rumah besar memang bagus, tapi\n"
+	.string "aku lebih suka tempat seperti ini.\p"
+	.string "Aku suka karena bermacam orang\n"
+	.string "datang mengunjungiku.$"
 
 SecretBase_Text_Trainer7Intro:
-	.string "I simply adore shopping for decorations\n"
-	.string "and furniture.\p"
-	.string "I also love raising POKéMON just\n"
-	.string "as much.\p"
-	.string "If you would be so kind, will you battle\n"
-	.string "with my POKéMON?$"
+	.string "Aku suka sekali belanja dekorasi\n"
+	.string "dan perabot.\p"
+	.string "Aku juga sangat suka membesarkan\n"
+	.string "POKéMON.\p"
+	.string "Kalau berkenan, maukah bertarung\n"
+	.string "dengan POKéMON-ku?$"
 
 SecretBase_Text_Trainer7AcceptBattle:
-	.string "Thank you.\n"
-	.string "Shall we begin?$"
+	.string "Terima kasih.\n"
+	.string "Kita mulai?$"
 
 SecretBase_Text_Trainer7DeclineBattle:
 	.string "Oh.\n"
-	.string "How disappointing…$"
+	.string "Mengecewakan…$"
 
 SecretBase_Text_Trainer7Defeated::
-	.string "I concede…$"
+	.string "Aku menyerah…$"
 
 SecretBase_Text_Trainer7PostBattle:
-	.string "That was all in good fun!\n"
-	.string "I should go enjoy shopping now.$"
+	.string "Tadi seru sekali!\n"
+	.string "Aku sebaiknya belanja sekarang.$"
 
 SecretBase_Text_Trainer7PreChampion:
-	.string "I simply adore shopping for decorations\n"
-	.string "and furniture.\p"
-	.string "I also love raising POKéMON just\n"
-	.string "as much.$"
+	.string "Aku suka sekali belanja dekorasi\n"
+	.string "dan perabot.\p"
+	.string "Aku juga sangat suka membesarkan\n"
+	.string "POKéMON.$"
 
 SecretBase_Text_Trainer3Intro:
-	.string "Some people make their SECRET BASES in\n"
-	.string "hard-to-find places.\l"
-	.string "Do they want to just lie low?\p"
-	.string "But since you found me, how about we\n"
-	.string "have a battle?$"
+	.string "Ada orang membuat MARKAS RAHASIA\n"
+	.string "di tempat sulit ditemukan.\l"
+	.string "Apa mereka ingin bersembunyi?\p"
+	.string "Tapi karena sudah ketemu, bagaimana\n"
+	.string "kalau bertarung?$"
 
 SecretBase_Text_Trainer3AcceptBattle:
-	.string "I'm not going down easily!$"
+	.string "Aku tak akan mudah kalah!$"
 
 SecretBase_Text_Trainer3DeclineBattle:
-	.string "Oh… Are you maybe tired from searching\n"
-	.string "for this place?$"
+	.string "Oh… Apa lelah mencari tempat\n"
+	.string "ini?$"
 
 SecretBase_Text_Trainer3Defeated::
-	.string "I went down…$"
+	.string "Aku tumbang…$"
 
 SecretBase_Text_Trainer3PostBattle:
-	.string "Where's your SECRET BASE?\n"
-	.string "I should go visit you there.$"
+	.string "MARKAS RAHASIA di mana?\n"
+	.string "Aku sebaiknya berkunjung ke sana.$"
 
 SecretBase_Text_Trainer3PreChampion:
-	.string "Some people make their SECRET BASES in\n"
-	.string "hard-to-find places.\l"
-	.string "Do they want to just lie low?$"
+	.string "Ada orang membuat MARKAS RAHASIA\n"
+	.string "di tempat sulit ditemukan.\l"
+	.string "Apa mereka ingin bersembunyi?$"
 
 SecretBase_Text_Trainer8Intro:
-	.string "People have told me that you can get\n"
-	.string "decorations in several ways.\p"
-	.string "We should have a race to see who can\n"
-	.string "get nicer decorations and furniture!\p"
-	.string "In the meantime, want to battle?$"
+	.string "Kata orang, dekorasi bisa didapat\n"
+	.string "dengan beberapa cara.\p"
+	.string "Ayo lomba siapa dapat dekorasi\n"
+	.string "dan perabot yang lebih bagus!\p"
+	.string "Sementara itu, mau bertarung?$"
 
 SecretBase_Text_Trainer8AcceptBattle:
-	.string "This is my SECRET BASE.\n"
-	.string "I can't lose!$"
+	.string "Ini MARKAS RAHASIA-ku.\n"
+	.string "Aku tak boleh kalah!$"
 
 SecretBase_Text_Trainer8DeclineBattle:
-	.string "I'll battle with you anytime.$"
+	.string "Aku siap bertarung kapan saja.$"
 
 SecretBase_Text_Trainer8Defeated::
-	.string "Huh?\n"
-	.string "Did I just lose?$"
+	.string "Hah?\n"
+	.string "Apa aku baru kalah?$"
 
 SecretBase_Text_Trainer8PostBattle:
-	.string "I won't lose at collecting decorations.\n"
-	.string "Come visit again!$"
+	.string "Aku tak akan kalah soal dekorasi.\n"
+	.string "Datang lagi ya!$"
 
 SecretBase_Text_Trainer8PreChampion:
-	.string "People have told me that you can get\n"
-	.string "decorations in several ways.\p"
-	.string "We should have a race to see who can\n"
-	.string "get nicer decorations and furniture!$"
+	.string "Kata orang, dekorasi bisa didapat\n"
+	.string "dengan beberapa cara.\p"
+	.string "Ayo lomba siapa dapat dekorasi\n"
+	.string "dan perabot yang lebih bagus!$"
 
 SecretBase_Text_Trainer4Intro:
-	.string "I found a spot I liked, and I did it up\n"
-	.string "with my favorite decorations.\p"
-	.string "I raise my favorite POKéMON and grow\n"
-	.string "stronger with it.\p"
-	.string "That's what I do.\n"
-	.string "Want to battle with me?$"
+	.string "Kutemukan tempat yang kusuka, lalu\n"
+	.string "kuhias dengan dekorasi favorit.\p"
+	.string "Kubesarkan POKéMON favorit dan\n"
+	.string "jadi lebih kuat bersamanya.\p"
+	.string "Itulah yang kulakukan.\n"
+	.string "Mau bertarung denganku?$"
 
 SecretBase_Text_Trainer4AcceptBattle:
-	.string "Show me what you're made of!$"
+	.string "Tunjukkan kemampuan itu!$"
 
 SecretBase_Text_Trainer4DeclineBattle:
-	.string "I guess there are times when you're not\n"
-	.string "into it.$"
+	.string "Kadang memang ada saatnya\n"
+	.string "sedang tak ingin.$"
 
 SecretBase_Text_Trainer4Defeated::
-	.string "I know exactly what you're made of now.$"
+	.string "Kini kutahu kemampuan sebenarnya.$"
 
 SecretBase_Text_Trainer4PostBattle:
-	.string "We can both become stronger.\n"
-	.string "Let's keep at it!$"
+	.string "Kita berdua bisa jadi lebih kuat.\n"
+	.string "Ayo terus berusaha!$"
 
 SecretBase_Text_Trainer4PreChampion:
-	.string "I found a spot I liked, and I did it up\n"
-	.string "with my favorite decorations.\p"
-	.string "I raise my favorite POKéMON and grow\n"
-	.string "stronger with it.\p"
-	.string "Every day is a great day.$"
+	.string "Kutemukan tempat yang kusuka, lalu\n"
+	.string "kuhias dengan dekorasi favorit.\p"
+	.string "Kubesarkan POKéMON favorit dan\n"
+	.string "jadi lebih kuat bersamanya.\p"
+	.string "Setiap hari adalah hari baik.$"
 
 SecretBase_Text_Trainer9Intro:
-	.string "You can learn a lot about the taste\n"
-	.string "and sense of people by the kinds of\l"
-	.string "decorations they have, and how they\l"
-	.string "display them.\p"
-	.string "What do you think of my taste?\n"
-	.string "Are you speechless?\p"
-	.string "Want to see my taste in battling?$"
+	.string "Banyak yang bisa diketahui soal\n"
+	.string "selera dan rasa orang dari jenis\l"
+	.string "dekorasi mereka, dan cara\l"
+	.string "memajangnya.\p"
+	.string "Bagaimana seleraku?\n"
+	.string "Sampai tak bisa berkata-kata?\p"
+	.string "Mau lihat seleraku bertarung?$"
 
 SecretBase_Text_Trainer9AcceptBattle:
-	.string "There's no holding back!$"
+	.string "Tak ada menahan diri!$"
 
 SecretBase_Text_Trainer9DeclineBattle:
-	.string "I'll be happy to demonstrate my style\n"
-	.string "anytime.$"
+	.string "Aku senang menunjukkan gayaku\n"
+	.string "kapan saja.$"
 
 SecretBase_Text_Trainer9Defeated::
-	.string "You're supremely talented!\n"
-	.string "Your power seems to be limitless…$"
+	.string "Sungguh berbakat!\n"
+	.string "Kekuatan itu tampak tak terbatas…$"
 
 SecretBase_Text_Trainer9PostBattle:
-	.string "What did you think of my style?\n"
-	.string "I'll keep on polishing it!$"
+	.string "Bagaimana gayaku tadi?\n"
+	.string "Aku akan terus mengasahnya!$"
 
 SecretBase_Text_Trainer9PreChampion:
-	.string "You can learn a lot about the taste\n"
-	.string "and sense of people by the kinds of\l"
-	.string "decorations they have, and how they\l"
-	.string "display them.\p"
-	.string "What do you think of my taste?\n"
-	.string "Are you speechless?$"
+	.string "Banyak yang bisa diketahui soal\n"
+	.string "selera dan rasa orang dari jenis\l"
+	.string "dekorasi mereka, dan cara\l"
+	.string "memajangnya.\p"
+	.string "Bagaimana seleraku?\n"
+	.string "Sampai tak bisa berkata-kata?$"

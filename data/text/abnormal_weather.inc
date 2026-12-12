@@ -1,7 +1,7 @@
 gText_AbnormalWeatherEnded_Rain::
-	.string "The massive downpour appears to\n"
-	.string "have stopped…$"
+	.string "Hujan deras besar itu tampaknya\n"
+	.string "telah berhenti…$"
 
 gText_AbnormalWeatherEnded_Sun::
-	.string "The intense sunshine appears to\n"
-	.string "have subsided…$"
+	.string "Sinar matahari terik itu tampaknya\n"
+	.string "telah mereda…$"

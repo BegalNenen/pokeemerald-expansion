@@ -149,66 +149,66 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
 	.string "STEVEN: {PLAYER}{KUN}…\p"
-	.string "As you can see, there's not much here,\n"
-	.string "but this is my home.\p"
-	.string "Thank you for all that you've done.\p"
-	.string "This is my token of appreciation.\n"
-	.string "It's the HIDDEN MACHINE DIVE.\p"
-	.string "No need to be shy--you've earned\n"
-	.string "this HM.$"
+	.string "Seperti kau lihat, tidak banyak\n"
+	.string "di sini, tapi ini rumahku.\p"
+	.string "Terima kasih atas bantuanmu.\p"
+	.string "Ini tanda terima kasihku.\n"
+	.string "Ini HIDDEN MACHINE DIVE.\p"
+	.string "Tidak perlu malu--kau sudah\n"
+	.string "mendapatkan HM ini.$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:
-	.string "STEVEN: While you're using SURF, you\n"
-	.string "should notice dark patches of water.\p"
-	.string "Use DIVE if you come to deep water\n"
-	.string "like it. You'll drop to the seafloor.\p"
-	.string "When you want to come back up, use\n"
-	.string "DIVE again.\p"
-	.string "In some places, it won't be possible\n"
-	.string "for you to surface, though.$"
+	.string "STEVEN: Saat kau memakai SURF,\n"
+	.string "Kau akan melihat air gelap.\p"
+	.string "Pakai DIVE kalau kau sampai di air\n"
+	.string "dalam. Kau turun ke dasar laut.\p"
+	.string "Saat ingin naik lagi, pakai\n"
+	.string "DIVE lagi.\p"
+	.string "Di beberapa tempat, kau tidak akan\n"
+	.string "bisa muncul ke permukaan.$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
-	.string "STEVEN: Apparently, there's an\n"
-	.string "underwater cavern between\l"
-	.string "MOSSDEEP and SOOTOPOLIS.\p"
-	.string "You know, the one that CAPT. STERN\n"
-	.string "found in his submarine.$"
+	.string "STEVEN: Rupanya, ada gua bawah\n"
+	.string "air antara\l"
+	.string "MOSSDEEP dan SOOTOPOLIS.\p"
+	.string "Yang ditemukan CAPT. STERN\n"
+	.string "dengan kapal selamnya.$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
-	.string "{PLAYER} checked the POKé BALL.\p"
-	.string "It contained the POKéMON\n"
+	.string "{PLAYER} memeriksa POKé BALL.\p"
+	.string "Isinya POKéMON\n"
 	.string "BELDUM.\p"
-	.string "Take the POKé BALL?$"
+	.string "Ambil POKé BALL itu?$"
 
 MossdeepCity_StevensHouse_Text_ObtainedBeldum:
-	.string "{PLAYER} obtained a BELDUM.$"
+	.string "{PLAYER} mendapatkan BELDUM.$"
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
-	.string "There is no space for another POKéMON.$"
+	.string "Tak ada ruang untuk POKéMON lain.$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
-	.string "{PLAYER} left the POKé BALL where\n"
-	.string "it was.$"
+	.string "{PLAYER} meninggalkan POKé BALL\n"
+	.string "di tempatnya.$"
 
 MossdeepCity_StevensHouse_Text_LetterFromSteven:
-	.string "It's a letter.\p"
+	.string "Ini surat.\p"
 	.string "… … … … … …\p"
-	.string "To {PLAYER}{KUN}…\p"
-	.string "I've decided to do a little soul-\n"
-	.string "searching and train on the road.\p"
-	.string "I don't plan to return home for some\n"
-	.string "time.\p"
-	.string "I have a favor to ask of you.\p"
-	.string "I want you to take the POKé BALL on\n"
-	.string "the desk.\p"
-	.string "Inside it is a BELDUM, my favorite\n"
-	.string "POKéMON.\p"
-	.string "I'm counting on you.\p"
-	.string "May our paths cross someday.\p"
+	.string "Untuk {PLAYER}{KUN}…\p"
+	.string "Aku memutuskan untuk merenung\n"
+	.string "dan berlatih dalam perjalanan.\p"
+	.string "Aku tidak berencana pulang untuk\n"
+	.string "beberapa waktu.\p"
+	.string "Aku punya permintaan untuk kau.\p"
+	.string "Aku ingin kau mengambil POKé BALL\n"
+	.string "di meja.\p"
+	.string "Di dalamnya ada BELDUM, POKéMON\n"
+	.string "favoritku.\p"
+	.string "Aku mengandalkan kau.\p"
+	.string "Semoga kita bertemu suatu hari.\p"
 	.string "STEVEN STONE$"
 
 MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
-	.string "It's a collection of rare rocks and\n"
-	.string "stones assembled by STEVEN.$"
+	.string "Ini koleksi batuan langka yang\n"
+	.string "dikumpulkan STEVEN.$"
 

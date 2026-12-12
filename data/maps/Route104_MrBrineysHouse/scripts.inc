@@ -95,63 +95,63 @@ Route104_MrBrineysHouse_EventScript_Peeko::
 	end
 
 Route104_MrBrineysHouse_Text_WaitUpPeeko:
-	.string "MR. BRINEY: Hold on, lass!\n"
-	.string "Wait up, PEEKO!$"
+	.string "MR. BRINEY: Tunggu, Nak!\n"
+	.string "Tunggu, PEEKO!$"
 
 Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford:
-	.string "Hm? You're {PLAYER}{KUN}!\n"
-	.string "You saved my darling PEEKO!\l"
-	.string "We owe so much to you!\p"
-	.string "What's that?\n"
-	.string "You want to sail with me?\p"
+	.string "Hm? Kau {PLAYER}{KUN}!\n"
+	.string "Kau menyelamatkan PEEKO-ku sayang!\l"
+	.string "Kami sangat berutang pada kau!\p"
+	.string "Apa itu?\n"
+	.string "Kau mau berlayar denganku?\p"
 	.string "Hmhm…\p"
-	.string "You have a LETTER bound for DEWFORD\n"
-	.string "and a package for SLATEPORT, then?\p"
-	.string "Quite the busy life you must lead!\p"
-	.string "But, certainly, what you're asking is\n"
-	.string "no problem at all.\p"
-	.string "You've come to the right man!\n"
-	.string "We'll set sail for DEWFORD.$"
+	.string "Kau punya LETTER untuk DEWFORD\n"
+	.string "dan paket untuk SLATEPORT, ya?\p"
+	.string "Hidupmu pasti sibuk sekali!\p"
+	.string "Tapi tentu, permintaanmu itu\n"
+	.string "tidak masalah sama sekali.\p"
+	.string "Kau datang ke orang yang tepat!\n"
+	.string "Kita akan berlayar ke DEWFORD.$"
 
 Route104_MrBrineysHouse_Text_SetSailForDewford:
-	.string "MR. BRINEY: DEWFORD it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "PEEKO, we're setting sail, my darling!$"
+	.string "MR. BRINEY: DEWFORD, kalau begitu!\p"
+	.string "Angkat sauh!\n"
+	.string "PEEKO, kita berlayar, sayangku!$"
 
 Route104_MrBrineysHouse_Text_DeclineDeliverySail:
-	.string "MR. BRINEY: Is that so?\n"
-	.string "Your deliveries can wait?\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail!$"
+	.string "MR. BRINEY: Begitu, ya?\n"
+	.string "Kirimanmu bisa menunggu?\p"
+	.string "Bilang saja padaku kapan pun\n"
+	.string "kau mau berlayar!$"
 
 Route104_MrBrineysHouse_Text_NeedToMakeDeliveriesSailToDewford:
 	.string "MR. BRINEY: Ahoy!\n"
-	.string "I know exactly what you want to say!\p"
-	.string "You're to deliver a LETTER to DEWFORD\n"
-	.string "and a package to SLATEPORT.\p"
-	.string "What you need me to do is no problem\n"
-	.string "at all--I'm the man for the job!\p"
-	.string "First, we'll set sail for DEWFORD.$"
+	.string "Aku tahu apa yang mau kau bilang!\p"
+	.string "Kau harus mengantar LETTER ke\n"
+	.string "DEWFORD dan paket ke SLATEPORT.\p"
+	.string "Yang kau butuhkan dariku tidak\n"
+	.string "masalah--akulah orangnya!\p"
+	.string "Pertama, kita berlayar ke DEWFORD.$"
 
 Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford:
 	.string "MR. BRINEY: Ahoy!\n"
-	.string "I know exactly what you want to say!\p"
-	.string "You're to deliver a package to\n"
-	.string "CAPT. STERN in SLATEPORT.\p"
-	.string "What you need me to do is no problem\n"
-	.string "at all--I'm the man for the job!\p"
-	.string "First, we'll set sail for DEWFORD.$"
+	.string "Aku tahu apa yang mau kau bilang!\p"
+	.string "Kau harus mengantar paket ke\n"
+	.string "CAPT. STERN di SLATEPORT.\p"
+	.string "Yang kau butuhkan dariku tidak\n"
+	.string "masalah--akulah orangnya!\p"
+	.string "Pertama, kita berlayar ke DEWFORD.$"
 
 Route104_MrBrineysHouse_Text_WhereAreWeBound:
 	.string "MR. BRINEY: Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+	.string "Demi kau, aku melaut kapan saja!\p"
+	.string "Nah, temanku, kita mau ke mana?$"
 
 Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail:
-	.string "MR. BRINEY: Is that so?\n"
-	.string "Well, PEEKO owes her life to you.\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail!$"
+	.string "MR. BRINEY: Begitu, ya?\n"
+	.string "Yah, PEEKO berutang nyawa pada kau.\p"
+	.string "Bilang saja padaku kapan pun\n"
+	.string "kau mau berlayar!$"
 
 Route104_MrBrineysHouse_Text_Peeko:
 	.string "PEEKO: Pii piihyoro!$"

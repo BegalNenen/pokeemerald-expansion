@@ -44,16 +44,16 @@ EventScript_CancelCut::
 	end
 
 Text_WantToCut:
-	.string "This tree looks like it can be\n"
-	.string "CUT down!\p"
-	.string "Would you like to CUT it?$"
+	.string "Pohon ini tampaknya bisa\n"
+	.string "ditebang dengan CUT!\p"
+	.string "Kamu mau menebangnya dengan CUT?$"
 
 Text_MonUsedFieldMove:
-	.string "{STR_VAR_1} used {STR_VAR_2}!$"
+	.string "{STR_VAR_1} memakai {STR_VAR_2}!$"
 
 Text_CantCut:
-	.string "This tree looks like it can be\n"
-	.string "CUT down!$"
+	.string "Pohon ini tampaknya bisa\n"
+	.string "ditebang dengan CUT!$"
 
 @ Use rock smash from party menu
 EventScript_UseRockSmash::
@@ -229,12 +229,12 @@ EventScript_CancelSmash::
 	end
 
 Text_WantToSmash:
-	.string "This rock appears to be breakable.\n"
-	.string "Would you like to use ROCK SMASH?$"
+	.string "Batu ini tampaknya bisa dipecahkan.\n"
+	.string "Kamu mau memakai ROCK SMASH?$"
 
 Text_CantSmash:
-	.string "It's a rugged rock, but a POKéMON\n"
-	.string "may be able to smash it.$"
+	.string "Batunya kasar, tapi POKéMON\n"
+	.string "mungkin bisa menghancurkannya.$"
 
 EventScript_StrengthBoulder::
 	lockall
@@ -279,22 +279,22 @@ EventScript_CancelStrength::
 	end
 
 Text_WantToStrength:
-	.string "It's a big boulder, but a POKéMON\n"
-	.string "may be able to push it aside.\p"
-	.string "Would you like to use STRENGTH?$"
+	.string "Batu besar, tapi POKéMON mungkin\n"
+	.string "bisa mendorongnya ke samping.\p"
+	.string "Kamu mau memakai STRENGTH?$"
 
 Text_MonUsedStrength:
-	.string "{STR_VAR_1} used STRENGTH!\p"
-	.string "{STR_VAR_1}'s STRENGTH made it\n"
-	.string "possible to move boulders around!$"
+	.string "{STR_VAR_1} memakai STRENGTH!\p"
+	.string "STRENGTH {STR_VAR_1} membuat\n"
+	.string "batu besar bisa dipindahkan!$"
 
 Text_CantStrength:
-	.string "It's a big boulder, but a POKéMON\n"
-	.string "may be able to push it aside.$"
+	.string "Batu besar, tapi POKéMON mungkin\n"
+	.string "bisa mendorongnya ke samping.$"
 
 Text_StrengthActivated:
-	.string "STRENGTH made it possible to move\n"
-	.string "boulders around.$"
+	.string "STRENGTH membuat batu besar\n"
+	.string "bisa dipindahkan.$"
 
 EventScript_UseWaterfall::
 	lockall
@@ -321,15 +321,15 @@ EventScript_EndWaterfall::
 	end
 
 Text_CantWaterfall:
-	.string "A wall of water is crashing down with\n"
-	.string "a mighty roar.$"
+	.string "Dinding air jatuh dengan\n"
+	.string "gemuruh yang dahsyat.$"
 
 Text_WantToWaterfall:
-	.string "It's a large waterfall.\n"
-	.string "Would you like to use WATERFALL?$"
+	.string "Itu air terjun besar.\n"
+	.string "Kamu mau memakai WATERFALL?$"
 
 Text_MonUsedWaterfall:
-	.string "{STR_VAR_1} used WATERFALL.$"
+	.string "{STR_VAR_1} memakai WATERFALL.$"
 
 EventScript_UseDive::
 	lockall
@@ -415,30 +415,30 @@ EventScript_UseCutGrass::
 	goto EventScript_CutGrassCommon
 
 Text_CantDive:
-	.string "The sea is deep here. A POKéMON\n"
-	.string "may be able to go underwater.$"
+	.string "Laut di sini dalam. POKéMON\n"
+	.string "mungkin bisa menyelam ke bawah.$"
 
 Text_WantToDive:
-	.string "The sea is deep here.\n"
-	.string "Would you like to use DIVE?$"
+	.string "Laut di sini dalam.\n"
+	.string "Kamu mau memakai DIVE?$"
 
 Text_MonUsedDive:
-	.string "{STR_VAR_1} used DIVE.$"
+	.string "{STR_VAR_1} memakai DIVE.$"
 
 Text_CantSurface:
-	.string "Light is filtering down from above.\n"
-	.string "A POKéMON may be able to surface.$"
+	.string "Cahaya menembus dari atas.\n"
+	.string "POKéMON mungkin bisa naik ke\npermukaan.$"
 
 Text_WantToSurface:
-	.string "Light is filtering down from above.\n"
-	.string "Would you like to use DIVE?$"
+	.string "Cahaya menembus dari atas.\n"
+	.string "Kamu mau memakai DIVE?$"
 
 EventScript_FailSweetScent::
 	msgbox Text_FailSweetScent, MSGBOX_SIGN
 	end
 
 Text_FailSweetScent:
-	.string "Looks like there's nothing here…$"
+	.string "Sepertinya tak ada apa-apa di sini…$"
 
 EventScript_UseDefog::
 	lockall
@@ -480,12 +480,12 @@ EventScript_EndRockClimb::
 	end
 
 Text_WantToRockClimb:
-	.string "The cliff is steep.\n"
-	.string "Would you like to use Rock Climb?$"
+	.string "Tebingnya curam.\n"
+	.string "Kamu mau memakai Rock Climb?$"
 
 Text_MonUsedRockClimb:
-	.string "{STR_VAR_1} used Rock Climb!$"
+	.string "{STR_VAR_1} memakai Rock Climb!$"
 
 Text_CantRockClimb:
-	.string "The cliff is steep.\n"
-	.string "A Pokémon may be able to climb it.$"
+	.string "Tebingnya curam.\n"
+	.string "POKéMON mungkin bisa memanjatnya.$"

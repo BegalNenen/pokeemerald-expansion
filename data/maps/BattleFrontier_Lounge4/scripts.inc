@@ -14,17 +14,17 @@ BattleFrontier_Lounge4_EventScript_Man::
 	end
 
 BattleFrontier_Lounge4_Text_WonderIfInterviewsAiring:
-	.string "I wonder if they'll be airing interviews\n"
-	.string "with tough TRAINERS today?$"
+	.string "Aku penasaran, apa wawancara\n"
+	.string "TRAINER tangguh disiarkan hari ini?$"
 
 BattleFrontier_Lounge4_Text_IfIOpenedRestaurantHere:
-	.string "If I opened a restaurant here,\n"
-	.string "it'd make money for sure.$"
+	.string "Kalau aku buka restoran di sini,\n"
+	.string "pasti menghasilkan uang.$"
 
 BattleFrontier_Lounge4_Text_NeedBreatherAfterBattles:
-	.string "Whew…\p"
-	.string "I need to take a breather after\n"
-	.string "some intense battles…\p"
-	.string "But even now, I never take a break\n"
-	.string "from plotting strategy and combos.$"
+	.string "Fiuh…\p"
+	.string "Aku perlu istirahat sebentar setelah\n"
+	.string "beberapa pertarungan sengit…\p"
+	.string "Tapi bahkan sekarang, aku tak pernah\n"
+	.string "berhenti atur strategi dan combo.$"
 

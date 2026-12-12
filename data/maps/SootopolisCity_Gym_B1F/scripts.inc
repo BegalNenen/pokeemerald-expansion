@@ -52,132 +52,132 @@ SootopolisCity_Gym_B1F_EventScript_Daphne::
 	end
 
 SootopolisCity_Gym_B1F_Text_AndreaIntro:
-	.string "I'll show you the sublime techniques\n"
-	.string "I learned from our LEADER JUAN!$"
+	.string "Akan kutunjukkan teknik luhur\n"
+	.string "yang kupelajari dari JUAN!$"
 
 SootopolisCity_Gym_B1F_Text_AndreaDefeat:
-	.string "Please forgive me, JUAN…$"
+	.string "Maafkan aku, JUAN…$"
 
 SootopolisCity_Gym_B1F_Text_AndreaPostBattle:
-	.string "Watch what happens if you crack all\n"
-	.string "the floor tiles.$"
+	.string "Lihat apa yang terjadi kalau kamu\n"
+	.string "memecahkan semua ubin lantai.$"
 
 SootopolisCity_Gym_B1F_Text_CrissyIntro:
-	.string "You came all the way here, but you won't\n"
-	.string "get to see JUAN.\p"
-	.string "Not if you lose to me, you won't!$"
+	.string "Kamu jauh-jauh ke sini, tapi kamu\n"
+	.string "nggak akan bertemu JUAN.\p"
+	.string "Kalau kamu kalah dariku, nggak!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyDefeat:
-	.string "You're strong!\n"
-	.string "I was fooled by your cute looks!$"
+	.string "Kamu kuat!\n"
+	.string "Aku tertipu penampilan imutmu!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyPostBattle:
-	.string "You might be good enough to avoid\n"
-	.string "being wiped out in one hit by JUAN.$"
+	.string "Kamu mungkin cukup bagus untuk\n"
+	.string "nggak kalah sekali pukul dari JUAN.$"
 
 SootopolisCity_Gym_B1F_Text_DaphneIntro:
-	.string "The sight of JUAN conducting\n"
-	.string "a battle…\p"
-	.string "The very beauty of it compelled me to\n"
-	.string "become a TRAINER.$"
+	.string "Melihat JUAN memimpin\n"
+	.string "pertarungan…\p"
+	.string "Keindahannya membuatku ingin jadi\n"
+	.string "TRAINER.$"
 
 SootopolisCity_Gym_B1F_Text_DaphneDefeat:
-	.string "You battled with more beauty than\n"
-	.string "I could muster…$"
+	.string "Kamu bertarung lebih indah\n"
+	.string "daripadaku…$"
 
 SootopolisCity_Gym_B1F_Text_DaphnePostBattle:
-	.string "The grace you bring to battle is\n"
-	.string "fabulous.\p"
-	.string "Oh… I'm so fortunate to have found\n"
-	.string "POKéMON.$"
+	.string "Keanggunanmu dalam bertarung\n"
+	.string "luar biasa.\p"
+	.string "Oh… Aku beruntung sekali sudah\n"
+	.string "menemukan POKéMON.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieIntro:
-	.string "I should teach you how harsh battles\n"
-	.string "can be.$"
+	.string "Akan kuajari betapa kerasnya\n"
+	.string "pertarungan.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieDefeat:
 	.string "Oh.\n"
-	.string "You're strong.$"
+	.string "Kamu kuat.$"
 
 SootopolisCity_Gym_B1F_Text_ConniePostBattle:
-	.string "I'll tell you something good.\p"
-	.string "If you want to reach JUAN, you\n"
-	.string "need to walk on each floor tile once.$"
+	.string "Akan kuberi tahu hal bagus.\p"
+	.string "Kalau mau sampai ke JUAN, kamu\n"
+	.string "harus menginjak tiap ubin sekali.$"
 
 SootopolisCity_Gym_B1F_Text_BridgetIntro:
-	.string "The POKéMON GYM of the highest level\n"
-	.string "in the HOENN region…\p"
-	.string "That's the SOOTOPOLIS GYM.$"
+	.string "POKéMON GYM level tertinggi\n"
+	.string "di wilayah HOENN…\p"
+	.string "Itulah GYM SOOTOPOLIS.$"
 
 SootopolisCity_Gym_B1F_Text_BridgetDefeat:
-	.string "What a high level you are!$"
+	.string "Levelmu tinggi sekali!$"
 
 SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
-	.string "Rather than being satisfied by being\n"
-	.string "in a strong GYM, I imagine training in\l"
-	.string "other places will make you stronger.\l"
-	.string "But above all, it looks more fun.$"
+	.string "Daripada puas berada di GYM kuat,\n"
+	.string "kurasa berlatih di tempat lain\l"
+	.string "akan membuatmu lebih kuat.\l"
+	.string "Tapi yang utama, kelihatannya\nlebih seru.$"
 
 SootopolisCity_Gym_B1F_Text_OliviaIntro:
-	.string "I train my POKéMON together with\n"
+	.string "Aku berlatih POKéMON bersama\n"
 	.string "JUAN.\p"
-	.string "Don't think I'm a pushover.$"
+	.string "Jangan anggap aku enteng.$"
 
 SootopolisCity_Gym_B1F_Text_OliviaDefeat:
-	.string "I was beaten…$"
+	.string "Aku kalah…$"
 
 SootopolisCity_Gym_B1F_Text_OliviaPostBattle:
-	.string "I think you have potential.\n"
-	.string "Why don't you stay and train with us?$"
+	.string "Kurasa kamu punya potensi.\n"
+	.string "Kenapa nggak tinggal dan berlatih\nbersama kami?$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyIntro:
-	.string "A graceful glide across the ice while\n"
-	.string "crossing no lines…\p"
-	.string "A TRAINER putting on that performance\n"
-	.string "would be elegantly beautiful!$"
+	.string "Meluncur anggun di atas es tanpa\n"
+	.string "melewati garis…\p"
+	.string "TRAINER yang tampil begitu akan\n"
+	.string "terlihat sangat elegan!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyDefeat:
-	.string "Well, excuse me?!$"
+	.string "Nah, maaf ya?!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyPostBattle:
-	.string "This is really obvious, but how strong\n"
-	.string "you are as a TRAINER has nothing to do\l"
-	.string "with how young or old you are.$"
+	.string "Ini jelas sekali, tapi kuatnya\n"
+	.string "kamu sebagai TRAINER nggak ada\l"
+	.string "hubungannya dengan umurmu.$"
 
 SootopolisCity_Gym_B1F_Text_BethanyIntro:
-	.string "When I'm with my POKéMON, the time\n"
-	.string "flies by before you can say, “Oops!”$"
+	.string "Saat bersama POKéMON-ku, waktu\n"
+	.string "berlalu sebelum sempat bilang “Ups!”$"
 
 SootopolisCity_Gym_B1F_Text_BethanyDefeat:
-	.string "Oops!$"
+	.string "Ups!$"
 
 SootopolisCity_Gym_B1F_Text_BethanyPostBattle:
-	.string "I wish I could forget about lost causes\n"
-	.string "before I can manage an “Oops!”$"
+	.string "Andai aku bisa melupakan hal sia-sia\n"
+	.string "sebelum sempat bilang “Ups!”$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaIntro:
-	.string "I can battle with really rare POKéMON\n"
-	.string "if you'd like.$"
+	.string "Aku bisa bertarung dengan POKéMON\n"
+	.string "langka kalau kamu mau.$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaDefeat:
-	.string "Oh, there now! Did you have a good look\n"
-	.string "at my POKéMON?$"
+	.string "Oh, nah! Sudah puas melihat\n"
+	.string "POKéMON-ku?$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaPostBattle:
-	.string "I came to this GYM because JUAN\n"
-	.string "praised me for my darling POKéMON.\p"
-	.string "Oh, if only I'd met JUAN years ago\n"
-	.string "when I was younger…$"
+	.string "Aku datang ke GYM ini karena JUAN\n"
+	.string "memuji POKéMON kesayanganku.\p"
+	.string "Oh, andai aku bertemu JUAN bertahun\n"
+	.string "lalu saat aku lebih muda…$"
 
 SootopolisCity_Gym_B1F_Text_BriannaIntro:
-	.string "Giggle…\n"
-	.string "Your grim look is so charming.$"
+	.string "Hi hi…\n"
+	.string "Wajah murammu menawan sekali.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaDefeat:
-	.string "Oh, dear.\n"
-	.string "I went much too easy on you.$"
+	.string "Oh, astaga.\n"
+	.string "Aku terlalu lunak padamu.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaPostBattle:
-	.string "You couldn't lay a finger on JUAN,\n"
-	.string "I'm sure. Giggle…$"
+	.string "Kamu nggak akan bisa menyentuh\n"
+	.string "JUAN, aku yakin. Hi hi…$"
 

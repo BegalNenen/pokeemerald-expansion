@@ -20,27 +20,27 @@ MauvilleCity_House1_EventScript_ReceivedRockSmash::
 
 MauvilleCity_House1_Text_ImRockSmashDudeTakeThis:
 	.string "Woohoo!\p"
-	.string "I hear people call me the ROCK SMASH\n"
-	.string "GUY, but I find that sort of degrading.\p"
-	.string "I think I deserve a bit more respect,\n"
-	.string "like maybe the ROCK SMASH DUDE.\p"
+	.string "Kudengar orang memanggilku ROCK\n"
+	.string "SMASH GUY, tapi itu merendahkan.\p"
+	.string "Kurasa aku pantas lebih dihormati,\n"
+	.string "misalnya ROCK SMASH DUDE.\p"
 	.string "Woohoo!\p"
-	.string "Anyways, your POKéMON look pretty\n"
-	.string "strong.\p"
-	.string "I like that!\n"
-	.string "Here, take this HIDDEN MACHINE!$"
+	.string "Ngomong-ngomong, POKéMON-mu\n"
+	.string "terlihat cukup kuat.\p"
+	.string "Aku suka itu!\n"
+	.string "Ini, ambil HIDDEN MACHINE ini!$"
 
 MauvilleCity_House1_Text_ExplainRockSmash:
-	.string "That HM contains ROCK SMASH.\p"
-	.string "If you come across large boulders\n"
-	.string "that block your path…\p"
-	.string "Well, use that HM move and smash\n"
-	.string "them right out of your way!\p"
-	.string "Yes, sir! Smash rocks aside, I say!\n"
+	.string "HM itu berisi ROCK SMASH.\p"
+	.string "Kalau kau menemukan batu besar\n"
+	.string "yang menghalangi jalanmu…\p"
+	.string "Gunakan jurus HM itu dan hancurkan\n"
+	.string "batu itu dari jalanmu!\p"
+	.string "Ya! Hancurkan batu, kataku!\n"
 	.string "Woohoo!$"
 
 MauvilleCity_House1_Text_MonCanFlyOutOfSmashedRock:
-	.string "Oh, yes, if you smash a rock, a POKéMON\n"
-	.string "could come flying out of hiding.\p"
+	.string "Oh, ya, kalau kau hancurkan batu,\n"
+	.string "POKéMON bisa melompat keluar\ndari persembunyian.\p"
 	.string "Woohoo!$"
 

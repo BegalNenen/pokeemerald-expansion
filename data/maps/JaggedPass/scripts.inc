@@ -148,119 +148,119 @@ JaggedPass_EventScript_Autumn::
 	end
 
 JaggedPass_Text_EricIntro:
-	.string "MT. CHIMNEY's JAGGED PASS…\p"
-	.string "Now this is what I've always wanted\n"
-	.string "in a mountain.\p"
-	.string "This jagged bumpiness…\n"
-	.string "It rocks my soul!$"
+	.string "JAGGED PASS MT. CHIMNEY…\p"
+	.string "Inilah yang selalu kuinginkan\n"
+	.string "dari sebuah gunung.\p"
+	.string "Benjolan kasar ini…\n"
+	.string "Menggetarkan jiwaku!$"
 
 JaggedPass_Text_EricDefeat:
-	.string "Losing left me bitter!$"
+	.string "Kalah membuatku kesal!$"
 
 JaggedPass_Text_EricPostBattle:
-	.string "Yes, I did lose at POKéMON…\p"
-	.string "But, when it comes to the love of\n"
-	.string "the mountains, I have you beat!$"
+	.string "Ya, aku memang kalah POKéMON…\p"
+	.string "Tapi soal cinta pada\n"
+	.string "gunung, aku yang menang!$"
 
 JaggedPass_Text_DianaIntro:
-	.string "This place isn't your casual hike.\n"
-	.string "It's not suited for a picnic.$"
+	.string "Tempat ini bukan untuk jalan santai.\n"
+	.string "Tak cocok untuk piknik.$"
 
 JaggedPass_Text_DianaDefeat:
-	.string "Ohhh, no!\n"
-	.string "The ground is too bumpy…$"
+	.string "Ohhh, tidak!\n"
+	.string "Tanahnya terlalu bergelombang…$"
 
 JaggedPass_Text_DianaPostBattle:
-	.string "Did you know?\p"
-	.string "Some people cleverly ride their\n"
-	.string "bicycles up this horribly bumpy pass.$"
+	.string "Sudah tahu?\p"
+	.string "Ada orang yang dengan cerdik\n"
+	.string "naik sepeda di tanjakan kasar ini.$"
 
 JaggedPass_Text_DianaRegister:
-	.string "Will you ever be back in this area?\n"
-	.string "If you do return, I'd like a rematch.$"
+	.string "Mau kembali ke daerah ini lagi?\n"
+	.string "Kalau kembali, ayo tanding ulang.$"
 
 JaggedPass_Text_DianaRematchIntro:
-	.string "Picnics are fun wherever you go.\n"
-	.string "Just like POKéMON!$"
+	.string "Piknik itu seru di mana pun.\n"
+	.string "Sama seperti POKéMON!$"
 
 JaggedPass_Text_DianaRematchDefeat:
-	.string "I only lost because the ground is\n"
-	.string "too bumpy!$"
+	.string "Aku kalah cuma karena tanahnya\n"
+	.string "terlalu bergelombang!$"
 
 JaggedPass_Text_DianaPostRematch:
-	.string "I'll forget about losing and just\n"
-	.string "enjoy this bumpy hike.$"
+	.string "Lupakan kekalahan, nikmati saja\n"
+	.string "pendakian bergelombang ini.$"
 
 JaggedPass_Text_EthanIntro:
-	.string "JAGGED PASS is hard to walk on.\n"
-	.string "It's a good place for training.$"
+	.string "JAGGED PASS sulit dilalui.\n"
+	.string "Tempat yang bagus untuk latihan.$"
 
 JaggedPass_Text_EthanDefeat:
-	.string "It was all over while we were still\n"
-	.string "trying to find a good footing…$"
+	.string "Semua berakhir saat kami masih\n"
+	.string "mencari pijakan yang bagus…$"
 
 JaggedPass_Text_EthanPostBattle:
-	.string "If I had an ACRO BIKE, I'd be able to\n"
-	.string "jump ledges.$"
+	.string "Kalau punya ACRO BIKE, aku bisa\n"
+	.string "melompati tepian.$"
 
 JaggedPass_Text_EthanRegister:
-	.string "When I get more used to this bumpiness,\n"
-	.string "I'll be sure to win!\p"
-	.string "Can you register me in your POKéNAV?$"
+	.string "Kalau sudah terbiasa gelombang ini,\n"
+	.string "aku pasti menang!\p"
+	.string "Bisa daftarkan aku di POKéNAV?$"
 
 JaggedPass_Text_EthanRematchIntro:
-	.string "I got used to this bumpiness.\n"
-	.string "I sing while I climb now.$"
+	.string "Aku sudah terbiasa gelombang ini.\n"
+	.string "Sekarang aku bernyanyi sambil naik.$"
 
 JaggedPass_Text_EthanRematchDefeat:
-	.string "It's still not easy to battle on this\n"
-	.string "bumpy ground…$"
+	.string "Tetap saja bertarung di tanah\n"
+	.string "bergelombang ini tak mudah…$"
 
 JaggedPass_Text_EthanPostRematch:
-	.string "I should get an ACRO BIKE from RYDEL\n"
-	.string "in MAUVILLE CITY…$"
+	.string "Aku harus beli ACRO BIKE dari RYDEL\n"
+	.string "di MAUVILLE CITY…$"
 
 JaggedPass_Text_GruntIntro:
 	.string "Wah!\n"
-	.string "What are you doing here?\p"
-	.string "What am I doing in a place like this?\p"
-	.string "What business is it of yours?$"
+	.string "Apa yang kau lakukan di sini?\p"
+	.string "Apa yang aku lakukan di tempat ini?\p"
+	.string "Itu bukan urusanmu!$"
 
 JaggedPass_Text_GruntDefeat:
 	.string "Urrrgh…\p"
-	.string "I should've ducked into our HIDEOUT\n"
-	.string "right away…$"
+	.string "Harusnya aku langsung masuk\n"
+	.string "HIDEOUT kami…$"
 
 JaggedPass_Text_GoWhereverYouWant:
-	.string "Okay, oh-kay!\n"
-	.string "I admit it--you're strong!\p"
-	.string "Don't worry about me.\n"
-	.string "Go wherever you want!$"
+	.string "Oke, oke!\n"
+	.string "Kuakui--kau memang kuat!\p"
+	.string "Jangan khawatirkan aku.\n"
+	.string "Pergi ke mana pun kau mau!$"
 
 JaggedPass_Text_BoulderShakingInResponseToEmblem:
-	.string "Oh! This boulder is shaking in response\n"
-	.string "to the MAGMA EMBLEM!$"
+	.string "Oh! Batu besar ini bergetar karena\n"
+	.string "MAGMA EMBLEM!$"
 
 JaggedPass_Text_JulioIntro:
-	.string "Aiyeeh! It's awfully scary to shoot\n"
-	.string "down the mountain in one go!$"
+	.string "Aiyeeh! Menakutkan sekali meluncur\n"
+	.string "turun gunung sekaligus!$"
 
 JaggedPass_Text_JulioDefeat:
-	.string "I feel like I'm falling apart…$"
+	.string "Rasanya tubuhku mau rontok…$"
 
 JaggedPass_Text_JulioPostBattle:
-	.string "My bicycle bounced around so much,\n"
-	.string "my rear end's sore…$"
+	.string "Sepedaku terguncang begitu keras,\n"
+	.string "pantatku sakit…$"
 
 JaggedPass_Text_AutumnIntro:
-	.string "I climb this hill every day.\n"
-	.string "I have confidence in my strength!$"
+	.string "Aku naik bukit ini setiap hari.\n"
+	.string "Aku percaya pada kekuatanku!$"
 
 JaggedPass_Text_AutumnDefeat:
 	.string "Hmm…\n"
-	.string "What went wrong?$"
+	.string "Apa yang salah?$"
 
 JaggedPass_Text_AutumnPostBattle:
-	.string "What is that odd rock protrusion\n"
-	.string "a little up the hill from here?$"
+	.string "Tonjolan batu aneh apa itu\n"
+	.string "sedikit di atas bukit dari sini?$"
 

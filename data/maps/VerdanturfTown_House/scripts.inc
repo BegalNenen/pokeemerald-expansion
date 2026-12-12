@@ -10,16 +10,16 @@ VerdanturfTown_House_EventScript_Woman2::
 	end
 
 VerdanturfTown_House_Text_TrainersGatherAtPokemonLeague:
-	.string "Far away, deep in EVER GRANDE CITY,\n"
-	.string "is the POKéMON LEAGUE.\p"
-	.string "The TRAINERS who gather there are\n"
-	.string "all frighteningly well skilled.$"
+	.string "Jauh di sana, di EVER GRANDE CITY,\n"
+	.string "ada POKéMON LEAGUE.\p"
+	.string "TRAINER yang berkumpul di sana\n"
+	.string "semuanya terampil menakutkan.$"
 
 VerdanturfTown_House_Text_DefeatEliteFourInARow:
-	.string "In the POKéMON LEAGUE, I think the\n"
-	.string "rules say that you have to battle the\l"
-	.string "ELITE FOUR all in a row.\p"
-	.string "If you lose to any of them, you have\n"
-	.string "to begin your challenge again from the\l"
-	.string "first one.$"
+	.string "Di POKéMON LEAGUE, kurasa aturannya\n"
+	.string "harus melawan ELITE FOUR\l"
+	.string "berturut-turut.\p"
+	.string "Kalau kalah dari salah satu mereka,\n"
+	.string "tantangan harus dimulai lagi dari\l"
+	.string "yang pertama.$"
 

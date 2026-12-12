@@ -896,127 +896,127 @@ Route110_TrickHousePuzzle5_Movement_MechadollShake:
 	step_end
 
 Route110_TrickHousePuzzle5_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER} wrote down the secret code\n"
-	.string "on the door.\p"
-	.string "“TRICK MASTER is a genius.”\n"
+	.string "{PLAYER} menuliskan kode rahasia\n"
+	.string "di pintu.\p"
+	.string "“TRICK MASTER itu jenius.”\n"
 	.string "… … … … … … … …\p"
-	.string "The lock clicked open!$"
+	.string "Kuncinya terbuka dengan bunyi klik!$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 1 AM I!\p"
-	.string "IF YOU ANSWER QUIZZES CORRECTLY,\n"
-	.string "THEN YOU WILL GO TO MECHADOLL 5.\l"
-	.string "THEN YOU CAN OBTAIN THE SECRET CODE.$"
+	.string "KLIK-KLAK…\n"
+	.string "MECHADOLL 1 AKU INI!\p"
+	.string "JIKA KAU MENJAWAB KUIS DENGAN BENAR,\n"
+	.string "KAU AKAN PERGI KE MECHADOLL 5.\l"
+	.string "LALU KAU BISA MENDAPAT KODE RAHASIA.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz1:
-	.string "MECHADOLL 1 QUIZ.\p"
-	.string "One of these POKéMON is not found\n"
-	.string "on ROUTE 110. Which one is it?$"
+	.string "KUIS MECHADOLL 1.\p"
+	.string "Salah satu POKéMON ini tidak ada\n"
+	.string "di ROUTE 110. Yang mana?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz2:
-	.string "MECHADOLL 1 QUIZ.\p"
-	.string "One of these POKéMON is not of the\n"
-	.string "WATER type. Which one is it?$"
+	.string "KUIS MECHADOLL 1.\p"
+	.string "Salah satu POKéMON ini bukan tipe\n"
+	.string "WATER. Yang mana?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz3:
-	.string "MECHADOLL 1 QUIZ.\p"
-	.string "One of these POKéMON does not use\n"
-	.string "LEECH LIFE. Which one is it?$"
+	.string "KUIS MECHADOLL 1.\p"
+	.string "Salah satu POKéMON ini tidak\n"
+	.string "memakai LEECH LIFE. Yang mana?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough:
-	.string "CONGRATULATIONS. CORRECT YOU ARE.\n"
-	.string "GO THROUGH. PLEASE.$"
+	.string "SELAMAT. KAU BENAR.\n"
+	.string "SILAKAN LEWAT.$"
 
 Route110_TrickHousePuzzle5_Text_DisappointmentError:
-	.string "BZZZT. DISAPPOINTMENT.\n"
-	.string "ERROR.$"
+	.string "BZZZT. KECEWA.\n"
+	.string "SALAH.$"
 
 Route110_TrickHousePuzzle5_Text_Wahahahaha:
 	.string "WAHAHAHAHA! WAHAHAHAHA!\n"
-	.string "CLICKETY-CLACK!$"
+	.string "KLIK-KLAK!$"
 
 Route110_TrickHousePuzzle5_Text_WaitForNextChallenge:
-	.string "YOUR NEXT CHALLENGE WE WAIT FOR.$"
+	.string "TANTANGAN BERIKUTNYA\nKAMI TUNGGU KAU.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 2 AM I!\p"
-	.string "MECHADOLL 1'S QUIZ DIFFICULTY LEVEL\n"
-	.string "IS SET TOO LOW.$"
+	.string "KLIK-KLAK…\n"
+	.string "MECHADOLL 2 AKU INI!\p"
+	.string "TINGKAT KESULITAN KUIS MECHADOLL 1\n"
+	.string "TERLALU RENDAH.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1:
-	.string "MECHADOLL 2 QUIZ.\p"
-	.string "Which of these POKéMON did WALLY\n"
-	.string "borrow from your father?$"
+	.string "KUIS MECHADOLL 2.\p"
+	.string "POKéMON mana yang dipinjam WALLY\n"
+	.string "dari ayahmu?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz2:
-	.string "MECHADOLL 2 QUIZ.\p"
-	.string "Which of these POKéMON was chasing\n"
+	.string "KUIS MECHADOLL 2.\p"
+	.string "POKéMON mana yang mengejar\n"
 	.string "PROF. BIRCH?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz3:
-	.string "MECHADOLL 2 QUIZ.\p"
-	.string "Which of these POKéMON did TEAM AQUA\n"
-	.string "use in PETALBURG FOREST?$"
+	.string "KUIS MECHADOLL 2.\p"
+	.string "POKéMON mana yang dipakai\n"
+	.string "TEAM AQUA di PETALBURG FOREST?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 3 AM I!\p"
-	.string "MATTERS OF MONEY ARE MY SOLE FOCUS.$"
+	.string "KLIK-KLAK…\n"
+	.string "MECHADOLL 3 AKU INI!\p"
+	.string "URUSAN UANG FOKUS UTAMAKU.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz1:
-	.string "MECHADOLL 3 QUIZ.\p"
-	.string "Which costs more?\n"
-	.string "Three HARBOR MAILS or one BURN HEAL?$"
+	.string "KUIS MECHADOLL 3.\p"
+	.string "Mana yang lebih mahal?\n"
+	.string "Tiga HARBOR MAIL atau\nsatu BURN HEAL?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz2:
-	.string "MECHADOLL 3 QUIZ.\p"
-	.string "Sell one GREAT BALL and buy\n"
-	.string "one POTION. How much money remains?$"
+	.string "KUIS MECHADOLL 3.\p"
+	.string "Jual satu GREAT BALL dan beli\n"
+	.string "satu POTION. Berapa uang tersisa?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3:
-	.string "MECHADOLL 3 QUIZ.\p"
-	.string "Do one REPEL and SODA POP cost\n"
-	.string "more than one SUPER POTION?$"
+	.string "KUIS MECHADOLL 3.\p"
+	.string "Apakah satu REPEL dan SODA POP\n"
+	.string "lebih mahal dari satu SUPER POTION?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 4 THAT IS ME!\p"
-	.string "MY QUIZ IS AN OBJECT OF BEAUTY.$"
+	.string "KLIK-KLAK…\n"
+	.string "MECHADOLL 4 ITU AKU!\p"
+	.string "KUISKU ADALAH OBJEK KEINDAHAN.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1:
-	.string "MECHADOLL 4 QUIZ.\p"
-	.string "In SEASHORE HOUSE, were there more men\n"
-	.string "or women?$"
+	.string "KUIS MECHADOLL 4.\p"
+	.string "Di SEASHORE HOUSE, lebih banyak\n"
+	.string "pria atau wanita?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2:
-	.string "MECHADOLL 4 QUIZ.\p"
-	.string "In LAVARIDGE TOWN, were there more\n"
-	.string "elderly men or elderly women?$"
+	.string "KUIS MECHADOLL 4.\p"
+	.string "Di LAVARIDGE TOWN, lebih banyak\n"
+	.string "pria tua atau wanita tua?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3:
-	.string "MECHADOLL 4 QUIZ.\p"
-	.string "In the TRAINER'S SCHOOL, how many\n"
-	.string "girl students were there?$"
+	.string "KUIS MECHADOLL 4.\p"
+	.string "Di TRAINER'S SCHOOL, berapa\n"
+	.string "murid perempuan di sana?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 5 AM I!\p"
-	.string "THE MASTER'S BEST AND PROUDEST\n"
-	.string "ACHIEVEMENT AM I.$"
+	.string "KLIK-KLAK…\n"
+	.string "MECHADOLL 5 AKU INI!\p"
+	.string "AKU PENCAPAIAN TERBAIK SANG\n"
+	.string "MASTER DAN KEBANGGAANNYA.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz1:
-	.string "MECHADOLL 5 QUIZ.\p"
-	.string "In SLATEPORT's POKéMON FAN CLUB,\n"
-	.string "how many POKéMON were there?$"
+	.string "KUIS MECHADOLL 5.\p"
+	.string "Di POKéMON FAN CLUB SLATEPORT,\n"
+	.string "ada berapa POKéMON?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz2:
-	.string "MECHADOLL 5 QUIZ.\p"
-	.string "In FORTREE CITY, how many\n"
-	.string "tree houses were there?$"
+	.string "KUIS MECHADOLL 5.\p"
+	.string "Di FORTREE CITY, ada berapa\n"
+	.string "rumah pohon?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz3:
-	.string "MECHADOLL 5 QUIZ.\p"
-	.string "On the CYCLING ROAD, how many\n"
-	.string "TRIATHLETES were there?$"
+	.string "KUIS MECHADOLL 5.\p"
+	.string "Di CYCLING ROAD, ada berapa\n"
+	.string "TRIATHLETES?$"

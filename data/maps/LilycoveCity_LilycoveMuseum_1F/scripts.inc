@@ -159,133 +159,133 @@ LilycoveCity_LilycoveMuseum_1F_EventScript_FatMan::
 	end
 
 LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum:
-	.string "Welcome to LILYCOVE MUSEUM.\p"
-	.string "Please take the time to enjoy our\n"
-	.string "collection of fantastic artwork\l"
-	.string "featuring POKéMON.$"
+	.string "Selamat datang di LILYCOVE MUSEUM.\p"
+	.string "Silakan nikmati koleksi karya\n"
+	.string "seni fantastis kami yang\l"
+	.string "menampilkan POKéMON.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings:
-	.string "I'm the CURATOR of this MUSEUM of\n"
-	.string "fine arts.\p"
-	.string "It's heartening to see someone so\n"
-	.string "young as you in our MUSEUM.\p"
-	.string "Have you viewed our collection of\n"
-	.string "paintings already?$"
+	.string "Aku CURATOR MUSEUM seni rupa\n"
+	.string "ini.\p"
+	.string "Senang melihat orang semudamu\n"
+	.string "di MUSEUM kami.\p"
+	.string "Apakah kau sudah melihat koleksi\n"
+	.string "lukisan kami?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime:
-	.string "Ah, then let me not disturb you.\n"
-	.string "Please, do take your time.$"
+	.string "Ah, aku tidak akan mengganggu.\n"
+	.string "Silakan nikmati waktumu.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings:
-	.string "Oh? I do believe that you seem to\n"
-	.string "be a POKéMON TRAINER.\p"
-	.string "Have you an interest in paintings,\n"
-	.string "too?$"
+	.string "Oh? Aku rasa kau adalah\n"
+	.string "seorang TRAINER POKéMON.\p"
+	.string "Apakah kau juga tertarik pada\n"
+	.string "lukisan?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HonoredYoudVisitInSpiteOfThat:
-	.string "I see…\p"
-	.string "I'm honored that you would visit\n"
-	.string "us in spite of that.$"
+	.string "Begitu ya…\p"
+	.string "Aku terhormat kau mau berkunjung\n"
+	.string "meski begitu.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ExcellentCanYouComeWithMe:
-	.string "Ah, excellent!\n"
-	.string "You do like paintings!\p"
-	.string "Then, may I ask you to come with me?$"
+	.string "Ah, luar biasa!\n"
+	.string "Kau memang suka lukisan!\p"
+	.string "Kalau begitu, ikut aku, ya?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_VeryOldPainting:
-	.string "It's a very old painting.\n"
-	.string "The paint is peeling here and there.$"
+	.string "Ini lukisan yang sangat tua.\n"
+	.string "Catnya mengelupas di sana-sini.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_OddLandscapeFantasticScenery:
-	.string "It's an odd landscape with bizarre\n"
-	.string "and fantastic scenery.$"
+	.string "Ini pemandangan aneh dengan\n"
+	.string "suasana ganjil dan fantastis.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBeautifulWoman:
-	.string "It's a painting of a beautiful, smiling\n"
-	.string "woman with a POKéMON on her lap.$"
+	.string "Ini lukisan wanita cantik yang\n"
+	.string "tersenyum, POKéMON di pangkuannya.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfLegendaryPokemon:
-	.string "It's a painting of a legendary POKéMON\n"
-	.string "from long ago.\p"
-	.string "The artist painted this from\n"
-	.string "imagination.$"
+	.string "Ini lukisan POKéMON legendaris\n"
+	.string "dari masa lampau.\p"
+	.string "Senimannya melukis ini dari\n"
+	.string "imajinasi.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfGrassPokemon:
-	.string "It's a painting of GRASS POKéMON\n"
-	.string "swaying in a breeze.\p"
-	.string "They appear to be enjoying the wind's\n"
-	.string "gentle caress.$"
+	.string "Ini lukisan POKéMON tipe GRASS\n"
+	.string "bergoyang tertiup angin sepoi.\p"
+	.string "Mereka tampak menikmati belaian\n"
+	.string "lembut angin.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBerries:
-	.string "It's a delicious-looking painting\n"
-	.string "of BERRIES.\p"
-	.string "This painting could make you hungry!$"
+	.string "Ini lukisan BERRY yang kelihatan\n"
+	.string "lezat sekali.\p"
+	.string "Lukisan ini bisa membuat lapar!$"
 
 LilycoveCity_LilycoveMuseum_Text_BirdPokemonSculptureReplica:
-	.string "It's a replica of a famous sculpture.\p"
-	.string "It depicts an ancient BIRD POKéMON.$"
+	.string "Ini replika patung terkenal.\p"
+	.string "Ini menggambarkan POKéMON BIRD kuno.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_BigPokeBallCarvedFromStone:
-	.string "It's a big POKé BALL carved from\n"
-	.string "a black stone.\p"
-	.string "It was apparently used in festivals\n"
-	.string "in the olden days.$"
+	.string "Ini POKé BALL besar yang diukir\n"
+	.string "dari batu hitam.\p"
+	.string "Konon dulu dipakai dalam festival\n"
+	.string "zaman dahulu.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText:
-	.string "It's a huge stone tablet inscribed\n"
-	.string "with POKéMON and dense text in the\l"
-	.string "small characters of an ancient,\l"
-	.string "unreadable language.$"
+	.string "Ini lempeng batu besar bertuliskan\n"
+	.string "POKéMON dan teks padat dengan\l"
+	.string "huruf kecil bahasa kuno yang\l"
+	.string "tak terbaca.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_WorksOfMagnificence:
 	.string "Hmmm…\n"
-	.string "What works of great magnificence…$"
+	.string "Karya yang sungguh megah…$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MustntForgetLoveForFineArts:
-	.string "Battling with POKéMON is fun,\n"
-	.string "I'll grant you that.\p"
-	.string "But one mustn't forget our love for\n"
-	.string "the fine arts.$"
+	.string "Bertarung dengan POKéMON memang\n"
+	.string "seru, itu kuakui.\p"
+	.string "Tapi kita tak boleh melupakan\n"
+	.string "kecintaan pada seni rupa.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisMuseumIsInspiration:
-	.string "This ART MUSEUM… Well, you could\n"
-	.string "see many fantastic paintings.\p"
-	.string "And the CURATOR is a wonderful person.\p"
-	.string "Among artists like myself, this MUSEUM\n"
-	.string "is an inspiration.$"
+	.string "ART MUSEUM ini… Yah, banyak\n"
+	.string "lukisan fantastis bisa dilihat.\p"
+	.string "Dan CURATOR-nya orang yang hebat.\p"
+	.string "Di kalangan seniman sepertiku,\n"
+	.string "MUSEUM ini jadi inspirasi.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty:
-	.string "This lady is pretty!\n"
-	.string "She's like Mommy!$"
+	.string "Wanita ini cantik!\n"
+	.string "Mirip Mama!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable:
-	.string "This POKéMON is adorable!\n"
-	.string "Just like our little boy!$"
+	.string "POKéMON ini menggemaskan!\n"
+	.string "Seperti anak laki-laki kami!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HeardMuseumGotNewPaintings:
-	.string "I'd heard that this ART MUSEUM got\n"
-	.string "in some new paintings.\p"
-	.string "So, naturally I hurried over.\p"
-	.string "Are the new paintings up on\n"
-	.string "the second floor?$"
+	.string "Kudengar ART MUSEUM ini mendapat\n"
+	.string "lukisan-lukisan baru.\p"
+	.string "Jadi aku buru-buru datang ke sini.\p"
+	.string "Apa lukisan barunya ada di\n"
+	.string "lantai dua?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_CuratorHasBeenCheerful:
-	.string "Lately, the CURATOR has been\n"
-	.string "unusually cheerful.\p"
-	.string "I bet something good happened for him.\n"
-	.string "Definitely.$"
+	.string "Belakangan ini, CURATOR tampak\n"
+	.string "sangat ceria, tak seperti biasa.\p"
+	.string "Pasti ada hal baik terjadi padanya.\n"
+	.string "Pasti.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings:
-	.string "I aim to see many great paintings\n"
-	.string "here and learn from them.\p"
-	.string "I have this dream of one day having\n"
-	.string "my artwork exhibited here.$"
+	.string "Aku ingin melihat banyak lukisan\n"
+	.string "hebat di sini dan belajar darinya.\p"
+	.string "Impianku, suatu hari karyaku\n"
+	.string "dipamerkan di sini.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination:
-	.string "The ART MUSEUM has become a favorite\n"
-	.string "tourist destination.\p"
-	.string "It's great for LILYCOVE…\n"
-	.string "No, great for the HOENN region!\p"
-	.string "This is what I've heard--a lone TRAINER\n"
-	.string "procured all the paintings upstairs.$"
+	.string "ART MUSEUM ini jadi tujuan wisata\n"
+	.string "favorit.\p"
+	.string "Ini bagus untuk LILYCOVE…\n"
+	.string "Bukan, bagus untuk wilayah HOENN!\p"
+	.string "Kudengar--seorang TRAINER sendirian\n"
+	.string "mengumpulkan semua lukisan di atas.$"
 

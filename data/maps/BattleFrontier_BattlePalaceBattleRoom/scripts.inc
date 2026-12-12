@@ -441,134 +441,134 @@ BattleFrontier_BattlePalaceBattleRoom_Movement_SpenserEnter:
 	step_end
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons:
-	.string "Excellent…\n"
-	.string "Let me restore your POKéMON.$"
+	.string "Luar biasa…\n"
+	.string "Biar saya pulihkan POKéMON Anda.$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent:
-	.string "The 2nd opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Lawan ke-2 berikutnya.\n"
+	.string "Anda siap?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor3rdOpponent:
-	.string "The 3rd opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Lawan ke-3 berikutnya.\n"
+	.string "Anda siap?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor4thOpponent:
-	.string "The 4th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Lawan ke-4 berikutnya.\n"
+	.string "Anda siap?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor5thOpponent:
-	.string "The 5th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Lawan ke-5 berikutnya.\n"
+	.string "Anda siap?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor6thOpponent:
-	.string "The 6th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Lawan ke-6 berikutnya.\n"
+	.string "Anda siap?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor7thOpponent:
-	.string "The 7th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Lawan ke-7 berikutnya.\n"
+	.string "Anda siap?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SaveAndQuitGame:
-	.string "Would you like to save and quit\n"
-	.string "the game?$"
+	.string "Maukah Anda menyimpan dan keluar\n"
+	.string "dari permainan?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_WishToQuitChallenge:
-	.string "Do you wish to quit your challenge?$"
+	.string "Anda ingin mengakhiri tantangan?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SavingData:
-	.string "Saving the data.\n"
-	.string "Have patience…$"
+	.string "Menyimpan data.\n"
+	.string "Mohon bersabar…$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_RecordLastMatch:
-	.string "Do you wish to record your latest\n"
-	.string "match on your FRONTIER PASS?$"
+	.string "Maukah Anda mencatat pertandingan\n"
+	.string "terakhir di FRONTIER PASS Anda?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ChallengingPalaceMaven:
-	.string "And now…\p"
-	.string "By winning consistently, you have\n"
-	.string "earned the privilege of challenging\l"
-	.string "our master, the PALACE MAVEN…$"
+	.string "Dan sekarang…\p"
+	.string "Dengan menang terus, Anda berhak\n"
+	.string "menantang guru kami, PALACE\l"
+	.string "MAVEN…$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven:
-	.string "I shall send for the PALACE MAVEN.\n"
-	.string "Are you ready?$"
+	.string "Saya akan memanggil PALACE MAVEN.\n"
+	.string "Anda siap?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser:
-	.string "Let great fanfare announce the arrival\n"
-	.string "of the PALACE MAVEN, SPENSER!$"
+	.string "Biar fanfare meriah menyambut\n"
+	.string "kedatangan PALACE MAVEN, SPENSER!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro:
-	.string "SPENSER: My physical being is with\n"
-	.string "POKéMON always!\p"
-	.string "My heart beats as one with\n"
-	.string "POKéMON always!\p"
-	.string "Young one of a TRAINER!\n"
-	.string "Do you believe in your POKéMON?\p"
-	.string "Can you believe them through\n"
-	.string "and through?\p"
-	.string "If your bonds of trust are frail,\n"
-	.string "you will never beat my brethren!$"
+	.string "SPENSER: Tubuhku selalu bersama\n"
+	.string "POKéMON!\p"
+	.string "Hatiku berdetak seirama dengan\n"
+	.string "POKéMON selalu!\p"
+	.string "Wahai TRAINER muda!\n"
+	.string "Apa kau percaya pada POKéMON-mu?\p"
+	.string "Bisakah kau percaya mereka\n"
+	.string "sepenuhnya?\p"
+	.string "Jika ikatan kepercayaanmu rapuh,\n"
+	.string "kau tidak akan kalahkan saudaraku!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons:
-	.string "The bond you share with your POKéMON!\n"
-	.string "Prove it to me here!$"
+	.string "Ikatanmu dengan POKéMON-mu!\n"
+	.string "Buktikan padaku di sini!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle:
 	.string "SPENSER: Gwahahah!\p"
-	.string "Hah, you never fell for my bluster!\n"
-	.string "Sorry for trying that stunt!\p"
-	.string "Here!\n"
-	.string "Bring me the thing!$"
+	.string "Hah, kau tidak termakan gertakanku!\n"
+	.string "Maaf sudah mencoba tipuan itu!\p"
+	.string "Ini!\n"
+	.string "Ambilkan bendanya!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetsSeeFrontierPass:
-	.string "My, my, if only you could maintain that\n"
-	.string "facade of distinguished authority…\p"
-	.string "Here!\n"
-	.string "Let's see your FRONTIER PASS!$"
+	.string "Aduh, andai saja sikap berwibawa\n"
+	.string "itu bisa dipertahankan…\p"
+	.string "Ini!\n"
+	.string "Coba kulihat FRONTIER PASS-mu!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol:
-	.string "The Spirits Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "Spirits Symbol dicap di\n"
+	.string "FRONTIER PASS!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime:
-	.string "SPENSER: Your POKéMON's eyes are \n"
-	.string "truly clear and unclouded.\p"
-	.string "I will eagerly await the next\n"
-	.string "opportunity to see you.$"
+	.string "SPENSER: Mata POKéMON-mu \n"
+	.string "sungguh jernih, tidak keruh.\p"
+	.string "Aku akan menanti kesempatan\n"
+	.string "berikutnya untuk bertemu kau.$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserThisTimeWontHoldBack:
 	.string "SPENSER: Gwahahah!\n"
-	.string "You've battled your way up again?\p"
-	.string "You must have developed a truly\n"
-	.string "formidable bond with your POKéMON.\p"
-	.string "So be it!\p"
-	.string "This time, I won't bluster or hold back.\n"
-	.string "This time, there's no fooling around.\p"
-	.string "Ready now?\n"
-	.string "Prepare to lose!$"
+	.string "Kau sudah bertarung naik lagi?\p"
+	.string "Kau pasti sudah membangun ikatan\n"
+	.string "yang sangat kuat dengan POKéMON-mu.\p"
+	.string "Baiklah!\p"
+	.string "Kali ini, aku tidak menggertak\n"
+	.string "dan tidak menahan diri atau menipu.\p"
+	.string "Sudah siap?\n"
+	.string "Bersiaplah kalah!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah:
 	.string "… … …Kaaah!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable:
-	.string "SPENSER: Well, that was some display!\n"
-	.string "Even fully unleashed, my brethren\l"
-	.string "could not overpower you.\p"
-	.string "Your team spirit is truly admirable!\p"
-	.string "Here!\n"
-	.string "Bring me that thing, will you?$"
+	.string "SPENSER: Wah, penampilan hebat!\n"
+	.string "Bahkan saat dilepas sepenuhnya,\l"
+	.string "saudaraku tidak bisa kalahkan kau.\p"
+	.string "Semangat timmu sungguh hebat!\p"
+	.string "Ini!\n"
+	.string "Ambilkan benda itu, ya?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_HurryWithFrontierPass:
-	.string "My, my, if only you could maintain\n"
-	.string "a certain level of decorum…\p"
-	.string "Gaaah, here!\n"
-	.string "Hurry with that FRONTIER PASS, you!$"
+	.string "Aduh, andai saja sikap sopan itu\n"
+	.string "bisa dipertahankan sedikit…\p"
+	.string "Gaaah, ini!\n"
+	.string "Cepat, FRONTIER PASS itu!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpiritsSymbolTookGoldenShine:
-	.string "The Spirits Symbol took on\n"
-	.string "a golden shine!$"
+	.string "Spirits Symbol bersinar\n"
+	.string "keemasan!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserComeSeeMeAgain:
 	.string "SPENSER: Gwahahah!\p"
-	.string "Come see me time and again!\n"
-	.string "My brethren and I will be waiting!$"
+	.string "Datanglah lagi dan lagi!\n"
+	.string "Aku dan saudaraku akan menunggu!$"

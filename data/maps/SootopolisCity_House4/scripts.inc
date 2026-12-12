@@ -20,19 +20,19 @@ SootopolisCity_House4_EventScript_Azumarill::
 	end
 
 SootopolisCity_House4_Text_AncientTreasuresWaitingInSea:
-	.string "Listen up, and I'll tell you something\n"
-	.string "good.\p"
-	.string "There's supposed to be an ancient\n"
-	.string "ruin in the sea around here.\p"
-	.string "There could be treasures just waiting\n"
-	.string "to be discovered down there.$"
+	.string "Dengar, akan kuceritakan hal\n"
+	.string "bagus.\p"
+	.string "Konon ada reruntuhan kuno di laut\n"
+	.string "sekitar sini.\p"
+	.string "Mungkin ada harta karun menunggu\n"
+	.string "ditemukan di bawah sana.$"
 
 SootopolisCity_House4_Text_StrollUnderwaterWithPokemon:
-	.string "Ancient treasures…\p"
-	.string "It would be nice if they existed, but\n"
-	.string "even if they didn't, it would be so\l"
-	.string "beautiful to take an underwater\l"
-	.string "stroll with my POKéMON.$"
+	.string "Harta kuno…\p"
+	.string "Akan menyenangkan kalau ada, tapi\n"
+	.string "meski tak ada, akan sangat indah\l"
+	.string "berjalan-jalan di bawah air\l"
+	.string "bersama POKéMON-ku.$"
 
 SootopolisCity_House4_Text_Azumarill:
 	.string "AZUMARILL: Marurii.$"
