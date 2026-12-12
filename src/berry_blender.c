@@ -891,7 +891,7 @@ static const u8 sBlackPokeblockFlavorFlags[] = {
 
 static const u8 sJPText_GoodTvReady[] = _("\nTV bagus telah dibuat "); // Unused
 static const u8 sJPText_BadTvReady[] = _("\nTV jelek telah dibuat "); // Unused
-static const u8 sJPText_Flavors[][5] = {_("pedas"), _("sepat"), _("manis"), _("pahit"), _("asam")}; // Unused
+static const u8 sJPText_Flavors[][5] = {_("からい"), _("しぶい"), _("あまい"), _("にがい"), _("すっぱい")}; // Unused
 
 static const u8 sUnused[] = {
     6, 6, 6, 6, 5,
