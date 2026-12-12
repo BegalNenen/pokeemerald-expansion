@@ -11118,7 +11118,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             "Sebenarnya tiga Magnemite yang\n"
             "terhubung magnetisme. Gelombang\n"
             "radio kuatnya menaikkan suhu\n"
-            "3,6°F dalam radius 3.300 kaki."),
+            "3,6 derajatF dalam radius 3.300 kaki."),
         .pokemonScale = 292,
         .pokemonOffset = 1,
         .trainerScale = 256,

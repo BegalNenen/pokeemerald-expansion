@@ -36427,7 +36427,7 @@
 54770|Sebenarnya tiga Magnemite yang\n
 54771|terhubung magnetisme. Gelombang\n
 54772|radio kuatnya menaikkan suhu\n
-54773|3,6°F dalam radius 3.300 kaki.
+54773|3,6 derajatF dalam radius 3.300 kaki.
 54775|Area Magnet
 54776|Saat melesat di langit, Pokémon\n
 54777|ini tampaknya menerima sinyal\n
