@@ -25,18 +25,18 @@ VerdanturfTown_PokemonCenter_1F_EventScript_ExpertM::
 	end
 
 VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon:
-	.string "Seseorang belum bisa disebut\n"
-	.string "TRAINER sejati kalau tak percaya\l"
-	.string "pada POKéMON-nya.\p"
-	.string "Hanya orang yang bisa percaya pada\n"
-	.string "POKéMON yang bertarung bersamanya\l"
-	.string "yang bisa menang sampai akhir.$"
+	.string "You can't consider yourself a real\n"
+	.string "TRAINER if you don't have faith\l"
+	.string "in your POKéMON.\p"
+	.string "Only those people who can believe\n"
+	.string "in their battling POKéMON can win\l"
+	.string "through to the very end.$"
 
 VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent:
-	.string "Alasan orang mengunjungi\n"
+	.string "The reason why anyone would visit\n"
 	.string "VERDANTURF…\p"
-	.string "Itu BATTLE TENT. Tak perlu\n"
-	.string "dikatakan lagi.\p"
-	.string "Atau ada seseorang di sini yang\n"
-	.string "ingin ditemui?$"
+	.string "It's the BATTLE TENT. It goes without\n"
+	.string "saying.\p"
+	.string "Or is there somebody here that you\n"
+	.string "came to see?$"
 

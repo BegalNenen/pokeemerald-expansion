@@ -42,40 +42,40 @@ FortreeCity_House2_EventScript_WrongGuess::
 	end
 
 FortreeCity_House2_Text_HiddenPowersArousedByNature:
-	.string "Manusia… POKéMON…\p"
-	.string "Kekuatan tersembunyi mereka bangkit\n"
-	.string "saat hidup di lingkungan alami…$"
+	.string "People… POKéMON…\p"
+	.string "Their hidden powers are aroused by\n"
+	.string "living in natural environments…$"
 
 FortreeCity_House2_Text_CoinInWhichHand:
-	.string "Biar aku lihat apakah kekuatan\n"
-	.string "tersembunyi kamu sudah bangkit…\p"
-	.string "Aku memegang koin di tanganku.\p"
-	.string "Sekarang, katakan, apa koinnya\n"
-	.string "kusembunyikan di tangan kanan?\natau di kiri?$"
+	.string "Let this old woman see if your hidden\n"
+	.string "power has awoken…\p"
+	.string "I hold a coin in my hand.\p"
+	.string "Now, tell me, have I palmed it in\n"
+	.string "the right hand? Or in the left?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand:
-	.string "Oh! Ya, benar!\p"
-	.string "Kita coba lagi.\p"
-	.string "Di tangan mana koin kusembunyikan?\n"
-	.string "Kanan atau kiri?$"
+	.string "Oh! Yes, correct!\p"
+	.string "We shall try again.\p"
+	.string "In which hand have I palmed the coin?\n"
+	.string "The right or left?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand2:
-	.string "Oh! Ya, benar!\p"
-	.string "Kita coba lagi.\p"
-	.string "Di tangan mana koin kusembunyikan?\n"
-	.string "Kanan atau kiri?$"
+	.string "Oh! Yes, correct!\p"
+	.string "We shall try again.\p"
+	.string "In which hand have I palmed the coin?\n"
+	.string "The right or left?$"
 
 FortreeCity_House2_Text_YourHiddenPowerHasAwoken:
-	.string "Oh! Hebat!\n"
-	.string "Kekuatan tersembunyi kamu bangkit!\p"
-	.string "Ini, ambil dan bangkitkan kekuatan\n"
-	.string "tersembunyi POKéMON kamu.$"
+	.string "Oh! Splendid!\n"
+	.string "Your hidden power has awoken!\p"
+	.string "Here, take this and awaken the hidden\n"
+	.string "power of your POKéMON.$"
 
 FortreeCity_House2_Text_ExplainHiddenPower:
-	.string "HIDDEN POWER adalah jurus yang\n"
-	.string "berubah mengikuti POKéMON.$"
+	.string "HIDDEN POWER is a move that changes\n"
+	.string "with the POKéMON.$"
 
 FortreeCity_House2_Text_YouGuessedWrong:
-	.string "Nggak, sayang sekali.\n"
-	.string "Tebakan kamu salah.$"
+	.string "No, too bad.\n"
+	.string "You guessed wrong.$"
 

@@ -37,22 +37,22 @@ MossdeepCity_Mart_EventScript_Sailor::
 	end
 
 MossdeepCity_Mart_Text_ReviveIsFantastic:
-	.string "REVIVE itu fantastis!\p"
-	.string "Berikan ke POKéMON yang pingsan,\n"
-	.string "dan POKéMON itu akan bangkit.\p"
-	.string "Tapi hati-hati, REVIVE tak\n"
-	.string "memulihkan PP jurus yang habis.$"
+	.string "REVIVE is fantastic!\p"
+	.string "Give it to a fainted POKéMON,\n"
+	.string "and the POKéMON will arise.\p"
+	.string "But be careful, REVIVE doesn't restore\n"
+	.string "the used-up PP of moves.$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:
-	.string "MAX REPEL menjauhkan POKéMON lemah.\p"
-	.string "Dari semua semprotan REPEL, ini\n"
-	.string "yang paling lama bertahan.$"
+	.string "MAX REPEL keeps all weak POKéMON away.\p"
+	.string "Out of all the REPEL sprays, it lasts\n"
+	.string "the longest.$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
-	.string "NET BALL dan DIVE BALL adalah POKé\n"
-	.string "BALL langka buatan MOSSDEEP saja.\p"
-	.string "NET BALL efektif melawan POKéMON\n"
-	.string "tipe BUG dan tipe WATER.\p"
-	.string "DIVE BALL paling bagus untuk POKéMON\n"
-	.string "di dasar laut.$"
+	.string "The NET and DIVE BALLS are rare POKé\n"
+	.string "BALLS that are only made in MOSSDEEP.\p"
+	.string "A NET BALL is effective against\n"
+	.string "BUG-type and WATER-type POKéMON.\p"
+	.string "A DIVE BALL works best on POKéMON\n"
+	.string "at the bottom of the sea.$"
 

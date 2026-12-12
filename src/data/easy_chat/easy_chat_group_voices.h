@@ -55,7 +55,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_UH_OH)] =
     {
-        .text = COMPOUND_STRING("WADUH"),
+        .text = COMPOUND_STRING("UH-OH"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_AGREE),
         .enabled = TRUE,
     },
@@ -79,7 +79,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_NOPE)] =
     {
-        .text = COMPOUND_STRING("TIDAK"),
+        .text = COMPOUND_STRING("NOPE"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_AWW),
         .enabled = TRUE,
     },
@@ -109,37 +109,37 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_WOW)] =
     {
-        .text = COMPOUND_STRING("WAH"),
+        .text = COMPOUND_STRING("WOW"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_EHEHE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_GIGGLE)] =
     {
-        .text = COMPOUND_STRING("CEKIKIKAN"),
+        .text = COMPOUND_STRING("GIGGLE"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FUFUFU),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SIGH)] =
     {
-        .text = COMPOUND_STRING("DESAH"),
+        .text = COMPOUND_STRING("SIGH"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GIGGLE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_UNBELIEVABLE)] =
     {
-        .text = COMPOUND_STRING("TAK TERPERCAYA"),
+        .text = COMPOUND_STRING("UNBELIEVABLE"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GRAAAH),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CRIES)] =
     {
-        .text = COMPOUND_STRING("MENANGIS"),
+        .text = COMPOUND_STRING("CRIES"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GWAH),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_AGREE)] =
     {
-        .text = COMPOUND_STRING("SETUJU"),
+        .text = COMPOUND_STRING("AGREE"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GWAHAHAHA),
         .enabled = TRUE,
     },
@@ -151,7 +151,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_CRY)] =
     {
-        .text = COMPOUND_STRING("TANGIS"),
+        .text = COMPOUND_STRING("CRY"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HAHAHA),
         .enabled = TRUE,
     },
@@ -169,7 +169,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_OH_YEAH)] =
     {
-        .text = COMPOUND_STRING("OH, YA"),
+        .text = COMPOUND_STRING("OH, YEAH"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HEHEHE),
         .enabled = TRUE,
     },
@@ -181,19 +181,19 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_OOPS)] =
     {
-        .text = COMPOUND_STRING("UPS"),
+        .text = COMPOUND_STRING("OOPS"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HMM),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SHOCKED)] =
     {
-        .text = COMPOUND_STRING("TERKEJUT"),
+        .text = COMPOUND_STRING("SHOCKED"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HOHOHO),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_EEK)] =
     {
-        .text = COMPOUND_STRING("IIIH"),
+        .text = COMPOUND_STRING("EEK"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HUMPH),
         .enabled = TRUE,
     },
@@ -217,7 +217,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_TCH)] =
     {
-        .text = COMPOUND_STRING("CIH"),
+        .text = COMPOUND_STRING("TCH"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MUFUFU),
         .enabled = TRUE,
     },
@@ -235,7 +235,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_YUP)] =
     {
-        .text = COMPOUND_STRING("YA"),
+        .text = COMPOUND_STRING("YUP"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_OH_DEAR),
         .enabled = TRUE,
     },
@@ -271,13 +271,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_SNORT)] =
     {
-        .text = COMPOUND_STRING("MENDENGUS"),
+        .text = COMPOUND_STRING("SNORT"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_OOPS),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_HUMPH)] =
     {
-        .text = COMPOUND_STRING("HMPH"),
+        .text = COMPOUND_STRING("HUMPH"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SHOCKED),
         .enabled = TRUE,
     },
@@ -307,7 +307,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_OH_DEAR)] =
     {
-        .text = COMPOUND_STRING("YA AMPUN"),
+        .text = COMPOUND_STRING("OH, DEAR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_UH_OH),
         .enabled = TRUE,
     },
@@ -331,13 +331,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_OH_KAY)] =
     {
-        .text = COMPOUND_STRING("OKE"),
+        .text = COMPOUND_STRING("OH-KAY"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_WAHAHAHA),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_OKAY)] =
     {
-        .text = COMPOUND_STRING("OKE"),
+        .text = COMPOUND_STRING("OKAY"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_WAY),
         .enabled = TRUE,
     },
@@ -349,7 +349,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_YAY)] =
     {
-        .text = COMPOUND_STRING("HORE"),
+        .text = COMPOUND_STRING("YAY"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_WOW),
         .enabled = TRUE,
     },
@@ -361,7 +361,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_WOWEE)] =
     {
-        .text = COMPOUND_STRING("WAW"),
+        .text = COMPOUND_STRING("WOWEE"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_WROOOAAR_EXCL),
         .enabled = TRUE,
     },

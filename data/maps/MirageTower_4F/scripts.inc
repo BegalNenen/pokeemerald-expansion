@@ -59,20 +59,20 @@ MirageTower_4F_EventScript_CollapseMirageTower::
 	end
 
 MirageTower_4F_Text_TakeRootFossil:
-	.string "Kamu menemukan ROOT FOSSIL.\p"
-	.string "Jika FOSSIL ini diambil, tanah di\n"
-	.string "sekitarnya mungkin akan runtuh…\p"
-	.string "Tetap ambil ROOT FOSSIL?$"
+	.string "You found the ROOT FOSSIL.\p"
+	.string "If this FOSSIL is taken, the ground\n"
+	.string "around it will likely crumble away…\p"
+	.string "Take the ROOT FOSSIL anyway?$"
 
 MirageTower_4F_Text_LeftRootFossilAlone:
-	.string "{PLAYER} membiarkan ROOT FOSSIL itu.$"
+	.string "{PLAYER} left the ROOT FOSSIL alone.$"
 
 MirageTower_4F_Text_TakeClawFossil:
-	.string "Kamu menemukan CLAW FOSSIL.\p"
-	.string "Jika FOSSIL ini diambil, tanah di\n"
-	.string "sekitarnya mungkin akan runtuh…\p"
-	.string "Tetap ambil CLAW FOSSIL?$"
+	.string "You found the CLAW FOSSIL.\p"
+	.string "If this FOSSIL is taken, the ground\n"
+	.string "around it will likely crumble away…\p"
+	.string "Take the CLAW FOSSIL anyway?$"
 
 MirageTower_4F_Text_LeaveClawFossilAlone:
-	.string "{PLAYER} membiarkan CLAW FOSSIL itu.$"
+	.string "{PLAYER} left the CLAW FOSSIL alone.$"
 

@@ -135,185 +135,185 @@ FortreeCity_Gym_EventScript_GymStatue::
 	end
 
 FortreeCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, apa kabar, calon\n"
-	.string "CHAMPION {PLAYER}?\p"
-	.string "KETUA GYM FORTREE, WINONA, adalah\n"
-	.string "ahli POKéMON tipe FLYING.\p"
-	.string "Dia menunggu di belakang GYM ini,\n"
-	.string "di balik pintu berputar.\p"
-	.string "Dia menunggu penantang baru yang\n"
-	.string "mencoba mengepakkan sayap!\p"
-	.string "Oke, semangat!$"
+	.string "Yo, how's it going, CHAMPION-\n"
+	.string "bound {PLAYER}?\p"
+	.string "FORTREE GYM LEADER WINONA is\n"
+	.string "a master of FLYING-type POKéMON.\p"
+	.string "She's waiting at the back of this GYM,\n"
+	.string "behind the rotating doors.\p"
+	.string "She's waiting for new challengers\n"
+	.string "who are trying to take wing!\p"
+	.string "Okay, go for it!$"
 
 FortreeCity_Gym_Text_GymGuidePostVictory:
-	.string "Kau berhasil!\n"
-	.string "Kau sudah lepas landas!$"
+	.string "You did it!\n"
+	.string "You've achieved liftoff!$"
 
 FortreeCity_Gym_Text_JaredIntro:
-	.string "Saksikan gaya bertarung elegan\n"
-	.string "POKéMON BIRD!$"
+	.string "Behold the elegant battle style of\n"
+	.string "BIRD POKéMON!$"
 
 FortreeCity_Gym_Text_JaredDefeat:
-	.string "Hebat…\n"
-	.string "Kuat sekali…$"
+	.string "You…\n"
+	.string "You're strong…$"
 
 FortreeCity_Gym_Text_JaredPostBattle:
-	.string "TRAINER harus pintar menghadapi\n"
-	.string "kejadian tak terduga.\p"
-	.string "Apa kepintaran itu cukup untuk\n"
-	.string "mencapai LEADER kami?$"
+	.string "A TRAINER has to be smart to keep\n"
+	.string "up with unexpected turns of events.\p"
+	.string "Do you have the smarts to get to\n"
+	.string "our LEADER?$"
 
 FortreeCity_Gym_Text_EdwardoIntro:
-	.string "Pecinta POKéMON BIRD bercita-cita\n"
-	.string "bergabung dengan GYM ini.\p"
-	.string "Sebagai anggota FORTREE GYM,\n"
-	.string "aku tidak boleh kalah!$"
+	.string "The lovers of BIRD POKéMON aspire\n"
+	.string "to join this GYM.\p"
+	.string "As a member of the FORTREE GYM,\n"
+	.string "I'm not allowed to lose!$"
 
 FortreeCity_Gym_Text_EdwardoDefeat:
-	.string "Bebannya terlalu berat untuk\n"
-	.string "kutanggung…$"
+	.string "It was too much of a load for me\n"
+	.string "to bear…$"
 
 FortreeCity_Gym_Text_EdwardoPostBattle:
-	.string "Dunia ini luas, dan ada banyak\n"
-	.string "TRAINER tangguh tak terhitung.\p"
-	.string "Aku akan terus berlatih dan\n"
-	.string "menjadi lebih kuat lagi.$"
+	.string "The world is huge, and there are\n"
+	.string "countless tough TRAINERS.\p"
+	.string "I'm going to keep training and make\n"
+	.string "myself even stronger.$"
 
 FortreeCity_Gym_Text_FlintIntro:
-	.string "WINONA, KETUA GYM kami, tidak\n"
-	.string "perlu turun tangan untuk ini!\p"
-	.string "Aku saja sudah lebih dari cukup!$"
+	.string "There's no need for WINONA, our GYM\n"
+	.string "LEADER, to deal with you!\p"
+	.string "I'm plenty good enough for you!$"
 
 FortreeCity_Gym_Text_FlintDefeat:
-	.string "WINONA, aku…\n"
-	.string "Aku kalah!$"
+	.string "WINONA, I…\n"
+	.string "I lost!$"
 
 FortreeCity_Gym_Text_FlintPostBattle:
-	.string "WINONA imut dan kuat.\n"
-	.string "Dia LEADER yang paling hebat!\p"
-	.string "Tersipu…$"
+	.string "WINONA is cute and she's strong.\n"
+	.string "She's the ultimate LEADER!\p"
+	.string "Blush…$"
 
 FortreeCity_Gym_Text_AshleyIntro:
-	.string "WINONA mengajariku secara pribadi!\n"
-	.string "Aku tidak mudah dikalahkan!$"
+	.string "WINONA taught me personally!\n"
+	.string "You can't beat me easily!$"
 
 FortreeCity_Gym_Text_AshleyDefeat:
-	.string "Aku dikalahkan…$"
+	.string "I was beaten…$"
 
 FortreeCity_Gym_Text_AshleyPostBattle:
-	.string "Berkat WINONA, warga FORTREE bisa\n"
-	.string "hidup tanpa rasa takut.$"
+	.string "Thanks to WINONA, the people of\n"
+	.string "FORTREE can live without fear.$"
 
 FortreeCity_Gym_Text_HumbertoIntro:
-	.string "Saat WINONA bertarung, wajahnya\n"
-	.string "bersinar dengan tekad yang indah…\p"
-	.string "Kesempatan melihat pemandangan\n"
-	.string "indah itu tidak akan kuberikan!$"
+	.string "When WINONA takes to battle, her face\n"
+	.string "shines with beautiful determination…\p"
+	.string "I'm not letting you witness that\n"
+	.string "lovely sight!$"
 
 FortreeCity_Gym_Text_HumbertoDefeat:
 	.string "Urk!\n"
-	.string "Ternyata tidak bisa kuhentikan.$"
+	.string "I couldn't stop you.$"
 
 FortreeCity_Gym_Text_HumbertoPostBattle:
-	.string "Hati-hati!\n"
-	.string "Jangan terdistraksi menatap WINONA\l"
-	.string "atau akan jatuh berdebam!$"
+	.string "You'd better watch it!\n"
+	.string "Don't get distracted staring at WINONA\l"
+	.string "or you'll go crashing down in a heap!$"
 
 FortreeCity_Gym_Text_DariusIntro:
-	.string "Perlu diketahui, ada bermacam-macam\n"
-	.string "POKéMON tipe FLYING.\p"
-	.string "Sudah tahu, kan?$"
+	.string "You'd better know that there are all\n"
+	.string "sorts of FLYING-type POKéMON.\p"
+	.string "You do know that, right?$"
 
 FortreeCity_Gym_Text_DariusDefeat:
-	.string "Ternyata memang paham!$"
+	.string "You seem to know your stuff!$"
 
 FortreeCity_Gym_Text_DariusPostBattle:
-	.string "Memang, aku kalah.\n"
-	.string "Tapi hati-hati! POKéMON LEADER\l"
-	.string "WINONA kami tidak main-main.$"
+	.string "Sure, you beat me all right.\n"
+	.string "But you'd better watch it! Our LEADER\l"
+	.string "WINONA's POKéMON are all business.$"
 
 FortreeCity_Gym_Text_WinonaIntro:
-	.string "Aku WINONA. Aku LEADER\n"
-	.string "POKéMON GYM FORTREE.\p"
-	.string "Aku telah menyatu dengan POKéMON\n"
-	.string "BIRD dan terbang mengarungi langit…\p"
-	.string "Sesulit apa pun pertarungannya,\n"
-	.string "kami menang dengan anggun…\p"
-	.string "Saksikan koreografi elegan\n"
-	.string "POKéMON BIRD dan aku!$"
+	.string "I am WINONA. I am the LEADER of\n"
+	.string "the FORTREE POKéMON GYM.\p"
+	.string "I have become one with BIRD POKéMON\n"
+	.string "and have soared the skies…\p"
+	.string "However grueling the battle, we have\n"
+	.string "triumphed with grace…\p"
+	.string "Witness the elegant choreography\n"
+	.string "of BIRD POKéMON and I!$"
 
 FortreeCity_Gym_Text_WinonaDefeat:
-	.string "Belum pernah kulihat TRAINER yang\n"
-	.string "memerintah POKéMON lebih anggun\l"
-	.string "daripada aku…\p"
-	.string "Sebagai pengakuan atas kehebatanmu\n"
-	.string "kuberikan LENCANA GYM ini.$"
+	.string "Never before have I seen a TRAINER\n"
+	.string "command POKéMON with more grace\l"
+	.string "than I…\p"
+	.string "In recognition of your prowess,\n"
+	.string "I present to you this GYM BADGE.$"
 
 FortreeCity_Gym_Text_ReceivedFeatherBadge:
-	.string "{PLAYER} menerima FEATHER BADGE\n"
-	.string "dari WINONA.$"
+	.string "{PLAYER} received the FEATHER BADGE\n"
+	.string "from WINONA.$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
-	.string "Dengan FEATHER BADGE, semua POKéMON\n"
-	.string "hingga LV 70, termasuk dari\l"
-	.string "pertukaran, akan menaati semua\nperintahmu.\p"
-	.string "Kau juga bisa memakai jurus HM\n"
-	.string "FLY di luar pertarungan.\p"
-	.string "Dan ini…\n"
-	.string "Ini hadiah dariku.$"
+	.string "With the FEATHER BADGE, all POKéMON up\n"
+	.string "to LV 70, even those received through\l"
+	.string "trades, will obey your every command.\p"
+	.string "You will also be able to use\n"
+	.string "the HM move FLY outside of battle.\p"
+	.string "And this…\n"
+	.string "This is a gift from me.$"
 
 FortreeCity_Gym_Text_ExplainAerialAce:
-	.string "TM40 berisi AERIAL ACE.\p"
-	.string "Kecepatannya…\n"
-	.string "Tidak ada POKéMON yang bisa\nmenghindarinya.\p"
+	.string "TM40 contains AERIAL ACE.\p"
+	.string "Its speed…\n"
+	.string "No POKéMON should be able to avoid it.\p"
 	.string "… … … … … …$"
 
 FortreeCity_Gym_Text_RegisteredWinona:
-	.string "KETUA GYM WINONA terdaftar\n"
-	.string "di POKéNAV.$"
+	.string "Registered GYM LEADER WINONA\n"
+	.string "in the POKéNAV.$"
 
 FortreeCity_Gym_Text_WinonaPostBattle:
-	.string "Meski aku kalah dari kau, aku akan\n"
-	.string "tetap setia pada POKéMON BIRD.$"
+	.string "Though I fell to you, I will remain\n"
+	.string "devoted to BIRD POKéMON.$"
 
 FortreeCity_Gym_Text_GymStatue:
 	.string "FORTREE CITY POKéMON GYM$"
 
 FortreeCity_Gym_Text_GymStatueCertified:
 	.string "FORTREE CITY POKéMON GYM\p"
-	.string "TRAINER BERSERTIFIKAT WINONA:\n"
+	.string "WINONA'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
 
 FortreeCity_Gym_Text_WinonaPreRematch:
-	.string "WINONA: Kita manusia tidak bisa\n"
-	.string "lepas dari tarikan gravitasi bumi.\p"
-	.string "Tapi dengan berusaha mencapai\n"
-	.string "keunggulan, kita punya kekuatan\nuntuk terbang!\p"
-	.string "Kau telah mencapai puncak sebagai\n"
-	.string "CHAMPION yang berkuasa.\p"
-	.string "Tolong, biarkan aku melihat\n"
-	.string "kekuatanmu saat terbang penuh!$"
+	.string "WINONA: We humans can never escape\n"
+	.string "gravity's pull on the ground.\p"
+	.string "But by striving for excellence,\n"
+	.string "we have the power to soar!\p"
+	.string "You have scaled the pinnacle as\n"
+	.string "the reigning CHAMPION.\p"
+	.string "Please, allow me to see your power\n"
+	.string "at full flight!$"
 
 FortreeCity_Gym_Text_WinonaRematchDefeat:
-	.string "Aku gagal mencapai ketinggianmu\nlagi…$"
+	.string "I failed to reach your height again…$"
 
 FortreeCity_Gym_Text_WinonaPostRematch:
-	.string "WINONA: Meski aku kalah, sayap\n"
-	.string "hatiku tetap tidak patah.\p"
-	.string "Aku bisa bangkit dan terbang lagi\n"
-	.string "dan lagi.\p"
-	.string "Aku yakin akan hal itu!$"
+	.string "WINONA: Even though I have lost,\n"
+	.string "the wings of my heart remain unbroken.\p"
+	.string "I can rise and soar again and\n"
+	.string "yet again.\p"
+	.string "I am convinced of it!$"
 
 FortreeCity_Gym_Text_WinonaRematchNeedTwoMons:
-	.string "WINONA: Kita manusia tidak bisa\n"
-	.string "lepas dari tarikan gravitasi bumi.\p"
-	.string "Tapi dengan berusaha mencapai\n"
-	.string "keunggulan, kita punya kekuatan\nuntuk terbang!\p"
-	.string "Kau telah mencapai puncak sebagai\n"
-	.string "CHAMPION yang berkuasa.\p"
-	.string "Tolong, biarkan aku melihat\n"
-	.string "kekuatanmu saat terbang penuh!\p"
-	.string "Oh, tidak… Apa kau hanya membawa\n"
-	.string "satu POKéMON?\p"
-	.string "Tolong kembali dengan setidaknya\n"
-	.string "dua POKéMON.$"
+	.string "WINONA: We humans can never escape\n"
+	.string "gravity's pull on the ground.\p"
+	.string "But by striving for excellence,\n"
+	.string "we have the power to soar!\p"
+	.string "You have scaled the pinnacle as\n"
+	.string "the reigning CHAMPION.\p"
+	.string "Please, allow me to see your power\n"
+	.string "at full flight!\p"
+	.string "Oh, no… Do you have but one\n"
+	.string "POKéMON with you?\p"
+	.string "Please return with two POKéMON\n"
+	.string "at the very least.$"

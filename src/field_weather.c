@@ -1199,28 +1199,28 @@ bool32 IsWeatherAlphaBlend(void)
 }
 
 static const u8 sWeatherNames[WEATHER_COUNT][24] = {
-    [WEATHER_NONE]               = _("TIDAK ADA"),
-    [WEATHER_SUNNY_CLOUDS]       = _("CERAH BERAWAN"),
-    [WEATHER_SUNNY]              = _("CERAH"),
-    [WEATHER_RAIN]               = _("HUJAN"),
-    [WEATHER_SNOW]               = _("SALJU"),
-    [WEATHER_RAIN_THUNDERSTORM]  = _("HUJAN BADAI PETIR"),
-    [WEATHER_FOG_HORIZONTAL]     = _("KABUT MENDATAR"),
-    [WEATHER_VOLCANIC_ASH]       = _("ABU VULKANIK"),
-    [WEATHER_SANDSTORM]          = _("BADAI PASIR"),
-    [WEATHER_FOG_DIAGONAL]       = _("KABUT DIAGONAL"),
-    [WEATHER_UNDERWATER]         = _("BAWAH AIR"),
-    [WEATHER_SHADE]              = _("TEDUH"),
-    [WEATHER_DROUGHT]            = _("KEMARAU"),
-    [WEATHER_DOWNPOUR]           = _("HUJAN DERAS"),
-    [WEATHER_UNDERWATER_BUBBLES] = _("GELEMBUNG BAWAH AIR"),
-    [WEATHER_ABNORMAL]           = _("ABNORMAL(TAK BEKERJA)"),
-    [WEATHER_ROUTE119_CYCLE]     = _("SIKLUS ROUTE119"),
-    [WEATHER_ROUTE123_CYCLE]     = _("SIKLUS ROUTE123"),
-    [WEATHER_FOG]                = _("KABUT"),
+    [WEATHER_NONE]               = _("NONE"),
+    [WEATHER_SUNNY_CLOUDS]       = _("SUNNY CLOUDS"),
+    [WEATHER_SUNNY]              = _("SUNNY"),
+    [WEATHER_RAIN]               = _("RAIN"),
+    [WEATHER_SNOW]               = _("SNOW"),
+    [WEATHER_RAIN_THUNDERSTORM]  = _("RAIN THUNDERSTORM"),
+    [WEATHER_FOG_HORIZONTAL]     = _("FOG HORIZONTAL"),
+    [WEATHER_VOLCANIC_ASH]       = _("VOLCANIC ASH"),
+    [WEATHER_SANDSTORM]          = _("SANDSTORM"),
+    [WEATHER_FOG_DIAGONAL]       = _("FOG DIAGONAL"),
+    [WEATHER_UNDERWATER]         = _("UNDERWATER"),
+    [WEATHER_SHADE]              = _("SHADE"),
+    [WEATHER_DROUGHT]            = _("DROUGHT"),
+    [WEATHER_DOWNPOUR]           = _("DOWNPOUR"),
+    [WEATHER_UNDERWATER_BUBBLES] = _("UNDERWATER BUBBLES"),
+    [WEATHER_ABNORMAL]           = _("ABNORMAL(NOT WORKING)"),
+    [WEATHER_ROUTE119_CYCLE]     = _("ROUTE119 CYCLE"),
+    [WEATHER_ROUTE123_CYCLE]     = _("ROUTE123 CYCLE"),
+    [WEATHER_FOG]                = _("FOG"),
 };
 
-static const u8 sDebugText_WeatherNotDefined[] = _("TAK DITENTUKAN!!!");
+static const u8 sDebugText_WeatherNotDefined[] = _("NOT DEFINED!!!");
 const u8 *GetWeatherName(u32 weatherId)
 {
     if (sWeatherNames[weatherId][0] != 0)

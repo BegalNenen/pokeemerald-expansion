@@ -27,65 +27,65 @@ VictoryRoad_B1F_EventScript_Halle::
 	end
 
 VictoryRoad_B1F_Text_SamuelIntro:
-	.string "Pikiran bahwa aku makin dekat ke\n"
-	.string "POKéMON LEAGUE…\p"
-	.string "Aku mulai gugup…$"
+	.string "The thought that I'm getting closer to\n"
+	.string "the POKéMON LEAGUE…\p"
+	.string "I'm getting stage fright…$"
 
 VictoryRoad_B1F_Text_SamuelDefeat:
-	.string "Aku tak bisa berbuat apa-apa…$"
+	.string "I couldn't do a thing…$"
 
 VictoryRoad_B1F_Text_SamuelPostBattle:
-	.string "POKéMON LEAGUE jadi jauh lagi…\n"
-	.string "Kecewa sekali…$"
+	.string "The POKéMON LEAGUE became distant\n"
+	.string "again… What a letdown…$"
 
 VictoryRoad_B1F_Text_ShannonIntro:
-	.string "Untuk menang melewati POKéMON\n"
-	.string "LEAGUE, perlu kepercayaan dari\l"
-	.string "POKéMON sendiri.$"
+	.string "To win your way through the POKéMON\n"
+	.string "LEAGUE, you need the trust of your\l"
+	.string "POKéMON.$"
 
 VictoryRoad_B1F_Text_ShannonDefeat:
-	.string "Hubungan itu berdasarkan\n"
-	.string "kepercayaan yang kuat.$"
+	.string "Your relationship is based on\n"
+	.string "solid trust.$"
 
 VictoryRoad_B1F_Text_ShannonPostBattle:
-	.string "Dengan selalu bersama, kepercayaan\n"
-	.string "tumbuh antara POKéMON dan TRAINER.$"
+	.string "By being together all the time, trust\n"
+	.string "grows between POKéMON and TRAINERS.$"
 
 VictoryRoad_B1F_Text_MichelleIntro:
-	.string "Ini bukan tujuan. Ini hanya tempat\n"
-	.string "dalam perjalanan ke POKéMON LEAGUE.$"
+	.string "This isn't the goal. It's only a place\n"
+	.string "on the way to the POKéMON LEAGUE.$"
 
 VictoryRoad_B1F_Text_MichelleDefeat:
-	.string "Begitu caranya!$"
+	.string "That's the way!$"
 
 VictoryRoad_B1F_Text_MichellePostBattle:
-	.string "Pasti baik-baik saja!\n"
-	.string "Semua POKéMON itu bersemangat!$"
+	.string "You'll do fine, for sure!\n"
+	.string "Your POKéMON are all eager to go!$"
 
 VictoryRoad_B1F_Text_MitchellIntro:
-	.string "POKéMON-ku menakjubkan sealam\n"
-	.string "semesta!$"
+	.string "My POKéMON are cosmically\n"
+	.string "awe inspiring!$"
 
 VictoryRoad_B1F_Text_MitchellDefeat:
-	.string "Tak pernah ada lawan seperti ini.$"
+	.string "I've never met anyone like you before.$"
 
 VictoryRoad_B1F_Text_MitchellPostBattle:
-	.string "Bahkan di luar pertarungan, terasa\n"
-	.string "kekuatan luar biasa memancar dari\l"
-	.string "sana dan POKéMON-nya.$"
+	.string "Even outside of battle, I sense\n"
+	.string "incredible power emanating from you\l"
+	.string "and your POKéMON.$"
 
 VictoryRoad_B1F_Text_HalleIntro:
-	.string "Oke, tak perlu tegang!\n"
-	.string "Santai, pelan-pelan saja!$"
+	.string "Okay, no need to get your back up!\n"
+	.string "Relax, let's take it easy!$"
 
 VictoryRoad_B1F_Text_HalleDefeat:
-	.string "Wah!\n"
-	.string "Luar biasa!$"
+	.string "Whoa!\n"
+	.string "Wonderful!$"
 
 VictoryRoad_B1F_Text_HallePostBattle:
-	.string "Ya, ini VICTORY ROAD.\p"
-	.string "Tapi tak jauh berbeda dari jalan\n"
-	.string "yang sudah dilalui sejauh ini.\p"
-	.string "Coba nikmati sisa perjalanan\n"
-	.string "ini!$"
+	.string "Sure, this is VICTORY ROAD.\p"
+	.string "But it's not all that different from\n"
+	.string "the path you've taken so far.\p"
+	.string "Try to enjoy things the rest of\n"
+	.string "the way!$"
 

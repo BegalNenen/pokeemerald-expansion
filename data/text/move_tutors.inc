@@ -1,237 +1,237 @@
 MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce:
-	.string "Jurus ini hanya bisa dipelajari\n"
-	.string "sekali saja. Setuju?$"
+	.string "This move can be learned only\n"
+	.string "once. Is that okay?$"
 
 MoveTutor_Text_SwaggerTeach:
-	.string "Heh! POKéMON-ku memang hebat!\n"
-	.string "Lebih keren dari POKéMON mana pun!\p"
-	.string "Aku dulu berjalan sombong sambil\n"
-	.string "membusungkan dada, lalu KETUA\l"
-	.string "memarahiku.\p"
-	.string "Kesombonganku langsung hilang.\p"
-	.string "Kalau mau, aku ajarkan jurus\n"
-	.string "SWAGGER ke salah satu POKéMON.$"
+	.string "Heh! My POKéMON totally rules!\n"
+	.string "It's cooler than any POKéMON!\p"
+	.string "I was lipping off with a swagger in\n"
+	.string "my step like that when the CHAIRMAN\l"
+	.string "chewed me out.\p"
+	.string "That took the swagger out of my step.\p"
+	.string "If you'd like, I'll teach the move\n"
+	.string "SWAGGER to a POKéMON of yours.$"
 
 MoveTutor_Text_SwaggerDeclined:
-	.string "Apa, menolak? Tak bisa ikut\n"
-	.string "semangatnya?$"
+	.string "What, no? Can't you get into\n"
+	.string "the spirit of things?$"
 
 MoveTutor_Text_SwaggerWhichMon:
-	.string "Baik, POKéMON mana yang ingin\n"
-	.string "belajar SWAGGER?$"
+	.string "All right, which POKéMON wants to\n"
+	.string "learn how to SWAGGER?$"
 
 MoveTutor_Text_SwaggerTaught:
-	.string "Mulai sekarang aku hanya akan\n"
-	.string "memuji POKéMON-ku tanpa sombong.$"
+	.string "I'll just praise my POKéMON from now\n"
+	.string "on without the swagger.$"
 
 MoveTutor_Text_RolloutTeach:
-	.string "Tahukah, dari sini bisa pergi jauh\n"
-	.string "ke arah itu tanpa berganti\l"
-	.string "arah?\p"
-	.string "Aku bahkan mungkin bisa berguling\n"
-	.string "ke sana.\p"
-	.string "Kira-kira POKéMON juga ingin\n"
-	.string "berguling?\p"
-	.string "Aku bisa ajarkan jurus ROLLOUT\n"
-	.string "kalau mau.$"
+	.string "Did you know that you can go from\n"
+	.string "here a long way in that direction\l"
+	.string "without changing direction?\p"
+	.string "I might even be able to roll\n"
+	.string "that way.\p"
+	.string "Do you think your POKéMON will\n"
+	.string "want to roll, too?\p"
+	.string "I can teach one the move ROLLOUT\n"
+	.string "if you'd like.$"
 
 MoveTutor_Text_RolloutDeclined:
-	.string "Tak perlu malu soal itu.\n"
-	.string "Ayo berguling!$"
+	.string "You don't need to be shy about it.\n"
+	.string "Let's roll!$"
 
 MoveTutor_Text_RolloutWhichMon:
-	.string "Ehehe, tentu saja! Pasti hebat\n"
-	.string "kalau POKéMON-nya mirip aku.$"
+	.string "Ehehe, sure thing! It'd be great if\n"
+	.string "the POKéMON looked like me.$"
 
 MoveTutor_Text_RolloutTaught:
-	.string "Berguling di rumput membuatku\n"
-	.string "senang. Ayo, berguling!$"
+	.string "Rolling around in the grass makes me\n"
+	.string "happy. Come on, let's roll!$"
 
 MoveTutor_Text_FuryCutterTeach:
-	.string "Ada jurus yang makin kuat bila\n"
-	.string "terus dipakai berurutan.\p"
-	.string "Itu jurus tipe BUG, dan sangat\n"
-	.string "keren.\p"
-	.string "Namanya FURY CUTTER.\n"
-	.string "Mau kuajarkan ke POKéMON?$"
+	.string "There's a move that gets stronger\n"
+	.string "when you keep using it in a row.\p"
+	.string "It's a BUG-type move, and it is\n"
+	.string "wickedly cool.\p"
+	.string "It's called FURY CUTTER.\n"
+	.string "Want me to teach it to a POKéMON?$"
 
 MoveTutor_Text_FuryCutterDeclined:
-	.string "Kita tak sejalan.$"
+	.string "We're not on the same wavelength.$"
 
 MoveTutor_Text_FuryCutterWhichMon:
-	.string "Hore!\n"
-	.string "Tunjukkan POKéMON yang kuajari.$"
+	.string "Yay!\n"
+	.string "Show me which POKéMON I should teach.$"
 
 MoveTutor_Text_FuryCutterTaught:
-	.string "Aku berdebar melihat apakah\n"
-	.string "jurusnya terus mengenai sasaran!$"
+	.string "I get a thrill watching to see if\n"
+	.string "the move keeps hitting in succession!$"
 
 MoveTutor_MimicTeach:
-	.string "Ah, anak muda!\p"
-	.string "Aku juga masih muda, tapi kutiru\n"
-	.string "gaya dan ucapan orang tua di\l"
-	.string "kota ini.\p"
-	.string "Bagaimana, anak muda?\n"
-	.string "Apa kau setuju bila aku\l"
-	.string "ajarkan jurus MIMIC?$"
+	.string "Ah, young one!\p"
+	.string "I am also a young one, but I mimic\n"
+	.string "the styles and speech of the elderly\l"
+	.string "folks of this town.\p"
+	.string "What do you say, young one?\n"
+	.string "Would you agree to it if I were to\l"
+	.string "offer to teach the move MIMIC?$"
 
 MoveTutor_MimicDeclined:
-	.string "Oh, sayang! Aku ingin ajarkan\n"
-	.string "MIMIC ke POKéMON-mu!$"
+	.string "Oh, boo! I wanted to teach MIMIC\n"
+	.string "to your POKéMON!$"
 
 MoveTutor_Text_MimicWhichMon:
-	.string "Fwofwo! Baiklah, akan kulakukan!\n"
-	.string "Perlihatkan POKéMON yang ingin\l"
-	.string "kau beri ajaran itu.$"
+	.string "Fwofwo! And so I shall!\n"
+	.string "Let me see the POKéMON\l"
+	.string "you wish me to teach.$"
 
 MoveTutor_Text_MimicTaught:
-	.string "MIMIC adalah jurus yang dalam.\p"
-	.string "Bisakah kau melakukannya dengan\n"
-	.string "sempurna sepertiku…?$"
+	.string "MIMIC is a move of great depth.\p"
+	.string "Could you execute it to perfection\n"
+	.string "as well as me…?$"
 
 MoveTutor_Text_MetronomeTeach:
-	.string "Aku ingin macam-macam!\n"
-	.string "Tapi uang sakuku sudah habis…\p"
-	.string "Bukankah enak kalau ada mantra\n"
-	.string "yang memunculkan uang saat kamu\l"
-	.string "menggoyangkan jari?\p"
-	.string "Kalau kamu mau, bisa kuajarkan\n"
-	.string "jurus METRONOME ke POKéMON-mu.\p"
-	.string "Uang nggak akan muncul, tapi\n"
-	.string "POKéMON-mu akan menggoyangkan\njari. Bagaimana?$"
+	.string "I want all sorts of things!\n"
+	.string "But I used up my allowance…\p"
+	.string "Wouldn't it be nice if there were\n"
+	.string "a spell that made money appear when\l"
+	.string "you waggle a finger?\p"
+	.string "If you want, I can teach your POKéMON\n"
+	.string "the move METRONOME.\p"
+	.string "Money won't appear, but your POKéMON\n"
+	.string "will waggle a finger. Yes?$"
 
 MoveTutor_Text_MetronomeDeclined:
-	.string "Oke. Aku di sini kalau kamu\n"
-	.string "berubah pikiran.$"
+	.string "Okay. I'll be here if you change\n"
+	.string "your mind.$"
 
 MoveTutor_Text_MetronomeWhichMon:
-	.string "Oke! Akan kuajarkan!\n"
-	.string "POKéMON mana yang harus kuajari?$"
+	.string "Okay! I'll teach it!\n"
+	.string "Which POKéMON should I teach?$"
 
 MoveTutor_Text_MetronomeTaught:
-	.string "Saat POKéMON menggoyangkan jari\n"
-	.string "seperti METRONOME, banyak hal\l"
-	.string "menyenangkan terjadi.\p"
-	.string "Bukankah enak kalau kita juga\n"
-	.string "bisa memakainya?$"
+	.string "When a POKéMON waggles its finger\n"
+	.string "like a METRONOME, all sorts of nice\l"
+	.string "things happen.\p"
+	.string "Wouldn't it be nice if we could\n"
+	.string "use it, too?$"
 
 MoveTutor_Text_SleepTalkTeach:
-	.string "Hmph! Istriku mengandalkan HIDDEN\n"
-	.string "POWER agar tetap terjaga.\p"
-	.string "Ia harusnya tidur siang sepertiku,\n"
-	.string "lalu SLEEP TALK.\p"
-	.string "Aku bisa ajarkan POKéMON-mu\n"
-	.string "SLEEP TALK. Tertarik?$"
+	.string "Humph! My wife relies on HIDDEN\n"
+	.string "POWER to stay awake.\p"
+	.string "She should just take a nap like I do,\n"
+	.string "and SLEEP TALK.\p"
+	.string "I can teach your POKéMON how to\n"
+	.string "SLEEP TALK instead. Interested?$"
 
 MoveTutor_Text_SleepTalkDeclined:
-	.string "Oh, baik, baik. Kau juga ingin\n"
-	.string "terjaga dengan HIDDEN POWER…$"
+	.string "Oh, fine, fine. You want to stay awake\n"
+	.string "with HIDDEN POWER, too…$"
 
 MoveTutor_Text_SleepTalkWhichMon:
-	.string "Ah, anak yang tahu menghargai!\n"
-	.string "POKéMON mana yang harus kuajari?$"
+	.string "Ah, an appreciative child!\n"
+	.string "Which POKéMON should I teach?$"
 
 MoveTutor_Text_SleepTalkTaught:
-	.string "Aku tidak pernah berhasil menebak\n"
-	.string "trik koin istriku.\p"
-	.string "Aku senang kalau berhasil, meski\n"
-	.string "sambil SLEEP TALK…$"
+	.string "I've never once gotten my wife's\n"
+	.string "coin trick right.\p"
+	.string "I would be happy if I got it right\n"
+	.string "even as I SLEEP TALK…$"
 
 MoveTutor_Text_SubstituteTeach:
-	.string "Saat melihat dunia luas dari\n"
-	.string "atap sini…\p"
-	.string "Aku berpikir, alangkah enak bila\n"
-	.string "ada lebih dari satu aku agar bisa\l"
-	.string "menikmati berbagai kehidupan.\p"
-	.string "Tentu saja itu tak mungkin.\n"
-	.string "Hi hi…\p"
-	.string "Aku tahu! Apa tertarik membuat\n"
-	.string "POKéMON belajar SUBSTITUTE?$"
+	.string "When I see the wide world from up\n"
+	.string "here on the roof…\p"
+	.string "I think about how nice it would be\n"
+	.string "if there were more than just one me\l"
+	.string "so I could enjoy all sorts of lives.\p"
+	.string "Of course it's not possible.\n"
+	.string "Giggle…\p"
+	.string "I know! Would you be interested in\n"
+	.string "having a POKéMON learn SUBSTITUTE?$"
 
 MoveTutor_Text_SubstituteDeclined:
-	.string "Oh, tak mau?\p"
-	.string "POKéMON bisa membuat salinan\n"
-	.string "dirinya dengan jurus itu, lho.$"
+	.string "Oh, no?\p"
+	.string "A POKéMON can make a copy of\n"
+	.string "itself using it, you know.$"
 
 MoveTutor_Text_SubstituteWhichMon:
-	.string "Hi hi…\n"
-	.string "POKéMON mana yang ingin\l"
-	.string "kuajari SUBSTITUTE?$"
+	.string "Giggle…\n"
+	.string "Which POKéMON do you want me to\l"
+	.string "teach SUBSTITUTE?$"
 
 MoveTutor_Text_SubstituteTaught:
-	.string "Kita manusia harus menikmati\n"
-	.string "hidup sendiri semaksimal mungkin!\p"
-	.string "Semoga nanti begitu juga!$"
+	.string "We human beings should enjoy our\n"
+	.string "own lives to the utmost!\p"
+	.string "I hope you'll get that way, too!$"
 
 MoveTutor_Text_DynamicPunchTeach:
-	.string "Aku tidak bisa lagi!\p"
-	.string "Ini benar-benar tanpa harapan!\p"
-	.string "Aku TRAINER tipe FIGHTING,\n"
-	.string "jadi aku tidak bisa menang di\l"
-	.string "GYM MOSSDEEP sekeras apa pun!\p"
-	.string "Argh! Pukul! Pukul! Pukul!\n"
-	.string "Pukul! Pukul! Pukul!\p"
-	.string "Apa, jangan menatapku begitu!\n"
-	.string "Aku hanya memukul tanah!\p"
-	.string "Atau kau ingin aku ajarkan\n"
-	.string "DYNAMICPUNCH ke POKéMON-mu?$"
+	.string "I can't do this anymore!\p"
+	.string "It's utterly hopeless!\p"
+	.string "I'm a FIGHTING-type TRAINER,\n"
+	.string "so I can't win at the MOSSDEEP GYM\l"
+	.string "no matter how hard I try!\p"
+	.string "Argh! Punch! Punch! Punch!\n"
+	.string "Punch! Punch! Punch!\p"
+	.string "What, don't look at me that way!\n"
+	.string "I'm only hitting the ground!\p"
+	.string "Or do you want me to teach your\n"
+	.string "POKéMON DYNAMICPUNCH?$"
 
 MoveTutor_Text_DynamicPunchDeclined:
-	.string "Sial! Kau juga mengejekku?\n"
-	.string "Pukul! Pukul! Pukul!$"
+	.string "Darn! You're even making fun of me?\n"
+	.string "Punch! Punch! Punch!$"
 
 MoveTutor_Text_DynamicPunchWhichMon:
-	.string "Apa? Mau? Kau orang baik!\n"
-	.string "POKéMON mana yang harus kuajari?$"
+	.string "What? You do? You're a good person!\n"
+	.string "Which POKéMON should I teach?$"
 
 MoveTutor_Text_DynamicPunchTaught:
-	.string "Aku ingin kau menang di\n"
-	.string "GYM MOSSDEEP dengan DYNAMICPUNCH!$"
+	.string "I want you to win at the MOSSDEEP GYM\n"
+	.string "using that DYNAMICPUNCH!$"
 
 MoveTutor_Text_DoubleEdgeTeach:
-	.string "Haa…\p"
-	.string "KETUA GYM SOOTOPOLIS benar-benar\n"
-	.string "mengagumkan dan patut disukai.\p"
-	.string "Tapi itu berarti banyak sainganku\n"
-	.string "untuk menarik perhatiannya.\p"
-	.string "Ia punya pesona DOUBLE-EDGE.\n"
-	.string "Aku bahkan nggak diliriknya.\p"
-	.string "Tolong, izinkan aku ajarkan\n"
-	.string "jurus DOUBLE-EDGE ke POKéMON-mu!$"
+	.string "Sigh…\p"
+	.string "SOOTOPOLIS's GYM LEADER is really\n"
+	.string "lovably admirable.\p"
+	.string "But that also means I have many\n"
+	.string "rivals for his attention.\p"
+	.string "He's got appeal with a DOUBLE-EDGE.\n"
+	.string "I couldn't even catch his eye.\p"
+	.string "Please, let me teach your POKéMON\n"
+	.string "the move DOUBLE-EDGE!$"
 
 MoveTutor_Text_DoubleEdgeDeclined:
 	.string "Oh…\n"
-	.string "Kamu juga menolakku…$"
+	.string "Even you rejected me…$"
 
 MoveTutor_Text_DoubleEdgeWhichMon:
-	.string "Oke, POKéMON mana yang kuajari\n"
+	.string "Okay, which POKéMON should I teach\n"
 	.string "DOUBLE-EDGE?$"
 
 MoveTutor_Text_DoubleEdgeTaught:
-	.string "Aku nggak akan hidup demi cinta\n"
-	.string "lagi! Aku akan jadi tangguh!$"
+	.string "I won't live for love anymore!\n"
+	.string "I'll become tough!$"
 
 MoveTutor_Text_ExplosionTeach:
-	.string "Aku tidak berniat tinggal tanpa\n"
-	.string "kemajuan di pelosok ini selamanya.\p"
-	.string "Lihat saja, aku akan ke kota dan\n"
-	.string "menjadi sangat terkenal.\p"
-	.string "Serius, aku akan membuat\n"
-	.string "EXPLOSION popularitas yang besar!\p"
-	.string "Kalau kau mendengar itu, aku\n"
-	.string "senang ajarkan EXPLOSION\nke POKéMON-mu!$"
+	.string "I don't intend to be going nowhere\n"
+	.string "fast in the sticks like this forever.\p"
+	.string "You watch me, I'll get out to the city\n"
+	.string "and become a huge hit.\p"
+	.string "Seriously, I'm going to cause\n"
+	.string "a huge EXPLOSION of popularity!\p"
+	.string "If you overheard that, I'll happily\n"
+	.string "teach EXPLOSION to your POKéMON!$"
 
 MoveTutor_Text_ExplosionDeclined:
-	.string "Gaah! Kau menolakku karena\n"
-	.string "aku tinggal di desa?$"
+	.string "Gaah! You're turning me down because\n"
+	.string "I live in the country?$"
 
 MoveTutor_Text_ExplosionWhichMon:
-	.string "Baik! EXPLOSION, ya!\n"
-	.string "POKéMON mana yang mau meledak?$"
+	.string "Fine! An EXPLOSION it is!\n"
+	.string "Which POKéMON wants to blow up?$"
 
 MoveTutor_Text_ExplosionTaught:
-	.string "Sudah lama aku mengajarkan\n"
-	.string "EXPLOSION ke POKéMON, tapi aku\l"
-	.string "belum menyalakan EXPLOSION-ku…\p"
-	.string "Mungkin karena jauh di lubuk hati,\n"
-	.string "aku lebih suka tinggal di sini…$"
+	.string "For a long time, I've taught POKéMON\n"
+	.string "how to use EXPLOSION, but I've yet\l"
+	.string "to ignite my own EXPLOSION…\p"
+	.string "Maybe it's because deep down,\n"
+	.string "I would rather stay here…$"

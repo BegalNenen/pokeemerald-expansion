@@ -174,12 +174,12 @@ static void DoTVShowSecretBaseSecrets(void);
 static void DoTVShowSafariFanClub(void);
 static void DoTVShowLilycoveContestLady(void);
 
-static const u8 sText_Good[] = _("Bagus");
-static const u8 sText_VeryGood[] = _("Sangat bagus");
-static const u8 sText_Excellent[] = _("Luar biasa");
-static const u8 sText_SoSo[] = _("Biasa saja");
-static const u8 sText_Bad[] = _("Buruk");
-static const u8 sText_TheWorst[] = _("Paling buruk");
+static const u8 sText_Good[] = _("Good");
+static const u8 sText_VeryGood[] = _("Very good");
+static const u8 sText_Excellent[] = _("Excellent");
+static const u8 sText_SoSo[] = _("So-so");
+static const u8 sText_Bad[] = _("Bad");
+static const u8 sText_TheWorst[] = _("The worst");
 
 static const u8 sText_Slots[] = _("SLOTS");
 static const u8 sText_Roulette[] = _("ROULETTE");

@@ -18,22 +18,22 @@ GraniteCave_1F_EventScript_ReceivedFlash::
 	end
 
 GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
-	.string "Hei, kau.\n"
-	.string "Di depan sangat gelap.\l"
-	.string "Akan sulit menjelajah.\p"
-	.string "Pria yang datang sebelumnya…\n"
-	.string "STEVEN, kurasa namanya.\p"
-	.string "Ia tahu cara memakai FLASH, jadi ia\n"
-	.string "pasti baik-baik saja, tapi…\p"
-	.string "Yah, bagi kami HIKER, membantu\n"
-	.string "orang yang kami temui motto kami.\p"
-	.string "Ini untuk kau, akan kuserahkan.$"
+	.string "Hey, you.\n"
+	.string "It gets awfully dark ahead.\l"
+	.string "It'll be tough trying to explore.\p"
+	.string "That guy who came by earlier…\n"
+	.string "STEVEN, I think it was.\p"
+	.string "He knew how to use FLASH, so he ought\n"
+	.string "to be all right, but…\p"
+	.string "Well, for us HIKERS, helping out those\n"
+	.string "that we meet is our motto.\p"
+	.string "Here you go, I'll pass this on to you.$"
 
 GraniteCave_1F_Text_ExplainFlash:
-	.string "Ajari jurus tersembunyi FLASH itu\n"
-	.string "ke POKéMON dan pakailah.\p"
-	.string "Itu menerangi bahkan kegelapan\n"
-	.string "pekat gua.\p"
-	.string "Tapi, untuk memakainya, kau perlu\n"
-	.string "LENCANA GYM POKéMON DEWFORD.$"
+	.string "Teach that hidden move FLASH to\n"
+	.string "a POKéMON and use it.\p"
+	.string "It lights up even the inky darkness\n"
+	.string "of caves.\p"
+	.string "But, to use it, you need the GYM BADGE\n"
+	.string "from DEWFORD's POKéMON GYM.$"
 

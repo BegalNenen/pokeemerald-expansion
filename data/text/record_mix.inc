@@ -1,6 +1,6 @@
 Text_WouldYouLikeToMixRecords:
-	.string "Maukah Anda mencampur catatan dengan\n"
-	.string "TRAINER lain?$"
+	.string "Would you like to mix records with\n"
+	.string "other TRAINERS?$"
 
 Text_WeHopeToSeeYouAgain:
-	.string "Kami harap bertemu Anda lagi!$"
+	.string "We hope to see you again!$"

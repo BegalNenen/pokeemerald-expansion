@@ -28,26 +28,26 @@ PacifidlogTown_House4_EventScript_No::
 	end
 
 PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
-	.string "Orang-orang bilang ada POKéMON\n"
-	.string "terbang tinggi di atas HOENN.\p"
-	.string "Apa ia terbang terus?\n"
-	.string "Apa ia tak perlu istirahat di suatu\ntempat?$"
+	.string "People were saying they saw a POKéMON\n"
+	.string "flying high above HOENN.\p"
+	.string "Is it flying around all the time?\n"
+	.string "Doesn't it need to rest somewhere?$"
 
 PacifidlogTown_House4_Text_SkyPokemon:
-	.string "POKéMON langit!\n"
-	.string "POKéMON langit!$"
+	.string "A sky POKéMON!\n"
+	.string "A sky POKéMON!$"
 
 PacifidlogTown_House4_Text_WhereDidYouComeFrom:
-	.string "Berasal dari mana?$"
+	.string "Where did you come from?$"
 
 PacifidlogTown_House4_Text_YesTown:
-	.string "Ya?\n"
+	.string "Yes?\n"
 	.string "YES TOWN?\p"
-	.string "Aku belum pernah dengar tempat\nseperti itu.$"
+	.string "I've never heard of a place like that.$"
 
 PacifidlogTown_House4_Text_YouHaveToComeFromSomewhere:
-	.string "Tidak? Itu tak masuk akal.\n"
-	.string "Pasti berasal dari suatu tempat.\p"
-	.string "Oh! Tunggu! Jangan bilang lahir di\n"
-	.string "dasar laut?$"
+	.string "No? That doesn't make any sense.\n"
+	.string "You have to come from somewhere.\p"
+	.string "Oh! Wait! You're not going to say you\n"
+	.string "were born at the bottom of the sea?$"
 

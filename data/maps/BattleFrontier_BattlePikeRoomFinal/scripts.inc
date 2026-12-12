@@ -35,6 +35,6 @@ BattleFrontier_BattlePikeRoomFinal_EventScript_TurnPlayerNorth::
 	end
 
 BattleFrontier_BattlePikeRoomFinal_Text_CongratsThisWayPlease:
-	.string "Selamat…\n"
-	.string "Sekarang, silakan lewat sini…$"
+	.string "Congratulations…\n"
+	.string "Now, this way, please…$"
 

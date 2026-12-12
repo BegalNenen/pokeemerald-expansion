@@ -115,122 +115,122 @@ EventScript_Indigo_HighestAuthority::
 @ Flavor text for interacting with various background objects
 
 Text_Bookshelf::
-	.string "Isinya penuh sesak dengan\n"
-	.string "buku-buku POKéMON.$"
+	.string "It's crammed full of POKéMON\n"
+	.string "books.$"
 
 Text_NothingButPokemonBooks::
-	.string "Di rak buku, yang berjejer\n"
-	.string "hanya buku POKéMON saja$"
+	.string "ほんだなに　ならんでいるのは\n"
+	.string "ポケモンの　ほん　ばかりだ$"
 
 Text_ATownMap::
-	.string "Sebuah TOWN MAP.$"
+	.string "A TOWN MAP.$"
 
 Text_PokeMartShelf::
 	.string "Wow!\n"
-	.string "Banyak sekali barang POKéMON!$"
+	.string "Tons of POKéMON stuff!$"
 
 Text_DishesPlatesNeatlyLinedUp::
-	.string "Piring dan mangkuk tersusun\n"
-	.string "dengan rapi.$"
+	.string "Dishes and plates are neatly\n"
+	.string "lined up.$"
 
 Text_Kitchen::
-	.string "Baunya lezat!\n"
-	.string "Seseorang habis memasak di sini.$"
+	.string "It smells delicious!\n"
+	.string "Somebody's been cooking here.$"
 
 Text_Dresser::
-	.string "Lemari lacinya dibuat bagus.\n"
-	.string "Bisa memuat banyak barang.$"
+	.string "It's a nicely made dresser.\n"
+	.string "It will hold a lot of stuff.$"
 
 Text_Snacks::
-	.string "Ada tumpukan camilan di sini.$"
+	.string "There's a pile of snacks here.$"
 
 Text_PokemartSign::
-	.string "Semua kebutuhan item terpenuhi!\n"
+	.string "All your item needs fulfilled!\n"
 	.string "POKéMON MART$"
 
 Text_PokecenterSign::
-	.string "Sembuhkan POKéMON-mu!\n"
+	.string "Heal Your POKéMON!\n"
 	.string "POKéMON CENTER$"
 
 Text_Indigo_UltimateGoal::
 	.string "INDIGO PLATEAU\p"
-	.string "Tujuan tertinggi para TRAINER!\n"
+	.string "The ultimate goal of TRAINERS!\n"
 	.string "POKéMON LEAGUE HQ$"
 
 Text_Indigo_HighestAuthority::
 	.string "INDIGO PLATEAU\p"
-	.string "Otoritas POKéMON tertinggi!\n"
+	.string "The highest POKéMON authority!\n"
 	.string "POKéMON LEAGUE HQ$"
 
 Text_Food::
-	.string "Pasti penuh dengan berbagai\n"
-	.string "makanan lezat.$"
+	.string "It should be packed with all kinds\n"
+	.string "of delicious things to eat.$"
 
 Text_Blueprints::
-	.string "Ini semacam cetak biru.\n"
-	.string "Penuh diagram dan tulisan.$"
+	.string "It's a blueprint of some sort.\n"
+	.string "It's filled with diagrams and text.$"
 
 Text_Painting::
-	.string "Gambar POKéMON yang bagus.\n"
-	.string "Tampaknya ia merasa senang.$"
+	.string "It's a pretty picture of a POKéMON.\n"
+	.string "It looks like it's feeling good.$"
 
 Text_PowerPlantMachine::
-	.string "Mesin apa ini?\n"
-	.string "Lebih baik jangan diutak-atik!$"
+	.string "What could this machine be?\n"
+	.string "Better not mess around with it!$"
 
 Text_Telephone::
-	.string "Ini telepon.\n"
-	.string "Lebih baik jangan dipakai.$"
+	.string "It's a telephone.\n"
+	.string "Better not use it.$"
 
 Text_Computer::
-	.string "Isinya kata-kata rumit dan\n"
-	.string "angka yang tak masuk akal…$"
+	.string "It's all complicated words and\n"
+	.string "numbers that make no sense…$"
 
 Text_AdvertisingPoster::
-	.string "Poster iklan tentang berbagai\n"
-	.string "macam produk.$"
+	.string "It's an advertising poster about\n"
+	.string "all kinds of products.$"
 
 Text_TastyFood::
-	.string "Oh, baunya lezat!\n"
-	.string "Bisa membuat perut keroncongan!$"
+	.string "Oh, that smells tasty!\n"
+	.string "It might get the stomach growling!$"
 
 Text_TrashBin::
-	.string "Di dalam ini…\n"
+	.string "Inside this…\n"
 	.string "……\p"
-	.string "Tak ada apa-apa di sini!$"
+	.string "There's nothing here!$"
 
 Text_Cup::
-	.string "Cangkir dengan tanda POKéMON\n"
-	.string "di atasnya.$"
+	.string "It's a cup with a POKéMON mark\n"
+	.string "on it.$"
 
 Text_PolishedWindow::
-	.string "Jendelanya sangat mengilap.$"
+	.string "The window is very well polished.$"
 
 Text_BeautifulSkyWindow::
-	.string "Di luar jendela…\p"
-	.string "Langit tampak luar biasa\n"
-	.string "indah.$"
+	.string "Outside the window…\p"
+	.string "The sky looks fantastically\n"
+	.string "beautiful.$"
 
 Text_BlinkingLights::
-	.string "Lampu warna-warni berkedip\n"
-	.string "menyala dan padam.$"
+	.string "Lights in different colors are\n"
+	.string "flashing on and off.$"
 
 Text_NeatlyLinedUpTools::
-	.string "Berbagai alat tersusun\n"
-	.string "dengan rapi.$"
+	.string "All sorts of tools are lined up\n"
+	.string "neatly.$"
 
 Text_ImpressiveMachine::
-	.string "Ini semacam mesin.\n"
-	.string "Sungguh mengesankan.$"
+	.string "It's a machine of some sort.\n"
+	.string "It sure is impressive.$"
 
 Text_VideoGame::
-	.string "Video game terbaru!\n"
-	.string "Kelihatannya seru sekali!$"
+	.string "It's the latest video game!\n"
+	.string "It sure looks fun!$"
 
 Text_Burglary::
-	.string "Ada tanda jelas pembobolan\n"
-	.string "di sini…$"
+	.string "There are obvious signs of burglary\n"
+	.string "here…$"
 
 Text_PlayerFacingTVScreen::
-	.string "Ada POKéMON di TV!\n"
-	.string "Tampaknya ia bersenang-senang.$"
+	.string "There's a POKéMON on TV!\n"
+	.string "It looks like it's having fun.$"

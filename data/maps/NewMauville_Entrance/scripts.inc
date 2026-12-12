@@ -47,12 +47,12 @@ NewMauville_Entrance_EventScript_DontOpenDoor::
 	end
 
 NewMauville_Entrance_Text_DoorIsLocked:
-	.string "Pintunya terkunci.$"
+	.string "The door is locked.$"
 
 NewMauville_Entrance_Text_UseBasementKey:
-	.string "Gunakan BASEMENT KEY?$"
+	.string "Use the BASEMENT KEY?$"
 
 NewMauville_Entrance_Text_UsedBasementKey:
-	.string "{PLAYER} menggunakan BASEMENT KEY.\p"
-	.string "Pintunya terbuka!$"
+	.string "{PLAYER} used the BASEMENT KEY.\p"
+	.string "The door opened!$"
 

@@ -101,7 +101,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .speciesName = _("??????????"),
         .cryId = CRY_PORYGON,
         .natDexNum = NATIONAL_DEX_NONE,
-        .categoryName = _("Tak Dikenal"),
+        .categoryName = _("Unknown"),
         .height = 0,
         .weight = 0,
         .description = gFallbackPokedexText,
@@ -200,14 +200,14 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .speciesName = _("??????????"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_NONE,
-        .categoryName = _("Tak Dikenal"),
+        .categoryName = _("Unknown"),
         .height = 0,
         .weight = 0,
         .description = COMPOUND_STRING(
-            "Pokémon yang baru ditemukan ini.\n"
-            "Sedang dalam penyelidikan.\n"
-            "Belum ada informasi rinci\n"
-            "untuk saat ini."),
+            "This is a newly discovered Pokémon.\n"
+            "It is currently under investigation.\n"
+            "No detailed information is available\n"
+            "at this time."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,

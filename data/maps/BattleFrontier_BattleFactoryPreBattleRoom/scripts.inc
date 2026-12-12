@@ -453,202 +453,202 @@ BattleFrontier_BattleFactoryPreBattleRoom_Movement_AttendantReturnToPlayer:
 	step_end
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_HoldMonsChooseFromSelection:
-	.string "Pertama, kami simpan POKéMON Anda\n"
-	.string "dengan aman.\p"
-	.string "Lalu Anda boleh memilih dari\n"
-	.string "POKéMON pilihan kami.$"
+	.string "First, we will hold your POKéMON for\n"
+	.string "safekeeping.\p"
+	.string "You may then choose from our\n"
+	.string "selection of POKéMON.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_LetUsRestoreMons:
-	.string "Terima kasih sudah bertanding!\n"
-	.string "Biar kami pulihkan POKéMON Anda!$"
+	.string "Thank you for competing!\n"
+	.string "Let us restore your POKéMON!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor2ndOpponent:
-	.string "Pertandingan ke-2 berikutnya!\n"
-	.string "Anda siap?$"
+	.string "The 2nd match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor3rdOpponent:
-	.string "Pertandingan ke-3 berikutnya!\n"
-	.string "Anda siap?$"
+	.string "The 3rd match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor4thOpponent:
-	.string "Pertandingan ke-4 berikutnya!\n"
-	.string "Anda siap?$"
+	.string "The 4th match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor5thOpponent:
-	.string "Pertandingan ke-5 berikutnya!\n"
-	.string "Anda siap?$"
+	.string "The 5th match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor6thOpponent:
-	.string "Pertandingan ke-6 berikutnya!\n"
-	.string "Anda siap?$"
+	.string "The 6th match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor7thOpponent:
-	.string "Akhirnya, pertandingan ke-7!\n"
-	.string "Anda siap?$"
+	.string "Finally, the 7th match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_SaveAndQuitGame:
-	.string "Maukah Anda menyimpan dan keluar\n"
-	.string "dari permainan?$"
+	.string "Would you like to save and quit\n"
+	.string "the game?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RetireFromChallenge:
-	.string "Maukah Anda mundur dari tantangan\n"
-	.string "Battle Swap?$"
+	.string "Would you like to retire from your\n"
+	.string "Battle Swap challenge?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_InvestigatedUpcomingOpponent:
-	.string "Saya sudah menyelidiki sedikit\n"
-	.string "soal lawan Anda berikutnya.$"
+	.string "I've conducted a little investigation\n"
+	.string "about your upcoming opponent.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInNormalType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe NORMAL.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the NORMAL type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFireType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe FIRE.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the FIRE type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInWaterType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe WATER.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the WATER type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInElectricType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe ELECTRIC.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the ELECTRIC type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGrassType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe GRASS.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the GRASS type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInIceType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe ICE.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the ICE type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFightingType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe FIGHTING.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the FIGHTING type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPoisonType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe POISON.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the POISON type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGroundType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe GROUND.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the GROUND type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe FLYING.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the FLYING type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe PSYCHIC.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the PSYCHIC type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe BUG.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the BUG type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInRockType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe ROCK.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the ROCK type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe GHOST.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the GHOST type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDragonType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe DRAGON.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the DRAGON type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDarkType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe DARK.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the DARK type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFairyType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe FAIRY.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the FAIRY type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInSteelType:
-	.string "TRAINER itu tampaknya ahli\n"
-	.string "menangani tipe STEEL.$"
+	.string "The TRAINER is apparently skilled\n"
+	.string "in the handling of the STEEL type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerHasNoClearFavorite:
-	.string "TRAINER itu tampaknya tidak punya\n"
-	.string "tipe favorit yang jelas.$"
+	.string "The TRAINER appears to have no clear\n"
+	.string "favorites when it comes to type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleSlowAndSteady:
-	.string "Gaya battle favoritnya tampaknya\n"
-	.string "lambat dan mantap.$"
+	.string "The favorite battle style appears to\n"
+	.string "be slow and steady.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleEndurance:
-	.string "Gaya battle favoritnya tampaknya\n"
-	.string "bertahan lama.$"
+	.string "The favorite battle style appears to\n"
+	.string "be one of endurance.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleHighRisk:
-	.string "Gaya battle favoritnya tampaknya\n"
-	.string "risiko tinggi, untung besar.$"
+	.string "The favorite battle style appears to\n"
+	.string "be high risk, high return.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleDependsOnFlow:
-	.string "Gaya battle favoritnya tampaknya\n"
-	.string "bergantung pada alur battle.$"
+	.string "The favorite battle style appears to\n"
+	.string "depend on the battle's flow.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleTotalPreparation:
-	.string "Gaya battle favoritnya tampaknya\n"
-	.string "berdasar persiapan penuh.$"
+	.string "The favorite battle style appears to\n"
+	.string "be one based on total preparation.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleWeakenFoe:
-	.string "Gaya battle favoritnya tampaknya\n"
-	.string "melemahkan lawan dulu.$"
+	.string "The favorite battle style appears\n"
+	.string "to be weakening the foe to start.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleFlexible:
-	.string "Gaya battle favoritnya tampaknya\n"
-	.string "fleksibel menyesuaikan situasi.$"
+	.string "The favorite battle style appears to\n"
+	.string "be flexibly adaptable to the situation.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleImpossibleToPredict:
-	.string "Gaya battle favoritnya tampaknya\n"
-	.string "tidak bisa diprediksi.$"
+	.string "The favorite battle style appears to\n"
+	.string "be impossible to predict.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleUnrestrained:
-	.string "Gaya battle favoritnya tampaknya\n"
-	.string "bebas dan tanpa batas.$"
+	.string "The favorite battle style appears to\n"
+	.string "be free-spirited and unrestrained.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_LikeToSwapMon:
-	.string "Sebelum battle dimulai, maukah\n"
-	.string "Anda menukar POKéMON?$"
+	.string "Before starting the battle, would you\n"
+	.string "like to swap a POKéMON?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_YourSwapIsComplete:
-	.string "Terima kasih!\n"
-	.string "Pertukaran POKéMON Anda selesai.$"
+	.string "Thank you!\n"
+	.string "Your POKéMON swap is complete.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RightThisWay:
-	.string "Silakan lewat sini!$"
+	.string "Right this way, please!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_SavingDataPleaseWait:
-	.string "Saya menyimpan data Anda.\n"
-	.string "Mohon tunggu.$"
+	.string "I am saving your data.\n"
+	.string "Please wait.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RecordLatestBattle:
-	.string "Maukah Anda mencatat battle\n"
-	.string "terakhir di FRONTIER PASS Anda?$"
+	.string "Would you like to record your latest\n"
+	.string "battle on your FRONTIER PASS?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_WaitFewMoments:
-	.string "Permisi! Permisi!\n"
-	.string "Bisakah Anda menunggu sebentar?$"
+	.string "Excuse me! Excuse me, please!\n"
+	.string "May I get you to wait a few moments?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_UnderstoodSirWillDo:
-	.string "…Ya? Apa?! …Wah!\n"
-	.string "Siap, Pak! Akan saya lakukan!$"
+	.string "…Uh-huh? What?! …Whoa!\n"
+	.string "Understood, sir! Will do!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow:
-	.string "Aduh…\n"
-	.string "Maaf membuat Anda menunggu!\p"
-	.string "Ada pesan dari bos fasilitas ini,\n"
-	.string "FACTORY HEAD.\p"
-	.string "Kata beliau, “Kita lakukan!\n"
-	.string "Datang ke sini sekarang juga!”$"
+	.string "Oh, my…\n"
+	.string "Sorry to keep you waiting!\p"
+	.string "I have a message from this facility's\n"
+	.string "boss, the FACTORY HEAD.\p"
+	.string "He says, “We're going to do it!\n"
+	.string "Come here right now!”$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead:
-	.string "FACTORY HEAD memanggil Anda.\n"
-	.string "Anda siap menghadapi beliau?$"
+	.string "The FACTORY HEAD is demanding you.\n"
+	.string "Are you prepared to face him?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead:
-	.string "Maaf sekali, tetapi saya tidak bisa\n"
-	.string "memberi tahu soal FACTORY HEAD.$"
+	.string "I'm terribly sorry, but I can't tell you\n"
+	.string "anything about the FACTORY HEAD.$"

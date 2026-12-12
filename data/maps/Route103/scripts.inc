@@ -287,65 +287,65 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "MAY: Coba lihat… POKéMON yang ada\n"
-	.string "di ROUTE 103 antara lain…$"
+	.string "MAY: Let's see… The POKéMON found\n"
+	.string "on ROUTE 103 include…$"
 
 Route103_Text_MayLetsBattle:
-	.string "Oh, hai, {PLAYER}{KUN}!\p"
-	.string "…Oh, begitu, ayahku memberimu\n"
-	.string "POKéMON sebagai hadiah.\p"
-	.string "Mumpung di sini, ayo battle\n"
-	.string "sebentar!\p"
-	.string "Akan kutunjukkan rasanya jadi\n"
-	.string "TRAINER.$"
+	.string "Oh, hi, {PLAYER}{KUN}!\p"
+	.string "…Oh, I see, my dad gave you\n"
+	.string "a POKéMON as a gift.\p"
+	.string "Since we're here, let's have a quick\n"
+	.string "battle!\p"
+	.string "I'll give you a taste of what being\n"
+	.string "a TRAINER is like.$"
 
 Route103_Text_MayDefeated:
-	.string "Wah! Hebat!\n"
-	.string "{PLAYER}{KUN}, kamu cukup bagus!$"
+	.string "Wow! That's great!\n"
+	.string "{PLAYER}{KUN}, you're pretty good!$"
 
 Route103_Text_MayTimeToHeadBack:
-	.string "MAY: Kurasa aku tahu kenapa ayahku\n"
-	.string "memperhatikanmu sekarang.\p"
-	.string "Maksudku, kamu baru dapat POKéMON\n"
-	.string "itu, tapi ia sudah menyukaimu.\p"
-	.string "Kamu mungkin bisa berteman dengan\n"
-	.string "POKéMON jenis apa pun dengan mudah.\p"
-	.string "Nah, waktunya kembali ke\n"
-	.string "LAB.$"
+	.string "MAY: I think I know why my dad has\n"
+	.string "an eye out for you now.\p"
+	.string "I mean, you just got that POKéMON,\n"
+	.string "but it already likes you.\p"
+	.string "You might be able to befriend any\n"
+	.string "kind of POKéMON easily.\p"
+	.string "Well, it's time to head back to\n"
+	.string "the LAB.$"
 
 Route103_Text_BrendanRoute103Pokemon:
-	.string "BRENDAN: Oke, jadi yang ini dan\n"
-	.string "yang itu tinggal di ROUTE 103…$"
+	.string "BRENDAN: Okay, so it's this one and\n"
+	.string "that one that live on ROUTE 103…$"
 
 Route103_Text_BrendanLetsBattle:
-	.string "Hei, {PLAYER}!\p"
-	.string "…Oh, ya, Ayah memberimu POKéMON.\p"
-	.string "Mumpung di sini, bagaimana kalau\n"
-	.string "battle sebentar?\p"
-	.string "Akan kuajari rasanya jadi\n"
-	.string "TRAINER!$"
+	.string "Hey, it's {PLAYER}!\p"
+	.string "…Oh, yeah, Dad gave you a POKéMON.\p"
+	.string "Since we're here, how about a little\n"
+	.string "battle?\p"
+	.string "I'll teach you what being a TRAINER's\n"
+	.string "about!$"
 
 Route103_Text_BrendanDefeated:
-	.string "Wah, {PLAYER}, kamu lumayan juga.$"
+	.string "Huh, {PLAYER}, you're not too shabby.$"
 
 Route103_Text_BrendanTimeToHeadBack:
-	.string "BRENDAN: Kurasa aku paham.\n"
-	.string "Kurasa aku tahu kenapa ayahku\l"
-	.string "memperhatikanmu sekarang.\p"
-	.string "Lihat, POKéMON-mu sudah menyukaimu,\n"
-	.string "padahal baru saja kamu dapatkan.\p"
-	.string "{PLAYER}, kurasa kamu bisa berteman\n"
-	.string "dengan POKéMON apa pun dengan mudah.\p"
-	.string "Kita harus kembali ke LAB.$"
+	.string "BRENDAN: I think I get it.\n"
+	.string "I think I know why my dad has his eye\l"
+	.string "out for you now.\p"
+	.string "Look, your POKéMON already likes you,\n"
+	.string "even though you just got it.\p"
+	.string "{PLAYER}, I get the feeling that you\n"
+	.string "could befriend any POKéMON with ease.\p"
+	.string "We should head back to the LAB.$"
 
 Route103_Text_ShouldHaveBroughtPotion:
-	.string "POKéMON-ku lelah sekali…\n"
-	.string "Harusnya aku bawa POTION…$"
+	.string "My POKéMON is staggeringly tired…\n"
+	.string "I should have brought a POTION…$"
 
 Route103_Text_ShortcutToOldale:
-	.string "Kalau menyeberangi laut dari sini,\n"
-	.string "itu jalan pintas ke OLDALE TOWN.\p"
-	.string "Fufufu, berguna, kan?$"
+	.string "If you cross the sea from here,\n"
+	.string "it'll be a shortcut to OLDALE TOWN.\p"
+	.string "Fufufu, that's useful, isn't it?$"
 
 Route103_Text_RouteSign:
 	.string "ROUTE 103\n"

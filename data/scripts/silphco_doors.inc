@@ -545,11 +545,11 @@ EventScript_OpenDoor::
 
 Text_CardKeyOpenedDoor::
 	.string "Bingo!\n"
-	.string "CARD KEY membuka pintunya!$"
+	.string "The CARD KEY opened the door!$"
 
 Text_ItNeedsCardKey::
-	.string "Tidak!\n"
-	.string "Perlu CARD KEY!$"
+	.string "No!\n"
+	.string "It needs a CARD KEY!$"
 
 Text_TheDoorIsOpen::
-	.string "Pintunya terbuka…$"
+	.string "The door is open…$"

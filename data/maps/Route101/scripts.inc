@@ -257,40 +257,40 @@ Route101_Movement_BirchApproachPlayer:
 	step_end
 
 Route101_Text_HelpMe:
-	.string "T-tolong aku!$"
+	.string "H-help me!$"
 
 Route101_Text_PleaseHelp:
-	.string "Halo! Kau di sana!\n"
-	.string "Tolong! Bantu aku!\p"
-	.string "Di dalam TAS-ku!\n"
-	.string "Ada POKé BALL!$"
+	.string "Hello! You over there!\n"
+	.string "Please! Help!\p"
+	.string "In my BAG!\n"
+	.string "There's a POKé BALL!$"
 
 Route101_Text_DontLeaveMe:
-	.string "K-kau mau ke mana?!\n"
-	.string "Jangan tinggalkan aku begini!$"
+	.string "Wh-Where are you going?!\n"
+	.string "Don't leave me like this!$"
 
 Route101_Text_YouSavedMe:
-	.string "PROF. BIRCH: Fiuh…\p"
-	.string "Aku sedang meneliti POKéMON liar\n"
-	.string "di rumput tinggi saat diserang.\p"
-	.string "Kau menyelamatkanku.\n"
-	.string "Terima kasih banyak!\p"
+	.string "PROF. BIRCH: Whew…\p"
+	.string "I was in the tall grass studying wild\n"
+	.string "POKéMON when I was jumped.\p"
+	.string "You saved me.\n"
+	.string "Thanks a lot!\p"
 	.string "Oh?\p"
-	.string "Hai, kau {PLAYER}{KUN}!\p"
-	.string "Ini bukan tempat mengobrol, jadi\n"
-	.string "mampirlah ke LAB POKéMON-ku\nnanti, ya?$"
+	.string "Hi, you're {PLAYER}{KUN}!\p"
+	.string "This is not the place to chat, so come\n"
+	.string "by my POKéMON LAB later, okay?$"
 
 Route101_Text_TakeTiredPokemonToPokeCenter:
-	.string "Kalau POKéMON lelah, bawa mereka ke\n"
-	.string "POKéMON CENTER.\p"
-	.string "Ada POKéMON CENTER di OLDALE\n"
-	.string "TOWN, dekat dari sini.$"
+	.string "If POKéMON get tired, take them to\n"
+	.string "a POKéMON CENTER.\p"
+	.string "There's a POKéMON CENTER in OLDALE\n"
+	.string "TOWN right close by.$"
 
 Route101_Text_WildPokemonInTallGrass:
-	.string "Di rumput tinggi, POKéMON liar\n"
-	.string "akan melompat ke arahmu.\p"
-	.string "Kalau mau menangkap POKéMON, kamu\n"
-	.string "harus masuk rumput tinggi dan cari.$"
+	.string "Wild POKéMON will jump out at you in\n"
+	.string "tall grass.\p"
+	.string "If you want to catch POKéMON, you have\n"
+	.string "to go into the tall grass and search.$"
 
 Route101_Text_RouteSign:
 	.string "ROUTE 101\n"

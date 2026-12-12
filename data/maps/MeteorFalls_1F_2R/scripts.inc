@@ -61,123 +61,123 @@ MeteorFalls_1F_2R_EventScript_RematchJay::
 	end
 
 MeteorFalls_1F_2R_Text_NicolasIntro:
-	.string "Di sinilah kami pengguna DRAGON\n"
-	.string "berlatih.\p"
-	.string "CHAMPION pun berkunjung ke sini.\n"
-	.string "Sekarang kau tahu istimewanya\ntempat ini?$"
+	.string "This is where we DRAGON users do our\n"
+	.string "training.\p"
+	.string "The CHAMPION even visits.\n"
+	.string "Now do you see how special it is here?$"
 
 MeteorFalls_1F_2R_Text_NicolasDefeat:
 	.string "Urgh!\n"
-	.string "Aku tidak menyangka kau sekuat ini!$"
+	.string "I didn't expect you to be so strong!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostBattle:
-	.string "Jalan di depan masih panjang\ndan keras.\p"
-	.string "Kapan aku dan POKéMON-ku akan jadi\n"
-	.string "yang terbaik?$"
+	.string "The road ahead remains long and harsh.\p"
+	.string "When will my POKéMON and I become\n"
+	.string "the best?$"
 
 MeteorFalls_1F_2R_Text_NicolasRegister:
-	.string "Aku ingin tahu lebih soal\nkekuatanmu.\n"
-	.string "Biarkan aku mendaftarkan kau\ndi POKéNAV-ku.$"
+	.string "I want to know more about your power.\n"
+	.string "Let me register you in my POKéNAV.$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchIntro:
-	.string "Sejak kita bertemu, kami\nberlatih keras\n"
-	.string "dengan bidikan jadi nomor satu.\p"
-	.string "Bantu kami lihat seberapa kuat kami\n"
-	.string "sekarang!$"
+	.string "Since we met, we have trained hard\n"
+	.string "with our sights on number one.\p"
+	.string "Help us see how much stronger we've\n"
+	.string "become!$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchDefeat:
 	.string "Urgh!\n"
-	.string "Aku tidak menyangka kau sekuat ini!$"
+	.string "I didn't expect you to be so strong!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostRematch:
-	.string "Kau jelas terus melatih\n"
-	.string "POKéMON-mu.\p"
-	.string "Selama kau tetap kuat, aku pun\n"
-	.string "bisa jadi lebih kuat!$"
+	.string "You've obviously kept up your\n"
+	.string "POKéMON training.\p"
+	.string "So long as you remain strong, I, too,\n"
+	.string "can become stronger!$"
 
 MeteorFalls_1F_2R_Text_JohnIntro:
-	.string "JOHN: Kami selalu bertarung POKéMON\n"
-	.string "bersama sebagai pasangan.\l"
-	.string "Kami percaya diri.$"
+	.string "JOHN: We've always battled POKéMON\n"
+	.string "together as a twosome.\l"
+	.string "We've confidence in ourselves.$"
 
 MeteorFalls_1F_2R_Text_JohnDefeat:
-	.string "JOHN: Oh, ya ampun.\n"
-	.string "Kami kalah, istriku sayang.$"
+	.string "JOHN: Oh, my.\n"
+	.string "We've lost, dear wife.$"
 
 MeteorFalls_1F_2R_Text_JohnPostBattle:
-	.string "JOHN: Kami sudah menikah selama\n"
-	.string "lima puluh tahun.\p"
-	.string "Kalau dipikir, aku belum pernah\n"
-	.string "mengalahkan istriku dalam\npertarungan.$"
+	.string "JOHN: We've been married for\n"
+	.string "fifty years.\p"
+	.string "Come to think of it, I've yet to beat\n"
+	.string "my dear wife in a battle.$"
 
 MeteorFalls_1F_2R_Text_JohnNotEnoughMons:
-	.string "JOHN: Wah, wah, TRAINER muda!\p"
-	.string "Maukah kau bertarung dengan kami?\nKalau ya, kau harus kembali\n"
-	.string "dengan lebih banyak POKéMON.$"
+	.string "JOHN: Well, well, what a young TRAINER!\p"
+	.string "Will you battle with us? If so, you'll\n"
+	.string "have to return with more POKéMON.$"
 
 MeteorFalls_1F_2R_Text_JohnRegister:
-	.string "JOHN: TRAINER muda, kalau ada\nkesempatan,\n"
-	.string "maukah kau bertarung lagi\ndengan kami?$"
+	.string "JOHN: Young TRAINER, if the chance\n"
+	.string "arises, will you battle with us again?$"
 
 MeteorFalls_1F_2R_Text_JayIntro:
-	.string "JAY: Kami sudah menikah selama\n"
-	.string "lima puluh tahun.\p"
-	.string "Ikatan kami sebagai pasangan nggak\n"
-	.string "akan pernah putus.$"
+	.string "JAY: We've been married for\n"
+	.string "fifty years.\p"
+	.string "The bond we share as a couple could\n"
+	.string "never be broken.$"
 
 MeteorFalls_1F_2R_Text_JayDefeat:
-	.string "JAY: Oh, sayang.\n"
-	.string "Kita kalah, suamiku sayang.$"
+	.string "JAY: Oh, dear.\n"
+	.string "We've lost, my dear husband.$"
 
 MeteorFalls_1F_2R_Text_JayPostBattle:
-	.string "JAY: Lima puluh tahun menikah…\p"
-	.string "Kalau kami bertengkar, kami selalu\n"
-	.string "menyelesaikannya dengan\npertarungan POKéMON…$"
+	.string "JAY: Fifty years of marriage…\p"
+	.string "If we ever argued, we always settled\n"
+	.string "it with a POKéMON battle…$"
 
 MeteorFalls_1F_2R_Text_JayNotEnoughMons:
-	.string "JAY: Wah, wah, kamu TRAINER\n"
-	.string "muda, ya?\p"
-	.string "Kalau mau bertarung dengan kami,\nkamu harus kembali dengan lebih\n"
-	.string "banyak POKéMON.$"
+	.string "JAY: Well, well, aren't you a young\n"
+	.string "TRAINER?\p"
+	.string "If you'd care to battle with us, you'll\n"
+	.string "have to come back with more POKéMON.$"
 
 MeteorFalls_1F_2R_Text_JohnRematchIntro:
-	.string "JOHN: Kami selalu bertarung POKéMON\n"
-	.string "bersama sebagai pasangan.\l"
-	.string "Kami percaya diri.$"
+	.string "JOHN: We've always battled POKéMON\n"
+	.string "together as a twosome.\l"
+	.string "We've confidence in ourselves.$"
 
 MeteorFalls_1F_2R_Text_JohnRematchDefeat:
-	.string "JOHN: Oh, ya ampun.\n"
-	.string "Kami kalah, istriku sayang.$"
+	.string "JOHN: Oh, my.\n"
+	.string "We've lost, dear wife.$"
 
 MeteorFalls_1F_2R_Text_JohnPostRematch:
-	.string "JOHN: Menikah lima puluh tahun…\p"
-	.string "Kalau kuingat, aku dan istriku,\n"
-	.string "kami bertarung siang dan malam…$"
+	.string "JOHN: Married for fifty years…\p"
+	.string "On reflection, the dear wife and I,\n"
+	.string "we battled day in and day out…$"
 
 MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons:
-	.string "JOHN: Wah, wah, TRAINER muda!\p"
-	.string "Maukah kau bertarung dengan kami?\nKalau ya, kau harus kembali\n"
-	.string "dengan lebih banyak POKéMON.$"
+	.string "JOHN: Well, well, what a young TRAINER!\p"
+	.string "Will you battle with us? If so, you'll\n"
+	.string "have to return with more POKéMON.$"
 
 MeteorFalls_1F_2R_Text_JayRematchIntro:
-	.string "JAY: Kami sudah menikah selama\n"
-	.string "lima puluh tahun.\p"
-	.string "Kami saling mendukung selama itu.\n"
-	.string "Kami membuat diri kami kuat.$"
+	.string "JAY: We've been married for\n"
+	.string "fifty years.\p"
+	.string "We've supported each other all that\n"
+	.string "time. We've made ourselves strong.$"
 
 MeteorFalls_1F_2R_Text_JayRematchDefeat:
-	.string "JAY: Oh, sayang.\n"
-	.string "Kita kalah, suamiku sayang.$"
+	.string "JAY: Oh, dear.\n"
+	.string "We've lost, my dear husband.$"
 
 MeteorFalls_1F_2R_Text_JayPostRematch:
-	.string "JAY: Lima puluh tahun menikah…\n"
-	.string "Banyak hal telah terjadi.\p"
-	.string "Aku harap kita akan terus membuat\n"
-	.string "kenangan indah bersama.$"
+	.string "JAY: Fifty years of marriage…\n"
+	.string "Many things have happened.\p"
+	.string "I hope that we will continue to make\n"
+	.string "happy memories together.$"
 
 MeteorFalls_1F_2R_Text_JayRematchNotEnoughMons:
-	.string "JAY: Wah, wah, kamu TRAINER\n"
-	.string "muda, ya?\p"
-	.string "Kalau mau bertarung dengan kami,\nkamu harus kembali dengan lebih\n"
-	.string "banyak POKéMON.$"
+	.string "JAY: Well, well, aren't you a young\n"
+	.string "TRAINER?\p"
+	.string "If you'd care to battle with us, you'll\n"
+	.string "have to come back with more POKéMON.$"
 

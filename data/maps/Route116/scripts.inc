@@ -349,95 +349,95 @@ Route116_EventScript_Johnson::
 	end
 
 Route116_Text_ScoundrelMadeOffWithPeeko:
-	.string "Aduh, apa yang harus kulakukan?\p"
-	.string "Kami sedang jalan-jalan, aku dan\n"
-	.string "PEEKO, saat disergap penjahat aneh…\p"
-	.string "Penjahat itu kabur membawa\n"
-	.string "PEEKO kesayanganku!\p"
+	.string "Ohhh, what am I to do?\p"
+	.string "We were on our walk, PEEKO and I, when\n"
+	.string "we were jumped by an odd thug…\p"
+	.string "The scoundrel made off with my\n"
+	.string "darling PEEKO!\p"
 	.string "Wrrrooooooaaaar! PEEKO!$"
 
 Route116_Text_WantToDigTunnel:
 	.string "Nnn… Roar!\p"
-	.string "Aku ingin menggali terowongan itu!$"
+	.string "I want to dig that tunnel!$"
 
 Route116_Text_DiggingTunnelWhenGoonOrderedMeOut:
 	.string "Nnn… Roar!\n"
-	.string "Apa yang terjadi?\p"
-	.string "Aku menggali terowongan tanpa alat\n"
-	.string "saat preman menyuruhku pergi!\p"
-	.string "Terowongan itu penuh POKéMON\n"
-	.string "yang peka terhadap suara keras.\l"
-	.string "Mereka bisa membuat keributan.\p"
-	.string "Karena itu kami berhenti memakai\n"
-	.string "peralatan berat untuk menggali…\p"
-	.string "Aku khawatir preman itu akan\n"
-	.string "berbuat bodoh dan mengejutkan\l"
-	.string "POKéMON sampai ribut.$"
+	.string "What's going on?\p"
+	.string "I was digging the tunnel without any\n"
+	.string "tools when some goon ordered me out!\p"
+	.string "That tunnel's filled with POKéMON\n"
+	.string "that react badly to loud noises.\l"
+	.string "They could cause an uproar.\p"
+	.string "That's why we stopped using heavy\n"
+	.string "equipment for tunneling…\p"
+	.string "I'm worried that the goon will do\n"
+	.string "something stupid and startle the\l"
+	.string "POKéMON into an uproar.$"
 
 Route116_Text_GoonHightailedItOutOfTunnel:
 	.string "Nnn… Roar!\p"
-	.string "Preman konyol itu kabur dari\n"
-	.string "terowongan! Aku bisa menggali lagi!$"
+	.string "That goofy goon hightailed it out of\n"
+	.string "the tunnel! I can go back to digging!$"
 
 Route116_Text_ThankYouTokenOfAppreciation:
-	.string "Oh! Ternyata kau!\p"
-	.string "Kau orang yang tidak hanya\nmenolongku\n"
-	.string "di PETALBURG WOODS, tapi juga\l"
-	.string "mengambil paket curianku kembali\l"
-	.string "lalu mengantarnya ke SLATEPORT!\p"
-	.string "CAPT. STERN juga memberi tahu kami\n"
-	.string "bahwa paketnya sudah tiba!\p"
-	.string "Aku sangat, sangat berterima kasih!\p"
-	.string "Kalau aku awan hujan, aku akan\n"
-	.string "menghujani kau dengan terima\nkasih dan\l"
-	.string "memuja kau sebagai pahlawan!\p"
-	.string "Untuk kau, TRAINER paling hebat,\n"
-	.string "aku membawa kabar baik!\p"
-	.string "Baru-baru ini, perusahaan kami\n"
-	.string "mengembangkan POKé BALL jenis baru.\p"
-	.string "Sebagai tanda terima kasih kami,\n"
-	.string "ini hadiah untuk TRAINER hebat kami!$"
+	.string "Oh! It's you!\p"
+	.string "You're that person who not only helped\n"
+	.string "me in PETALBURG WOODS, but also got\l"
+	.string "back my stolen package and then even\l"
+	.string "graciously delivered it to SLATEPORT!\p"
+	.string "CAPT. STERN informed us that the\n"
+	.string "package arrived, too!\p"
+	.string "I thank you very, very much!\p"
+	.string "Why, if I were a rain cloud, I would\n"
+	.string "shower you with gratitude and hail\l"
+	.string "you as a hero!\p"
+	.string "For you, the most wonderful TRAINER,\n"
+	.string "I bear good news!\p"
+	.string "Recently, our company developed\n"
+	.string "a new kind of POKé BALL.\p"
+	.string "As a token of our appreciation, this\n"
+	.string "is our gift to our wonderful TRAINER!$"
 
 Route116_Text_NewBallAvailableAtMart:
-	.string "POKé BALL baru kami akan tersedia\n"
-	.string "di POKéMON MART di RUSTBORO.\p"
-	.string "Silakan mencobanya!\n"
-	.string "Terima kasih dan sampai jumpa!$"
+	.string "Our new POKé BALL will be available\n"
+	.string "at the POKéMON MART in RUSTBORO.\p"
+	.string "Please do try it out!\n"
+	.string "Thank you and bye-bye!$"
 
 Route116_Text_BagIsJamPacked:
-	.string "TAS-mu sudah penuh sesak.\n"
-	.string "Aku tidak bisa memberi kau\nREPEAT BALL ini.$"
+	.string "Your BAG is jam-packed.\n"
+	.string "I can't give you this REPEAT BALL.$"
 
 Route116_Text_TokenOfAppreciation:
-	.string "Sebagai tanda terima kasih atas\n"
-	.string "jasamu mengantar paket kami, aku\l"
-	.string "punya hadiah POKé BALL jenis baru\l"
-	.string "untuk TRAINER kami yang\npaling hebat!$"
+	.string "As a token of our appreciation for\n"
+	.string "your delivering our package, I have\l"
+	.string "a gift of a new kind of POKé BALL\l"
+	.string "for our most wonderful TRAINER!$"
 
 Route116_Text_CanYouHelpMeFindGlasses:
-	.string "Kacamataku jatuh…\n"
-	.string "Bisakah kamu membantuku mencarinya?$"
+	.string "I dropped my glasses…\n"
+	.string "Can you help me find them?$"
 
 Route116_Text_MayISeeThoseGlasses:
-	.string "Kacamata itu!\n"
-	.string "Boleh kulihat sebentar?$"
+	.string "Those glasses!\n"
+	.string "May I see them for a second?$"
 
 Route116_Text_NotWhatImLookingForMaybeTheyArentHere:
 	.string "Hmm…\n"
-	.string "Ini BLACKGLASSES.\l"
-	.string "Ini bukan yang kucari…\p"
-	.string "Mungkin kacamataku nggak ada di\n"
-	.string "sekitar sini…$"
+	.string "These are BLACKGLASSES.\l"
+	.string "They're not what I'm looking for…\p"
+	.string "Maybe my glasses aren't around\n"
+	.string "here…$"
 
 Route116_Text_CantFindGlassesNotHere:
 	.string "Hmm…\n"
-	.string "Aku nggak bisa menemukan kacamataku\l"
-	.string "di mana pun… Mungkin nggak di sini…$"
+	.string "I can't find my glasses anywhere…\l"
+	.string "Maybe they're not around here…$"
 
 Route116_Text_NotWhatImLookingFor:
 	.string "Hmm…\n"
-	.string "Ini BLACKGLASSES.\l"
-	.string "Ini bukan yang kucari…$"
+	.string "These are BLACKGLASSES.\l"
+	.string "They're not what I'm looking for…$"
 
 Route116_Text_RouteSignRustboro:
 	.string "ROUTE 116\n"
@@ -445,26 +445,26 @@ Route116_Text_RouteSignRustboro:
 
 Route116_Text_RusturfTunnelSign:
 	.string "RUSTURF TUNNEL\n"
-	.string "“Menghubungkan RUSTBORO dan\nVERDANTURF\p"
-	.string "“Proyek terowongan ini telah\n"
-	.string "dibatalkan.”$"
+	.string "“Linking RUSTBORO and VERDANTURF\p"
+	.string "“The tunnel project has been\n"
+	.string "canceled.”$"
 
 Route116_Text_TunnelersRestHouse:
 	.string "TUNNELER'S REST HOUSE$"
 
 Route116_Text_TrainerTipsBToStopEvolution:
-	.string "TIPS TRAINER\p"
-	.string "Kalau kamu ingin menghentikan\n"
-	.string "evolusi POKéMON, tekan Tombol B saat\l"
-	.string "ia mencoba berevolusi.\l"
-	.string "POKéMON yang terkejut akan berhenti.\p"
-	.string "Ini disebut pembatalan evolusi.$"
+	.string "TRAINER TIPS\p"
+	.string "If you want to stop a POKéMON from\n"
+	.string "evolving, press the B Button while it\l"
+	.string "is trying to evolve.\l"
+	.string "The startled POKéMON will stop.\p"
+	.string "This is called an evolution cancel.$"
 
 Route116_Text_TrainerTipsBagHasPockets:
-	.string "TIPS TRAINER\p"
-	.string "TAS-mu punya beberapa POCKET.\p"
-	.string "Item yang kamu peroleh otomatis\n"
-	.string "dimasukkan ke POCKET yang sesuai.\p"
-	.string "Nggak ada TRAINER yang bisa tanpa\n"
-	.string "TAS sendiri.$"
+	.string "TRAINER TIPS\p"
+	.string "Your BAG has several POCKETS.\p"
+	.string "Items you obtain are automatically\n"
+	.string "placed in the appropriate POCKETS.\p"
+	.string "No TRAINER can afford to be without\n"
+	.string "a BAG of their own.$"
 

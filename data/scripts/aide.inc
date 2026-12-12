@@ -14,17 +14,17 @@ Aide_EventScript_DeclineCheckMons::
 	end
 
 Aide_Text_HaventCaughtEnoughMonsForItem::
-	.string "Mari kulihat…\n"
-	.string "Wah! Yang tertangkap baru\l"
-	.string "{STR_VAR_3} jenis POKéMON!\p"
-	.string "Perlu {STR_VAR_1} jenis\n"
-	.string "untuk mendapat {STR_VAR_2}.$"
+	.string "Let's see…\n"
+	.string "Uh-oh! You have caught only\l"
+	.string "{STR_VAR_3} kinds of POKéMON!\p"
+	.string "You need {STR_VAR_1} kinds\n"
+	.string "if you want the {STR_VAR_2}.$"
 
 Aide_Text_GetEnoughMonsComeBackForItem::
-	.string "…Oh. Begitu ya.\p"
-	.string "Bila sudah ada {STR_VAR_1} jenis POKéMON,\n"
-	.string "kembalilah untuk {STR_VAR_2}.$"
+	.string "…Oh. I see.\p"
+	.string "When you get {STR_VAR_1} kinds of POKéMON,\n"
+	.string "come back for the {STR_VAR_2}.$"
 
 Aide_Text_DontHaveAnyRoomForItem::
-	.string "Oh! Rupanya tak ada ruang\n"
-	.string "untuk {STR_VAR_2}.$"
+	.string "Oh! I see you don't have any\n"
+	.string "room for the {STR_VAR_2}.$"

@@ -163,65 +163,65 @@ SootopolisCity_MysteryEventsHouse_1F_Movement_OldManMoveAsideRight:
 	step_end
 
 SootopolisCity_MysteryEventsHouse_1F_Text_OnlyAmusementWatchingBattles:
-	.string "Saat muda, aku berkeliling dunia\n"
-	.string "sebagai TRAINER POKéMON.\p"
-	.string "Sekarang aku sudah jadi kakek tua,\n"
-	.string "satu-satunya hiburanku menonton\l"
-	.string "TRAINER muda bertarung.$"
+	.string "When I was young, I traveled the world\n"
+	.string "as a POKéMON TRAINER.\p"
+	.string "Now that I've become an old buzzard,\n"
+	.string "my only amusement is watching young\l"
+	.string "TRAINERS battle.$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_DoorAppearsToBeLocked:
-	.string "Pintunya tampaknya terkunci.$"
+	.string "The door appears to be locked.$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_ChallengeVisitingTrainer:
-	.string "TRAINER bernama {STR_VAR_1}\n"
-	.string "sedang berkunjung ke rumahku.\p"
-	.string "Kau mau menantang\n"
+	.string "A TRAINER named {STR_VAR_1}\n"
+	.string "is visiting my home.\p"
+	.string "Would you like to challenge\n"
 	.string "{STR_VAR_1}?$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_YouWontBattle:
-	.string "Kau tidak mau bertarung? Aku kecewa\n"
-	.string "karena tidak bisa melihat kau\nbertarung…$"
+	.string "You won't battle? I'm disappointed\n"
+	.string "that I can't see you battle…$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_KeepItTo3On3:
-	.string "Oh, bagus, bagus!\p"
-	.string "Tapi rumahku tidak terlalu kokoh.\p"
-	.string "Bisakah kuminta kau membatasinya\n"
-	.string "jadi pertandingan 3 lawan 3?$"
+	.string "Oh, good, good!\p"
+	.string "But my house isn't all that sturdy.\p"
+	.string "Could I ask you to keep it down to\n"
+	.string "a 3-on-3 match?$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_SaveProgressBeforeBattle:
-	.string "Sebelum kalian berdua bertarung,\n"
-	.string "simpan dulu kemajuanmu.$"
+	.string "Before you two battle, you should\n"
+	.string "save your progress.$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_HopeToSeeGoodMatch:
-	.string "Aku harap pertandingannya bagus!$"
+	.string "I hope to see a good match!$"
 
 @ Unused
 SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Tie:
 	.string "{STR_VAR_1}$"
 
 SootopolisCity_MysteryEventsHouse_B1F_Text_MatchEndedUpDraw:
-	.string "Pertandingan berakhir seri.$"
+	.string "The match ended up a draw.$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_BrilliantStandoff:
-	.string "Jadi, hasilnya buntu.\p"
-	.string "Pertandingan hebat di mana kedua\n"
-	.string "pihak tidak mundur selangkah pun!$"
+	.string "So, it became a standoff.\p"
+	.string "It was a brilliant match in which\n"
+	.string "neither side conceded a step!$"
 
 @ Unused
 SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Won:
 	.string "{STR_VAR_1}$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_ThatWasSuperlative:
-	.string "Itu luar biasa!\p"
-	.string "Rasanya seperti melihat diriku\n"
-	.string "saat muda lagi!$"
+	.string "That was superlative!\p"
+	.string "Why, it was like seeing myself in\n"
+	.string "my youth again!$"
 
 @ Unused
 SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Lost:
 	.string "{STR_VAR_1}$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_TooBadForYou:
-	.string "Ah, sayang sekali untuk kau!\p"
-	.string "Tapi pertandingannya bagus.\n"
-	.string "Semoga kau menang lain kali.$"
+	.string "Ah, too bad for you!\p"
+	.string "But it was a good match.\n"
+	.string "I hope you can win next time.$"
 

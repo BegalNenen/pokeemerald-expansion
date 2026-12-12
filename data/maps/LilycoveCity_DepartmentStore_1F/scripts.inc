@@ -139,45 +139,45 @@ LilycoveCity_DepartmentStore_1F_EventScript_FloorNamesSign::
 	end
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
-	.string "Selamat datang di LILYCOVE\nDEPARTMENT STORE.$"
+	.string "Welcome to LILYCOVE DEPARTMENT STORE.$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
-	.string "Setiap ke DEPARTMENT STORE,\n"
-	.string "aku selalu membeli segala macam\l"
-	.string "barang karena seru sekali.$"
+	.string "Whenever I come to the DEPARTMENT\n"
+	.string "STORE, I always end up buying all sorts\l"
+	.string "of things because it's so fun.$"
 
 LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
-	.string "Hari ini, ibuku akan membelikanku\n"
-	.string "furnitur yang bagus.$"
+	.string "Today, my mom is going to buy me some\n"
+	.string "nice furniture.$"
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
-	.string "Aku membeli sesuatu untuk\n"
-	.string "AZUMARILL-ku sebagai hadiah\nmenang CONTEST.$"
+	.string "I'm buying something for my AZUMARILL\n"
+	.string "as a reward for winning a CONTEST.$"
 
 LilycoveCity_DepartmentStore_1F_Text_Azumarill:
 	.string "AZUMARILL: Maririroo!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
-	.string "1F: LOKET LAYANAN\n"
-	.string "    SUDUT LOTRE\p"
-	.string "2F: ZONA TRAINER\p"
-	.string "3F: KOLEKSI BATTLE\p"
-	.string "4F: SUDUT TM\p"
-	.string "5F: LANTAI POKé DOLL\p"
-	.string "ATAP: PLAZA ATAP$"
+	.string "1F: SERVICE COUNTER\n"
+	.string "    LOTTERY CORNER\p"
+	.string "2F: TRAINER'S ZONE\p"
+	.string "3F: BATTLE COLLECTION\p"
+	.string "4F: TM CORNER\p"
+	.string "5F: POKé DOLL FLOOR\p"
+	.string "ROOFTOP: ROOFTOP PLAZA$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
-	.string "Komunikasi Nirkabel seru\n"
-	.string "sekali, ya?\p"
-	.string "Kurasa itu memungkinkan hal yang\n"
-	.string "dulu tak bisa dilakukan.\p"
-	.string "Misalnya, sekarang bisa bertukar\n"
-	.string "dengan orang yang dulu tak bisa.\p"
-	.string "Kurasa akan menyenangkan!$"
+	.string "Wireless Communication is a\n"
+	.string "lot of fun, isn't it?\p"
+	.string "I think it lets you do things that\n"
+	.string "weren't possible before.\p"
+	.string "For instance, you can now trade\n"
+	.string "with people you couldn't before.\p"
+	.string "I think it's going to be exciting!$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
-	.string "Aku ingin menyebarkan betapa\n"
-	.string "serunya Komunikasi Nirkabel.$"
+	.string "I want to spread the word about how\n"
+	.string "fun Wireless Communication can be.$"
 

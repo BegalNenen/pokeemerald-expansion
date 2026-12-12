@@ -315,78 +315,78 @@ Route110_TrickHousePuzzle7_EventScript_Everett::
 	end
 
 Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened::
-	.string "{PLAYER} menuliskan kode rahasia\n"
-	.string "di pintu.\p"
-	.string "“TRICK MASTER itu bisa dipeluk.”\n"
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“TRICK MASTER is huggable.”\n"
 	.string "… … … … … … … …\p"
-	.string "Kuncinya terbuka dengan bunyi klik!$"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaIntro:
-	.string "TRICK MASTER selalu menghilang\n"
-	.string "seperti asap. Bagaimana caranya?$"
+	.string "The TRICK MASTER always vanishes\n"
+	.string "like smoke. How does he do it?$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaDefeat:
-	.string "Aiyeeeh! Terlalu kuat!\n"
-	.string "Bagaimana caranya?$"
+	.string "Aiyeeeh! You're much too strong!\n"
+	.string "How do you do it?$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaPostBattle:
-	.string "Aku ingin bisa muncul dan hilang\n"
-	.string "seperti asap juga.$"
+	.string "I wish I could appear and disappear as\n"
+	.string "if I were smoke, too.$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaIntro:
-	.string "Berputar di tempat yang sama…\n"
-	.string "Itu mendatangkan nasib buruk…$"
+	.string "Going around the same spot…\n"
+	.string "It begets ill fortune…$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaDefeat:
-	.string "Kalah!\n"
-	.string "Itu pertanda buruk…$"
+	.string "Defeated!\n"
+	.string "It's a bad sign…$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaPostBattle:
-	.string "Aku sudah mengelilingi tempat ini\n"
-	.string "lebih dari sepuluh kali…\nItu nasib buruk…$"
+	.string "I've circled the same spot over ten\n"
+	.string "times now… It's ill fortune…$"
 
 Route110_TrickHousePuzzle7_Text_AlexisIntro:
-	.string "Siapa pun yang menang akan lewat\n"
-	.string "duluan. Begitu perasaanku.$"
+	.string "Whoever wins will get through here\n"
+	.string "first. That's the feeling I get.$"
 
 Route110_TrickHousePuzzle7_Text_AlexisDefeat:
 	.string "Oh!\n"
-	.string "Kalau begitu, silakan duluan!$"
+	.string "Well, go ahead, then!$"
 
 Route110_TrickHousePuzzle7_Text_AlexisPostBattle:
-	.string "Semua teka-teki di TRICK HOUSE\n"
-	.string "sedang dipecahkan. Begitu rasaku.$"
+	.string "You're solving all the puzzles in the\n"
+	.string "TRICK HOUSE. That's the feeling I get.$"
 
 Route110_TrickHousePuzzle7_Text_MarielaIntro:
-	.string "Nufufufu, akhirnya sampai!\n"
-	.string "Ayo langsung mulai!$"
+	.string "Nufufufu, here at last!\n"
+	.string "Let's get right with it!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaDefeat:
-	.string "Santai sekali saat menang!$"
+	.string "You're so casual about winning!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaPostBattle:
-	.string "Humph! Aku tak kesal!\n"
-	.string "Bukan aku!$"
+	.string "Humph! I'm not upset!\n"
+	.string "Not me!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroIntro:
-	.string "Aku mengawasi betul kedatanganmu!$"
+	.string "I ever so closely watched you coming!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroDefeat:
-	.string "Hasil ini tak kuduga…$"
+	.string "This outcome I didn't see coming…$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroPostBattle:
-	.string "Yah, kita berdua memilih tempat\n"
-	.string "aneh untuk berkenalan.\p"
-	.string "Sebagai sesama orang aneh,\n"
-	.string "ayo berusaha sebaik mungkin!$"
+	.string "Well, anyway, we both picked a weird\n"
+	.string "place to get acquainted.\p"
+	.string "As one weirdo to another,\n"
+	.string "let's do our best!$"
 
 Route110_TrickHousePuzzle7_Text_EverettIntro:
-	.string "Di sini sempit sekali…$"
+	.string "It's awfully cramped in here…$"
 
 Route110_TrickHousePuzzle7_Text_EverettDefeat:
-	.string "Oh, ya, kuat sekali.$"
+	.string "Oh, yes, strong you are.$"
 
 Route110_TrickHousePuzzle7_Text_EverettPostBattle:
-	.string "Aku berharap bisa bertukar tempat\n"
-	.string "denganmu saat menang, tapi…$"
+	.string "I was hoping to switch places with you\n"
+	.string "when I beat you, but…$"
 

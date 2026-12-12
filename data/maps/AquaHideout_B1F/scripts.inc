@@ -107,54 +107,54 @@ AquaHideout_B1F_EventScript_Grunt7::
 	end
 
 AquaHideout_B1F_Text_Grunt2Intro:
-	.string "Kalau kau ingin tahu rahasia\n"
-	.string "MARKAS kami, kalahkan aku dulu!$"
+	.string "If you want to know the secret about\n"
+	.string "our HIDEOUT, you have me to beat!$"
 
 AquaHideout_B1F_Text_Grunt2Defeat:
-	.string "Aku tidak bisa menang sama sekali…$"
+	.string "I can't win at all…$"
 
 AquaHideout_B1F_Text_Grunt2PostBattle:
-	.string "Rahasia MARKAS kami?\p"
-	.string "Yah, katakan saja…\n"
-	.string "Ada kapal selam di ujung sana!\p"
-	.string "Tapi, sekarang…\n"
+	.string "Our HIDEOUT's secret?\p"
+	.string "Well, let's just say…\n"
+	.string "There's a submarine at the far end!\p"
+	.string "But, by now…\n"
 	.string "Kekekeke…$"
 
 AquaHideout_B1F_Text_Grunt3Intro:
-	.string "Pasokan bahan bakar dimuat, beres!\n"
-	.string "Camilan perjalanan dimuat, beres!\p"
-	.string "Tinggal meng-KO pengganggu\n"
-	.string "menyebalkan!$"
+	.string "Fuel supply loaded A-OK!\n"
+	.string "In-cruise snacks loaded A-OK!\p"
+	.string "Nothing left to do but KO a pesky\n"
+	.string "meddler!$"
 
 AquaHideout_B1F_Text_Grunt3Defeat:
-	.string "Aku dihajar habis-habisan!$"
+	.string "I took a serious licking!$"
 
 AquaHideout_B1F_Text_Grunt3PostBattle:
 	.string "Humph!\n"
-	.string "Ini memang seharusnya terjadi!\p"
-	.string "Misiku cuma menahanmu!$"
+	.string "This was supposed to happen!\p"
+	.string "My mission was to just hold you up!$"
 
 AquaHideout_B1F_Text_Grunt5Intro:
-	.string "Hoam… Menjaga MARKAS membuatku\n"
-	.string "bosan. Aku akan melawanmu.$"
+	.string "Yawn… Keeping watch over the\n"
+	.string "HIDEOUT bores me. I'll take you on.$"
 
 AquaHideout_B1F_Text_Grunt5Defeat:
-	.string "Hoam…\n"
-	.string "Oh, aku kalah…$"
+	.string "Yawn…\n"
+	.string "Oh, I lost…$"
 
 AquaHideout_B1F_Text_Grunt5PostBattle:
-	.string "Kalau kau banyak berkeliaran,\n"
-	.string "anggota TEAM AQUA lain bisa\nmenangkapmu.$"
+	.string "If you scurry too much, other TEAM\n"
+	.string "AQUA members might get you.$"
 
 AquaHideout_B1F_Text_Grunt7Intro:
-	.string "Hei!\n"
-	.string "Kau di sana!\p"
-	.string "Menurutmu mana yang lebih keren?\n"
-	.string "Seragam TEAM AQUA atau TEAM MAGMA?$"
+	.string "Hey!\n"
+	.string "You there!\p"
+	.string "Which do you think is cooler?\n"
+	.string "TEAM AQUA's uniform or TEAM MAGMA's?$"
 
 AquaHideout_B1F_Text_Grunt7Defeat:
-	.string "Aku kalah dengan cara keren…$"
+	.string "I lost in a cool way…$"
 
 AquaHideout_B1F_Text_Grunt7PostBattle:
-	.string "Kalau seragammu keren, kau tetap\n"
-	.string "terlihat bagus walau kalah, bukan?$"
+	.string "If you have a cool uniform, you look\n"
+	.string "good even in a loss, don't you think?$"

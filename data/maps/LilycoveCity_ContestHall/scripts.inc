@@ -311,203 +311,203 @@ LilycoveCity_ContestHall_EventScript_SmartStageSign::
 	end
 
 LilycoveCity_ContestHall_Text_TodayWonSmartnessContest:
-	.string "POKéMON ini pernah menang CONTEST\n"
-	.string "CANTIK di sini.\p"
-	.string "Tebak apa? Hari ini, kubuat ia\n"
-	.string "menang CONTEST CERDAS!\p"
-	.string "Kemampuanku menakutkan diriku…$"
+	.string "This POKéMON won the BEAUTY CONTEST\n"
+	.string "here before.\p"
+	.string "Well, guess what? Today, I made it\n"
+	.string "win a SMARTNESS CONTEST!\p"
+	.string "My abilities scare even me…$"
 
 LilycoveCity_ContestHall_Text_EnteredBunchOfContests:
-	.string "Aku ikut banyak CONTEST,\n"
-	.string "jadi aku melihat cara kerjanya.\p"
-	.string "Kalau ikut CONTEST KEREN,\n"
-	.string "jurus keren jadi PESONA bagus.\p"
-	.string "Tapi jurus cerdas dan lucu\n"
-	.string "tidak berjalan baik, misalnya.$"
+	.string "I've entered a bunch of CONTESTS,\n"
+	.string "so I'm seeing how things work.\p"
+	.string "If you're in a COOLNESS CONTEST,\n"
+	.string "cool moves go over as appeals.\p"
+	.string "But smart moves and cute moves\n"
+	.string "don't go over well, for instance.$"
 
 LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks:
-	.string "Pemuda yang menang tadi punya\n"
-	.string "banyak {POKEBLOCK} berbeda.\p"
-	.string "Bisa menang kalau punya sebanyak\n"
-	.string "itu?$"
+	.string "That young man who won earlier had\n"
+	.string "a whole bunch of different {POKEBLOCK}S.\p"
+	.string "Can you win if you had that many\n"
+	.string "of those things?$"
 
 LilycoveCity_ContestHall_Text_IsntThisPlaceHumongous:
-	.string "Wah, tempat ini besar sekali!\p"
-	.string "Ketegangan di udara… Ini tak\n"
-	.string "seperti aula CONTEST di desa.$"
+	.string "Whoa, isn't this place humongous!\p"
+	.string "The tension in the air… It's not\n"
+	.string "like a CONTEST hall in the sticks.$"
 
 LilycoveCity_ContestHall_Text_GiveItBestSmartAppeal:
-	.string "MC: Oke, POKéMON CERDAS dan\n"
-	.string "TRAINER-nya, sudah siap?!\p"
-	.string "Tunjukkan yang terbaik!\n"
-	.string "Ayo tampilkan PESONA!$"
+	.string "MC: Okay, SMART POKéMON and their\n"
+	.string "TRAINERS, are you ready?!\p"
+	.string "Give it your best showing!\n"
+	.string "Let's appeal!$"
 
 LilycoveCity_ContestHall_Text_AreYouEnjoyingThisContest:
-	.string "JUDGE: Menikmati CONTEST ini?\p"
-	.string "Kembali dengan tiga teman, dan\n"
-	.string "kalian semua boleh ikut CONTEST!$"
+	.string "JUDGE: Are you enjoying this CONTEST?\p"
+	.string "Come back with three friends, and\n"
+	.string "all of you may enter a CONTEST!$"
 
 LilycoveCity_ContestHall_Text_EnteredWrongContest:
 	.string "Ayayayay…\n"
-	.string "Aku salah ikut CONTEST.\p"
-	.string "Aku ikutkan POKéMON tangguh ini\n"
-	.string "ke CONTEST CERDAS…\p"
-	.string "Ayo, buat mereka kagum dengan\n"
-	.string "ROCK SMASH yang tampak cerdas.$"
+	.string "I entered the wrong CONTEST.\p"
+	.string "I entered this tough POKéMON in\n"
+	.string "the SMARTNESS CONTEST…\p"
+	.string "Come on, wow them with a smart-looking\n"
+	.string "ROCK SMASH.$"
 
 LilycoveCity_ContestHall_Text_RaisedMonToBeSmart:
-	.string "Aku menghabiskan bertahun-tahun,\n"
-	.string "dan seluruh kebijaksanaanku,\l"
-	.string "merawat POKéMON ini jadi cerdas.\p"
-	.string "Ia tidak akan mudah dikalahkan\n"
-	.string "POKéMON anak muda.\p"
-	.string "Istriku sayang, kau melihat ini?$"
+	.string "I've spent many a year, and all my\n"
+	.string "wisdom besides, raising this POKéMON\l"
+	.string "to be smart.\p"
+	.string "It won't be easily bested by some\n"
+	.string "young pup's POKéMON.\p"
+	.string "My dear wife, are you seeing this?$"
 
 LilycoveCity_ContestHall_Text_IfMonPullsSmartMoveNext:
-	.string "Itu dia!\p"
-	.string "Kalau POKéMON-ku pakai jurus\n"
-	.string "cerdas berikutnya, semangat\npenonton memuncak!$"
+	.string "There it is!\p"
+	.string "If my POKéMON pulls a smart move next,\n"
+	.string "the audience's excitement will peak!$"
 
 LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife:
-	.string "Oh, tidak!\p"
-	.string "LEECH LIFE ZUBAT kesayanganku\n"
-	.string "lucu sekali, kupakai terus!\p"
-	.string "Tapi orang-orang jahat ini tak\n"
-	.string "menghargainya sama sekali!$"
+	.string "Oh, dear, no!\p"
+	.string "My darling ZUBAT's LEECH LIFE is so\n"
+	.string "cute I kept using it over and over!\p"
+	.string "But these mean people don't appreciate\n"
+	.string "it at all!$"
 
 LilycoveCity_ContestHall_Text_YoureBeautifulGrandpa:
-	.string "Kiyaaah! Kakek cantik sekali!$"
+	.string "Kiyaaah! You're beautiful, Grandpa!$"
 
 LilycoveCity_ContestHall_Text_AllSeemToUseDifferentMoves:
-	.string "Meski TRAINER ikutkan POKéMON\n"
-	.string "sejenis, mereka memakai jurus\l"
-	.string "berbeda untuk PESONA.\p"
-	.string "Seperti orang punya gaya\n"
-	.string "bertarung yang berbeda-beda.$"
+	.string "Even when TRAINERS enter the same\n"
+	.string "kind of POKéMON, they all seem to use\l"
+	.string "different moves for appeals.\p"
+	.string "It's just like the way people have\n"
+	.string "different styles for battling.$"
 
 LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers:
-	.string "Kurasa POKéMON tampak lebih\n"
-	.string "cerdas dari TRAINER-nya. Jauh.$"
+	.string "I think the POKéMON look smarter\n"
+	.string "than their TRAINERS. By a lot.$"
 
 LilycoveCity_ContestHall_Text_StillLoveSmartnessContests:
-	.string "Pada akhirnya, aku tetap suka\n"
-	.string "CONTEST CERDAS.\p"
-	.string "Warna hijau intelektual itu…\n"
-	.string "Itu begitu… Begitu… Keren.$"
+	.string "When all's said and done, I still love\n"
+	.string "SMARTNESS CONTESTS.\p"
+	.string "That intellectual green color…\n"
+	.string "It's so… So… Cool.$"
 
 LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest:
-	.string "MC: Ikut CONTEST CANTIK juga?\n"
-	.string "Semoga beruntung!$"
+	.string "MC: Are you entering the BEAUTY\n"
+	.string "CONTEST, too? Good luck!$"
 
 LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty:
-	.string "JUDGE: Ah, setiap POKéMON di sini\n"
-	.string "teladan kecantikan murni!\p"
-	.string "Aku hampir lupa menilainya!$"
+	.string "JUDGE: Ah, every POKéMON here is\n"
+	.string "a model of pristine beauty!\p"
+	.string "Why, I almost forgot to score them!$"
 
 LilycoveCity_ContestHall_Text_EyesWillBeGluedToMyBeauty:
-	.string "POKéMON secantik ini…\n"
-	.string "Tak ada yang seperti ini.\p"
-	.string "Semua mata akan terpaku pada\n"
-	.string "keindahanku.$"
+	.string "A POKéMON this beautiful…\n"
+	.string "There isn't another one like it.\p"
+	.string "Everyone's eyes will be glued to\n"
+	.string "my beauty.$"
 
 LilycoveCity_ContestHall_Text_OverdidGrooming:
 	.string "Waaaah!\p"
-	.string "Kusikat dan kurawat POKéMON-ku\n"
-	.string "hati-hati untuk CONTEST ini…\p"
-	.string "Tapi aku berlebihan…\n"
-	.string "Bulu POKéMON-ku jadi kusut…\p"
-	.string "Apa yang harus kulakukan?$"
+	.string "I brushed and groomed my POKéMON\n"
+	.string "carefully for this CONTEST…\p"
+	.string "But I overdid it…\n"
+	.string "My POKéMON's coat turned all scraggly…\p"
+	.string "What should I do?$"
 
 LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam:
-	.string "AURORA BEAM ini menyilaukan,\n"
-	.string "JUDGE tak akan bisa melihatnya.\p"
-	.string "Eh, tunggu sebentar…\n"
-	.string "Itu jadi tak berarti, dong!$"
+	.string "This AURORA BEAM is so dazzling,\n"
+	.string "the JUDGE won't be able to see it.\p"
+	.string "Uh, wait a second…\n"
+	.string "That'll be meaningless, then!$"
 
 LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe:
-	.string "POKéMON cantik ini mirip aku\n"
-	.string "waktu muda dulu.\p"
-	.string "Begitu kubilang itu, suamiku\n"
-	.string "menyemburkan kopi yang diminumnya.\p"
-	.string "Apa aku bilang hal lucu?$"
+	.string "This pretty POKéMON looks just like\n"
+	.string "me when I was younger.\p"
+	.string "Right when I said that, my husband\n"
+	.string "spewed the coffee he was drinking.\p"
+	.string "Did I say something funny?$"
 
 LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy:
-	.string "Kalau menang CONTEST CANTIK,\n"
-	.string "tentu aku senang.\l"
-	.string "Lebih dari biasanya.$"
+	.string "You know, if I win at a BEAUTY\n"
+	.string "CONTEST, sure it makes me\l"
+	.string "happy. More than usual, anyway.$"
 
 LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon:
 	.string "Wahahahah!\p"
-	.string "Lihat semua POKéMON cantik\n"
-	.string "itu!\l"
-	.string "Aku suka kemewahan seperti ini!$"
+	.string "Will you take a gander at all those\n"
+	.string "pretty POKéMON!\l"
+	.string "I just love this sort of glitz!$"
 
 LilycoveCity_ContestHall_Text_CantWinOnBeautyAlone:
-	.string "Tak selalu bisa menang hanya\n"
-	.string "dengan kecantikan.\p"
-	.string "Harus merawat POKéMON agar\n"
-	.string "mengilap seperti punyaku.$"
+	.string "You can't always win on just beauty\n"
+	.string "alone.\p"
+	.string "You have to groom your POKéMON so\n"
+	.string "it's nice and glossy like mine.$"
 
 LilycoveCity_ContestHall_Text_InTheMiddleOfContest:
-	.string "MC: Uh-oh! Halo!\n"
-	.string "Kami sedang di tengah CONTEST!\p"
-	.string "Silakan daftar di loket\n"
-	.string "pendaftaran lalu keluar, ya?$"
+	.string "MC: Uh-oh! Hello!\n"
+	.string "We're in the middle of a CONTEST!\p"
+	.string "Please enter at our registration\n"
+	.string "counter and come out, okay?$"
 
 LilycoveCity_ContestHall_Text_SuchCharmingCuteAppeals:
-	.string "JUDGE: Oh, PESONA yang menawan\n"
-	.string "dan lucu!\p"
-	.string "Ya ampun! PESONA WATER SPORT\n"
-	.string "yang sempurna menggemaskan!$"
+	.string "JUDGE: Oh, such charming and cute\n"
+	.string "appeals!\p"
+	.string "Oh, my goodness! What a perfectly\n"
+	.string "adorable WATER SPORT appeal!$"
 
 LilycoveCity_ContestHall_Text_MyAzurillWasDistracted:
-	.string "Oh, tidak… AZURILL manisku\n"
-	.string "teralihkan POKéMON lain.$"
+	.string "Oh, no… My sweet AZURILL was\n"
+	.string "distracted by another POKéMON.$"
 
 LilycoveCity_ContestHall_Text_NeverWonBattleButContest:
-	.string "POKéMON-ku tak pernah menang\n"
-	.string "bertarung, tapi di CONTEST\nawas saja!$"
+	.string "My POKéMON has never won in a battle,\n"
+	.string "but put it in a CONTEST and look out!$"
 
 LilycoveCity_ContestHall_Text_PetalDanceIsMarvel:
-	.string "PETAL DANCE POKéMON-ku keajaiban\n"
-	.string "keanggunan.\p"
-	.string "Aku tak akan biarkan siapa pun\n"
-	.string "mengganggu penampilannya.$"
+	.string "My POKéMON's PETAL DANCE is a marvel\n"
+	.string "of elegance.\p"
+	.string "I won't let anyone disturb its\n"
+	.string "performance.$"
 
 LilycoveCity_ContestHall_Text_MyMonAppealSoMuchCuter:
-	.string "POKéMON semua orang lucu sekali.\p"
-	.string "Tapi, kalau POKéMON-ku tampil\n"
-	.string "dengan PESONA lucu…\p"
-	.string "Aku yakin ia akan jauh \n"
-	.string "lebih lucu dari yang lain.$"
+	.string "Everyone's POKéMON are very cute.\p"
+	.string "However, if my POKéMON were to make\n"
+	.string "a cute appeal…\p"
+	.string "I'm sure that it would be so much \n"
+	.string "cuter than the others.$"
 
 LilycoveCity_ContestHall_Text_MyChildIsInContest:
-	.string "Anakku ikut CONTEST ini.$"
+	.string "My child is in this CONTEST.$"
 
 LilycoveCity_ContestHall_Text_ComeOnDear:
-	.string "Ayo, sayang. Semangat!\n"
-	.string "POKéMON-mu yang terbaik!$"
+	.string "Come on, dear. Go for it!\n"
+	.string "Your POKéMON is the best!$"
 
 LilycoveCity_ContestHall_Text_ThatGirlThereIsCutest:
-	.string "Kurasa gadis di sana paling\n"
-	.string "lucu dari semuanya.\p"
-	.string "Apa? Mereka menilai POKéMON\n"
-	.string "dari penampilannya?$"
+	.string "I think that girl over there is\n"
+	.string "the cutest of the lot.\p"
+	.string "What's that? They're judging\n"
+	.string "POKéMON by their looks?$"
 
 LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn:
-	.string "Ohh, melihat POKéMON lucu ini,\n"
-	.string "aku jadi ingin punya sendiri!\p"
-	.string "Aku akan menangkap beberapa!$"
+	.string "Ohh, seeing all these cute POKéMON,\n"
+	.string "they make we want to get my own!\p"
+	.string "I'm going to go catch some!$"
 
 LilycoveCity_ContestHall_Text_BeautyContestStage:
-	.string "PANGGUNG CONTEST CANTIK\n"
-	.string "TERPESONALAH OLEH POKéMON CANTIK!$"
+	.string "BEAUTY CONTEST STAGE\n"
+	.string "BE ALLURED BY BEAUTIFUL POKéMON!$"
 
 LilycoveCity_ContestHall_Text_CuteContestStage:
-	.string "PANGGUNG CONTEST LUCU\n"
-	.string "TERPIKATLAH OLEH POKéMON LUCU!$"
+	.string "CUTENESS CONTEST STAGE\n"
+	.string "BE CHARMED BY CUTE POKéMON!$"
 
 LilycoveCity_ContestHall_Text_SmartContestStage:
-	.string "PANGGUNG CONTEST CERDAS\n"
-	.string "KAGUMILAH POKéMON CERDAS!$"
+	.string "SMARTNESS CONTEST STAGE\n"
+	.string "BE IMPRESSED BY SMART POKéMON!$"
 

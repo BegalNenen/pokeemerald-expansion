@@ -40,25 +40,25 @@ LavaridgeTown_HerbShop_EventScript_ExplainCharcoal::
 	end
 
 LavaridgeTown_HerbShop_Text_WelcomeToHerbShop:
-	.string "Selamat datang di HERB SHOP, rumah\n"
-	.string "obat ampuh dan murah!$"
+	.string "Welcome to the HERB SHOP, home of\n"
+	.string "effective and inexpensive medicine!$"
 
 LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine:
-	.string "Kamu datang melihat obat herbal\n"
-	.string "di LAVARIDGE?\p"
-	.string "Itu patut dipuji.\p"
-	.string "Aku suka kamu! Ambil ini!$"
+	.string "You've come to look at herbal medicine\n"
+	.string "in LAVARIDGE?\p"
+	.string "That's rather commendable.\p"
+	.string "I like you! Take this!$"
 
 LavaridgeTown_HerbShop_Text_ExplainCharcoal:
-	.string "CHARCOAL yang kuberikan itu dipakai\n"
-	.string "untuk membuat obat herbal.\p"
-	.string "Itu juga ampuh saat dipegang\n"
-	.string "POKéMON.\p"
-	.string "Itu memperkuat jurus tipe\n"
-	.string "FIRE.$"
+	.string "That CHARCOAL I gave you, it's used\n"
+	.string "for making herbal medicine.\p"
+	.string "It also does wonders when held by\n"
+	.string "a POKéMON.\p"
+	.string "It intensifies the power of FIRE-type\n"
+	.string "moves.$"
 
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike:
-	.string "Obat herbal bekerja sangat ampuh.\n"
-	.string "Tapi POKéMON akan membenci\npemiliknya karenanya.\l"
-	.string "Pasti rasanya sangat pahit!$"
+	.string "Herbal medicine works impressively well.\n"
+	.string "But your POKéMON will dislike you for it.\l"
+	.string "It must be horribly bitter!$"
 

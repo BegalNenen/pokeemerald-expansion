@@ -202,14 +202,14 @@ SecretBase_EventScript_SkittyTV::
 	end
 
 SecretBase_Text_SmallIndentInWall::
-	.string "Ada lekukan kecil di dinding.$"
+	.string "There's a small indent in the wall.$"
 
 SecretBase_Text_IndentUseSecretPower::
-	.string "Ada lekukan kecil di dinding.\p"
-	.string "Pakai SECRET POWER?$"
+	.string "There's a small indent in the wall.\p"
+	.string "Use the SECRET POWER?$"
 
 SecretBase_Text_DiscoveredSmallCavern::
-	.string "Menemukan gua kecil!$"
+	.string "Discovered a small cavern!$"
 
 SecretBase_Text_WantToMakeYourSecretBaseHere:
-	.string "Mau membuat MARKAS RAHASIA di sini?$"
+	.string "Want to make your SECRET BASE here?$"

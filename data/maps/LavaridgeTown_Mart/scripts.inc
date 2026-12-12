@@ -33,13 +33,13 @@ LavaridgeTown_Mart_EventScript_OldWoman::
 	end
 
 LavaridgeTown_Mart_Text_XSpeedFirstStrike:
-	.string "Pakai X SPEED untuk menambah SPEED\n"
-	.string "POKéMON dalam pertarungan.\p"
-	.string "Itu membantu menyerang lebih dulu--\n"
-	.string "keuntungan yang pasti!$"
+	.string "Use X SPEED to add to a POKéMON's\n"
+	.string "SPEED in battle.\p"
+	.string "That will help it get in the first\n"
+	.string "strike--a decided advantage!$"
 
 LavaridgeTown_Mart_Text_LocalSpecialtyOnMtChimney:
-	.string "Di puncak MT. CHIMNEY, ada oleh-oleh\n"
-	.string "khas yang hanya bisa dibeli di sana.\p"
-	.string "Berikan ke POKéMON--dia akan senang.$"
+	.string "On MT. CHIMNEY's peak, there's a local\n"
+	.string "specialty that you can buy only there.\p"
+	.string "Give it to a POKéMON--it will be elated.$"
 

@@ -246,18 +246,18 @@ NewMauville_Inside_EventScript_DefeatedVoltorb3::
 	end
 
 NewMauville_Inside_Text_GeneratorRadiatingHeat:
-	.string "Generatornya memancarkan panas yang\n"
-	.string "bisa dirasakan bahkan dari jauh.\p"
-	.string "Sepertinya generator itu harus\n"
-	.string "dimatikan sesegera mungkin.$"
+	.string "The generator is radiating heat that\n"
+	.string "can be felt even at a distance.\p"
+	.string "It looks like it should be turned off\n"
+	.string "as soon as possible.$"
 
 NewMauville_Inside_Text_GeneratorQuietedDown:
-	.string "Generatornya menjadi tenang.$"
+	.string "The generator quieted down.$"
 
 NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped:
-	.string "{PLAYER} menginjak sakelarnya.\p"
-	.string "Klik…\p"
+	.string "{PLAYER} stepped on the switch.\p"
+	.string "Click…\p"
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
-	.string "Generatornya tampaknya telah\n"
-	.string "berhenti…$"
+	.string "The generator appears to have\n"
+	.string "stopped…$"

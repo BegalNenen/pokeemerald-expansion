@@ -63,32 +63,32 @@ FortreeCity_House4_EventScript_Wingull::
 	end
 
 FortreeCity_House4_Text_BringsWorldCloserTogether:
-	.string "Dengan bersama POKéMON,\n"
-	.string "orang mendapat makin banyak teman.\p"
-	.string "Dan itu membuat dunia makin dekat.\n"
-	.string "Menurutku itu indah sekali!$"
+	.string "By being together with POKéMON,\n"
+	.string "people make more and more friends.\p"
+	.string "And that brings the world closer\n"
+	.string "together. I think it's wonderful!$"
 
 FortreeCity_House4_Text_GoBirdPokemon:
-	.string "Itu dia!\n"
-	.string "Pergi, POKéMON BIRD!$"
+	.string "There!\n"
+	.string "Go, BIRD POKéMON!$"
 
 FortreeCity_House4_Text_AskedWingullToRunErrand:
-	.string "Heheh, aku menyuruh WINGULL-ku\n"
-	.string "menjalankan tugas untukku.$"
+	.string "Heheh, I asked my WINGULL to run\n"
+	.string "an errand for me.$"
 
 FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb:
-	.string "Bagus!\n"
-	.string "Selamat datang kembali, WINGULL!\p"
-	.string "Hah? Apa ini?\n"
-	.string "Apa yang dibawanya?\p"
-	.string "MENTAL HERB?\n"
-	.string "Pasti dipungutnya di suatu tempat.\p"
-	.string "Tapi aku bukan TRAINER, jadi ini\n"
-	.string "untuk kamu.$"
+	.string "Good!\n"
+	.string "Welcome back, WINGULL!\p"
+	.string "Huh? What is this?\n"
+	.string "What is it holding?\p"
+	.string "A MENTAL HERB?\n"
+	.string "It must have picked it up somewhere.\p"
+	.string "But I'm not a TRAINER, so you can\n"
+	.string "have it.$"
 
 FortreeCity_House4_Text_FriendsFarAwayThanksToWingull:
-	.string "Berkat WINGULL-ku, aku punya teman\n"
-	.string "yang tinggal jauh.$"
+	.string "Thanks to my WINGULL, I have friends\n"
+	.string "who live far away.$"
 
 FortreeCity_House4_Text_Wingull:
 	.string "WINGULL: Pihyoh!$"

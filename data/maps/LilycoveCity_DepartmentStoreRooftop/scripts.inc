@@ -185,35 +185,35 @@ LilycoveCity_DepartmentStoreRooftop_EventScript_ExitVendingMachine::
 	end
 
 LilycoveCity_DepartmentStoreRooftop_Text_SetDatesForClearOutSales:
-	.string "Apa mereka tak punya tanggal tetap\n"
-	.string "untuk obral cuci gudang?\p"
-	.string "Aku menonton TV, tapi mereka tak\n"
-	.string "pernah menayangkan iklan.$"
+	.string "Don't they have set dates for their\n"
+	.string "clear-out sales?\p"
+	.string "I watch TV, but they never show any\n"
+	.string "commercials.$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_BeenWaitingForClearOutSale:
-	.string "Ya! Sudah lama kutunggu obral\n"
-	.string "cuci gudang ini.\p"
-	.string "Ada item yang hanya bisa didapat\n"
-	.string "di sini. Aku akan borong, pasti!$"
+	.string "Yes! I've been waiting a long time for\n"
+	.string "this clear-out sale.\p"
+	.string "They have items that you can only get\n"
+	.string "here. I'm going to load up, that I am!$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_BoneDryThirsty:
-	.string "Ohh… Aku haus kering kerontang!$"
+	.string "Ohh… I'm bone-dry thirsty!$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_WhichDrinkWouldYouLike:
-	.string "Ini VENDING MACHINE.\n"
-	.string "Minuman apa yang diinginkan?$"
+	.string "It's a VENDING MACHINE.\n"
+	.string "Which drink would you like?$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_CanOfDrinkDroppedDown:
 	.string "Clang!\p"
-	.string "Kaleng {STR_VAR_1} jatuh ke bawah.$"
+	.string "A can of {STR_VAR_1} dropped down.$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_ExtraCanOfDrinkDroppedDown:
 	.string "Clang!\p"
-	.string "Berhasil! Kaleng {STR_VAR_1}\n"
-	.string "tambahan jatuh!$"
+	.string "Score! An extra can of {STR_VAR_1}\n"
+	.string "dropped down!$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_NotEnoughMoney:
-	.string "Uang tidak cukup…$"
+	.string "Not enough money…$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_DecidedAgainstBuyingDrink:
-	.string "Memutuskan tidak membeli minuman.$"
+	.string "Decided against buying a drink.$"

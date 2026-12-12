@@ -63,113 +63,113 @@ SSTidalRooms_EventScript_Naomi::
 	end
 
 SSTidalRooms_Text_TakeRestOnBed:
-	.string "Ada tempat tidur…\n"
-	.string "Ayo istirahat.$"
+	.string "There's a bed…\n"
+	.string "Let's take a rest.$"
 
 SSTidalRooms_Text_ColtonIntro:
-	.string "Aku sering berlayar ke\nLILYCOVE CITY.\p"
-	.string "Aku suka menghadiri CONTEST,\n"
-	.string "tahu.$"
+	.string "I often sail to LILYCOVE CITY.\p"
+	.string "I enjoy attending CONTESTS,\n"
+	.string "you see.$"
 
 SSTidalRooms_Text_ColtonDefeat:
-	.string "Pertandingan tadi menyenangkan!$"
+	.string "That was an enjoyable match!$"
 
 SSTidalRooms_Text_ColtonPostBattle:
-	.string "Aku bersemangat membayangkan POKéMON\n"
-	.string "apa yang akan kulihat di CONTEST\l"
-	.string "berikutnya. Antisipasinya seru!$"
+	.string "I get so excited imagining what kinds\n"
+	.string "of POKéMON I'll get to see in the next\l"
+	.string "CONTEST. The anticipation of it thrills!$"
 
 SSTidalRooms_Text_MicahIntro:
-	.string "Apa temanmu kuat?$"
+	.string "Are your friends strong?$"
 
 SSTidalRooms_Text_MicahDefeat:
-	.string "Teman kau memang kuat.$"
+	.string "Your friends are, indeed, strong.$"
 
 SSTidalRooms_Text_MicahPostBattle:
-	.string "Teman tidak harus manusia.\n"
-	.string "Bagiku, POKéMON teman berharga!$"
+	.string "Friends need not be human.\n"
+	.string "For me, POKéMON are treasured friends!$"
 
 SSTidalRooms_Text_ThomasIntro:
-	.string "Anak…\n"
-	.string "Apa kau mengetuk pintu?$"
+	.string "Child…\n"
+	.string "Did you knock on the door?$"
 
 SSTidalRooms_Text_ThomasDefeat:
-	.string "Kekalahan harus diterima tanpa\n"
-	.string "terburu-buru atau panik.$"
+	.string "A loss is to be accepted without haste\n"
+	.string "or panic.$"
 
 SSTidalRooms_Text_ThomasPostBattle:
-	.string "Tidak goyah dalam situasi apa pun\n"
-	.string "adalah kode perilaku GENTLEMAN.$"
+	.string "To be never ruffled in any situation is\n"
+	.string "the GENTLEMAN's code of conduct.$"
 
 SSTidalRooms_Text_JedIntro:
-	.string "JED: Aku malu-malu soal ini, tapi…\n"
-	.string "Kami akan tunjukkan kekuatan mesra\nkami!$"
+	.string "JED: I feel a little shy about this, but…\n"
+	.string "We'll show you our lovey-dovey power!$"
 
 SSTidalRooms_Text_JedDefeat:
-	.string "JED: Hah…$"
+	.string "JED: Sigh…$"
 
 SSTidalRooms_Text_JedPostBattle:
-	.string "JED: Ini pertama kalinya kekuatan\n"
-	.string "mesra kami tidak bisa menang!\l"
-	.string "Kau pasti TRAINER hebat!$"
+	.string "JED: It's the first time that our lovey-\n"
+	.string "dovey power couldn't prevail!\l"
+	.string "You must be an awesome TRAINER!$"
 
 SSTidalRooms_Text_JedNotEnoughMons:
-	.string "JED: Kau hanya punya satu POKéMON?\n"
-	.string "Bukankah itu terlalu kesepian?$"
+	.string "JED: You only have one POKéMON?\n"
+	.string "Isn't that just too lonesome?$"
 
 SSTidalRooms_Text_LeaIntro:
-	.string "LEA: Aku merasa konyol, tapi…\n"
-	.string "Kami akan tunjukkan kekuatan mesra\nkami!$"
+	.string "LEA: I feel a little silly, but…\n"
+	.string "We'll show you our lovey-dovey power!$"
 
 SSTidalRooms_Text_LeaDefeat:
-	.string "LEA: Oh, huh!$"
+	.string "LEA: Oh, boo!$"
 
 SSTidalRooms_Text_LeaPostBattle:
-	.string "LEA: Aku nggak percaya!\n"
-	.string "Kekuatan mesra kami gagal…\l"
-	.string "Kamu pasti TRAINER hebat!$"
+	.string "LEA: I can't believe it!\n"
+	.string "Our lovey-dovey power failed…\l"
+	.string "You must be an awesome TRAINER!$"
 
 SSTidalRooms_Text_LeaNotEnoughMons:
-	.string "LEA: Aku ingin bertarung…\n"
-	.string "Tapi kamu nggak punya dua POKéMON…$"
+	.string "LEA: I wanted to battle…\n"
+	.string "But you don't even have two POKéMON…$"
 
 SSTidalRooms_Text_GarretIntro:
-	.string "Ah, kamu datang tepat waktu.\p"
-	.string "Aku bosan, tahu.\n"
-	.string "Kamu boleh menghiburku.$"
+	.string "Ah, you've come just in time.\p"
+	.string "I'm bored, you see.\n"
+	.string "You may entertain me.$"
 
 SSTidalRooms_Text_GarretDefeat:
-	.string "…Cukup.$"
+	.string "…That will do.$"
 
 SSTidalRooms_Text_GarretPostBattle:
-	.string "Mungkin kuminta Ayah membelikan\n"
-	.string "yacht untukku.\l"
-	.string "Yacht untukku dan POKéMON!$"
+	.string "Perhaps I shall get Father to acquire\n"
+	.string "a yacht for me.\l"
+	.string "A yacht for me and POKéMON!$"
 
 SSTidalRooms_Text_NaomiIntro:
-	.string "Oh, kamu TRAINER yang menggemaskan.\n"
-	.string "Mau minum teh?\l"
-	.string "Atau lebih suka bertarung?$"
+	.string "Oh, you're such an adorable TRAINER.\n"
+	.string "Would you like to have tea?\l"
+	.string "Or would you rather battle?$"
 
 SSTidalRooms_Text_NaomiDefeat:
-	.string "Begitu.\n"
-	.string "Kamu tipe yang aktif.$"
+	.string "I see.\n"
+	.string "You're the active sort.$"
 
 SSTidalRooms_Text_NaomiPostBattle:
-	.string "Pelayaran dunia dengan kapal mewah\n"
-	.string "punya pesonanya, harus kuakui…\p"
-	.string "Tapi kuakui ada sisi menarik dari\n"
-	.string "mengelilingi HOENN dengan feri.$"
+	.string "A world cruise on a luxury liner has its\n"
+	.string "charms, I must say…\p"
+	.string "But, I will admit there is an appealing\n"
+	.string "side to touring HOENN by ferry.$"
 
 SSTidalRooms_Text_NotSuspiciousTakeThis:
-	.string "Uh… Hai! Aku tidak mencurigakan!\n"
-	.string "Uh… Ini untuk kau! Gratis!\p"
-	.string "Ini… Sungguh, aku tidak SNATCH ini\n"
-	.string "dari siapa pun! Aku tidak akan\l"
-	.string "melakukannya! Ini bersih!\nBisa kau pakai!$"
+	.string "Uh… Hi! I… I'm not acting suspicious!\n"
+	.string "Uh… You can have this! For free!\p"
+	.string "It… Honestly, I didn't SNATCH it from\n"
+	.string "someone! I'd never do such a thing!\l"
+	.string "It's clean! You can use it!$"
 
 SSTidalRooms_Text_ExplainSnatch:
-	.string "SNATCH mencuri efek menguntungkan\n"
-	.string "dari jurus tertentu sebelum bisa\l"
-	.string "dipakai lawan atau sekutu.$"
+	.string "SNATCH steals the beneficial effects\n"
+	.string "of certain moves before they can be\l"
+	.string "used by a foe or ally.$"
 

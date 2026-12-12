@@ -29,14 +29,14 @@ SootopolisCity_House1_EventScript_Kecleon::
 	end
 
 SootopolisCity_House1_Text_DevelopedThisTM:
-	.string "Selama tiga puluh tahun aku di\n"
-	.string "SOOTOPOLIS mengasah kemampuanku.\p"
-	.string "Aku mengembangkan TM penghancur.\n"
-	.string "Kuwariskan untuk kau!$"
+	.string "For thirty years I've remained in\n"
+	.string "SOOTOPOLIS honing my skills.\p"
+	.string "I developed a shattering TM.\n"
+	.string "I bequeath it to you!$"
 
 SootopolisCity_House1_Text_ExplainBrickBreak:
-	.string "TM31 berisi BRICK BREAK! Jurusnya\n"
-	.string "begitu mengerikan, aku tidak bisa\nmenggambarkannya.$"
+	.string "TM31 contains BRICK BREAK! It's a move\n"
+	.string "so horrible that I can't describe it.$"
 
 SootopolisCity_House1_Text_Kecleon:
 	.string "KECLEON: Puu puhyaah.$"

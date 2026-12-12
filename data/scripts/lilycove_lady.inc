@@ -521,249 +521,249 @@ LilycoveCity_PokemonCenter_1F_EventScript_Pikachu::
 	end
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheFavorLady:
-	.string "Aku FAVOR LADY…$"
+	.string "I'm the FAVOR LADY…$"
 
 LilycoveCity_PokemonCenter_1F_Text_ObsessedWithThing:
-	.string "Belakangan aku terobsesi dengan\n"
-	.string "hal-hal {STR_VAR_1}…$"
+	.string "I've recently developed an obsession\n"
+	.string "for {STR_VAR_1} things…$"
 
 LilycoveCity_PokemonCenter_1F_Text_ThankYouForLastTime:
 	.string "Oh…\n"
-	.string "Terima kasih untuk yang lalu…$"
+	.string "Thank you for last time…$"
 
 LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeBadThing:
-	.string "Sebelumnya, kurasa {STR_VAR_3}…\p"
-	.string "{STR_VAR_3} memberiku satu {STR_VAR_2},\n"
-	.string "katanya itu {STR_VAR_1}.\p"
-	.string "Tapi itu nggak {STR_VAR_1}.\n"
-	.string "Sedikit pun nggak.$"
+	.string "Before, I think it was {STR_VAR_3}…\p"
+	.string "{STR_VAR_3} gave me one {STR_VAR_2},\n"
+	.string "saying it was {STR_VAR_1}.\p"
+	.string "But it wasn't {STR_VAR_1}.\n"
+	.string "Not in the least bit.$"
 
 LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeGreatThing:
-	.string "Sebelumnya, {STR_VAR_3} memberiku\n"
-	.string "{STR_VAR_2} yang sangat {STR_VAR_1}.\p"
-	.string "Aku menyayanginya sekarang.$"
+	.string "Before, {STR_VAR_3} gave me a very\n"
+	.string "{STR_VAR_1} {STR_VAR_2}.\p"
+	.string "I cherish it now.$"
 
 LilycoveCity_PokemonCenter_1F_Text_WillYouShareThing:
-	.string "Dengar, kalau kamu punya sesuatu\n"
-	.string "yang {STR_VAR_1}, maukah kamu\l"
-	.string "berbagi denganku?$"
+	.string "Listen, if you have anything that\n"
+	.string "is {STR_VAR_1}, will you share it\l"
+	.string "with me?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WhatWillYouGiveMe:
-	.string "…Benarkah?\n"
-	.string "Kamu akan memberiku apa?$"
+	.string "…Really?\n"
+	.string "What will you give me?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IsThatSoGoodbye:
-	.string "Begitu?\n"
-	.string "Kalau begitu, selamat tinggal…$"
+	.string "Is that so?\n"
+	.string "Then, it's good-bye…$"
 
 LilycoveCity_PokemonCenter_1F_Text_NotWillingToShare:
 	.string "Oh…\n"
-	.string "Kamu nggak mau berbagi?$"
+	.string "You're not willing to share?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllTryToCherishIt:
 	.string "Oh?\n"
-	.string "{STR_VAR_2} itu {STR_VAR_1}?\p"
-	.string "…Oh, benarkah?\p"
-	.string "Yah, tetap terima kasih.\n"
-	.string "Aku akan berusaha menyayanginya…$"
+	.string "That {STR_VAR_2} is {STR_VAR_1}?\p"
+	.string "…Oh, is that right?\p"
+	.string "Well, I owe you a thanks anyway.\n"
+	.string "I'll try to cherish it…$"
 
 LilycoveCity_PokemonCenter_1F_Text_IWillCherishThis:
 	.string "Oh…\p"
-	.string "Itu cukup {STR_VAR_1}\n"
-	.string "{STR_VAR_2}-nya…\p"
-	.string "Bukankah itu bagus?\n"
-	.string "Sangat seperti mimpi…\p"
-	.string "Terima kasih…\n"
-	.string "Aku akan menyayangi ini…$"
+	.string "That's a quite {STR_VAR_1}\n"
+	.string "{STR_VAR_2}…\p"
+	.string "Isn't it nice?\n"
+	.string "It's so dreamy…\p"
+	.string "Thank you…\n"
+	.string "I will cherish this…$"
 
 LilycoveCity_PokemonCenter_1F_Text_IWillTreasureThis:
 	.string "…Oh, oh, oh…\p"
-	.string "Ini luar biasa!\n"
-	.string "Ini benar-benar {STR_VAR_1}!\p"
-	.string "Aku nggak tahu satu {STR_VAR_2}\n"
-	.string "bisa se-{STR_VAR_1} ini!\p"
-	.string "Terima kasih!\p"
-	.string "Aku akan menghargai ini seumur\n"
-	.string "hidupku!$"
+	.string "This is amazing!\n"
+	.string "This really is {STR_VAR_1}!\p"
+	.string "I never knew that one {STR_VAR_2}\n"
+	.string "could be this {STR_VAR_1}!\p"
+	.string "Thank you!\p"
+	.string "I will treasure this for the rest\n"
+	.string "of my life!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllGiveYouThisInReturn:
-	.string "Aku beri item luar biasa ini\n"
-	.string "sebagai balasan hadiah hebatmu.\p"
-	.string "Semoga kamu menyayanginya…$"
+	.string "I'll give you this wonderful item in\n"
+	.string "return for your fabulous gift.\p"
+	.string "I hope you will cherish it…$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouDontHaveSpaceForIt:
-	.string "Oh, kamu nggak bisa menerimanya\n"
-	.string "kalau nggak ada ruang.\p"
-	.string "Tolong temui aku lagi setelah\n"
-	.string "TAS-mu rapi…$"
+	.string "Oh, you can't have it if you don't have\n"
+	.string "the space for it.\p"
+	.string "Please come see me when you get\n"
+	.string "your BAG organized…$"
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheQuizLady:
-	.string "Aku QUIZ LADY!\n"
-	.string "Aku suka kuis!$"
+	.string "I'm the QUIZ LADY!\n"
+	.string "I love quizzes!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitingToTakeYourQuiz:
 	.string "Oh?\p"
-	.string "Aku menunggu penantang menjawab\n"
-	.string "kuis yang kamu buat.\p"
-	.string "Kita bisa mengobrol lain kali, ya?$"
+	.string "I'm waiting for a challenger to answer\n"
+	.string "the quiz you made.\p"
+	.string "We can chat another time, okay?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitingForChallenger:
-	.string "Aku menunggu seseorang menantang\n"
-	.string "kuis buatan {STR_VAR_1} ini!$"
+	.string "I'm waiting for someone to challenge\n"
+	.string "a quiz this {STR_VAR_1} thought up!$"
 
 LilycoveCity_PokemonCenter_1F_Text_TakeQuizChallenge:
-	.string "Kalau jawabanmu benar, kamu bisa\n"
-	.string "memenangkan hadiah hebat!\p"
-	.string "Mau menerima tantangan\n"
-	.string "kuis ini?$"
+	.string "If you answer correctly, you can win\n"
+	.string "fabulous prizes!\p"
+	.string "Would you like to take the quiz\n"
+	.string "challenge?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitForAnswer:
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 LilycoveCity_PokemonCenter_1F_Text_HowBoringBye:
-	.string "Oh, membosankan!\n"
-	.string "Dadah!$"
+	.string "Oh, how boring!\n"
+	.string "Bye-bye!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YoureGoingToQuit:
-	.string "Yaaah!\n"
-	.string "Kamu mau berhenti?$"
+	.string "Awww!\n"
+	.string "You're going to quit?$"
 
 LilycoveCity_PokemonCenter_1F_Text_TakeTheQuizAnotherTime:
-	.string "Tolong ikut tantangan kuis\n"
-	.string "di lain waktu!$"
+	.string "Please take the quiz challenge\n"
+	.string "another time!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouGotItRight:
-	.string "Kamu hebat! Jawabanmu benar!\n"
-	.string "Kamu memang tajam!$"
+	.string "You're amazing! You've got it right!\n"
+	.string "You're one sharp customer!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouGotItRightYouveWonPersonsPrize:
-	.string "Selamat!\n"
-	.string "Kamu menjawab kuis dengan benar!\p"
-	.string "Kamu memenangkan hadiah dari\n"
+	.string "Congratulations!\n"
+	.string "You've got the quiz right!\p"
+	.string "You've won a prize provided by\n"
 	.string "{STR_VAR_1}!$"
 
 @ Unused
 LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY:
-	.string "{STR_VAR_1} menerima\n"
-	.string "satu {STR_VAR_2}!$"
+	.string "{STR_VAR_1} received\n"
+	.string "one {STR_VAR_2}!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp:
-	.string "Oh? TAS-mu penuh!\n"
-	.string "Temui aku kalau ada ruang.$"
+	.string "Oh? Your BAG is filled up!\n"
+	.string "Come see me when you have room.$"
 
 LilycoveCity_PokemonCenter_1F_Text_WrongTheCorrectAnswerIs:
-	.string "Hmm… Salah!\n"
-	.string "Jawaban benarnya “{STR_VAR_3}”!$"
+	.string "Hmm… Wrong!\n"
+	.string "The correct answer is “{STR_VAR_3}”!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize:
-	.string "Sayang sekali!\p"
-	.string "Aku yang menyimpan hadiah kuis\n"
-	.string "{STR_VAR_1} sekarang!$"
+	.string "Too bad!\p"
+	.string "I get to keep the quiz prize\n"
+	.string "{STR_VAR_1} now!$"
 
 LilycoveCity_PokemonCenter_1F_Text_MakeYourOwnQuiz:
-	.string "Dengar, dengar!\n"
-	.string "Mau membuat kuismu sendiri?$"
+	.string "Listen, listen!\n"
+	.string "Would you like to make your own quiz?$"
 
 LilycoveCity_PokemonCenter_1F_Text_MaybeNextTime:
-	.string "Oh, begitu…\n"
-	.string "Yah, mungkin lain kali!$"
+	.string "Oh, I see…\n"
+	.string "Well, maybe next time!$"
 
 LilycoveCity_PokemonCenter_1F_Text_PickYourPrize:
-	.string "Oke, pertama-tama kamu harus\n"
-	.string "memilih hadiah untuk orang yang\l"
-	.string "menjawab kuismu dengan benar.\p"
-	.string "Tapi hati-hati, kalau peserta kuis\n"
-	.string "nggak bisa menjawab, aku yang\l"
-	.string "menyimpan hadiahnya!$"
+	.string "Okay, the first thing you have to do\n"
+	.string "is pick the prize for the person that\l"
+	.string "answers your quiz correctly.\p"
+	.string "But beware, if the person taking\n"
+	.string "the quiz can't get it right, I get to\l"
+	.string "keep the prize!$"
 
 LilycoveCity_PokemonCenter_1F_Text_QuitChoosingPrize:
-	.string "Kalau kamu nggak memilih hadiah,\n"
-	.string "kuismu nggak bisa dibuat.\p"
-	.string "Apa kamu akan berhenti membuat\n"
-	.string "kuismu?$"
+	.string "If you don't choose a prize,\n"
+	.string "your quiz can't be made.\p"
+	.string "Are you going to quit making\n"
+	.string "your quiz?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WriteYourQuiz:
-	.string "Oh, senangnya!\n"
-	.string "Itu hadiah yang luar biasa!\p"
-	.string "Berikutnya, kamu perlu menulis\n"
-	.string "pertanyaan dan jawaban kuismu.$"
+	.string "Oh, how nice!\n"
+	.string "That's a wonderful prize!\p"
+	.string "Next, you need to write your quiz\n"
+	.string "question and its answer.$"
 
 LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizQuestion:
-	.string "Apa kamu akan berhenti menulis\n"
-	.string "pertanyaan kuismu?$"
+	.string "Are you going to quit writing\n"
+	.string "your quiz question?$"
 
 @ Unused
 LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer:
-	.string "Apa kamu akan berhenti memilih\n"
-	.string "jawaban kuismu?$"
+	.string "Are you going to quit choosing\n"
+	.string "your quiz answer?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger:
-	.string "Terima kasih!\n"
-	.string "Kamu sudah menyusun kuis bagus.\p"
-	.string "Aku akan segera mencari orang yang\n"
-	.string "mau menerima tantangan kuismu.$"
+	.string "Thank you!\n"
+	.string "You've put together a nice quiz.\p"
+	.string "I'll go look for someone who'll take\n"
+	.string "your quiz challenge right away.$"
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady:
-	.string "Aku CONTEST LADY!\n"
-	.string "Aku sangat suka CONTEST!$"
+	.string "I'm the CONTEST LADY!\n"
+	.string "I sure do love CONTESTS!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ThankForPokeblock:
-	.string "Terima kasih {POKEBLOCK}-nya dulu!$"
+	.string "Thanks for your {POKEBLOCK} before!$"
 
 LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality:
-	.string "Ini temanku {STR_VAR_1}!\n"
-	.string "Ia lambang {STR_VAR_2}!\p"
-	.string "Tapi kurasa ia akan menunjukkan\n"
-	.string "{STR_VAR_2} yang lebih lagi!$"
+	.string "This is my friend {STR_VAR_1}!\n"
+	.string "It's the epitome of {STR_VAR_2}!\p"
+	.string "But I think that it will display\n"
+	.string "even more {STR_VAR_2}!$"
 
 LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase:
-	.string "Jadi, aku butuh bantuanmu!\p"
-	.string "Tolong, boleh minta satu {POKEBLOCK}?\n"
-	.string "Aku hanya minta satu!\p"
-	.string "…Oh, tapi…\n"
-	.string "Kamu nggak punya {POKEBLOCK} CASE?\l"
-	.string "Itu nggak bagus. Lain kali, ya!$"
+	.string "So, I need your help!\p"
+	.string "Please, may I have one {POKEBLOCK}?\n"
+	.string "All I'm asking for is one!\p"
+	.string "…Oh, but…\n"
+	.string "Don't you have a {POKEBLOCK} CASE?\l"
+	.string "That's no good. Next time, then!$"
 
 LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock:
-	.string "Jadi, aku butuh bantuanmu!\p"
-	.string "Tolong, boleh minta satu {POKEBLOCK}?\n"
-	.string "Aku hanya minta satu!$"
+	.string "So, I need your help!\p"
+	.string "Please, may I have one {POKEBLOCK}?\n"
+	.string "All I'm asking for is one!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock:
-	.string "Yaaah!\n"
-	.string "Nggak boleh satu {POKEBLOCK}?!$"
+	.string "Awww!\n"
+	.string "I can't have one {POKEBLOCK}?!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate:
-	.string "Astaga!\n"
-	.string "Pelit sekali!$"
+	.string "Sheesh!\n"
+	.string "What a cheapskate!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock:
-	.string "Hore!\n"
-	.string "Terima kasih!\p"
-	.string "Aku beri POKéMON-ku {POKEBLOCK} ini\n"
-	.string "segera.$"
+	.string "Yay!\n"
+	.string "Thank you!\p"
+	.string "I'll feed my POKéMON your {POKEBLOCK}\n"
+	.string "right away.$"
 
 LilycoveCity_PokemonCenter_1F_Text_NoChangeThanks:
-	.string "…Sepertinya ia nggak berubah\n"
-	.string "sedikit pun…\p"
+	.string "…It doesn't seem to have changed\n"
+	.string "in any way at all…\p"
 	.string "Hmm…\p"
-	.string "Oh, sudahlah!\n"
-	.string "Terima kasih banyak!$"
+	.string "Oh, well!\n"
+	.string "Thank you very much!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ReallyImprovedThanks:
-	.string "Oh, hore!\n"
-	.string "Ia sangat senang!\p"
-	.string "Kurasa {STR_VAR_1} juga membaik\n"
-	.string "mutu {STR_VAR_2}-nya.\p"
-	.string "Terima kasih banyak!$"
+	.string "Oh, yay!\n"
+	.string "It's really delighted!\p"
+	.string "I think it really improved {STR_VAR_1}'s\n"
+	.string "{STR_VAR_2} quality, too.\p"
+	.string "Thank you so much!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ReadyToEnterContests:
 	.string "Hmm…\p"
-	.string "Kurasa kami siap mengikuti\n"
-	.string "beberapa CONTEST.\p"
-	.string "Kalau kamu melihat kami di sana,\n"
-	.string "semoga kamu menyemangati kami.$"
+	.string "I think we may be ready to enter\n"
+	.string "some CONTESTS.\p"
+	.string "If you see us in one somewhere,\n"
+	.string "I hope you'll cheer for us.$"
 
 LilycoveCity_PokemonCenter_1F_Text_Zigzagoon:
 	.string "{STR_VAR_1}: Guguuh!$"

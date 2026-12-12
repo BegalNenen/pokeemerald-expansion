@@ -1,58 +1,58 @@
 MoveRelearner_Text_WouldLearnNewMoves:
-	.string "Hai, aku Move Relearner.\n"
-	.string "Kau mau mempelajari jurus baru?$"
+	.string "Hi, I'm the Move Relearner.\n"
+	.string "Would you like to learn new moves?$"
 
 MoveRelearner_Text_LevelUpMoves:
-	.string "Jurus Naik Level$"
+	.string "Level Up Moves$"
 
 MoveRelearner_Text_EggMoves:
-	.string "Jurus EGG$"
+	.string "Egg Moves$"
 
 MoveRelearner_Text_TMMoves:
-	.string "Jurus TM$"
+	.string "TM Moves$"
 
 MoveRelearner_Text_TutormoveMoves:
-	.string "Jurus Tutor$"
+	.string "Tutor Moves$"
 
 MoveRelearner_Text_SeeYa:
-	.string "Sampai jumpa!$"
+	.string "See ya!$"
 
 MoveRelearner_Text_AnythingElse:
-	.string "Ada lagi yang bisa kubantu?$"
+	.string "Is there anything else I may do for you?$"
 
 MoveRelearner_Text_ChoosePkmn:
-	.string "Silakan pilih POKéMON-mu.$"
+	.string "Please choose your Pokémon.$"
 
 MoveRelearner_Text_HaveNoPkmn:
-	.string "Kau tidak punya POKéMON.$"
+	.string "You have no Pokémon.$"
 
 MoveRelearner_Text_CantTeachMoveToEgg:
-	.string "Maaf…\n"
-	.string "Tapi EGG tidak bisa belajar jurus.$"
+	.string "Sorry…\n"
+	.string "But an Egg can't learn moves.$"
 
 MoveRelearner_Text_CantTeachMoveToPkmn:
-	.string "Maaf…\p"
-	.string "Sepertinya aku tidak punya jurus\n"
-	.string "yang bisa kuajarkan ke POKéMON itu.$"
+	.string "Sorry…\p"
+	.string "It doesn't appear as if I have any move\n"
+	.string "I can teach that Pokémon.$"
 
 MoveRelearner_Text_LevelUpMoveLWR::
-	.string "jurus naik level$"
+	.string "level up move$"
 
 MoveRelearner_Text_EggMoveLWR::
-	.string "jurus EGG$"
+	.string "egg move$"
 
 MoveRelearner_Text_TMMoveLWR::
-	.string "jurus TM$"
+	.string "TM move$"
 
 MoveRelearner_Text_TutorMoveLWR::
-	.string "jurus tutor$"
+	.string "tutor move$"
 
 MoveRelearner_Text_MoveLWR::
-	.string "jurus$"
+	.string "move$"
 
 MoveRelearner_Text_WhichXmoveShouldTeach:
-	.string "Pilih {STR_VAR_3} yang akan\nkuajarkan?$"
+	.string "Which {STR_VAR_3} should I teach?$"
 
 MoveRelearner_Text_ThankYouComeAgain:
-	.string "Terima kasih sudah memakai\nlayanan kami.\n"
-	.string "Silakan datang lagi!$"
+	.string "Thank you for using our services.\n"
+	.string "Please come again!$"

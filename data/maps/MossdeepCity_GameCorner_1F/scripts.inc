@@ -39,49 +39,49 @@ RS_MysteryEventsHouse_EventScript_Door::
 	end
 
 RS_MysteryEventsHouse_Text_OldManGreeting:
-	.string "Saat muda, aku berkeliling dunia\n"
-	.string "sebagai TRAINER POKéMON.\p"
-	.string "Sekarang aku sudah jadi kakek tua,\n"
-	.string "satu-satunya hiburanku menonton\l"
-	.string "TRAINER muda bertarung.$"
+	.string "When I was young, I traveled the world\n"
+	.string "as a POKéMON TRAINER.\p"
+	.string "Now that I've become an old buzzard,\n"
+	.string "my only amusement is watching young\l"
+	.string "TRAINERS battle.$"
 
 RS_MysteryEventsHouse_Text_DoorIsLocked:
-	.string "Pintunya tampaknya terkunci.$"
+	.string "The door appears to be locked.$"
 
 RS_MysteryEventsHouse_Text_ChallengeVisitingTrainer:
-	.string "TRAINER bernama {STR_VAR_1} sedang\n"
-	.string "berkunjung ke rumahku.\p"
-	.string "Maukah kau menantang\n"
+	.string "A TRAINER named {STR_VAR_1} is\n"
+	.string "visiting my home.\p"
+	.string "Would you like to challenge\n"
 	.string "{STR_VAR_1}?$"
 
 RS_MysteryEventsHouse_Text_YouWontBattle:
-	.string "Kau tidak mau bertarung? Aku kecewa\n"
-	.string "tidak bisa melihat kau bertarung…$"
+	.string "You won't battle? I'm disappointed\n"
+	.string "that I can't see you battle…$"
 
 RS_MysteryEventsHouse_Text_KeepItToA3On3:
-	.string "Oh, bagus, bagus!\p"
-	.string "Tapi rumahku tidak begitu kokoh.\p"
-	.string "Bisakah kau bertarung cukup\n"
-	.string "3 lawan 3 saja?$"
+	.string "Oh, good, good!\p"
+	.string "But my house isn't all that sturdy.\p"
+	.string "Could I ask you to keep it down to\n"
+	.string "a 3-on-3 match?$"
 
 RS_MysteryEventsHouse_Text_SaveYourProgress:
-	.string "Sebelum kalian bertarung, sebaiknya\n"
-	.string "simpan kemajuanmu.$"
+	.string "Before you two battle, you should\n"
+	.string "save your progress.$"
 
 RS_MysteryEventsHouse_Text_HopeToSeeAGoodMatch:
-	.string "Aku harap pertarungannya bagus!$"
+	.string "I hope to see a good match!$"
 
 RS_MysteryEventsHouse_Text_BattleTie:
-	.string "Jadi, hasilnya seri.\p"
-	.string "Pertarungan hebat di mana kedua\n"
-	.string "pihak tidak mundur selangkah pun!$"
+	.string "So, it became a standoff.\p"
+	.string "It was a brilliant match in which\n"
+	.string "neither side conceded a step!$"
 
 RS_MysteryEventsHouse_Text_BattleWon:
-	.string "Itu luar biasa!\p"
-	.string "Rasanya seperti melihat diriku\n"
-	.string "di masa muda lagi!$"
+	.string "That was superlative!\p"
+	.string "Why, it was like seeing myself in\n"
+	.string "my youth again!$"
 
 RS_MysteryEventsHouse_Text_BattleLost:
-	.string "Ah, sayang sekali untuk kau!\p"
-	.string "Tapi pertarungannya bagus.\n"
-	.string "Aku harap kau menang lain kali.$"
+	.string "Ah, too bad for you!\p"
+	.string "But it was a good match.\n"
+	.string "I hope you can win next time.$"

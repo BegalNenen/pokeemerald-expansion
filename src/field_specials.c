@@ -172,14 +172,14 @@ static u16 SampleResortGorgeousReward(void);
 static void Task_ShakeScreen(u8 taskId);
 static void Task_EndScreenShake(u8 taskId);
 
-static const u8 sText_BigGuy[] = _("Laki-laki besar");
-static const u8 sText_BigGirl[] = _("Perempuan besar");
-static const u8 sText_Son[] = _("anak laki-laki");
-static const u8 sText_Daughter[] = _("anak perempuan");
-static const u8 sText_99TimesPlus[] = _("99 kali +");
-static const u8 sText_1MinutePlus[] = _("1 menit +");
-static const u8 sText_SpaceSeconds[] = _(" detik");
-static const u8 sText_SpaceTimes[] = _(" kali");
+static const u8 sText_BigGuy[] = _("Big guy");
+static const u8 sText_BigGirl[] = _("Big girl");
+static const u8 sText_Son[] = _("son");
+static const u8 sText_Daughter[] = _("daughter");
+static const u8 sText_99TimesPlus[] = _("99 times +");
+static const u8 sText_1MinutePlus[] = _("1 minute +");
+static const u8 sText_SpaceSeconds[] = _(" seconds");
+static const u8 sText_SpaceTimes[] = _(" time(s)");
 
 static const u8 sText_Wallace[] = _("WALLACE");
 static const u8 sText_Steven[] = _("STEVEN");
@@ -2521,17 +2521,17 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
     },
     [SCROLL_MULTI_POKEMON_FAN_CLUB_RATER] =
     {
-        COMPOUND_STRING("0 poin"),
-        COMPOUND_STRING("10 poin"),
-        COMPOUND_STRING("20 poin"),
-        COMPOUND_STRING("30 poin"),
-        COMPOUND_STRING("40 poin"),
-        COMPOUND_STRING("50 poin"),
-        COMPOUND_STRING("60 poin"),
-        COMPOUND_STRING("70 poin"),
-        COMPOUND_STRING("80 poin"),
-        COMPOUND_STRING("90 poin"),
-        COMPOUND_STRING("100 poin"),
+        COMPOUND_STRING("0 pts"),
+        COMPOUND_STRING("10 pts"),
+        COMPOUND_STRING("20 pts"),
+        COMPOUND_STRING("30 pts"),
+        COMPOUND_STRING("40 pts"),
+        COMPOUND_STRING("50 pts"),
+        COMPOUND_STRING("60 pts"),
+        COMPOUND_STRING("70 pts"),
+        COMPOUND_STRING("80 pts"),
+        COMPOUND_STRING("90 pts"),
+        COMPOUND_STRING("100 pts"),
         COMPOUND_STRING("?")
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_DECOR_VENDOR_1] =
@@ -5322,7 +5322,7 @@ static void Task_ElevatorShake(u8 taskId)
     }
 }
 
-static const u8 sText_NowOn[] = _("Kini tayang:");
+static const u8 sText_NowOn[] = _("Now on:");
 
 void DrawElevatorCurrentFloorWindow(void)
 {

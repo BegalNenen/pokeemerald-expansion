@@ -1,13 +1,13 @@
 #include "global.h"
 
-const u8 gText_MysteryEventBerry[] = _("Mendapat BERRY {STR_VAR_2}!\nAyah menyimpannya di PETALBURG GYM.");
-const u8 gText_MysteryEventBerryTransform[] = _("BERRY {STR_VAR_1} berubah menjadi\nsatu BERRY {STR_VAR_2}.");
-const u8 gText_MysteryEventBerryObtained[] = _("BERRY {STR_VAR_1} sudah\npernah didapat.");
-const u8 gText_MysteryEventSpecialRibbon[] = _("PITA khusus diberikan kepada\nPOKéMON di timmu.");
-const u8 gText_MysteryEventNationalDex[] = _("POKéDEX telah ditingkatkan\ndengan MODE NASIONAL.");
-const u8 gText_MysteryEventRareWord[] = _("Kata langka telah ditambahkan.");
-const u8 gText_MysteryEventSentOver[] = _("{STR_VAR_1} telah dikirim!");
-const u8 gText_MysteryEventFullParty[] = _("Timmu penuh.\n{STR_VAR_1} tak bisa dikirim.");
-const u8 gText_MysteryEventNewTrainer[] = _("TRAINER baru telah tiba di\nHOENN.");
-const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("Lawan baru telah tiba di\nBATTLE TOWER.");
-const u8 gText_MysteryEventCantBeUsed[] = _("Data ini tak bisa dipakai di\nversi ini.");
+const u8 gText_MysteryEventBerry[] = _("Obtained a {STR_VAR_2} BERRY!\nDad has it at PETALBURG GYM.");
+const u8 gText_MysteryEventBerryTransform[] = _("The {STR_VAR_1} BERRY transformed into\none {STR_VAR_2} BERRY.");
+const u8 gText_MysteryEventBerryObtained[] = _("The {STR_VAR_1} BERRY has already been\nobtained.");
+const u8 gText_MysteryEventSpecialRibbon[] = _("A special RIBBON was awarded to\nyour party POKéMON.");
+const u8 gText_MysteryEventNationalDex[] = _("The POKéDEX has been upgraded\nwith the NATIONAL MODE.");
+const u8 gText_MysteryEventRareWord[] = _("A rare word has been added.");
+const u8 gText_MysteryEventSentOver[] = _("{STR_VAR_1} was sent over!");
+const u8 gText_MysteryEventFullParty[] = _("Your party is full.\n{STR_VAR_1} could not be sent over.");
+const u8 gText_MysteryEventNewTrainer[] = _("A new TRAINER has arrived in\nHOENN.");
+const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("A new adversary has arrived in the\nBATTLE TOWER.");
+const u8 gText_MysteryEventCantBeUsed[] = _("This data can't be used in\nthis version.");

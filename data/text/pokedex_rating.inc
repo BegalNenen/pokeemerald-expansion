@@ -1,238 +1,238 @@
 gBirchDexRatingText_AreYouCurious::
 	.string "PROF. BIRCH: Ah, {PLAYER}{KUN}!\p"
-	.string "Kau penasaran bagaimana perkembangan\n"
-	.string "POKéDEX-mu?$"
+	.string "Are you curious about how your\n"
+	.string "POKéDEX is coming along?$"
 
 gBirchDexRatingText_Cancel::
-	.string "Hm? Oh, kau belum menangkap cukup\n"
-	.string "POKéMON agar ini berarti.$"
+	.string "Hm? Oh, you haven't caught enough\n"
+	.string "POKéMON to make it worthwhile.$"
 
 gBirchDexRatingText_SoYouveSeenAndCaught::
 	.string "Hmhm…\p"
-	.string "Jadi, kau sudah melihat {STR_VAR_1} POKéMON,\n"
-	.string "dan menangkap {STR_VAR_2} POKéMON…$"
+	.string "So, you've seen {STR_VAR_1} POKéMON,\n"
+	.string "and you've caught {STR_VAR_2} POKéMON…$"
 
 gBirchDexRatingText_LessThan10::
-	.string "Lebih seringlah ke area berumput\n"
-	.string "dan cari POKéMON lebih teliti.$"
+	.string "Go into grassy areas more and look\n"
+	.string "for POKéMON more carefully.$"
 
 gBirchDexRatingText_LessThan20::
-	.string "Kurasa kau mulai terbiasa.\n"
-	.string "Tapi dari sini makin sulit.$"
+	.string "I guess you're getting the hang\n"
+	.string "of it. But, it gets harder from here.$"
 
 gBirchDexRatingText_LessThan30::
-	.string "Beberapa POKéMON hanya muncul di\n"
-	.string "area tertentu.\l"
-	.string "Kau harus gigih.$"
+	.string "Some POKéMON only appear in\n"
+	.string "certain areas.\l"
+	.string "You must be persistent.$"
 
 gBirchDexRatingText_LessThan40::
-	.string "Jumlahnya masih bisa ditambah,\n"
-	.string "tapi ini sudah tampak seperti\l"
-	.string "POKéDEX.$"
+	.string "Well, it could use more quantity,\n"
+	.string "but this is looking more like\l"
+	.string "a POKéDEX now.$"
 
 gBirchDexRatingText_LessThan50::
-	.string "Ini berjalan cukup baik.\n"
-	.string "Teruskan usahamu.$"
+	.string "This is coming along pretty good.\n"
+	.string "Keep up the effort.$"
 
 gBirchDexRatingText_LessThan60::
-	.string "Kau memakai ROD?\n"
-	.string "Ada banyak POKéMON di laut.$"
+	.string "Are you using any RODS?\n"
+	.string "There are many POKéMON in the sea.$"
 
 gBirchDexRatingText_LessThan70::
-	.string "Selain menangkap POKéMON saja,\n"
-	.string "bagaimana kalau dievolusikan juga?$"
+	.string "Instead of just catching POKéMON,\n"
+	.string "how about making them evolve, too?$"
 
 gBirchDexRatingText_LessThan80::
-	.string "Ini akan jadi POKéDEX yang\n"
-	.string "luar biasa.\l"
-	.string "Begitulah perasaanku.$"
+	.string "This is going to be a fantastic\n"
+	.string "POKéDEX.\l"
+	.string "That's the feeling I'm getting.$"
 
 gBirchDexRatingText_LessThan90::
-	.string "Kau mengumpulkan sebanyak ini…\n"
-	.string "Bakatmu luar biasa!$"
+	.string "You've collected this many…\n"
+	.string "Your talent is remarkable!$"
 
 gBirchDexRatingText_LessThan100::
-	.string "Kau sudah mengunjungi SAFARI ZONE?\p"
-	.string "Kudengar ada POKéMON yang hanya\n"
-	.string "bisa ditangkap di sana.$"
+	.string "Have you visited the SAFARI ZONE?\p"
+	.string "I hear there are some POKéMON that\n"
+	.string "can only be caught there.$"
 
 gBirchDexRatingText_LessThan110::
-	.string "Akhirnya kau mencapai\n"
-	.string "angka 100 jenis.\p"
-	.string "Ini POKéDEX yang mengesankan!$"
+	.string "You've finally reached\n"
+	.string "the 100-kind mark.\p"
+	.string "This is an impressive POKéDEX!$"
 
 gBirchDexRatingText_LessThan120::
-	.string "Mungkin ada POKéMON yang bisa\n"
-	.string "ditemukan dengan ROCK SMASH.$"
+	.string "There might be POKéMON that can be\n"
+	.string "found using ROCK SMASH.$"
 
 gBirchDexRatingText_LessThan130::
-	.string "Kau sebaiknya dapat POKéMON lagi\n"
-	.string "dengan bertukar dengan orang lain.$"
+	.string "You should get some more POKéMON\n"
+	.string "by trading with others.$"
 
 gBirchDexRatingText_LessThan140::
-	.string "Kudengar ada POKéMON yang berevolusi\n"
-	.string "saat mereka sangat menyayangi\l"
-	.string "TRAINER-nya.$"
+	.string "I've heard of POKéMON that evolve\n"
+	.string "when they come to fully love their\l"
+	.string "TRAINERS.$"
 
 gBirchDexRatingText_LessThan150::
-	.string "Aku tidak menyangka ada begitu\n"
-	.string "banyak spesies POKéMON di wilayah\l"
-	.string "HOENN.$"
+	.string "I had no idea that there were so\n"
+	.string "many POKéMON species in the HOENN\l"
+	.string "region.$"
 
 gBirchDexRatingText_LessThan160::
-	.string "Kadang, beberapa POKéMON muncul\n"
-	.string "dalam jumlah besar seperti wabah.\p"
-	.string "Jangan lewatkan kesempatan seperti\n"
-	.string "itu.$"
+	.string "On occasion, some POKéMON appear\n"
+	.string "in large numbers like outbreaks.\p"
+	.string "Don't miss opportunities like\n"
+	.string "those.$"
 
 gBirchDexRatingText_LessThan170::
-	.string "Seseorang bisa mendapat gambaran\n"
-	.string "baik tentang POKéMON wilayah HOENN\l"
-	.string "dengan melihat POKéDEX-mu.$"
+	.string "One can get a very good idea about\n"
+	.string "the POKéMON of the HOENN region\l"
+	.string "by looking through your POKéDEX.$"
 
 gBirchDexRatingText_LessThan180::
-	.string "Menurutku, kau sudah layak jadi\n"
-	.string "PROFESOR POKéMON, dan yang bagus\l"
-	.string "pula!$"
+	.string "I would say you already qualify as\n"
+	.string "a POKéMON PROFESSOR, and a good\l"
+	.string "one, too!$"
 
 gBirchDexRatingText_LessThan190::
-	.string "Dengan POKéDEX selengkap ini,\n"
-	.string "kau benar-benar profesional!$"
+	.string "With a POKéDEX this complete,\n"
+	.string "you're a real professional at this!$"
 
 gBirchDexRatingText_LessThan200::
-	.string "Kau sangat dekat menyelesaikan\n"
-	.string "POKéDEX ini.\l"
-	.string "Firasatku kuat sekali!$"
+	.string "You're very close to completing\n"
+	.string "this POKéDEX.\l"
+	.string "I can feel it in my bones!$"
 
 gBirchDexRatingText_DexCompleted::
-	.string "Selamat!\n"
-	.string "POKéDEX-mu lengkap!$"
+	.string "Congratulations!\n"
+	.string "Your POKéDEX is complete!$"
 
 gBirchDexRatingText_OnANationwideBasis::
 	.string "Hmhm…\n"
-	.string "Secara nasional…\p"
-	.string "Kau sudah melihat {STR_VAR_1} POKéMON,\n"
-	.string "dan menangkap {STR_VAR_2} POKéMON…$"
+	.string "On a nationwide basis…\p"
+	.string "You've seen {STR_VAR_1} POKéMON,\n"
+	.string "and you've caught {STR_VAR_2} POKéMON…$"
 
 @ FRLG
 
 PokedexRating_Text_HowIsPokedexComingAlong::
-	.string "OAK: Senang bertemu denganmu!\n"
-	.string "Bagaimana perkembangan POKéDEX-mu?\p"
-	.string "Sini, biar kulihat.$"
+	.string "OAK: Good to see you!\n"
+	.string "How is your POKéDEX coming along?\p"
+	.string "Here, let me take a look.$"
 
 PokedexRating_Text_SeenXOwnedY::
-	.string "Kemajuan yang sudah kau capai\n"
-	.string "pada POKéDEX-mu adalah:\p"
-	.string "{STR_VAR_1} POKéMON terlihat dan\n"
-	.string "{STR_VAR_2} POKéMON dimiliki.\p"
-	.string "{FONT_NORMAL}Penilaian PROF. OAK:$"
+	.string "The amount of progress you've made\n"
+	.string "on your POKéDEX is:\p"
+	.string "{STR_VAR_1} POKéMON seen and\n"
+	.string "{STR_VAR_2} POKéMON owned.\p"
+	.string "{FONT_NORMAL}PROF. OAK's rating:$"
 
 PokedexRating_Text_LessThan10::
-	.string "Kau masih punya banyak pekerjaan.\p"
-	.string "Masuklah ke setiap petak rumput\n"
-	.string "yang kau lihat dan cari POKéMON!$"
+	.string "You still have lots to do.\p"
+	.string "Go into every patch of grass you\n"
+	.string "see and look for POKéMON!$"
 
 PokedexRating_Text_LessThan20::
-	.string "Sepertinya kau sudah berada di\n"
-	.string "jalur yang benar!\p"
-	.string "Kuberikan HM FLASH kepada salah\n"
-	.string "satu asistenku. Ambillah!$"
+	.string "It looks as if you're getting on\n"
+	.string "the right track!\p"
+	.string "I've given one of my AIDES a FLASH\n"
+	.string "HM. Make sure you go get it!$"
 
 PokedexRating_Text_LessThan30::
-	.string "POKéDEX-mu masih perlu lebih\n"
-	.string "banyak isi!\p"
-	.string "Cobalah menangkap spesies POKéMON\n"
-	.string "lain!$"
+	.string "Your POKéDEX could use a bit more\n"
+	.string "volume still!\p"
+	.string "Try to catch other species of\n"
+	.string "POKéMON!$"
 
 PokedexRating_Text_LessThan40::
-	.string "Bagus, jelas kau berusaha\n"
-	.string "keras!\p"
-	.string "Kuberikan ITEMFINDER kepada salah\n"
-	.string "satu asistenku. Ambillah!$"
+	.string "Good, it's apparent that you're\n"
+	.string "trying hard!\p"
+	.string "I've given one of my AIDES an\n"
+	.string "ITEMFINDER. Be sure to collect it!$"
 
 PokedexRating_Text_LessThan50::
-	.string "POKéDEX-mu berkembang cukup\n"
-	.string "baik!\p"
-	.string "Kuberikan AMULET COIN kepada salah\n"
-	.string "satu asistenku. Ambillah!$"
+	.string "Your POKéDEX is coming along quite\n"
+	.string "well!\p"
+	.string "I've given one of my AIDES an\n"
+	.string "AMULET COIN. Be sure to get it!$"
 
 PokedexRating_Text_LessThan60::
-	.string "Ah, akhirnya kau melewati 50\n"
-	.string "spesies!\p"
-	.string "Kuberikan EXP. SHARE pada salah\n"
-	.string "satu asistenku. Ambillah!$"
+	.string "Ah, you've finally topped 50\n"
+	.string "species!\p"
+	.string "I've given one of my AIDES an EXP.\n"
+	.string "SHARE. Be sure to go get it!$"
 
 PokedexRating_Text_LessThan70::
-	.string "Hoho! Ini mulai jadi POKéDEX\n"
-	.string "yang patut dibanggakan!$"
+	.string "Hoho! This is turning into quite the\n"
+	.string "respectable POKéDEX!$"
 
 PokedexRating_Text_LessThan80::
-	.string "Bagus sekali!\p"
-	.string "Kurasa kau akan mengumpulkan lebih\n"
-	.string "banyak POKéMON dengan memancing!$"
+	.string "Very good!\p"
+	.string "I think you'll collect even more\n"
+	.string "POKéMON by going fishing!$"
 
 PokedexRating_Text_LessThan90::
-	.string "Luar biasa! Biar kutebak… Kau\n"
-	.string "suka mengumpulkan sesuatu, kan?$"
+	.string "Wonderful! Let me guess… You\n"
+	.string "like to collect things, don't you?$"
 
 PokedexRating_Text_LessThan100::
-	.string "Aku terkesan!\n"
-	.string "Pasti sulit melakukannya!$"
+	.string "I'm impressed!\n"
+	.string "It must have been difficult to do!$"
 
 PokedexRating_Text_LessThan110::
-	.string "Akhirnya kau mencapai 100 spesies!\n"
-	.string "Aku tidak percaya kau sehebat ini!$"
+	.string "You've finally hit 100 species!\n"
+	.string "I can't believe how good you are!$"
 
 PokedexRating_Text_LessThan120::
-	.string "Kau bahkan punya bentuk evolusi\n"
-	.string "POKéMON! Hebat!$"
+	.string "You even have the evolved forms\n"
+	.string "of POKéMON! Super!$"
 
 PokedexRating_Text_LessThan130::
-	.string "Luar biasa! Bertukarlah dengan teman\n"
-	.string "untuk dapat lebih banyak!$"
+	.string "Excellent! Trade with friends to\n"
+	.string "get some more!$"
 
 PokedexRating_Text_LessThan140::
-	.string "Luar biasa!\n"
-	.string "Kau sudah jadi profesional sejati!$"
+	.string "Outstanding!\n"
+	.string "You've become a real pro at this!$"
 
 PokedexRating_Text_LessThan150::
-	.string "Aku tidak punya kata lagi!\n"
-	.string "Kaulah PROFESOR POKéMON sekarang!$"
+	.string "I have nothing left to say!\n"
+	.string "You're the POKéMON PROFESSOR now!$"
 
 PokedexRating_Text_Complete::
-	.string "POKéDEX-mu benar-benar lengkap!\n"
-	.string "Selamat!!$"
+	.string "Your POKéDEX is entirely complete!\n"
+	.string "Congratulations!!$"
 
 PokedexRating_Text_NationalDexSeenXOwnedY::
-	.string "Dan POKéDEX NASIONAL-mu:\p"
-	.string "{STR_VAR_1} POKéMON terlihat dan\n"
-	.string "{STR_VAR_2} POKéMON dimiliki.$"
+	.string "And your NATIONAL POKéDEX is:\p"
+	.string "{STR_VAR_1} POKéMON seen and\n"
+	.string "{STR_VAR_2} POKéMON owned.$"
 
 PokedexRating_Text_LookForwardToFilledNationalDex::
-	.string "Aku menantikan saat kau melengkapi\n"
-	.string "POKéDEX NASIONAL!$"
+	.string "I'll be looking forward to seeing\n"
+	.string "you fill the NATIONAL POKéDEX!$"
 
 PokedexRating_Text_YouveCompletedDex::
-	.string "Akhirnya…\p"
-	.string "Akhirnya kau melengkapi\n"
+	.string "Finally…\p"
+	.string "You've finally completed the\n"
 	.string "POKéDEX!\p"
-	.string "Ini luar biasa!\n"
-	.string "Sungguh, ini prestasi fantastis!$"
+	.string "It's magnificent!\n"
+	.string "Truly, this is a fantastic feat!$"
 
 PokedexRating_Text_Wroooaaarrr::
 	.string "Wroooooooaaaaaarrrr!$"
 
 PokedexRating_Text_ThankYouMadeDreamReality::
-	.string "Terima kasih, {PLAYER}!\n"
-	.string "Sungguh, terima kasih!\l"
-	.string "Kau mewujudkan mimpiku!$"
+	.string "Thank you, {PLAYER}!\n"
+	.string "Sincerely, thank you!\l"
+	.string "You've made my dream a reality!$"
 
 PokedexRating_Text_LoveSeeingYourPokedex::
-	.string "OAK: Ah, selamat datang!\p"
-	.string "Katakan, bagaimana perkembangan\n"
-	.string "POKéDEX-mu?\p"
+	.string "OAK: Ah, welcome!\p"
+	.string "Tell me, how is your POKéDEX\n"
+	.string "coming along?\p"
 	.string "Wahaha!\p"
-	.string "Sebenarnya aku tahu, tapi aku\n"
-	.string "tetap senang melihatnya!\p"
-	.string "Mari kita lihat…$"
+	.string "Actually, I know how it is, but I\n"
+	.string "love seeing it anyway!\p"
+	.string "Let's see…$"

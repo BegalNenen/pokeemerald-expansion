@@ -1,33 +1,33 @@
 	.align 2
 gText_ConfirmSave::
-	.string "Maukah kamu menyimpan permainan?$"
+	.string "Would you like to save the game?$"
 
 gText_AlreadySavedFile::
-	.string "Sudah ada berkas simpanan.\n"
-	.string "Bolehkah menimpanya?$"
+	.string "There is already a saved file.\n"
+	.string "Is it okay to overwrite it?$"
 
 gText_SavingDontTurnOff::
-	.string "MENYIMPAN…\n"
-	.string "JANGAN MATIKAN DAYA.$"
+	.string "SAVING…\n"
+	.string "DON'T TURN OFF THE POWER.$"
 
 gText_PlayerSavedGame::
-	.string "{PLAYER} menyimpan permainan.$"
+	.string "{PLAYER} saved the game.$"
 
 gText_DifferentSaveFile::
-	.string "PERINGATAN!\p"
-	.string "Ada berkas permainan lain yang\n"
-	.string "sudah tersimpan.\p"
-	.string "Jika disimpan sekarang, petualangan\n"
-	.string "berkas lain, termasuk item dan\l"
-	.string "POKéMON, akan hilang seluruhnya.\p"
-	.string "Kamu yakin mau menyimpan sekarang\n"
-	.string "dan menimpa berkas simpanan lain?$"
+	.string "WARNING!\p"
+	.string "There is a different game file that\n"
+	.string "is already saved.\p"
+	.string "If you save now, the other file's\n"
+	.string "adventure, including items and\l"
+	.string "POKéMON, will be entirely lost.\p"
+	.string "Are you sure you want to save now\n"
+	.string "and overwrite the other save file?$"
 
 gText_SaveError::
-	.string "Kesalahan menyimpan.\p"
-	.string "Silakan ganti\n"
-	.string "memori cadangan.$"
+	.string "Save error.\p"
+	.string "Please exchange the\n"
+	.string "backup memory.$"
 
 gText_SavingDontTurnOffPower::
-	.string "MENYIMPAN…\n"
-	.string "JANGAN MATIKAN DAYA.$"
+	.string "SAVING…\n"
+	.string "DON'T TURN OFF THE POWER.$"

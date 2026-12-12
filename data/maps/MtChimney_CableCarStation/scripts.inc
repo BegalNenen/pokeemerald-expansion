@@ -83,12 +83,12 @@ MtChimney_CableCarStation_Movement_ExitCableCar:
 	step_end
 
 MtChimney_CableCarStation_Text_CableCarReadyGetOn:
-	.string "CABLE CAR siap untuk turun.\n"
-	.string "Apakah kau ingin naik?$"
+	.string "The CABLE CAR is ready to go down.\n"
+	.string "Would you like to be on it?$"
 
 MtChimney_CableCarStation_Text_StepThisWay:
-	.string "Silakan lewat sini.$"
+	.string "Please step this way.$"
 
 MtChimney_CableCarStation_Text_RideAnotherTime:
-	.string "Silakan naik bersama kami lain kali.$"
+	.string "Please ride with us another time.$"
 

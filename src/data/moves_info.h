@@ -21,8 +21,8 @@
 #endif
 
 const u8 gNotDoneYetDescription[] = _(
-    "Jurus ini tak bisa dipakai.\n"
-    "Efeknya masih dikembangkan.");
+    "This move can't be used.\n"
+    "Its effect is in development.");
 
 const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
 {
@@ -49,8 +49,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pound"),
         .description = COMPOUND_STRING(
-            "Memukul lawan dengan\n"
-            "kaki depan atau ekor."),
+            "Pounds the foe with\n"
+            "forelegs or tail."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_NORMAL,
@@ -72,8 +72,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Karate Chop"),
         .description = COMPOUND_STRING(
-            "Serangan tebasan dengan\n"
-            "peluang serangan kritis tinggi."),
+            "A chopping attack with a\n"
+            "high critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = B_UPDATED_MOVE_TYPES >= GEN_2 ? TYPE_FIGHTING : TYPE_NORMAL,
@@ -96,8 +96,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Double Slap"),
         .description = COMPOUND_STRING(
-            "Menampar lawan berulang\n"
-            "2 hingga 5 kali."),
+            "Repeatedly slaps the foe\n"
+            "2 to 5 times."),
         .effect = EFFECT_HIT,
         .power = 15,
         .type = TYPE_NORMAL,
@@ -120,8 +120,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Comet Punch"),
         .description = COMPOUND_STRING(
-            "Memukul lawan berulang\n"
-            "2 hingga 5 kali."),
+            "Repeatedly punches the foe\n"
+            "2 to 5 times."),
         .effect = EFFECT_HIT,
         .power = 18,
         .type = TYPE_NORMAL,
@@ -144,8 +144,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mega Punch"),
         .description = COMPOUND_STRING(
-            "Pukulan kuat yang dilancarkan\n"
-            "dengan kekuatan luar biasa."),
+            "A strong punch thrown with\n"
+            "incredible power."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_NORMAL,
@@ -168,8 +168,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pay Day"),
         .description = COMPOUND_STRING(
-            "Melempar koin ke lawan.\n"
-            "Uang dipungut setelahnya."),
+            "Throws coins at the foe.\n"
+            "Money is recovered after."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_NORMAL,
@@ -192,8 +192,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fire Punch"),
         .description = COMPOUND_STRING(
-            "Pukulan berapi yang dapat\n"
-            "membakar lawan."),
+            "A fiery punch that may burn\n"
+            "the foe."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_FIRE,
@@ -220,11 +220,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ice Punch"),
         .description = COMPOUND_STRING(
-            "Pukulan es yang dapat\n"
+            "An icy punch that may\n"
         #if B_USE_FROSTBITE
-            "membuat lawan radang dingin."),
+            "leave the foe with frostbite."),
         #else
-            "membekukan lawan."),
+            "freeze the foe."),
         #endif
         .effect = EFFECT_HIT,
         .power = 75,
@@ -252,8 +252,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thunder Punch"),
         .description = COMPOUND_STRING(
-            "Pukulan listrik yang dapat\n"
-            "melumpuhkan lawan."),
+            "An electrified punch that\n"
+            "may paralyze the foe."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_ELECTRIC,
@@ -280,8 +280,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Scratch"),
         .description = COMPOUND_STRING(
-            "Mencakar lawan dengan\n"
-            "cakar tajam."),
+            "Scratches the foe with\n"
+            "sharp claws."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_NORMAL,
@@ -302,8 +302,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Vise Grip"),
         .description = COMPOUND_STRING(
-            "Mencengkeram lawan dengan\n"
-            "penjepit besar dan kuat."),
+            "Grips the foe with large and\n"
+            "powerful pincers."),
         .effect = EFFECT_HIT,
         .power = 55,
         .type = TYPE_NORMAL,
@@ -324,8 +324,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Guillotine"),
         .description = COMPOUND_STRING(
-            "Serangan penjepit kuat\n"
-            "yang membuat lawan pingsan."),
+            "A powerful pincer attack\n"
+            "that causes fainting."),
         .effect = EFFECT_OHKO,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -348,11 +348,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Razor Wind"),
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA == GEN_3 || B_UPDATED_MOVE_DATA == GEN_1
-            "Jurus 2 giliran yang menyerang\n"
-            "lawan pada giliran ke-2."),
+            "A 2-turn move that strikes\n"
+            "the foe on the 2nd turn."),
         #else
-            "Jurus 2 giliran dengan\n"
-            "peluang serangan kritis tinggi."),
+            "A 2-turn move with a\n"
+            "high critical-hit ratio."),
         #endif
         .effect = EFFECT_TWO_TURNS_ATTACK,
         .power = 80,
@@ -384,8 +384,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Swords Dance"),
         .description = COMPOUND_STRING(
-            "Tarian tempur yang\n"
-            "menaikkan Attack dengan tajam."),
+            "A fighting dance that\n"
+            "sharply raises Attack."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -415,8 +415,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Cut"),
         .description = COMPOUND_STRING(
-            "Memotong lawan dengan sabit,\n"
-            "cakar tajam, dll."),
+            "Cuts the foe with sharp\n"
+            "scythes, claws, etc."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_NORMAL,
@@ -438,8 +438,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Gust"),
         .description = COMPOUND_STRING(
-            "Menyerang lawan dengan embusan\n"
-            "angin dari kepakan sayap."),
+            "Strikes the foe with a gust\n"
+            "of wind whipped up by wings."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = B_UPDATED_MOVE_TYPES >= GEN_2 ? TYPE_FLYING : TYPE_NORMAL,
@@ -462,8 +462,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wing Attack"),
         .description = COMPOUND_STRING(
-            "Menyerang lawan dengan sayap\n"
-            "yang terbentang lebar."),
+            "Strikes the foe with wings\n"
+            "spread wide."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_2 ? 60 : 35,
         .type = TYPE_FLYING,
@@ -484,8 +484,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Whirlwind"),
         .description = COMPOUND_STRING(
-            "Meniup lawan pergi untuk\n"
-            "diganti atau akhiri laga liar."),
+            "Blows away the foe to switch\n"
+            "it out or end wild battles."),
         .effect = EFFECT_ROAR,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -527,8 +527,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fly"),
         .description = COMPOUND_STRING(
-            "Terbang naik di giliran awal,\n"
-            "lalu menyerang giliran berikut."),
+            "Flies up on the first turn,\n"
+            "then strikes the next turn."),
         .effect = EFFECT_SEMI_INVULNERABLE,
         .power = B_UPDATED_MOVE_DATA >= GEN_4 ? 90 : 70,
         .type = TYPE_FLYING,
@@ -555,8 +555,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bind"),
         .description = COMPOUND_STRING(
-            "Mengikat dan meremas lawan\n"
-            "selama "BINDING_TURNS" giliran."),
+            "Binds and squeezes the foe\n"
+            "for "BINDING_TURNS" turns."),
         .effect = EFFECT_HIT,
         .power = 15,
         .type = TYPE_NORMAL,
@@ -583,8 +583,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Slam"),
         .description = COMPOUND_STRING(
-            "Membanting lawan dengan ekor\n"
-            "panjang, sulur, dll."),
+            "Slams the foe with a long\n"
+            "tail, vine, etc."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_NORMAL,
@@ -607,8 +607,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Vine Whip"),
         .description = COMPOUND_STRING(
-            "Menyerang lawan dengan sulur\n"
-            "ramping mirip cambuk."),
+            "Strikes the foe with\n"
+            "slender, whiplike vines."),
     #if B_UPDATED_MOVE_DATA >= GEN_6
         .pp = 25,
     #elif B_UPDATED_MOVE_DATA >= GEN_4
@@ -635,8 +635,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stomp"),
         .description = COMPOUND_STRING(
-            "Menginjak musuh dengan kaki\n"
-            "besar. Dapat membuat gentar."),
+            "Stomps the enemy with a big\n"
+            "foot. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_NORMAL,
@@ -664,8 +664,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Double Kick"),
         .description = COMPOUND_STRING(
-            "Serangan tendangan ganda\n"
-            "yang menyerang lawan dua kali."),
+            "A double-kicking attack\n"
+            "that strikes the foe twice."),
         .effect = EFFECT_HIT,
         .power = 30,
         .type = TYPE_FIGHTING,
@@ -688,8 +688,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mega Kick"),
         .description = COMPOUND_STRING(
-            "Tendangan sangat kuat\n"
-            "dengan tenaga dahsyat."),
+            "An extremely powerful kick\n"
+            "with intense force."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_NORMAL,
@@ -711,8 +711,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Jump Kick"),
         .description = COMPOUND_STRING(
-            "Tendangan lompat kuat. Dapat\n"
-            "meleset dan melukai penendang."),
+            "A strong jumping kick. May\n"
+            "miss and hurt the kicker."),
     #if B_UPDATED_MOVE_DATA >= GEN_5
         .power = 100,
     #elif B_UPDATED_MOVE_DATA == GEN_4
@@ -741,8 +741,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rolling Kick"),
         .description = COMPOUND_STRING(
-            "Tendangan cepat dari putaran\n"
-            "kencang. Dapat membuat gentar."),
+            "A fast kick delivered from\n"
+            "a rapid spin. May flinch."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_FIGHTING,
@@ -769,8 +769,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sand Attack"),
         .description = COMPOUND_STRING(
-            "Menurunkan accuracy lawan\n"
-            "dengan melempar pasir ke wajah."),
+            "Lowers the foe's accuracy\n"
+            "by hurling sand in its face."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = B_UPDATED_MOVE_TYPES >= GEN_2 ? TYPE_GROUND : TYPE_NORMAL,
@@ -797,8 +797,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Headbutt"),
         .description = COMPOUND_STRING(
-            "Serangan tubrukan yang dapat\n"
-            "membuat lawan gentar."),
+            "A ramming attack that may\n"
+            "cause flinching."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_NORMAL,
@@ -824,8 +824,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Horn Attack"),
         .description = COMPOUND_STRING(
-            "Menusuk lawan dengan\n"
-            "tanduk tajam."),
+            "Jabs the foe with sharp\n"
+            "horns."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_NORMAL,
@@ -846,8 +846,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fury Attack"),
         .description = COMPOUND_STRING(
-            "Menusuk lawan 2 hingga 5 kali\n"
-            "dengan tanduk tajam, dll."),
+            "Jabs the foe 2 to 5 times\n"
+            "with sharp horns, etc."),
         .effect = EFFECT_HIT,
         .power = 15,
         .type = TYPE_NORMAL,
@@ -869,8 +869,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Horn Drill"),
         .description = COMPOUND_STRING(
-            "Serangan KO sekali pukul\n"
-            "memakai tanduk mirip bor."),
+            "A one-hit KO attack that\n"
+            "uses a horn like a drill."),
         .effect = EFFECT_OHKO,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -892,8 +892,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tackle"),
         .description = COMPOUND_STRING(
-            "Menubruk lawan dengan\n"
-            "tubrukan seluruh tubuh."),
+            "Charges the foe with a full-\n"
+            "body tackle."),
     #if B_UPDATED_MOVE_DATA >= GEN_7
         .power = 40,
     #elif B_UPDATED_MOVE_DATA >= GEN_5
@@ -920,8 +920,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Body Slam"),
         .description = COMPOUND_STRING(
-            "Bantingan seluruh tubuh yang\n"
-            "dapat menyebabkan kelumpuhan."),
+            "A full-body slam that may\n"
+            "cause paralysis."),
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_NORMAL,
@@ -949,7 +949,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wrap"),
         .description = COMPOUND_STRING(
-            "Membelit dan meremas lawan\n"
+            "Wraps and squeezes the foe\n"
             BINDING_TURNS" times with vines, etc."),
         .effect = EFFECT_HIT,
         .power = 15,
@@ -977,8 +977,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Take Down"),
         .description = COMPOUND_STRING(
-            "Serangan tubrukan nekat\n"
-            "yang juga melukai pengguna."),
+            "A reckless charge attack\n"
+            "that also hurts the user."),
         .effect = EFFECT_RECOIL,
         .power = 90,
         .type = TYPE_NORMAL,
@@ -1001,8 +1001,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thrash"),
         .description = COMPOUND_STRING(
-            "Amukan 2 hingga 3 giliran\n"
-            "yang membingungkan pengguna."),
+            "A rampage of 2 to 3 turns\n"
+            "that confuses the user."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 120 : 90,
         .type = TYPE_NORMAL,
@@ -1029,8 +1029,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Double-Edge"),
         .description = COMPOUND_STRING(
-            "Tubrukan berisiko nyawa\n"
-            "yang juga melukai pengguna."),
+            "A life-risking tackle that\n"
+            "also hurts the user."),
         .effect = EFFECT_RECOIL,
         .power = B_UPDATED_MOVE_DATA >= GEN_2 ? 120 : 100,
         .type = TYPE_NORMAL,
@@ -1053,8 +1053,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tail Whip"),
         .description = COMPOUND_STRING(
-            "Mengibas ekor untuk menurunkan\n"
-            "Defense para lawan."),
+            "Wags the tail to lower the\n"
+            "foes' Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -1080,8 +1080,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Poison Sting"),
         .description = COMPOUND_STRING(
-            "Serangan racun dengan duri,\n"
-            "dll., yang dapat meracuni."),
+            "A toxic attack with barbs,\n"
+            "etc., that may poison."),
         .effect = EFFECT_HIT,
         .power = 15,
         .type = TYPE_POISON,
@@ -1105,8 +1105,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Twineedle"),
         .description = COMPOUND_STRING(
-            "Sengat di kaki depan menusuk\n"
-            "lawan dua kali. Dapat meracuni."),
+            "Stingers on the forelegs jab\n"
+            "the foe twice. May poison."),
         .effect = EFFECT_HIT,
         .power = 25,
         .type = TYPE_BUG,
@@ -1133,8 +1133,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pin Missile"),
         .description = COMPOUND_STRING(
-            "Pin tajam ditembakkan untuk\n"
-            "menyerang 2 hingga 5 kali."),
+            "Sharp pins are fired to\n"
+            "strike 2 to 5 times."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 25 : 14,
         .type = TYPE_BUG,
@@ -1155,8 +1155,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Leer"),
         .description = COMPOUND_STRING(
-            "Menakuti para lawan dengan\n"
-            "tatapan untuk menurunkan Defense."),
+            "Frightens the foes with a\n"
+            "leer to lower Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -1182,8 +1182,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bite"),
         .description = COMPOUND_STRING(
-            "Menggigit dengan taring ganas.\n"
-            "Dapat membuat lawan gentar."),
+            "Bites with vicious fangs.\n"
+            "May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = B_UPDATED_MOVE_TYPES >= GEN_2 ? TYPE_DARK : TYPE_NORMAL,
@@ -1210,8 +1210,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Growl"),
         .description = COMPOUND_STRING(
-            "Menggeram lucu untuk\n"
-            "menurunkan Attack para lawan."),
+            "Growls cutely to lower the\n"
+            "foes' Attack."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -1239,8 +1239,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Roar"),
         .description = COMPOUND_STRING(
-            "Lawan ditakuti agar diganti\n"
-            "atau mengakhiri laga liar."),
+            "The foe is scared to switch\n"
+            "it out or end wild battles."),
         .effect = EFFECT_ROAR,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -1277,8 +1277,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sing"),
         .description = COMPOUND_STRING(
-            "Lagu menenangkan menidurkan\n"
-            "lawan dalam tidur lelap."),
+            "A soothing song lulls the\n"
+            "foe into a deep slumber."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -1307,8 +1307,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Supersonic"),
         .description = COMPOUND_STRING(
-            "Memancarkan gelombang suara\n"
-            "aneh yang membingungkan lawan."),
+            "Emits bizarre sound waves\n"
+            "that confuse the foe."),
         .effect = EFFECT_CONFUSE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -1336,8 +1336,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sonic Boom"),
         .description = COMPOUND_STRING(
-            "Gelombang kejut yang selalu\n"
-            "menimbulkan kerusakan 20 HP."),
+            "Launches shock waves that\n"
+            "always inflict 20 HP damage."),
         .effect = EFFECT_FIXED_HP_DAMAGE,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -1360,24 +1360,24 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Disable"),
         #if B_DISABLE_TURNS == GEN_1
         .description = COMPOUND_STRING(
-            "Mencegah lawan memakai\n"
-            "jurus acak selama 0-7 giliran."),
+            "Prevents the foe from using\n"
+            "a random move for 0-7 turns."),
         #elif B_DISABLE_TURNS == GEN_2
         .description = COMPOUND_STRING(
-            "Mencegah lawan memakai\n"
-            "jurus terakhirnya 1-7 giliran."),
+            "Prevents the foe from using\n"
+            "its last move for 1-7 turns."),
         #elif B_DISABLE_TURNS == GEN_3
         .description = COMPOUND_STRING(
-            "Mencegah lawan memakai\n"
-            "jurus terakhirnya 2-5 giliran."),
+            "Prevents the foe from using\n"
+            "its last move for 2-5 turns."),
         #elif B_DISABLE_TURNS == GEN_4
         .description = COMPOUND_STRING(
-            "Mencegah lawan memakai\n"
-            "jurus terakhirnya 4-7 giliran."),
+            "Prevents the foe from using\n"
+            "its last move for 4-7 turns."),
         #else
         .description = COMPOUND_STRING(
-            "Mencegah lawan memakai\n"
-            "jurus terakhirnya 4 giliran."),
+            "Prevents the foe from using\n"
+            "its last move for 4 turns."),
         #endif
         #if B_UPDATED_MOVE_DATA >= GEN_5
             .accuracy = 100,
@@ -1411,11 +1411,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Acid"),
         .description = COMPOUND_STRING(
-            "Menyemprot asam peleleh kulit.\n"
+            "Sprays a hide-melting acid.\n"
         #if B_UPDATED_MOVE_DATA >= GEN_4
-            "Dapat menurunkan Sp. Def."),
+            "May lower Sp. Def."),
         #else
-            "Dapat menurunkan Defense."),
+            "May lower Defense."),
         #endif
         .effect = EFFECT_HIT,
         .power = 40,
@@ -1442,8 +1442,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ember"),
         .description = COMPOUND_STRING(
-            "Serangan api lemah yang dapat\n"
-            "menyebabkan luka bakar."),
+            "A weak fire attack that may\n"
+            "inflict a burn."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_FIRE,
@@ -1467,8 +1467,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flamethrower"),
         .description = COMPOUND_STRING(
-            "Serangan api kuat yang\n"
-            "dapat menyebabkan luka bakar."),
+            "A powerful fire attack that\n"
+            "may inflict a burn."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 90 : 95,
         .type = TYPE_FIRE,
@@ -1493,8 +1493,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mist"),
         .description = COMPOUND_STRING(
-            "Membuat kabut yang menghentikan\n"
-            "penurunan stat sekutu."),
+            "Creates a mist that stops\n"
+            "lowering of allies' stats."),
         .effect = EFFECT_MIST,
         .power = 0,
         .type = TYPE_ICE,
@@ -1522,8 +1522,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Water Gun"),
         .description = COMPOUND_STRING(
-            "Menyemprotkan air untuk\n"
-            "menyerang lawan."),
+            "Squirts water to attack\n"
+            "the foe."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_WATER,
@@ -1543,8 +1543,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hydro Pump"),
         .description = COMPOUND_STRING(
-            "Menyemburkan air bertekanan\n"
-            "tinggi untuk menyerang lawan."),
+            "Blasts water at high power\n"
+            "to strike the foe."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 110 : 120,
         .type = TYPE_WATER,
@@ -1565,11 +1565,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Surf"),
         .description = COMPOUND_STRING(
-            "Membuat ombak besar, lalu\n"
+            "Creates a huge wave, then\n"
         #if B_UPDATED_MOVE_DATA >= GEN_4
-            "menghantam semua yang lain."),
+            "crashes it on all others."),
         #else
-            "menghantamkannya ke para lawan."),
+            "crashes it down on the foes."),
         #endif
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 90 : 95,
@@ -1593,11 +1593,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ice Beam"),
         .description = COMPOUND_STRING(
-            "Semburan sinar es ke lawan.\n"
+            "Blasts the foe with an icy\n"
         #if B_USE_FROSTBITE
-            "Dapat menimbulkan radang dingin."),
+            "beam. May cause frostbite."),
         #else
-            "Dapat membekukan lawan."),
+            "beam that may freeze it."),
         #endif
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 90 : 95,
@@ -1625,11 +1625,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Blizzard"),
         .description = COMPOUND_STRING(
-            "Badai es menghantam para lawan.\n"
+            "Hits the foes with an icy\n"
         #if B_USE_FROSTBITE
-            "Dapat menimbulkan radang dingin."),
+            "storm. May cause frostbite."),
         #else
-            "Dapat membekukan lawan."),
+            "storm that may freeze."),
         #endif
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 110 : 120,
@@ -1657,8 +1657,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psybeam"),
         .description = COMPOUND_STRING(
-            "Menembakkan sinar aneh yang\n"
-            "dapat membingungkan lawan."),
+            "Fires a peculiar ray that\n"
+            "may confuse the foe."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_PSYCHIC,
@@ -1683,8 +1683,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bubble Beam"),
         .description = COMPOUND_STRING(
-            "Menyemprotkan gelembung kuat\n"
-            "yang dapat menurunkan Speed."),
+            "Forcefully sprays bubbles\n"
+            "that may lower Speed."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_WATER,
@@ -1709,8 +1709,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aurora Beam"),
         .description = COMPOUND_STRING(
-            "Menembakkan sinar warna pelangi\n"
-            "yang dapat menurunkan Attack."),
+            "Fires a rainbow-colored\n"
+            "beam that may lower Attack."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_ICE,
@@ -1736,11 +1736,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Hyper Beam"),
         .description = COMPOUND_STRING(
         #if B_SKIP_RECHARGE != GEN_1
-            "Kuat, tapi pengguna tak bisa\n"
-            "bergerak pada giliran berikut."),
+            "Powerful, but leaves the\n"
+            "user immobile the next turn."),
         #else
-            "Pengguna tak bisa bergerak jika\n"
-            "tak membuat target KO."),
+            "Leaves the user immobile if\n"
+            "it doesn't KO the target."),
         #endif
         .effect = EFFECT_HIT,
         .power = 150,
@@ -1767,8 +1767,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Peck"),
         .description = COMPOUND_STRING(
-            "Menyerang lawan dengan\n"
-            "paruh menusuk, dll."),
+            "Attacks the foe with a\n"
+            "jabbing beak, etc."),
         .effect = EFFECT_HIT,
         .power = 35,
         .type = TYPE_FLYING,
@@ -1789,8 +1789,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Drill Peck"),
         .description = COMPOUND_STRING(
-            "Serangan berputar dengan\n"
-            "paruh sebagai bor."),
+            "A corkscrewing attack with\n"
+            "the beak acting as a drill."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_FLYING,
@@ -1812,8 +1812,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Submission"),
         .description = COMPOUND_STRING(
-            "Bantingan tubuh nekat yang\n"
-            "juga melukai pengguna."),
+            "A reckless body slam that\n"
+            "also hurts the user."),
         .effect = EFFECT_RECOIL,
         .power = 80,
         .type = TYPE_FIGHTING,
@@ -1837,11 +1837,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Low Kick"),
             .description = COMPOUND_STRING(
     #if B_UPDATED_MOVE_DATA >= GEN_3
-            "Tendangan yang memberi kerusakan\n"
-            "lebih besar pada lawan berat."),
+            "A kick that inflicts more\n"
+            "damage on heavier foes."),
     #else
-            "Tendangan rendah menjegal yang\n"
-            "dapat membuat lawan gentar."),
+            "A low, tripping kick that\n"
+            "may cause flinching."),
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_FLINCH,
             .chance = 30,
@@ -1868,8 +1868,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Counter"),
         .description = COMPOUND_STRING(
-            "Membalas serangan fisik apa pun\n"
-            "dengan kekuatan dua kali lipat."),
+            "Retaliates any physical hit\n"
+            "with double the power."),
         .effect = EFFECT_REFLECT_DAMAGE,
         .power = 1,
         .type = TYPE_FIGHTING,
@@ -1902,8 +1902,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Seismic Toss"),
         .description = COMPOUND_STRING(
-            "Menimbulkan kerusakan sama\n"
-            "dengan level pengguna."),
+            "Inflicts damage identical\n"
+            "to the user's level."),
         .effect = EFFECT_LEVEL_DAMAGE,
         .power = 1,
         .type = TYPE_FIGHTING,
@@ -1926,8 +1926,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Strength"),
         .description = COMPOUND_STRING(
-            "Mengumpulkan kekuatan besar,\n"
-            "lalu membanting lawan."),
+            "Builds enormous power,\n"
+            "then slams the foe."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_NORMAL,
@@ -1949,8 +1949,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Absorb"),
         .description = COMPOUND_STRING(
-            "Serangan yang menyerap\n"
-            "separuh kerusakan yang diberi."),
+            "An attack that absorbs\n"
+            "half the damage inflicted."),
         .effect = EFFECT_HIT,
         .power = 20,
         .type = TYPE_GRASS,
@@ -1976,8 +1976,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mega Drain"),
         .description = COMPOUND_STRING(
-            "Serangan yang menyerap\n"
-            "separuh kerusakan yang diberi."),
+            "An attack that absorbs\n"
+            "half the damage inflicted."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_GRASS,
@@ -2004,8 +2004,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Leech Seed"),
         .description = COMPOUND_STRING(
-            "Menanam benih pada lawan untuk\n"
-            "mencuri HP tiap giliran."),
+            "Plants a seed on the foe to\n"
+            "steal HP on every turn."),
         .effect = EFFECT_LEECH_SEED,
         .power = 0,
         .type = TYPE_GRASS,
@@ -2032,11 +2032,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Growth"),
         .description = COMPOUND_STRING(
         #if B_GROWTH_STAT_RAISE >= GEN_5
-            "Memaksa tubuh tumbuh dan\n"
-            "menaikkan Attack dan Sp. Atk."),
+            "Forces the body to grow and\n"
+            "raises Attack and Sp. Atk."),
         #else
-            "Memaksa tubuh tumbuh\n"
-            "dan menaikkan Sp. Atk."),
+            "Forces the body to grow\n"
+            "and raises Sp. Atk."),
         #endif
         .effect = EFFECT_GROWTH,
         .power = 0,
@@ -2067,8 +2067,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Razor Leaf"),
         .description = COMPOUND_STRING(
-            "Memotong musuh dengan daun.\n"
-            "Peluang serangan kritis tinggi."),
+            "Cuts enemies with leaves.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 55,
         .type = TYPE_GRASS,
@@ -2091,8 +2091,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Solar Beam"),
         .description = COMPOUND_STRING(
-            "Menyerap cahaya satu giliran,\n"
-            "lalu menyerang giliran berikut."),
+            "Absorbs light in one turn,\n"
+            "then attacks next turn."),
         .effect = EFFECT_SOLAR_BEAM,
         .power = 120,
         .type = TYPE_GRASS,
@@ -2116,8 +2116,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Poison Powder"),
         .description = COMPOUND_STRING(
-            "Menyebar bubuk beracun\n"
-            "yang meracuni lawan."),
+            "Scatters a toxic powder\n"
+            "that poisons the foe."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_POISON,
@@ -2145,8 +2145,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stun Spore"),
         .description = COMPOUND_STRING(
-            "Menyebar bubuk yang\n"
-            "melumpuhkan lawan."),
+            "Scatters a powder that\n"
+            "paralyzes the foe."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_GRASS,
@@ -2174,8 +2174,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sleep Powder"),
         .description = COMPOUND_STRING(
-            "Menyebar bubuk yang\n"
-            "membuat lawan tidur."),
+            "Scatters a powder that\n"
+            "causes the foe to sleep."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_GRASS,
@@ -2203,8 +2203,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Petal Dance"),
         .description = COMPOUND_STRING(
-            "Amukan 2 hingga 3 giliran\n"
-            "yang membingungkan pengguna."),
+            "A rampage of 2 to 3 turns\n"
+            "that confuses the user."),
     #if B_UPDATED_MOVE_DATA >= GEN_5
         .power = 120,
     #elif B_UPDATED_MOVE_DATA == GEN_4
@@ -2238,11 +2238,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("String Shot"),
         .description = COMPOUND_STRING(
-            "Mengikat lawan dengan benang\n"
+            "Binds the foe with string\n"
         #if B_UPDATED_MOVE_DATA >= GEN_6
-            "hingga Speed-nya turun parah."),
+            "to harshly lower its Speed."),
         #else
-            "hingga Speed-nya menurun."),
+            "to lower its Speed."),
         #endif
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
@@ -2269,8 +2269,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Rage"),
         .description = COMPOUND_STRING(
-            "Gelombang kejut yang selalu\n"
-            "menimbulkan kerusakan 40 HP."),
+            "Launches shock waves that\n"
+            "always inflict 40 HP damage."),
         .effect = EFFECT_FIXED_HP_DAMAGE,
         .power = 1,
         .type = TYPE_DRAGON,
@@ -2293,8 +2293,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fire Spin"),
         .description = COMPOUND_STRING(
-            "Menjebak lawan dalam lingkaran\n"
-            "api selama "BINDING_TURNS" giliran."),
+            "Traps the foe in a ring of\n"
+            "fire for "BINDING_TURNS" turns."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 35 : 15,
         .type = TYPE_FIRE,
@@ -2320,8 +2320,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thunder Shock"),
         .description = COMPOUND_STRING(
-            "Serangan listrik yang dapat\n"
-            "melumpuhkan lawan."),
+            "An electrical attack that\n"
+            "may paralyze the foe."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_ELECTRIC,
@@ -2345,8 +2345,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thunderbolt"),
         .description = COMPOUND_STRING(
-            "Serangan listrik kuat yang\n"
-            "dapat melumpuhkan lawan."),
+            "A strong electrical attack\n"
+            "that may paralyze the foe."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 90 : 95,
         .type = TYPE_ELECTRIC,
@@ -2371,8 +2371,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thunder Wave"),
         .description = COMPOUND_STRING(
-            "Sengatan listrik lemah\n"
-            "yang melumpuhkan lawan."),
+            "A weak jolt of electricity\n"
+            "that paralyzes the foe."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_ELECTRIC,
@@ -2399,8 +2399,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thunder"),
         .description = COMPOUND_STRING(
-            "Serangan petir yang dapat\n"
-            "menyebabkan kelumpuhan."),
+            "A lightning attack that may\n"
+            "cause paralysis."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 110 : 120,
         .type = TYPE_ELECTRIC,
@@ -2428,8 +2428,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rock Throw"),
         .description = COMPOUND_STRING(
-            "Melempar batu kecil untuk\n"
-            "menyerang lawan."),
+            "Throws small rocks to\n"
+            "strike the foe."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_ROCK,
@@ -2449,8 +2449,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Earthquake"),
         .description = COMPOUND_STRING(
-            "Gempa kuat yang menghantam\n"
-            "semua Pokémon lain."),
+            "A powerful quake that\n"
+            "hits all other Pokémon."),
         .effect = EFFECT_EARTHQUAKE,
         .power = 100,
         .type = TYPE_GROUND,
@@ -2474,8 +2474,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fissure"),
         .description = COMPOUND_STRING(
-            "Jurus KO sekali pukul yang\n"
-            "menjatuhkan lawan ke celah."),
+            "A one-hit KO move that\n"
+            "drops the foe in a fissure."),
         .effect = EFFECT_OHKO,
         .power = 1,
         .type = TYPE_GROUND,
@@ -2498,8 +2498,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dig"),
         .description = COMPOUND_STRING(
-            "Menggali tanah giliran pertama\n"
-            "dan menyerang giliran berikut."),
+            "Digs underground the first\n"
+            "turn and strikes next turn."),
         .effect = EFFECT_SEMI_INVULNERABLE,
     #if B_UPDATED_MOVE_DATA >= GEN_4
         .power = 80,
@@ -2532,8 +2532,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Toxic"),
         .description = COMPOUND_STRING(
-            "Meracuni lawan dengan\n"
-            "racun yang makin kuat."),
+            "Poisons the foe with an\n"
+            "intensifying toxin."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_POISON,
@@ -2561,8 +2561,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Confusion"),
         .description = COMPOUND_STRING(
-            "Serangan psikis yang dapat\n"
-            "menyebabkan kebingungan."),
+            "A psychic attack that may\n"
+            "cause confusion."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_PSYCHIC,
@@ -2586,8 +2586,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psychic"),
         .description = COMPOUND_STRING(
-            "Serangan psikis kuat yang\n"
-            "dapat menurunkan Sp. Def."),
+            "A powerful psychic attack\n"
+            "that may lower Sp. Def."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_PSYCHIC,
@@ -2613,8 +2613,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hypnosis"),
         .description = COMPOUND_STRING(
-            "Jurus hipnosis yang\n"
-            "menyebabkan tidur."),
+            "A hypnotizing move that\n"
+            "induces sleep."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -2641,8 +2641,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Meditate"),
         .description = COMPOUND_STRING(
-            "Bermeditasi dengan tenang\n"
-            "untuk menaikkan Attack."),
+            "Meditates in a peaceful\n"
+            "fashion to raise Attack."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -2671,8 +2671,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Agility"),
         .description = COMPOUND_STRING(
-            "Merilekskan tubuh untuk\n"
-            "menaikkan Speed dengan tajam."),
+            "Relaxes the body to sharply\n"
+            "raise Speed."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -2701,8 +2701,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Quick Attack"),
         .description = COMPOUND_STRING(
-            "Serangan sangat cepat yang\n"
-            "selalu menyerang lebih dulu."),
+            "An extremely fast attack\n"
+            "that always strikes first."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_NORMAL,
@@ -2724,8 +2724,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rage"),
         .description = COMPOUND_STRING(
-            "Menaikkan Attack pengguna\n"
-            "tiap kali terkena serangan."),
+            "Raises the user's Attack\n"
+            "every time it is hit."),
         .effect = EFFECT_HIT,
         .power = 20,
         .type = TYPE_NORMAL,
@@ -2751,11 +2751,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Teleport"),
         .description = COMPOUND_STRING(
         #if B_TELEPORT_BEHAVIOR >= GEN_8
-            "Pengguna bertukar tempat\n"
-            "dengan Pokémon lain di tim."),
+            "The user switches places\n"
+            "with another party Pokémon."),
         #else
-            "Jurus psikis untuk kabur\n"
-            "dari pertarungan seketika."),
+            "A psychic move for fleeing\n"
+            "from battle instantly."),
         #endif
         .effect = EFFECT_TELEPORT,
         .power = 0,
@@ -2779,8 +2779,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Night Shade"),
         .description = COMPOUND_STRING(
-            "Menimbulkan kerusakan sama\n"
-            "dengan level pengguna."),
+            "Inflicts damage identical\n"
+            "to the user's level."),
         .effect = EFFECT_LEVEL_DAMAGE,
         .power = 1,
         .type = TYPE_GHOST,
@@ -2801,8 +2801,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mimic"),
         .description = COMPOUND_STRING(
-            "Meniru jurus terakhir lawan\n"
-            "selama satu pertarungan."),
+            "Copies the last move used by\n"
+            "the foe during one battle."),
         .effect = EFFECT_MIMIC,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -2835,8 +2835,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Screech"),
         .description = COMPOUND_STRING(
-            "Memekik hingga Defense lawan\n"
-            "turun dengan parah."),
+            "Emits a screech to harshly\n"
+            "lower the foe's Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -2865,8 +2865,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Double Team"),
         .description = COMPOUND_STRING(
-            "Membuat salinan ilusi untuk\n"
-            "menaikkan evasiveness."),
+            "Creates illusory copies to\n"
+            "raise evasiveness."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -2895,8 +2895,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Recover"),
         .description = COMPOUND_STRING(
-            "Memulihkan hingga separuh\n"
-            "HP maksimum pengguna."),
+            "Recovers up to half the\n"
+            "user's maximum HP."),
     #if B_UPDATED_MOVE_DATA >= GEN_9
         .pp = 5,
     #elif B_UPDATED_MOVE_DATA >= GEN_4
@@ -2932,8 +2932,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Harden"),
         .description = COMPOUND_STRING(
-            "Mengeraskan otot tubuh\n"
-            "untuk menaikkan Defense."),
+            "Stiffens the body's \n"
+            "muscles to raise Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -2962,11 +2962,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Minimize"),
         .description = COMPOUND_STRING(
-            "Mengecilkan ukuran pengguna\n"
+            "Minimizes the user's size\n"
         #if B_MINIMIZE_EVASION >= GEN_5
-            "agar evasion naik dengan tajam."),
+            "to sharply raise evasion."),
         #else
-            "agar evasiveness naik."),
+            "to raise evasiveness."),
         #endif
         .effect = EFFECT_MINIMIZE,
         .power = 0,
@@ -2996,8 +2996,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Smokescreen"),
         .description = COMPOUND_STRING(
-            "Menurunkan accuracy lawan\n"
-            "dengan asap, tinta, dll."),
+            "Lowers the foe's accuracy\n"
+            "using smoke, ink, etc."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -3024,8 +3024,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Confuse Ray"),
         .description = COMPOUND_STRING(
-            "Sinar jahat yang\n"
-            "membingungkan lawan."),
+            "A sinister ray that\n"
+            "confuses the foe."),
         .effect = EFFECT_CONFUSE,
         .power = 0,
         .type = TYPE_GHOST,
@@ -3051,8 +3051,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Withdraw"),
         .description = COMPOUND_STRING(
-            "Menarik tubuh ke cangkang\n"
-            "keras untuk menaikkan Defense."),
+            "Withdraws the body into its\n"
+            "hard shell to raise Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_WATER,
@@ -3081,8 +3081,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Defense Curl"),
         .description = COMPOUND_STRING(
-            "Meringkuk menyembunyikan titik\n"
-            "lemah dan menaikkan Defense."),
+            "Curls up to conceal weak\n"
+            "spots and raise Defense."),
         .effect = EFFECT_DEFENSE_CURL,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -3111,8 +3111,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Barrier"),
         .description = COMPOUND_STRING(
-            "Membuat penghalang yang\n"
-            "menaikkan Defense dengan tajam."),
+            "Creates a barrier that\n"
+            "sharply raises Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -3141,8 +3141,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Light Screen"),
         .description = COMPOUND_STRING(
-            "Dinding cahaya 5 giliran yang\n"
-            "mengurangi kerusakan spesial."),
+            "For 5 turns, a wall of light\n"
+            "reduces special damage."),
         .effect = EFFECT_LIGHT_SCREEN,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -3170,8 +3170,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Haze"),
         .description = COMPOUND_STRING(
-            "Membuat kabut hitam yang\n"
-            "menghapus semua perubahan stat."),
+            "Creates a black haze that\n"
+            "eliminates all stat changes."),
         .effect = EFFECT_HAZE,
         .power = 0,
         .type = TYPE_ICE,
@@ -3199,8 +3199,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Reflect"),
         .description = COMPOUND_STRING(
-            "Dinding cahaya 5 giliran yang\n"
-            "melemahkan serangan fisik."),
+            "For 5 turns, a wall of light\n"
+            "weakens physical attacks."),
         .effect = EFFECT_REFLECT,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -3228,8 +3228,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Focus Energy"),
         .description = COMPOUND_STRING(
-            "Memusatkan kekuatan untuk\n"
-            "menaikkan peluang serangan kritis."),
+            "Focuses power to raise the\n"
+            "critical-hit ratio."),
         .effect = EFFECT_FOCUS_ENERGY,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -3258,8 +3258,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bide"),
         .description = COMPOUND_STRING(
-            "Menahan serangan 2 giliran\n"
-            "untuk membalas dua kali lipat."),
+            "Endures attack for 2\n"
+            "turns to retaliate double."),
         .effect = EFFECT_BIDE,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -3283,8 +3283,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Metronome"),
         .description = COMPOUND_STRING(
-            "Menggoyang jari untuk memakai\n"
-            "jurus Pokémon acak apa pun."),
+            "Waggles a finger to use any\n"
+            "Pokémon move at random."),
         .effect = EFFECT_METRONOME,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -3314,8 +3314,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mirror Move"),
         .description = COMPOUND_STRING(
-            "Membalas serangan lawan\n"
-            "dengan jurus yang sama."),
+            "Counters the foe's attack\n"
+            "with the same move."),
         .effect = EFFECT_MIRROR_MOVE,
         .power = 0,
         .type = TYPE_FLYING,
@@ -3346,8 +3346,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Self-Destruct"),
         .description = COMPOUND_STRING(
-            "Menimbulkan kerusakan parah\n"
-            "tapi membuat pengguna pingsan."),
+            "Inflicts severe damage but\n"
+            "makes the user faint."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_2 ? 200 : 130,
         .type = TYPE_NORMAL,
@@ -3371,8 +3371,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Egg Bomb"),
         .description = COMPOUND_STRING(
-            "Telur dilempar paksa ke\n"
-            "lawan."),
+            "An egg is forcibly hurled at\n"
+            "the foe."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_NORMAL,
@@ -3394,8 +3394,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lick"),
         .description = COMPOUND_STRING(
-            "Menjilat dengan lidah panjang\n"
-            "untuk melukai. Dapat melumpuhkan."),
+            "Licks with a long tongue to\n"
+            "injure. May also paralyze."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 30 : 20,
         .type = TYPE_GHOST,
@@ -3421,8 +3421,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Smog"),
         .description = COMPOUND_STRING(
-            "Serangan gas buang yang\n"
-            "juga dapat meracuni."),
+            "An exhaust-gas attack\n"
+            "that may also poison."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 30 : 20,
         .type = TYPE_POISON,
@@ -3446,8 +3446,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sludge"),
         .description = COMPOUND_STRING(
-            "Lumpur dilempar untuk memberi\n"
-            "kerusakan. Juga dapat meracuni."),
+            "Sludge is hurled to inflict\n"
+            "damage. May also poison."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_POISON,
@@ -3471,8 +3471,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bone Club"),
         .description = COMPOUND_STRING(
-            "Memukul lawan dengan tulang.\n"
-            "Dapat membuat lawan gentar."),
+            "Clubs the foe with a bone.\n"
+            "May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_GROUND,
@@ -3496,8 +3496,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fire Blast"),
         .description = COMPOUND_STRING(
-            "Membakar habis yang diserang.\n"
-            "Dapat menyebabkan luka bakar."),
+            "Incinerates everything it\n"
+            "strikes. May cause a burn."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 110 : 120,
         .type = TYPE_FIRE,
@@ -3523,16 +3523,16 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Waterfall"),
     #if B_UPDATED_MOVE_DATA >= GEN_4
         .description = COMPOUND_STRING(
-            "Menerjang dengan kecepatan\n"
-            "memanjat air terjun, buat gentar."),
+            "Charges with speed to\n"
+            "climb waterfalls. May flinch."),
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_FLINCH,
             .chance = 20,
         }),
     #else
         .description = COMPOUND_STRING(
-            "Menerjang lawan dengan cepat\n"
-            "untuk memanjat air terjun."),
+            "Charges the foe with speed\n"
+            "to climb waterfalls."),
     #endif
         .effect = EFFECT_HIT,
         .power = 80,
@@ -3555,8 +3555,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Clamp"),
         .description = COMPOUND_STRING(
-            "Menjebak dan meremas\n"
-            "lawan selama "BINDING_TURNS" giliran."),
+            "Traps and squeezes the\n"
+            "foe for "BINDING_TURNS" turns."),
         .effect = EFFECT_HIT,
         .power = 35,
         .type = TYPE_WATER,
@@ -3583,8 +3583,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Swift"),
         .description = COMPOUND_STRING(
-            "Menyemprot sinar berbentuk\n"
-            "bintang yang tak pernah meleset."),
+            "Sprays star-shaped rays\n"
+            "that never miss."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_NORMAL,
@@ -3606,8 +3606,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Skull Bash"),
     #if B_UPDATED_MOVE_DATA >= GEN_2
         .description = COMPOUND_STRING(
-            "Meringkuk menaikkan Defense,\n"
-            "lalu menyerang giliran berikut."),
+            "Tucks in to raise Defense,\n"
+            "then attacks the next turn."),
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_STAT_PLUS,
             .defense = 1,
@@ -3616,8 +3616,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "Meringkukkan kepala, lalu\n"
-            "menyerang pada giliran berikut."),
+            "Tucks in the head, then\n"
+            "attacks on the next turn."),
     #endif
         .effect = EFFECT_TWO_TURNS_ATTACK,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 130 : 100,
@@ -3643,8 +3643,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spike Cannon"),
         .description = COMPOUND_STRING(
-            "Meluncurkan duri tajam yang\n"
-            "menyerang 2 hingga 5 kali."),
+            "Launches sharp spikes that\n"
+            "strike 2 to 5 times."),
         .effect = EFFECT_HIT,
         .power = 20,
         .type = TYPE_NORMAL,
@@ -3665,8 +3665,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Constrict"),
         .description = COMPOUND_STRING(
-            "Membelit untuk menimbulkan\n"
-            "rasa sakit. Dapat menurunkan Speed."),
+            "Constricts to inflict pain.\n"
+            "May lower Speed."),
         .effect = EFFECT_HIT,
         .power = 10,
         .type = TYPE_NORMAL,
@@ -3692,8 +3692,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Amnesia"),
         .description = COMPOUND_STRING(
-            "Melupakan sesuatu dan\n"
-            "menaikkan Sp. Def dengan tajam."),
+            "Forgets about something\n"
+            "and sharply raises Sp. Def."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -3722,8 +3722,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Kinesis"),
         .description = COMPOUND_STRING(
-            "Mengalihkan perhatian lawan.\n"
-            "Menurunkan accuracy."),
+            "Distracts the foe.\n"
+            "Lowers accuracy."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -3750,8 +3750,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Soft-Boiled"),
         .description = COMPOUND_STRING(
-            "Memulihkan hingga separuh\n"
-            "HP maksimum pengguna."),
+            "Recovers up to half the\n"
+            "user's maximum HP."),
         .effect = EFFECT_RESTORE_HP,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -3781,8 +3781,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("High Jump Kick"),
         .description = COMPOUND_STRING(
-            "Tendangan lutut melompat. Jika\n"
-            "meleset, pengguna terluka."),
+            "A jumping knee kick. If it\n"
+            "misses, the user is hurt."),
     #if B_UPDATED_MOVE_DATA >= GEN_5
         .power = 130,
     #elif B_UPDATED_MOVE_DATA == GEN_4
@@ -3811,8 +3811,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Glare"),
         .description = COMPOUND_STRING(
-            "Mengintimidasi dan menakuti\n"
-            "lawan hingga lumpuh."),
+            "Intimidates and frightens\n"
+            "the foe into paralysis."),
     #if B_UPDATED_MOVE_DATA >= GEN_6
         .accuracy = 100,
     #elif B_UPDATED_MOVE_DATA == GEN_5
@@ -3845,8 +3845,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dream Eater"),
         .description = COMPOUND_STRING(
-            "Menyerap separuh kerusakan\n"
-            "yang diberi pada lawan tidur."),
+            "Absorbs one half the damage\n"
+            "inflicted on a sleeping foe."),
         .effect = EFFECT_DREAM_EATER,
         .power = 100,
         .type = TYPE_PSYCHIC,
@@ -3873,11 +3873,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Poison Gas"),
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA >= GEN_5
-            "Menyelimuti para lawan dalam\n"
+            "Envelops the foes in a toxic\n"
         #else
-            "Menyelimuti lawan dalam\n"
+            "Envelops the foe in a toxic\n"
         #endif
-            "gas beracun yang meracuni."),
+            "gas that poisons."),
     #if B_UPDATED_MOVE_DATA >= GEN_6
         .accuracy = 90,
     #elif B_UPDATED_MOVE_DATA == GEN_5
@@ -3909,8 +3909,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Barrage"),
         .description = COMPOUND_STRING(
-            "Melempar benda bulat ke\n"
-            "lawan 2 hingga 5 kali."),
+            "Hurls round objects at the\n"
+            "foe 2 to 5 times."),
         .effect = EFFECT_HIT,
         .power = 15,
         .type = TYPE_NORMAL,
@@ -3932,8 +3932,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Leech Life"),
         .description = COMPOUND_STRING(
-            "Serangan yang mencuri separuh\n"
-            "kerusakan yang diberi."),
+            "An attack that steals half\n"
+            "the damage inflicted."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_7 ? 80 : 20,
         .type = TYPE_BUG,
@@ -3960,8 +3960,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lovely Kiss"),
         .description = COMPOUND_STRING(
-            "Meminta ciuman dengan wajah\n"
-            "menyeramkan yang menidurkan."),
+            "Demands a kiss with a scary\n"
+            "face that induces sleep."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -3989,16 +3989,16 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Sky Attack"),
     #if B_UPDATED_MOVE_DATA >= GEN_3
         .description = COMPOUND_STRING(
-            "Jurus 2 giliran yang dapat\n"
-            "membuat gentar, kritis tinggi."),
+            "2-turn move. May flinch and\n"
+            "has a high critical-hit rate."),
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_FLINCH,
             .chance = 30,
         }),
     #else
         .description = COMPOUND_STRING(
-            "Mencari titik lemah,\n"
-            "lalu menyerang giliran berikut."),
+            "Searches out weak spots,\n"
+            "then strikes the next turn."),
     #endif
         .effect = EFFECT_TWO_TURNS_ATTACK,
         .power = 140,
@@ -4024,8 +4024,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Transform"),
         .description = COMPOUND_STRING(
-            "Mengubah sel pengguna untuk\n"
-            "menjadi salinan lawan."),
+            "Alters the user's cells to\n"
+            "become a copy of the foe."),
         .effect = EFFECT_TRANSFORM,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -4059,8 +4059,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bubble"),
         .description = COMPOUND_STRING(
-            "Serangan memakai gelembung.\n"
-            "Dapat menurunkan Speed para lawan."),
+            "An attack using bubbles.\n"
+            "May lower the foes' Speed."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 40 : 20,
         .type = TYPE_WATER,
@@ -4086,16 +4086,16 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Dizzy Punch"),
     #if B_UPDATED_MOVE_DATA >= GEN_2
         .description = COMPOUND_STRING(
-            "Pukulan berirama yang dapat\n"
-            "membingungkan lawan."),
+            "A rhythmic punch that may\n"
+            "confuse the foe."),
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_CONFUSION,
             .chance = 20,
         }),
     #else
         .description = COMPOUND_STRING(
-            "Lawan dipukul dengan\n"
-            "pukulan berirama."),
+            "The foe is hit with a\n"
+            "rhythmic punch."),
     #endif
         .effect = EFFECT_HIT,
         .power = 70,
@@ -4119,8 +4119,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spore"),
         .description = COMPOUND_STRING(
-            "Menyebar awan spora yang\n"
-            "selalu menyebabkan tidur."),
+            "Scatters a cloud of spores\n"
+            "that always induce sleep."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_GRASS,
@@ -4148,8 +4148,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flash"),
         .description = COMPOUND_STRING(
-            "Melepaskan ledakan cahaya\n"
-            "kuat yang menurunkan accuracy."),
+            "Looses a powerful blast of\n"
+            "light that lowers accuracy."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -4176,8 +4176,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psywave"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan gelombang\n"
-            "psikis berintensitas acak."),
+            "Attacks with a psychic\n"
+            "wave of varying intensity."),
         .effect = EFFECT_PSYWAVE,
         .power = 1,
         .type = TYPE_PSYCHIC,
@@ -4198,8 +4198,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Splash"),
         .description = COMPOUND_STRING(
-            "Ini hanya cipratan...\n"
-            "Tak ada efek sama sekali."),
+            "It's just a splash...\n"
+            "Has no effect whatsoever."),
         .effect = EFFECT_DO_NOTHING,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -4226,8 +4226,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Acid Armor"),
         .description = COMPOUND_STRING(
-            "Mencairkan tubuh pengguna untuk\n"
-            "menaikkan Defense dengan tajam."),
+            "Liquifies the user's body\n"
+            "to sharply raise Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_POISON,
@@ -4256,8 +4256,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Crabhammer"),
         .description = COMPOUND_STRING(
-            "Menghantam dengan capit.\n"
-            "Peluang serangan kritis tinggi."),
+            "Hammers with a pincer. Has a\n"
+            "high critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 100 : 90,
         .type = TYPE_WATER,
@@ -4286,8 +4286,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Explosion"),
         .description = COMPOUND_STRING(
-            "Memberi kerusakan parah,\n"
-            "tetapi membuat pengguna pingsan."),
+            "Inflicts severe damage but\n"
+            "makes the user faint."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_2 ? 250 : 170,
         .type = TYPE_NORMAL,
@@ -4311,8 +4311,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fury Swipes"),
         .description = COMPOUND_STRING(
-            "Mencakar lawan dengan cakar\n"
-            "tajam, dll., 2 hingga 5 kali."),
+            "Rakes the foe with sharp\n"
+            "claws, etc., 2 to 5 times."),
         .effect = EFFECT_HIT,
         .power = 18,
         .type = TYPE_NORMAL,
@@ -4334,8 +4334,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bonemerang"),
         .description = COMPOUND_STRING(
-            "Melempar bumerang tulang\n"
-            "yang menyerang dua kali."),
+            "Throws a bone boomerang\n"
+            "that strikes twice."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_GROUND,
@@ -4357,8 +4357,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rest"),
         .description = COMPOUND_STRING(
-            "Pengguna tidur 2 giliran,\n"
-            "memulihkan HP dan status."),
+            "The user sleeps for 2 turns,\n"
+            "restoring HP and status."),
         .effect = EFFECT_REST,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -4388,16 +4388,16 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Rock Slide"),
     #if B_UPDATED_MOVE_DATA >= GEN_2
         .description = COMPOUND_STRING(
-            "Batu besar dilemparkan.\n"
-            "Dapat membuat lawan gentar."),
+            "Large boulders are hurled.\n"
+            "May cause flinching."),
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_FLINCH,
             .chance = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 20 : 30,
         }),
     #else
         .description = COMPOUND_STRING(
-            "Menimpa lawan dengan\n"
-            "longsoran batu besar."),
+            "Hits the foes with an\n"
+            "avalanche of boulders."),
     #endif
         .effect = EFFECT_HIT,
         .power = 75,
@@ -4419,8 +4419,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hyper Fang"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan taring tajam.\n"
-            "Dapat membuat lawan gentar."),
+            "Attacks with sharp fangs.\n"
+            "May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_NORMAL,
@@ -4447,8 +4447,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sharpen"),
         .description = COMPOUND_STRING(
-            "Mengurangi jumlah poligon\n"
-            "dan menaikkan Attack."),
+            "Reduces the polygon count\n"
+            "and raises Attack."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -4477,11 +4477,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Conversion"),
         .description = COMPOUND_STRING(
-            "Mengubah tipe pengguna jadi\n"
+            "Changes the user's type into\n"
         #if B_UPDATED_CONVERSION >= GEN_6
-            "tipe jurus pertama dikenal."),
+            "the first known move's type."),
         #else
-            "tipe jurus yang dikenal."),
+            "a known move's type."),
         #endif
         .effect = EFFECT_CONVERSION,
         .power = 0,
@@ -4512,12 +4512,12 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     #if B_UPDATED_MOVE_DATA >= GEN_2
         #if B_USE_FROSTBITE
         .description = COMPOUND_STRING(
-            "Menembakkan tiga sinar.\n"
-            "Dapat bakar/lumpuh/radang dingin."),
+            "Fires three types of beams.\n"
+            "May burn/parlyz/frostbite."),
         #else
         .description = COMPOUND_STRING(
-            "Menembakkan tiga sinar.\n"
-            "Dapat bakar/lumpuh/membekukan."),
+            "Fires three types of beams.\n"
+            "May burn/paralyze/freeze."),
         #endif
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_RANDOM_FROM_LIST,
@@ -4526,8 +4526,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "Medan energi segitiga\n"
-            "dibuat lalu diluncurkan."),
+            "A triangular field of energy\n"
+            "is created and launched."),
     #endif
         .effect = EFFECT_HIT,
         .power = 80,
@@ -4549,8 +4549,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Super Fang"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan taring tajam\n"
-            "dan memotong setengah HP lawan."),
+            "Attacks with sharp fangs\n"
+            "and cuts half the foe's HP."),
         .effect = EFFECT_FIXED_PERCENT_DAMAGE,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -4574,8 +4574,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Slash"),
         .description = COMPOUND_STRING(
-            "Menebas dengan cakar, dll.\n"
-            "Peluang serangan kritis tinggi."),
+            "Slashes with claws, etc. Has\n"
+            "a high critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA == GEN_CHAMPIONS ? 80 : 70,
         .type = TYPE_NORMAL,
@@ -4599,8 +4599,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Substitute"),
         .description = COMPOUND_STRING(
-            "Membuat umpan memakai 1/4\n"
-            "HP maksimum pengguna."),
+            "Creates a decoy using 1/4\n"
+            "of the user's maximum HP."),
         .effect = EFFECT_SUBSTITUTE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -4630,8 +4630,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Struggle"),
         .description = COMPOUND_STRING(
-            "Hanya dipakai bila PP habis.\n"
-            "Juga melukai pengguna sedikit."),
+            "Used only if all PP are gone.\n"
+            "Also hurts the user a little."),
         .effect = B_UPDATED_MOVE_DATA >= GEN_4 ? EFFECT_STRUGGLE : EFFECT_RECOIL,
     #if B_UPDATED_MOVE_DATA >= GEN_4
         .additionalEffects = ADDITIONAL_EFFECTS({
@@ -4671,8 +4671,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sketch"),
         .description = COMPOUND_STRING(
-            "Menyalin jurus terakhir lawan\n"
-            "secara permanen."),
+            "Copies the foe's last move\n"
+            "permanently."),
         .effect = EFFECT_SKETCH,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -4708,8 +4708,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Triple Kick"),
         .description = COMPOUND_STRING(
-            "Menendang lawan 3 kali\n"
-            "berturut-turut makin kuat."),
+            "Kicks the foe 3 times in a\n"
+            "row with rising intensity."),
         .effect = EFFECT_TRIPLE_KICK,
         .power = 10,
         .type = TYPE_FIGHTING,
@@ -4732,8 +4732,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thief"),
         .description = COMPOUND_STRING(
-            "Sambil menyerang, ia\n"
-            "mencuri item pegangan lawan."),
+            "While attacking, it\n"
+            "steals the foe's held item."),
         .effect = EFFECT_STEAL_ITEM,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 60 : 40,
         .type = TYPE_DARK,
@@ -4760,8 +4760,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spider Web"),
         .description = COMPOUND_STRING(
-            "Menjerat lawan agar tak bisa\n"
-            "kabur atau bertukar."),
+            "Ensnares the foe to stop it\n"
+            "from fleeing or switching."),
         .effect = EFFECT_MEAN_LOOK,
         .power = 0,
         .type = TYPE_BUG,
@@ -4788,8 +4788,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mind Reader"),
         .description = COMPOUND_STRING(
-            "Merasakan aksi lawan untuk\n"
-            "memastikan jurus berikut kena."),
+            "Senses the foe's action to\n"
+            "ensure the next move's hit."),
         .effect = EFFECT_LOCK_ON,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -4814,8 +4814,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Nightmare"),
         .description = COMPOUND_STRING(
-            "Memberi kerusakan 1/4 pada\n"
-            "lawan tidur tiap giliran."),
+            "Inflicts 1/4 damage on a\n"
+            "sleeping foe every turn."),
         .effect = EFFECT_NIGHTMARE,
         .power = 0,
         .type = TYPE_GHOST,
@@ -4841,8 +4841,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flame Wheel"),
         .description = COMPOUND_STRING(
-            "Terjangan berapi yang dapat\n"
-            "membakar lawan."),
+            "A fiery charge attack that\n"
+            "may inflict a burn."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_FIRE,
@@ -4868,8 +4868,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Snore"),
         .description = COMPOUND_STRING(
-            "Jurus keras, hanya bisa dipakai\n"
-            "saat tidur. Dapat membuat gentar."),
+            "A loud move that can be used\n"
+            "only while asleep. May flinch."),
         .effect = EFFECT_SNORE,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 50 : 40,
         .type = TYPE_NORMAL,
@@ -4897,8 +4897,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Curse"),
         .description = COMPOUND_STRING(
-            "Jurus yang berfungsi beda\n"
-            "bagi tipe Ghost."),
+            "A move that functions\n"
+            "differently for Ghosts."),
         .effect = EFFECT_CURSE,
         .power = 0,
         .type = B_UPDATED_MOVE_TYPES >= GEN_5 ? TYPE_GHOST : TYPE_MYSTERY,
@@ -4935,8 +4935,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flail"),
         .description = COMPOUND_STRING(
-            "Memberi kerusakan lebih bila\n"
-            "HP pengguna menurun."),
+            "Inflicts more damage when\n"
+            "the user's HP is down."),
         .effect = EFFECT_FLAIL,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -4958,8 +4958,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Conversion 2"),
         .description = COMPOUND_STRING(
-            "Membuat pengguna tahan\n"
-            "terhadap tipe serangan terakhir."),
+            "Makes the user resistant\n"
+            "to the last attack's type."),
         .effect = EFFECT_CONVERSION_2,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -4987,8 +4987,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aeroblast"),
         .description = COMPOUND_STRING(
-            "Meluncurkan ledakan vakum.\n"
-            "Peluang serangan kritis tinggi."),
+            "Launches a vacuumed blast.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_FLYING,
@@ -5012,11 +5012,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Cotton Spore"),
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA >= GEN_6
-            "Spora menempel pada para lawan,\n"
+            "Spores cling to the foes,\n"
         #else
-            "Spora menempel pada lawan,\n"
+            "Spores cling to the foe,\n"
         #endif
-            "menurunkan Speed dengan parah."),
+            "harshly lowering Speed."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_GRASS,
@@ -5044,8 +5044,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Reversal"),
         .description = COMPOUND_STRING(
-            "Memberi kerusakan lebih bila\n"
-            "HP pengguna menurun."),
+            "Inflicts more damage when\n"
+            "the user's HP is down."),
         .effect = EFFECT_FLAIL,
         .power = 1,
         .type = TYPE_FIGHTING,
@@ -5067,11 +5067,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spite"),
         .description = COMPOUND_STRING(
-            "Dengan dengki memotong PP\n"
+            "Spitefully cuts the PP of\n"
         #if B_PP_REDUCED_BY_SPITE >= GEN_4
-            "jurus terakhir lawan sebesar 4."),
+            "the foe's last move by 4."),
         #else
-            "jurus terakhir lawan sebesar 2-5."),
+            "the foe's last move by 2-5."),
         #endif
         .effect = EFFECT_SPITE,
         .power = 0,
@@ -5099,11 +5099,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Powder Snow"),
         .description = COMPOUND_STRING(
-            "Tiupan salju menerpa lawan.\n"
+            "Blasts the foes with a snowy\n"
         #if B_USE_FROSTBITE
-            "Dapat menyebabkan radang dingin."),
+            "gust. May cause frostbite."),
         #else
-            "Dapat membekukan lawan."),
+            "gust. May cause freezing."),
         #endif
         .effect = EFFECT_HIT,
         .power = 40,
@@ -5128,8 +5128,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Protect"),
         .description = COMPOUND_STRING(
-            "Menghindari serangan, tapi\n"
-            "dapat gagal jika dipakai beruntun."),
+            "Evades attack, but may fail\n"
+            "if used in succession."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -5166,8 +5166,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mach Punch"),
         .description = COMPOUND_STRING(
-            "Tinju dilontarkan dengan\n"
-            "kecepatan gila, menyerang dulu."),
+            "A punch is thrown at wicked\n"
+            "speed to strike first."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_FIGHTING,
@@ -5190,8 +5190,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Scary Face"),
         .description = COMPOUND_STRING(
-            "Menakuti dengan wajah seram untuk\n"
-            "menurunkan Speed dengan parah."),
+            "Frightens with a scary face\n"
+            "to harshly lower Speed."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -5218,8 +5218,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Feint Attack"),
         .description = COMPOUND_STRING(
-            "Menarik lawan mendekat, lalu\n"
-            "menyerang tanpa gagal."),
+            "Draws the foe close, then\n"
+            "strikes without fail."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_DARK,
@@ -5241,8 +5241,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sweet Kiss"),
         .description = COMPOUND_STRING(
-            "Meminta ciuman dengan tatapan\n"
-            "imut. Membuat lawan bingung."),
+            "Demands a kiss with a cute\n"
+            "look. Causes confusion."),
         .effect = EFFECT_CONFUSE,
         .power = 0,
         .type = B_UPDATED_MOVE_TYPES >= GEN_6 ? TYPE_FAIRY : TYPE_NORMAL,
@@ -5268,8 +5268,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Belly Drum"),
         .description = COMPOUND_STRING(
-            "Memaksimalkan Attack sambil\n"
-            "mengorbankan setengah HP maks."),
+            "Maximizes Attack while\n"
+            "sacrificing half the max HP."),
         .effect = EFFECT_BELLY_DRUM,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -5298,8 +5298,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sludge Bomb"),
         .description = COMPOUND_STRING(
-            "Lumpur dilempar untuk memberi\n"
-            "kerusakan. Dapat meracuni juga."),
+            "Sludge is hurled to inflict\n"
+            "damage. May also poison."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_POISON,
@@ -5325,8 +5325,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mud-Slap"),
         .description = COMPOUND_STRING(
-            "Melempar lumpur ke wajah lawan\n"
-            "untuk menurunkan accuracy-nya."),
+            "Hurls mud in the foe's face\n"
+            "to lower its accuracy."),
         .effect = EFFECT_HIT,
         .power = 20,
         .type = TYPE_GROUND,
@@ -5352,8 +5352,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Octazooka"),
         .description = COMPOUND_STRING(
-            "Menembakkan gumpalan tinta untuk\n"
-            "merusak. Dapat turunkan accuracy."),
+            "Fires a lump of ink to\n"
+            "damage. May lower accuracy."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_WATER,
@@ -5380,8 +5380,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spikes"),
         .description = COMPOUND_STRING(
-            "Memasang duri yang melukai\n"
-            "lawan yang baru masuk bertukar."),
+            "Sets spikes that hurt a \n"
+            "foe switching in."),
         .effect = EFFECT_SPIKES,
         .power = 0,
         .type = TYPE_GROUND,
@@ -5411,8 +5411,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Zap Cannon"),
         .description = COMPOUND_STRING(
-            "Kuat dan pasti melumpuhkan,\n"
-            "tetapi tak akurat."),
+            "Powerful and sure to cause\n"
+            "paralysis, but inaccurate."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_4 ? 120 : 100,
         .type = TYPE_ELECTRIC,
@@ -5438,8 +5438,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Foresight"),
         .description = COMPOUND_STRING(
-            "Meniadakan evasiveness dan\n"
-            "kekebalan tipe Ghost."),
+            "Negates evasion and the\n"
+            "Ghost type's immunities."),
         .effect = EFFECT_FORESIGHT,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -5466,8 +5466,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Destiny Bond"),
         .description = COMPOUND_STRING(
-            "Jika pengguna pingsan, lawan\n"
-            "juga dibuat pingsan."),
+            "If the user faints, the foe\n"
+            "is also made to faint."),
         .effect = EFFECT_DESTINY_BOND,
         .power = 0,
         .type = TYPE_GHOST,
@@ -5498,8 +5498,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Perish Song"),
         .description = COMPOUND_STRING(
-            "Pokémon yang mendengar lagu\n"
-            "ini pingsan dalam 3 giliran."),
+            "Any Pokémon hearing this\n"
+            "song faints in 3 turns."),
         .effect = EFFECT_PERISH_SONG,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -5528,8 +5528,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Icy Wind"),
         .description = COMPOUND_STRING(
-            "Serangan dingin yang\n"
-            "menurunkan Speed lawan."),
+            "A chilling attack that\n"
+            "lowers the foes' Speed."),
         .effect = EFFECT_HIT,
         .power = 55,
         .type = TYPE_ICE,
@@ -5556,8 +5556,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Detect"),
         .description = COMPOUND_STRING(
-            "Menghindari serangan, tapi\n"
-            "dapat gagal jika dipakai beruntun."),
+            "Evades attack, but may fail\n"
+            "if used in succession."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_FIGHTING,
@@ -5594,8 +5594,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bone Rush"),
         .description = COMPOUND_STRING(
-            "Memukul lawan dengan tulang\n"
-            "di tangan 2 hingga 5 kali."),
+            "Strikes the foe with a bone\n"
+            "in hand 2 to 5 times."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 30 : 25,
         .type = TYPE_GROUND,
@@ -5616,8 +5616,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lock-On"),
         .description = COMPOUND_STRING(
-            "Mengunci lawan untuk\n"
-            "memastikan jurus berikut kena."),
+            "Locks on to the foe to\n"
+            "ensure the next move hits."),
         .effect = EFFECT_LOCK_ON,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -5642,8 +5642,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Outrage"),
         .description = COMPOUND_STRING(
-            "Mengamuk 2 hingga 3 giliran\n"
-            "yang membingungkan pengguna."),
+            "A rampage of 2 to 3 turns\n"
+            "that confuses the user."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_4 ? 120 : 90,
         .type = TYPE_DRAGON,
@@ -5670,8 +5670,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sandstorm"),
         .description = COMPOUND_STRING(
-            "Menimbulkan badai pasir yang\n"
-            "mengamuk selama 5 giliran."),
+            "Causes a sandstorm that\n"
+            "rages for 5 turns."),
         .effect = EFFECT_WEATHER,
         .power = 0,
         .type = TYPE_ROCK,
@@ -5700,8 +5700,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Giga Drain"),
         .description = COMPOUND_STRING(
-            "Serangan yang mencuri setengah\n"
-            "kerusakan yang ditimbulkan."),
+            "An attack that steals half\n"
+            "the damage inflicted."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 75 : 60,
         .type = TYPE_GRASS,
@@ -5728,8 +5728,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Endure"),
         .description = COMPOUND_STRING(
-            "Menahan serangan apa pun selama\n"
-            "1 giliran, menyisakan min. 1 HP."),
+            "Endures any attack for\n"
+            "1 turn, leaving at least 1 HP."),
         .effect = EFFECT_ENDURE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -5766,8 +5766,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Charm"),
         .description = COMPOUND_STRING(
-            "Memikat lawan dan menurunkan\n"
-            "Attack-nya dengan parah."),
+            "Charms the foe and harshly\n"
+            "lowers its Attack."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = B_UPDATED_MOVE_TYPES >= GEN_6 ? TYPE_FAIRY : TYPE_NORMAL,
@@ -5794,8 +5794,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rollout"),
         .description = COMPOUND_STRING(
-            "Serangan berlangsung 5 giliran\n"
-            "dengan intensitas meningkat."),
+            "An attack lasting 5 turns\n"
+            "with rising intensity."),
         .effect = EFFECT_ROLLOUT,
         .power = 30,
         .type = TYPE_ROCK,
@@ -5819,8 +5819,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("False Swipe"),
         .description = COMPOUND_STRING(
-            "Serangan yang menyisakan\n"
-            "lawan dengan minimal 1 HP."),
+            "An attack that leaves the\n"
+            "foe with at least 1 HP."),
         .effect = EFFECT_FALSE_SWIPE,
         .power = 40,
         .type = TYPE_NORMAL,
@@ -5842,8 +5842,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Swagger"),
         .description = COMPOUND_STRING(
-            "Membingungkan lawan, tapi juga\n"
-            "menaikkan Attack-nya dengan tajam."),
+            "Confuses the foe, but also\n"
+            "sharply raises its Attack."),
         .effect = EFFECT_SWAGGER,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -5871,8 +5871,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Milk Drink"),
         .description = COMPOUND_STRING(
-            "Memulihkan hingga setengah\n"
-            "HP maksimum pengguna."),
+            "Recovers up to half the\n"
+            "user's maximum HP."),
         .effect = EFFECT_HEAL_PULSE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -5908,8 +5908,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spark"),
         .description = COMPOUND_STRING(
-            "Terjangan berelektrik yang\n"
-            "dapat melumpuhkan lawan."),
+            "An electrified tackle that\n"
+            "may paralyze the foe."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_ELECTRIC,
@@ -5934,8 +5934,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fury Cutter"),
         .description = COMPOUND_STRING(
-            "Serangan yang makin kuat\n"
-            "pada tiap pukulan beruntun."),
+            "An attack that intensifies\n"
+            "on each successive hit."),
     #if B_UPDATED_MOVE_DATA >= GEN_6
         .power = 40,
     #elif B_UPDATED_MOVE_DATA == GEN_5
@@ -5964,8 +5964,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Steel Wing"),
         .description = COMPOUND_STRING(
-            "Memukul lawan dengan sayap\n"
-            "keras. Dapat naikkan Defense."),
+            "Strikes the foe with hard\n"
+            "wings. May raise Defense."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_STEEL,
@@ -5994,8 +5994,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mean Look"),
         .description = COMPOUND_STRING(
-            "Menatap lawan dengan tatapan\n"
-            "galak yang mencegah kabur."),
+            "Fixes the foe with a mean\n"
+            "look that prevents escape."),
         .effect = EFFECT_MEAN_LOOK,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -6022,8 +6022,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Attract"),
         .description = COMPOUND_STRING(
-            "Membuat gender berlawanan\n"
-            "lebih kecil peluang menyerang."),
+            "Makes the opposite gender\n"
+            "less likely to attack."),
         .effect = EFFECT_ATTRACT,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -6050,8 +6050,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sleep Talk"),
         .description = COMPOUND_STRING(
-            "Memakai jurus yang tersedia\n"
-            "secara acak saat tidur."),
+            "Uses an available move\n"
+            "randomly while asleep."),
         .effect = EFFECT_SLEEP_TALK,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -6082,8 +6082,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Heal Bell"),
         .description = COMPOUND_STRING(
-            "Berdentang lembut menyembuhkan\n"
-            "masalah status tim."),
+            "Chimes soothingly to heal\n"
+            "the party's status problems."),
         .effect = EFFECT_HEAL_BELL,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -6113,8 +6113,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Return"),
         .description = COMPOUND_STRING(
-            "Serangan yang kekuatannya\n"
-            "naik seiring persahabatan."),
+            "An attack that increases\n"
+            "in power with friendship."),
         .effect = EFFECT_RETURN,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -6136,8 +6136,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Present"),
         .description = COMPOUND_STRING(
-            "Hadiah berupa bom.\n"
-            "Dapat memulihkan HP."),
+            "A gift in the form of a\n"
+            "bomb. May restore HP."),
         .effect = EFFECT_PRESENT,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -6162,8 +6162,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Frustration"),
         .description = COMPOUND_STRING(
-            "Serangan yang lebih kuat\n"
-            "bila Trainer tak disukai."),
+            "An attack that is stronger\n"
+            "if the Trainer is disliked."),
         .effect = EFFECT_FRUSTRATION,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -6185,8 +6185,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Safeguard"),
         .description = COMPOUND_STRING(
-            "Melindungi sekutu dari masalah\n"
-            "status selama 5 giliran."),
+            "Protects allies from status\n"
+            "problems for 5 turns."),
         .effect = EFFECT_SAFEGUARD,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -6214,8 +6214,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pain Split"),
         .description = COMPOUND_STRING(
-            "Menjumlah HP pengguna dan lawan,\n"
-            "lalu membaginya sama rata."),
+            "Adds the user and foe's HP,\n"
+            "then shares them equally."),
         .effect = EFFECT_PAIN_SPLIT,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -6240,8 +6240,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sacred Fire"),
         .description = COMPOUND_STRING(
-            "Serangan api mistis yang\n"
-            "dapat membakar lawan."),
+            "A mystical fire attack that\n"
+            "may inflict a burn."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_FIRE,
@@ -6267,8 +6267,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Magnitude"),
         .description = COMPOUND_STRING(
-            "Serangan mengguncang tanah\n"
-            "berintensitas acak."),
+            "A ground-shaking attack\n"
+            "of random intensity."),
         .effect = EFFECT_MAGNITUDE,
         .power = 1,
         .type = TYPE_GROUND,
@@ -6290,8 +6290,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dynamic Punch"),
         .description = COMPOUND_STRING(
-            "Kuat dan pasti membingungkan,\n"
-            "tetapi tak akurat."),
+            "Powerful and sure to cause\n"
+            "confusion, but inaccurate."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_FIGHTING,
@@ -6318,8 +6318,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Megahorn"),
         .description = COMPOUND_STRING(
-            "Serangan tandukan brutal\n"
-            "memakai tanduk menjulur."),
+            "A brutal ramming attack\n"
+            "using out-thrust horns."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_BUG,
@@ -6341,8 +6341,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Breath"),
         .description = COMPOUND_STRING(
-            "Memukul lawan dengan hembusan\n"
-            "napas. Dapat melumpuhkan."),
+            "Strikes the foe with a blast\n"
+            "of breath. May paralyze."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_DRAGON,
@@ -6368,8 +6368,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Baton Pass"),
         .description = COMPOUND_STRING(
-            "Pengguna bertukar keluar sambil\n"
-            "efek tetap berlaku."),
+            "Switches out the user while\n"
+            "keeping effects in play."),
         .effect = EFFECT_BATON_PASS,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -6394,14 +6394,14 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Encore"),
         .description = COMPOUND_STRING(
         #if B_ENCORE_TURNS >= GEN_5
-            "Membuat lawan mengulang jurus\n"
-            "terakhirnya selama 3 giliran."),
+            "Makes the foe repeat its\n"
+            "last move over 3 turns."),
         #elif B_ENCORE_TURNS >= GEN_4
-            "Membuat lawan mengulang jurus\n"
-            "terakhirnya selama 3-7 giliran."),
+            "Makes the foe repeat its\n"
+            "last move over 3-7 turns."),
         #else
-            "Membuat lawan mengulang jurus\n"
-            "terakhirnya selama 2-6 giliran."),
+            "Makes the foe repeat its\n"
+            "last move over 2-6 turns."),
         #endif
         .effect = EFFECT_ENCORE,
         .power = 0,
@@ -6430,8 +6430,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pursuit"),
         .description = COMPOUND_STRING(
-            "Memberi kerusakan ganda bila\n"
-            "dipakai pada lawan yang keluar."),
+            "Inflicts double damage if\n"
+            "used on a foe switching out."),
         .effect = EFFECT_PURSUIT,
         .power = 40,
         .type = TYPE_DARK,
@@ -6455,8 +6455,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Rapid Spin"),
     #if B_SPEED_BUFFING_RAPID_SPIN >= GEN_8
         .description = COMPOUND_STRING(
-            "Berputar menghapus jebakan\n"
-            "dan menaikkan Speed."),
+            "Spins to remove traps\n"
+            "and raise Speed."),
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_STAT_PLUS,
             .speed = 1,
@@ -6465,8 +6465,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "Memutar tubuh dengan kecepatan\n"
-            "tinggi untuk menghapus jebakan."),
+            "Spins the body at high\n"
+            "speed to remove traps."),
     #endif
         .effect = EFFECT_RAPID_SPIN,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 50 : 20,
@@ -6490,10 +6490,10 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Sweet Scent"),
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA >= GEN_6
-            "Memikat lawan untuk menurunkan\n"
-            "evasiveness dengan parah."),
+            "Allures the foes to harshly\n"
+            "lower evasiveness."),
         #else
-            "Memikat lawan untuk menurunkan\n"
+            "Allures the foes to lower\n"
             "evasiveness."),
         #endif
         .effect = EFFECT_STAT_CHANGE,
@@ -6522,8 +6522,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Iron Tail"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan ekor sekeras\n"
-            "batu. Dapat menurunkan Defense."),
+            "Attacks with a rock-hard\n"
+            "tail. May lower Defense."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_STEEL,
@@ -6550,8 +6550,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Metal Claw"),
         .description = COMPOUND_STRING(
-            "Serangan cakar yang dapat\n"
-            "menaikkan Attack pengguna."),
+            "A claw attack that may\n"
+            "raise the user's Attack."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_STEEL,
@@ -6580,8 +6580,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Vital Throw"),
         .description = COMPOUND_STRING(
-            "Membuat jurus pengguna terakhir,\n"
-            "tetapi tak pernah meleset."),
+            "Makes the user's move last,\n"
+            "but it never misses."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_FIGHTING,
@@ -6603,8 +6603,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Morning Sun"),
         .description = COMPOUND_STRING(
-            "Memulihkan HP. Jumlahnya\n"
-            "berubah sesuai cuaca."),
+            "Restores HP. The amount\n"
+            "varies with the weather."),
         .effect = EFFECT_MORNING_SUN,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -6634,8 +6634,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Synthesis"),
         .description = COMPOUND_STRING(
-            "Memulihkan HP. Jumlahnya\n"
-            "berubah sesuai cuaca."),
+            "Restores HP. The amount\n"
+            "varies with the weather."),
         .effect = EFFECT_SYNTHESIS,
         .power = 0,
         .type = TYPE_GRASS,
@@ -6665,8 +6665,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Moonlight"),
         .description = COMPOUND_STRING(
-            "Memulihkan HP. Jumlahnya\n"
-            "berubah sesuai cuaca."),
+            "Restores HP. The amount\n"
+            "varies with the weather."),
         .effect = EFFECT_MOONLIGHT,
         .power = 0,
         .type = B_UPDATED_MOVE_TYPES >= GEN_6 ? TYPE_FAIRY : TYPE_NORMAL,
@@ -6696,8 +6696,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hidden Power"),
         .description = COMPOUND_STRING(
-            "Efektivitasnya berubah\n"
-            "sesuai pengguna."),
+            "The effectiveness varies\n"
+            "with the user."),
         .power = B_HIDDEN_POWER_DMG >= GEN_6 ? 60 : 1,
         .effect = EFFECT_HIDDEN_POWER,
         .type = TYPE_NORMAL,
@@ -6718,8 +6718,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Cross Chop"),
         .description = COMPOUND_STRING(
-            "Serangan tebasan ganda.\n"
-            "Peluang serangan kritis tinggi."),
+            "A double-chopping attack.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_FIGHTING,
@@ -6742,8 +6742,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Twister"),
         .description = COMPOUND_STRING(
-            "Puting beliung ganas diangkat\n"
-            "merobek lawan. Dapat buat gentar."),
+            "Whips up a vicious twister\n"
+            "to tear at foes. May flinch."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_DRAGON,
@@ -6770,8 +6770,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rain Dance"),
         .description = COMPOUND_STRING(
-            "Menaikkan kekuatan jurus tipe\n"
-            "Water selama 5 giliran."),
+            "Boosts the power of Water-\n"
+            "type moves for 5 turns."),
         .effect = EFFECT_WEATHER,
         .power = 0,
         .type = TYPE_WATER,
@@ -6799,8 +6799,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sunny Day"),
         .description = COMPOUND_STRING(
-            "Menaikkan kekuatan jurus tipe\n"
-            "Fire selama 5 giliran."),
+            "Boosts the power of Fire-\n"
+            "type moves for 5 turns."),
         .effect = EFFECT_WEATHER,
         .power = 0,
         .type = TYPE_FIRE,
@@ -6828,11 +6828,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Crunch"),
         .description = COMPOUND_STRING(
-            "Mengunyah dengan taring tajam.\n"
+            "Crunches with sharp fangs.\n"
         #if B_UPDATED_MOVE_DATA >= GEN_4
-            "Dapat menurunkan Defense."),
+            "May lower Defense."),
         #else
-            "Dapat menurunkan Sp. Def."),
+            "May lower Sp. Def."),
         #endif
         .effect = EFFECT_HIT,
         .power = 80,
@@ -6862,8 +6862,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mirror Coat"),
         .description = COMPOUND_STRING(
-            "Membalas serangan spesial lawan\n"
-            "dengan kekuatan ganda."),
+            "Counters the foe's special\n"
+            "attack at double the power."),
         .effect = EFFECT_REFLECT_DAMAGE,
         .power = 1,
         .type = TYPE_PSYCHIC,
@@ -6894,8 +6894,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psych Up"),
         .description = COMPOUND_STRING(
-            "Menyalin perubahan stat lawan\n"
-            "dan memberikannya ke pengguna."),
+            "Copies foe's stat changes\n"
+            "and gives to the user."),
         .effect = EFFECT_PSYCH_UP,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -6924,8 +6924,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Extreme Speed"),
         .description = COMPOUND_STRING(
-            "Serangan yang sangat kuat.\n"
-            "Selalu menyerang dulu."),
+            "An extremely powerful\n"
+            "attack. Always goes first."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_NORMAL,
@@ -6947,8 +6947,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ancient Power"),
         .description = COMPOUND_STRING(
-            "Serangan yang dapat menaikkan\n"
-            "semua stat."),
+            "An attack that may raise\n"
+            "all stats."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_ROCK,
@@ -6980,8 +6980,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shadow Ball"),
         .description = COMPOUND_STRING(
-            "Melempar gumpalan hitam yang\n"
-            "dapat menurunkan Sp. Def lawan."),
+            "Hurls a black blob that may\n"
+            "lower the foe's Sp. Def."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_GHOST,
@@ -7008,8 +7008,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Future Sight"),
         .description = COMPOUND_STRING(
-            "Meningkatkan kekuatan batin untuk\n"
-            "menyerang 2 giliran kemudian."),
+            "Heightens inner power to\n"
+            "strike 2 turns later."),
     #if B_UPDATED_MOVE_DATA >= GEN_6
         .power = 120,
     #elif B_UPDATED_MOVE_DATA == GEN_5
@@ -7038,8 +7038,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rock Smash"),
         .description = COMPOUND_STRING(
-            "Serangan penghancur batu\n"
-            "yang dapat menurunkan Defense."),
+            "A rock-crushing attack\n"
+            "that may lower Defense."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_4 ? 40 : 20,
         .type = TYPE_FIGHTING,
@@ -7066,8 +7066,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Whirlpool"),
         .description = COMPOUND_STRING(
-            "Menjebak dan melukai lawan di\n"
-            "pusaran air selama "BINDING_TURNS" giliran."),
+            "Traps and hurts the foe in\n"
+            "a whirlpool for "BINDING_TURNS" turns."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 35 : 15,
         .type = TYPE_WATER,
@@ -7094,8 +7094,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Beat Up"),
         .description = COMPOUND_STRING(
-            "Memanggil Pokémon tim untuk\n"
-            "ikut menyerang."),
+            "Summons party Pokémon to\n"
+            "join in the attack."),
         .effect = EFFECT_BEAT_UP,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 1 : 10,
         .type = TYPE_DARK,
@@ -7121,8 +7121,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fake Out"),
         .description = COMPOUND_STRING(
-            "Jurus giliran pertama, menyerang\n"
-            "dulu, membuat lawan gentar."),
+            "A 1st-turn only, 1st-strike\n"
+            "move that causes flinching."),
         .priority = B_UPDATED_MOVE_DATA >= GEN_5 ? 3 : 1,
         .makesContact = B_UPDATED_MOVE_DATA >= GEN_4,
         .effect = EFFECT_FIRST_TURN_ONLY,
@@ -7149,11 +7149,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Uproar"),
         .description = COMPOUND_STRING(
         #if B_UPROAR_TURNS >= GEN_5
-            "Membuat keributan selama 3\n"
+            "Causes an uproar for 3\n"
         #else
-            "Membuat keributan selama 2 hingga 5\n"
+            "Causes an uproar for 2 to 5\n"
         #endif
-            "giliran dan mencegah tidur."),
+            "turns and prevents sleep."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 90 : 50,
         .type = TYPE_NORMAL,
@@ -7183,11 +7183,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stockpile"),
         .description = COMPOUND_STRING(
-            "Mengumpulkan kekuatan hingga\n"
+            "Charges up power for up to\n"
         #if B_STOCKPILE_RAISES_DEFS >= GEN_4
-            "3 giliran. Menaikkan pertahanan."),
+            "3 turns. Raises defenses."),
         #else
-            "3 giliran."),
+            "3 turns."),
         #endif
         .effect = EFFECT_STOCKPILE,
         .power = 0,
@@ -7219,8 +7219,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spit Up"),
         .description = COMPOUND_STRING(
-            "Melepaskan kekuatan tersimpan\n"
-            "(makin banyak makin baik)."),
+            "Releases stockpiled power\n"
+            "(the more the better)."),
         .effect = EFFECT_SPIT_UP,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -7242,8 +7242,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Swallow"),
         .description = COMPOUND_STRING(
-            "Menyerap kekuatan tersimpan\n"
-            "dan memulihkan HP."),
+            "Absorbs stockpiled power\n"
+            "and restores HP."),
         .effect = EFFECT_SWALLOW,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -7272,8 +7272,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Heat Wave"),
         .description = COMPOUND_STRING(
-            "Menghembuskan napas panas pada\n"
-            "lawan. Dapat membakar."),
+            "Exhales a hot breath on the\n"
+            "foes. May inflict a burn."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 95 : 100,
         .type = TYPE_FIRE,
@@ -7300,11 +7300,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Hail"),
         .description = COMPOUND_STRING(
         #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Menaikkan Defense Pokémon tipe\n"
-            "Ice selama 5 giliran."),
+            "Boosts the Defense of Ice-\n"
+            "type Pokémon for 5 turns."),
         #else
-            "Memanggil badai hujan es yang\n"
-            "menyerang tiap giliran."),
+            "Summons a hailstorm that\n"
+            "strikes every turn."),
         #endif
         .effect = EFFECT_WEATHER,
         .power = 0,
@@ -7333,8 +7333,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Torment"),
         .description = COMPOUND_STRING(
-            "Menyiksa lawan dan menghentikan\n"
-            "pemakaian jurus beruntun."),
+            "Torments the foe and stops\n"
+            "successive use of a move."),
         .effect = EFFECT_TORMENT,
         .power = 0,
         .type = TYPE_DARK,
@@ -7360,8 +7360,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flatter"),
         .description = COMPOUND_STRING(
-            "Membingungkan lawan, tetapi\n"
-            "menaikkan Sp. Atk-nya dengan tajam."),
+            "Confuses the foe, but\n"
+            "sharply raises its Sp. Atk."),
         .effect = EFFECT_SWAGGER,
         .power = 0,
         .type = TYPE_DARK,
@@ -7388,8 +7388,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Will-O-Wisp"),
         .description = COMPOUND_STRING(
-            "Membakar lawan dengan api\n"
-            "yang sangat panas."),
+            "Inflicts a burn on the foe\n"
+            "with intense fire."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_FIRE,
@@ -7416,8 +7416,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Memento"),
         .description = COMPOUND_STRING(
-            "Pengguna pingsan dan menurunkan\n"
-            "serangan lawan dengan parah."),
+            "The user faints and harshly\n"
+            "lowers the foe's offenses."),
         .effect = EFFECT_MEMENTO,
         .power = 0,
         .type = TYPE_DARK,
@@ -7444,8 +7444,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Facade"),
         .description = COMPOUND_STRING(
-            "Kekuatan naik saat terbakar,\n"
-            "lumpuh, atau keracunan."),
+            "Boosts power when burned,\n"
+            "paralyzed, or poisoned."),
         .effect = EFFECT_FACADE,
         .power = 70,
         .type = TYPE_NORMAL,
@@ -7467,8 +7467,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Focus Punch"),
         .description = COMPOUND_STRING(
-            "Fokus sebelum meluncurkan.\n"
-            "Gagal jika pengguna dipukul."),
+            "Focuses before launching.\n"
+            "Fails if the user if hit."),
         .effect = EFFECT_FOCUS_PUNCH,
         .power = 150,
         .type = TYPE_FIGHTING,
@@ -7498,8 +7498,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Smelling Salts"),
         .description = COMPOUND_STRING(
-            "Kuat melawan lawan lumpuh,\n"
-            "tetapi juga menyembuhkannya."),
+            "Powerful against a paralyzed\n"
+            "foe, but also heals it."),
         .effect = EFFECT_DOUBLE_POWER_ON_ARG_STATUS,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 70 : 60,
         .type = TYPE_NORMAL,
@@ -7525,8 +7525,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Follow Me"),
         .description = COMPOUND_STRING(
-            "Menarik perhatian agar lawan\n"
-            "hanya menyerang pengguna."),
+            "Draws attention to make\n"
+            "foes attack only the user."),
         .effect = EFFECT_FOLLOW_ME,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -7556,8 +7556,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Nature Power"),
         .description = COMPOUND_STRING(
-            "Tipe serangannya berubah\n"
-            "tergantung lokasi."),
+            "The type of attack varies\n"
+            "depending on the location."),
         .effect = EFFECT_NATURE_POWER,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -7589,22 +7589,22 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     #if B_CHARGE >= GEN_9
         #if B_CHARGE_SPDEF_RAISE >= GEN_5
         .description = COMPOUND_STRING(
-            "Menaikkan jurus Electric berikut\n"
-            "pengguna. Juga naikkan Sp. Def."),
+            "Ups the user's next Electric\n"
+            "move. It also raises Sp. Def."),
         #else
         .description = COMPOUND_STRING(
-            "Mengisi kekuatan untuk menaikkan\n"
-            "jurus Electric yang dipakai berikut."),
+            "Charges power to boost the\n"
+            "Electric move used next."),
         #endif
     #else
         #if B_CHARGE_SPDEF_RAISE >= GEN_5
         .description = COMPOUND_STRING(
-            "Menaikkan jurus berikut bila\n"
-            "Electric. Juga naikkan Sp. Def."),
+            "Ups the user's next move if\n"
+            "Electric. Also raises Sp. Def."),
         #else
         .description = COMPOUND_STRING(
-            "Mengisi kekuatan untuk menaikkan\n"
-            "jurus Electric giliran berikut."),
+            "Charges power to boost the\n"
+            "Electric move used next turn."),
         #endif
     #endif
         .effect = EFFECT_CHARGE,
@@ -7637,13 +7637,13 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Taunt"),
         .description = COMPOUND_STRING(
-            "Lawan hanya bisa memakai jurus\n"
+            "The foe can use only attack\n"
         #if B_TAUNT_TURNS >= GEN_5
-            "serangan selama 3 giliran."),
+            "moves for 3 turns."),
         #elif B_TAUNT_TURNS == GEN_4
-            "serangan selama 2 hingga 4 giliran."),
+            "moves for 2 to 4 turns."),
         #else
-            "serangan selama 2 giliran."),
+            "moves for 2 turns."),
         #endif
         .effect = EFFECT_TAUNT,
         .power = 0,
@@ -7672,8 +7672,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Helping Hand"),
         .description = COMPOUND_STRING(
-            "Menaikkan kekuatan jurus\n"
-            "sekutu."),
+            "Boosts the power of an\n"
+            "ally's move."),
         .effect = EFFECT_HELPING_HAND,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -7704,8 +7704,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Trick"),
         .description = COMPOUND_STRING(
-            "Menipu lawan untuk bertukar\n"
-            "item pegangan."),
+            "Tricks the foe into trading\n"
+            "held items."),
         .effect = EFFECT_TRICK,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -7733,8 +7733,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Role Play"),
         .description = COMPOUND_STRING(
-            "Meniru target dan menyalin\n"
-            "Ability-nya."),
+            "Mimics the target and\n"
+            "copies its Ability."),
         .effect = EFFECT_ROLE_PLAY,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -7763,8 +7763,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wish"),
         .description = COMPOUND_STRING(
-            "Harapan yang memulihkan HP.\n"
-            "Butuh satu giliran untuk bekerja."),
+            "A wish that restores HP.\n"
+            "It takes one turn to work."),
         .effect = EFFECT_WISH,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -7793,8 +7793,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Assist"),
         .description = COMPOUND_STRING(
-            "Menyerang acak dengan satu\n"
-            "jurus milik tim."),
+            "Attacks randomly with one\n"
+            "of the party's moves."),
         .effect = EFFECT_ASSIST,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -7824,8 +7824,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ingrain"),
         .description = COMPOUND_STRING(
-            "Menanam akar yang pulihkan HP.\n"
-            "Pengguna tak bisa keluar bertukar."),
+            "Lays roots that restore HP.\n"
+            "The user can't switch out."),
         .effect = EFFECT_INGRAIN,
         .power = 0,
         .type = TYPE_GRASS,
@@ -7854,8 +7854,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Superpower"),
         .description = COMPOUND_STRING(
-            "Kuat, tetapi menurunkan\n"
-            "Attack dan Defense pengguna."),
+            "Powerful, but it lowers the\n"
+            "user's Attack and Defense."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_FIGHTING,
@@ -7883,8 +7883,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Magic Coat"),
         .description = COMPOUND_STRING(
-            "Memantulkan efek spesial\n"
-            "kembali ke penyerang."),
+            "Reflects special effects\n"
+            "back to the attacker."),
         .effect = EFFECT_MAGIC_COAT,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -7911,8 +7911,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Recycle"),
         .description = COMPOUND_STRING(
-            "Mendaur ulang item terpakai\n"
-            "untuk satu pemakaian lagi."),
+            "Recycles a used item for\n"
+            "one more use."),
         .effect = EFFECT_RECYCLE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -7940,8 +7940,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Revenge"),
         .description = COMPOUND_STRING(
-            "Serangan yang kekuatannya naik\n"
-            "bila dilukai lawan."),
+            "An attack that gains power\n"
+            "if injured by the foe."),
         .effect = EFFECT_REVENGE,
         .power = 60,
         .type = TYPE_FIGHTING,
@@ -7963,8 +7963,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Brick Break"),
         .description = COMPOUND_STRING(
-            "Menghancurkan penghalang seperti\n"
-            "Reflect dan memberi kerusakan."),
+            "Destroys barriers such as\n"
+            "Reflect and causes damage."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_FIGHTING,
@@ -7990,8 +7990,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Yawn"),
         .description = COMPOUND_STRING(
-            "Membuat lawan menguap, lalu\n"
-            "tertidur giliran berikutnya."),
+            "Lulls the foe into yawning,\n"
+            "then sleeping next turn."),
         .effect = EFFECT_YAWN,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -8019,11 +8019,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Knock Off"),
         .description = COMPOUND_STRING(
         #if B_KNOCK_OFF_DMG >= GEN_6 && B_KNOCK_OFF_REMOVAL >= GEN_5
-            "Memberi kerusakan lebih pada\n"
-            "lawan beritem dan membuangnya."),
+            "Deals more damage to a foe\n"
+            "with an item and removes it."),
         #else
-            "Menjatuhkan item pegangan lawan\n"
-            "untuk mencegah pemakaiannya."),
+            "Knocks down the foe's held\n"
+            "item to prevent its use."),
         #endif
         .effect = EFFECT_KNOCK_OFF,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 65 : 20,
@@ -8046,8 +8046,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Endeavor"),
         .description = COMPOUND_STRING(
-            "Memotong HP lawan hingga\n"
-            "sama dengan HP pengguna."),
+            "Cuts down the foe's HP\n"
+            "to equal the user's HP."),
         .effect = EFFECT_ENDEAVOR,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -8070,8 +8070,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Eruption"),
         .description = COMPOUND_STRING(
-            "Makin tinggi HP pengguna,\n"
-            "makin besar kerusakan dibuat."),
+            "The higher the user's HP,\n"
+            "the more damage caused."),
         .effect = EFFECT_POWER_BASED_ON_USER_HP,
         .power = 150,
         .type = TYPE_FIRE,
@@ -8092,8 +8092,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Skill Swap"),
         .description = COMPOUND_STRING(
-            "Pengguna bertukar\n"
-            "Ability dengan target."),
+            "The user swaps\n"
+            "Abilities with the target."),
         .effect = EFFECT_SKILL_SWAP,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -8119,8 +8119,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Imprison"),
         .description = COMPOUND_STRING(
-            "Mencegah lawan memakai\n"
-            "jurus yang diketahui pengguna."),
+            "Prevents foes from using\n"
+            "moves known by the user."),
         .effect = EFFECT_IMPRISON,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -8150,8 +8150,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Refresh"),
         .description = COMPOUND_STRING(
-            "Menyembuhkan keracunan, lumpuh,\n"
-            "atau luka bakar."),
+            "Heals poisoning, paralysis,\n"
+            "or a burn."),
         .effect = EFFECT_REFRESH,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -8179,8 +8179,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Grudge"),
         .description = COMPOUND_STRING(
-            "Jika pengguna pingsan, hapus\n"
-            "semua PP jurus terakhir lawan."),
+            "If the user faints, deletes\n"
+            "all PP of foe's last move."),
         .effect = EFFECT_GRUDGE,
         .power = 0,
         .type = TYPE_GHOST,
@@ -8208,8 +8208,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Snatch"),
         .description = COMPOUND_STRING(
-            "Mencuri jurus penyembuhan\n"
-            "atau pengubah stat berikut."),
+            "Steals the next healing\n"
+            "or stat-changing move."),
         .effect = EFFECT_SNATCH,
         .power = 0,
         .type = TYPE_DARK,
@@ -8242,8 +8242,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Secret Power"),
         .description = COMPOUND_STRING(
-            "Serangan dengan efek yang\n"
-            "berubah sesuai lokasi."),
+            "An attack with effects\n"
+            "that vary by location."),
         .effect = EFFECT_SECRET_POWER,
         .power = 70,
         .type = TYPE_NORMAL,
@@ -8268,8 +8268,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dive"),
         .description = COMPOUND_STRING(
-            "Menyelam di bawah air giliran\n"
-            "pertama, menyerang berikutnya."),
+            "Dives underwater the first\n"
+            "turn and strikes next turn."),
         .effect = EFFECT_SEMI_INVULNERABLE,
         .power = B_UPDATED_MOVE_DATA >= GEN_4 ? 80 : 60,
         .type = TYPE_WATER,
@@ -8296,8 +8296,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Arm Thrust"),
         .description = COMPOUND_STRING(
-            "Tinju lengan lurus yang memukul\n"
-            "lawan 2 hingga 5 kali."),
+            "Straight-arm punches that\n"
+            "strike the foe 2 to 5 times."),
         .effect = EFFECT_HIT,
         .power = 15,
         .type = TYPE_FIGHTING,
@@ -8319,8 +8319,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Camouflage"),
         .description = COMPOUND_STRING(
-            "Mengubah tipe Pokémon\n"
-            "tergantung lokasi."),
+            "Alters the Pokémon's type\n"
+            "depending on the location."),
         .effect = EFFECT_CAMOUFLAGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -8349,11 +8349,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Tail Glow"),
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA >= GEN_5
-            "Memancarkan cahaya yang\n"
-            "menaikkan Sp. Atk dengan drastis."),
+            "Flashes a light that\n"
+            "drastically raises Sp. Atk."),
         #else
-            "Memancarkan cahaya yang menaikkan\n"
-            "Sp. Atk dengan tajam."),
+            "Flashes a light that sharply\n"
+            "raises Sp. Atk."),
         #endif
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
@@ -8383,8 +8383,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Luster Purge"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan ledakan\n"
-            "cahaya. Dapat turunkan Sp. Def."),
+            "Attacks with a burst of\n"
+            "light. May lower Sp. Def."),
         .effect = EFFECT_HIT,
         .power = (B_UPDATED_MOVE_DATA >= GEN_9) ? 95 : 70,
         .type = TYPE_PSYCHIC,
@@ -8410,8 +8410,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mist Ball"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan semburan\n"
-            "bulu. Dapat menurunkan Sp. Atk."),
+            "Attacks with a flurry of\n"
+            "down. May lower Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = (B_UPDATED_MOVE_DATA >= GEN_9) ? 95 : 70,
         .type = TYPE_PSYCHIC,
@@ -8438,8 +8438,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Feather Dance"),
         .description = COMPOUND_STRING(
-            "Menyelimuti lawan dengan bulu\n"
-            "hingga Attack turun parah."),
+            "Envelops the foe with down\n"
+            "to harshly lower Attack."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_FLYING,
@@ -8467,7 +8467,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Teeter Dance"),
         .description = COMPOUND_STRING(
-            "Membingungkan semua lainnya."),
+            "Confuses all others."),
         .effect = EFFECT_CONFUSE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -8494,8 +8494,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Blaze Kick"),
         .description = COMPOUND_STRING(
-            "Tendangan berpeluang serangan\n"
-            "kritis tinggi. Dapat membakar."),
+            "A kick with a high critical-\n"
+            "hit ratio. May cause a burn."),
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_FIRE,
@@ -8523,11 +8523,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Mud Sport"),
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA >= GEN_6
-            "Lumpur melemahkan jurus\n"
-            "tipe Electric selama 5 giliran."),
+            "Mud weakens Electric-\n"
+            "type moves for 5 turns."),
         #else
-            "Menutupi pengguna dengan lumpur\n"
-            "untuk melemahkan jurus Electric."),
+            "Covers the user in mud to\n"
+            "weaken all Electric moves."),
         #endif
         .effect = EFFECT_MUD_SPORT,
         .power = 0,
@@ -8557,8 +8557,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ice Ball"),
         .description = COMPOUND_STRING(
-            "Serangan 5 giliran yang makin\n"
-            "kuat pada serangan berikutnya."),
+            "A 5-turn attack that gains\n"
+            "power on successive hits."),
         .effect = EFFECT_ROLLOUT,
         .power = 30,
         .type = TYPE_ICE,
@@ -8582,8 +8582,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Needle Arm"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan lengan berduri.\n"
-            "Dapat membuat lawan gentar."),
+            "Attacks with thorny arms.\n"
+            "May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_GRASS,
@@ -8610,8 +8610,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Slack Off"),
         .description = COMPOUND_STRING(
-            "Bermalas-malasan dan\n"
-            "memulihkan setengah HP maks."),
+            "Slacks off and restores\n"
+            "half the maximum HP."),
         .effect = EFFECT_RESTORE_HP,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -8641,8 +8641,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hyper Voice"),
         .description = COMPOUND_STRING(
-            "Serangan keras yang memakai\n"
-            "gelombang suara untuk melukai."),
+            "A loud attack that uses\n"
+            "sound waves to injure."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_NORMAL,
@@ -8665,8 +8665,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Poison Fang"),
         .description = COMPOUND_STRING(
-            "Serangan taring tajam.\n"
-            "Dapat meracuni lawan parah."),
+            "A sharp-fanged attack.\n"
+            "May badly poison the foe."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_POISON,
@@ -8692,8 +8692,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Crush Claw"),
         .description = COMPOUND_STRING(
-            "Mencabik lawan dengan cakar\n"
-            "tajam. Dapat menurunkan Defense."),
+            "Tears at the foe with sharp\n"
+            "claws. May lower Defense."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_NORMAL,
@@ -8722,11 +8722,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Blast Burn"),
         .description = COMPOUND_STRING(
         #if B_SKIP_RECHARGE != GEN_1
-            "Kuat, tetapi membuat pengguna\n"
-            "tak bisa bergerak giliran berikut."),
+            "Powerful, but leaves the\n"
+            "user immobile the next turn."),
         #else
-            "Membuat pengguna tak bisa\n"
-            "bergerak jika tak KO target."),
+            "Leaves the user immobile if\n"
+            "it doesn't KO the target."),
         #endif
         .effect = EFFECT_HIT,
         .power = 150,
@@ -8753,11 +8753,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Hydro Cannon"),
         .description = COMPOUND_STRING(
         #if B_SKIP_RECHARGE != GEN_1
-            "Kuat, tetapi membuat pengguna\n"
-            "tak bisa bergerak giliran berikut."),
+            "Powerful, but leaves the\n"
+            "user immobile the next turn."),
         #else
-            "Membuat pengguna tak bisa\n"
-            "bergerak jika tak KO target."),
+            "Leaves the user immobile if\n"
+            "it doesn't KO the target."),
         #endif
         .effect = EFFECT_HIT,
         .power = 150,
@@ -8783,8 +8783,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Meteor Mash"),
         .description = COMPOUND_STRING(
-            "Melepaskan pukulan bak meteor.\n"
-            "Dapat menaikkan Attack."),
+            "Fires a meteor-like punch.\n"
+            "May raise Attack."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 90 : 100,
         .type = TYPE_STEEL,
@@ -8813,8 +8813,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Astonish"),
         .description = COMPOUND_STRING(
-            "Serangan yang dapat membuat\n"
-            "lawan terkejut hingga gentar."),
+            "An attack that may shock\n"
+            "the foe into flinching."),
         .effect = EFFECT_HIT,
         .power = 30,
         .type = TYPE_GHOST,
@@ -8841,8 +8841,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Weather Ball"),
         .description = COMPOUND_STRING(
-            "Tipe dan kekuatan jurus ini\n"
-            "berubah mengikuti cuaca."),
+            "The move's type and power\n"
+            "change with the weather."),
         .effect = EFFECT_WEATHER_BALL,
         .power = 50,
         .type = TYPE_NORMAL,
@@ -8865,8 +8865,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aromatherapy"),
         .description = COMPOUND_STRING(
-            "Menyembuhkan semua masalah\n"
-            "status dengan aroma menenangkan."),
+            "Heals all status problems\n"
+            "with a soothing scent."),
         .effect = EFFECT_HEAL_BELL,
         .power = 0,
         .type = TYPE_GRASS,
@@ -8895,8 +8895,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fake Tears"),
         .description = COMPOUND_STRING(
-            "Berpura-pura menangis untuk\n"
-            "menurunkan Sp. Def lawan parah."),
+            "Feigns crying to harshly\n"
+            "lower the foe's Sp. Def."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_DARK,
@@ -8923,8 +8923,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Air Cutter"),
         .description = COMPOUND_STRING(
-            "Menebas dengan angin tajam.\n"
-            "Peluang serangan kritis tinggi."),
+            "Hacks with razorlike wind.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 60 : 55,
         .type = TYPE_FLYING,
@@ -8948,8 +8948,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Overheat"),
         .description = COMPOUND_STRING(
-            "Memungkinkan serangan penuh,\n"
-            "tetapi Sp. Atk turun parah."),
+            "Allows a full-power attack,\n"
+            "but harshly lowers Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 130 : 140,
         .type = TYPE_FIRE,
@@ -8976,8 +8976,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Odor Sleuth"),
         .description = COMPOUND_STRING(
-            "Meniadakan evasiveness dan\n"
-            "kekebalan tipe Ghost."),
+            "Negates evasion and the\n"
+            "Ghost type's immunities."),
         .effect = EFFECT_FORESIGHT,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -9004,8 +9004,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rock Tomb"),
         .description = COMPOUND_STRING(
-            "Menghentikan lawan dengan\n"
-            "batu dan menurunkan Speed."),
+            "Stops the foe from moving\n"
+            "with rocks and lowers Speed."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 60 : 50,
         .type = TYPE_ROCK,
@@ -9031,8 +9031,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Silver Wind"),
         .description = COMPOUND_STRING(
-            "Serangan serbuk yang dapat\n"
-            "menaikkan semua stat."),
+            "A powdery attack that may\n"
+            "raise all stats."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_BUG,
@@ -9064,8 +9064,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Metal Sound"),
         .description = COMPOUND_STRING(
-            "Mengeluarkan jeritan mengerikan\n"
-            "yang menurunkan Sp. Def parah."),
+            "Emits a horrible screech\n"
+            "that harshly lowers Sp. Def."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_STEEL,
@@ -9094,8 +9094,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Grass Whistle"),
         .description = COMPOUND_STRING(
-            "Menidurkan lawan dengan\n"
-            "melodi yang menyenangkan."),
+            "Lulls the foe into sleep\n"
+            "with a pleasant melody."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
         .type = TYPE_GRASS,
@@ -9124,8 +9124,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tickle"),
         .description = COMPOUND_STRING(
-            "Membuat lawan tertawa untuk\n"
-            "menurunkan Attack dan Defense."),
+            "Makes the foe laugh to\n"
+            "lower Attack and Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -9154,8 +9154,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Cosmic Power"),
         .description = COMPOUND_STRING(
-            "Menaikkan Defense dan Sp. Def\n"
-            "dengan kekuatan mistis."),
+            "Raises Defense and Sp. Def\n"
+            "with a mystic power."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -9185,8 +9185,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Water Spout"),
         .description = COMPOUND_STRING(
-            "Memberi kerusakan lebih besar\n"
-            "jika HP pengguna tinggi."),
+            "Inflicts more damage if the\n"
+            "user's HP is high."),
         .effect = EFFECT_POWER_BASED_ON_USER_HP,
         .power = 150,
         .type = TYPE_WATER,
@@ -9207,8 +9207,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Signal Beam"),
         .description = COMPOUND_STRING(
-            "Serangan sinar aneh yang\n"
-            "dapat membingungkan lawan."),
+            "A strange beam attack that\n"
+            "may confuse the foe."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_BUG,
@@ -9233,8 +9233,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shadow Punch"),
         .description = COMPOUND_STRING(
-            "Pukulan tak terhindarkan yang\n"
-            "dilemparkan dari bayangan."),
+            "An unavoidable punch that\n"
+            "is thrown from shadows."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_GHOST,
@@ -9257,8 +9257,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Extrasensory"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan kekuatan\n"
-            "aneh. Dapat membuat lawan gentar."),
+            "Attacks with a peculiar\n"
+            "power. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_PSYCHIC,
@@ -9284,8 +9284,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sky Uppercut"),
         .description = COMPOUND_STRING(
-            "Uppercut yang dilemparkan\n"
-            "seolah melompat ke langit."),
+            "An uppercut thrown as if\n"
+            "leaping into the sky."),
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_FIGHTING,
@@ -9309,8 +9309,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sand Tomb"),
         .description = COMPOUND_STRING(
-            "Menjebak dan melukai lawan\n"
-            "dalam pasir hisap selama "BINDING_TURNS" giliran."),
+            "Traps and hurts the foe in\n"
+            "quicksand for "BINDING_TURNS" turns."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 35 : 15,
         .type = TYPE_GROUND,
@@ -9336,11 +9336,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Sheer Cold"),
         .description = COMPOUND_STRING(
         #if B_SHEER_COLD_ACC >= GEN_7
-            "Menyebabkan pingsan. Sulit\n"
-            "kena jika pengguna bukan tipe Ice."),
+            "Causes fainting. Unlikely to\n"
+            "hit if user isn't Ice-type."),
         #else
-            "Serangan dingin yang\n"
-            "menyebabkan pingsan jika kena."),
+            "A chilling attack that\n"
+            "causes fainting if it hits."),
         #endif
         .effect = EFFECT_OHKO,
         .power = 1,
@@ -9364,8 +9364,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Muddy Water"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan air berlumpur.\n"
-            "Dapat menurunkan accuracy."),
+            "Attacks with muddy water.\n"
+            "May lower accuracy."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 90 : 95,
         .type = TYPE_WATER,
@@ -9392,8 +9392,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bullet Seed"),
         .description = COMPOUND_STRING(
-            "Menembakkan 2 sampai 5 biji\n"
-            "berturut-turut ke lawan."),
+            "Shoots 2 to 5 seeds in a row\n"
+            "to strike the foe."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 25 : 10,
         .type = TYPE_GRASS,
@@ -9415,8 +9415,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aerial Ace"),
         .description = COMPOUND_STRING(
-            "Serangan yang sangat cepat\n"
-            "dan tak terhindarkan."),
+            "An extremely speedy and\n"
+            "unavoidable attack."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_FLYING,
@@ -9439,8 +9439,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Icicle Spear"),
         .description = COMPOUND_STRING(
-            "Menyerang lawan dengan menembak\n"
-            "2 sampai 5 es berturut-turut."),
+            "Attacks the foe by firing\n"
+            "2 to 5 icicles in a row."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 25 : 10,
         .type = TYPE_ICE,
@@ -9461,8 +9461,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Iron Defense"),
         .description = COMPOUND_STRING(
-            "Mengeraskan permukaan tubuh untuk\n"
-            "menaikkan Defense dengan tajam."),
+            "Hardens the body's surface\n"
+            "to sharply raise Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_STEEL,
@@ -9491,8 +9491,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Block"),
         .description = COMPOUND_STRING(
-            "Menghalangi jalan lawan\n"
-            "untuk mencegah kabur."),
+            "Blocks the foe's way to\n"
+            "prevent escape."),
         .effect = EFFECT_MEAN_LOOK,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -9520,11 +9520,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Howl"),
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA >= GEN_8
-            "Meraung untuk menaikkan semangat\n"
-            "dan menaikkan Attack sekutu."),
+            "Howls to raise the spirit\n"
+            "and raises allies' Attack."),
         #else
-            "Meraung untuk menaikkan semangat\n"
-            "dan menaikkan Attack."),
+            "Howls to raise the spirit\n"
+            "and raises Attack."),
         #endif
         .power = 0,
         .effect = EFFECT_STAT_CHANGE,
@@ -9556,8 +9556,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Claw"),
         .description = COMPOUND_STRING(
-            "Menebas lawan dengan cakar\n"
-            "tajam."),
+            "Slashes the foe with sharp\n"
+            "claws."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_DRAGON,
@@ -9581,11 +9581,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Frenzy Plant"),
         .description = COMPOUND_STRING(
         #if B_SKIP_RECHARGE != GEN_1
-            "Kuat, tetapi membuat pengguna\n"
-            "tak bisa bergerak giliran berikut."),
+            "Powerful, but leaves the\n"
+            "user immobile the next turn."),
         #else
-            "Membuat pengguna tak bisa\n"
-            "bergerak jika tak KO target."),
+            "Leaves the user immobile if\n"
+            "it doesn't KO the target."),
         #endif
         .effect = EFFECT_HIT,
         .power = 150,
@@ -9612,8 +9612,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bulk Up"),
         .description = COMPOUND_STRING(
-            "Membesarkan tubuh untuk\n"
-            "menaikkan Attack dan Defense."),
+            "Bulks up the body to raise\n"
+            "both Attack and Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_FIGHTING,
@@ -9643,8 +9643,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bounce"),
         .description = COMPOUND_STRING(
-            "Melompat ke atas, lalu turun\n"
-            "giliran berikut. Dapat melumpuhkan."),
+            "Bounces up, then down the\n"
+            "next turn. May paralyze."),
         .effect = EFFECT_SEMI_INVULNERABLE,
         .power = 85,
         .type = TYPE_FLYING,
@@ -9675,8 +9675,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mud Shot"),
         .description = COMPOUND_STRING(
-            "Melempar lumpur ke lawan dan\n"
-            "menurunkan Speed."),
+            "Hurls mud at the foe and\n"
+            "lowers Speed."),
         .effect = EFFECT_HIT,
         .power = 55,
         .type = TYPE_GROUND,
@@ -9701,8 +9701,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Poison Tail"),
         .description = COMPOUND_STRING(
-            "Peluang serangan kritis\n"
-            "tinggi. Dapat juga meracuni."),
+            "Has a high critical-hit\n"
+            "ratio. May also poison."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_POISON,
@@ -9729,8 +9729,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Covet"),
         .description = COMPOUND_STRING(
-            "Memohon dengan imut untuk\n"
-            "mendapat item yang dipegang lawan."),
+            "Cutely begs to obtain an\n"
+            "item held by the foe."),
         .effect = EFFECT_STEAL_ITEM,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 60 : 40,
         .type = TYPE_NORMAL,
@@ -9757,16 +9757,16 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Volt Tackle"),
     #if B_UPDATED_MOVE_DATA >= GEN_4
         .description = COMPOUND_STRING(
-            "Tabrakan berisiko nyawa yang\n"
-            "melukai pengguna. Dapat melumpuhkan."),
+            "A life-risking tackle that\n"
+            "hurts the user. May paralyze."),
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_PARALYSIS,
             .chance = 10,
         }),
     #else
         .description = COMPOUND_STRING(
-            "Tabrakan berisiko nyawa yang\n"
-            "sedikit melukai pengguna."),
+            "A life-risking tackle that\n"
+            "slightly hurts the user."),
     #endif
         .effect = EFFECT_RECOIL,
         .power = 120,
@@ -9790,8 +9790,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Magical Leaf"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan daun aneh\n"
-            "yang tak bisa dihindari."),
+            "Attacks with a strange leaf\n"
+            "that cannot be evaded."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_GRASS,
@@ -9813,11 +9813,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Water Sport"),
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA >= GEN_6
-            "Air melemahkan jurus tipe\n"
-            "Fire selama 5 giliran."),
+            "Water weakens Fire-\n"
+            "type moves for 5 turns."),
         #else
-            "Pengguna menjadi basah untuk\n"
-            "melemahkan semua jurus tipe Fire."),
+            "The user becomes soaked to\n"
+            "weaken all Fire-type moves."),
         #endif
         .effect = EFFECT_WATER_SPORT,
         .power = 0,
@@ -9847,8 +9847,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Calm Mind"),
         .description = COMPOUND_STRING(
-            "Menaikkan Sp. Atk dan Sp. Def\n"
-            "dengan memusatkan pikiran."),
+            "Raises Sp. Atk and Sp. Def\n"
+            "by focusing the mind."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -9878,8 +9878,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Leaf Blade"),
         .description = COMPOUND_STRING(
-            "Menebas dengan daun tajam.\n"
-            "Peluang serangan kritis tinggi."),
+            "Slashes with a sharp leaf.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_4 ? 90 : 70,
         .type = TYPE_GRASS,
@@ -9903,8 +9903,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Dance"),
         .description = COMPOUND_STRING(
-            "Tarian mistis yang\n"
-            "menaikkan Attack dan Speed."),
+            "A mystical dance that\n"
+            "raises Attack and Speed."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_DRAGON,
@@ -9935,8 +9935,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rock Blast"),
         .description = COMPOUND_STRING(
-            "Melempar batu besar ke lawan\n"
-            "2 sampai 5 kali berturut-turut."),
+            "Hurls boulders at the foe\n"
+            "2 to 5 times in a row."),
         .effect = EFFECT_HIT,
         .power = 25,
         .type = TYPE_ROCK,
@@ -9958,8 +9958,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shock Wave"),
         .description = COMPOUND_STRING(
-            "Serangan listrik yang cepat\n"
-            "dan tak terhindarkan."),
+            "A fast and unavoidable\n"
+            "electric attack."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_ELECTRIC,
@@ -9980,8 +9980,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Water Pulse"),
         .description = COMPOUND_STRING(
-            "Gelombang ultrasonik yang dapat\n"
-            "membingungkan lawan."),
+            "Attacks with ultrasonic\n"
+            "waves. May confuse the foe."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_WATER,
@@ -10007,8 +10007,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Doom Desire"),
         .description = COMPOUND_STRING(
-            "Memanggil cahaya kuat untuk\n"
-            "menyerang 2 giliran kemudian."),
+            "Summons strong light to\n"
+            "attack 2 turns later."),
         .effect = EFFECT_FUTURE_SIGHT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 140 : 120,
         .type = TYPE_STEEL,
@@ -10031,8 +10031,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psycho Boost"),
         .description = COMPOUND_STRING(
-            "Memungkinkan serangan penuh,\n"
-            "tetapi Sp. Atk turun parah."),
+            "Allows a full-power attack,\n"
+            "but harshly lowers Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 140,
         .type = TYPE_PSYCHIC,
@@ -10058,8 +10058,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Roost"),
         .description = COMPOUND_STRING(
-            "Memulihkan HP pengguna\n"
-            "sebesar setengah HP maks."),
+            "Restores the user's HP by\n"
+            "half of its max HP."),
         .effect = EFFECT_ROOST,
         .power = 0,
         .type = TYPE_FLYING,
@@ -10088,8 +10088,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Gravity"),
         .description = COMPOUND_STRING(
-            "Gravitasi diperkuat hingga\n"
-            "meniadakan levitasi."),
+            "Gravity is intensified\n"
+            "negating levitation."),
         .effect = EFFECT_GRAVITY,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -10117,8 +10117,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Miracle Eye"),
         .description = COMPOUND_STRING(
-            "Meniadakan evasiveness dan\n"
-            "kekebalan tipe Dark."),
+            "Negates evasion and the\n"
+            "Dark type's immunities."),
         .effect = EFFECT_MIRACLE_EYE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -10144,8 +10144,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wake-Up Slap"),
         .description = COMPOUND_STRING(
-            "Kuat melawan lawan yang tidur,\n"
-            "tetapi juga membangunkannya."),
+            "Powerful against a sleeping\n"
+            "foe, but also wakes it."),
         .effect = EFFECT_DOUBLE_POWER_ON_ARG_STATUS,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 70 : 60,
         .type = TYPE_FIGHTING,
@@ -10170,8 +10170,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hammer Arm"),
         .description = COMPOUND_STRING(
-            "Mengayunkan tinju yang berat.\n"
-            "Menurunkan Speed pengguna."),
+            "Swings with a heavy fist.\n"
+            "Lowers the user's Speed."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_FIGHTING,
@@ -10198,8 +10198,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Gyro Ball"),
         .description = COMPOUND_STRING(
-            "Putaran berkecepatan tinggi\n"
-            "yang lebih melukai lawan cepat."),
+            "A high-speed spin that does\n"
+            "more damage to faster a foe."),
         .effect = EFFECT_GYRO_BALL,
         .power = 1,
         .type = TYPE_STEEL,
@@ -10221,8 +10221,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Healing Wish"),
         .description = COMPOUND_STRING(
-            "Pingsan untuk memulihkan HP\n"
-            "dan status Pokémon berikutnya."),
+            "Faints to restore the HP and\n"
+            "status of the next Pokémon."),
         .effect = EFFECT_HEALING_WISH,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -10246,8 +10246,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Brine"),
         .description = COMPOUND_STRING(
-            "Memberi kerusakan ganda pada\n"
-            "lawan dengan HP setengah ke bawah."),
+            "Does double damage to a foe\n"
+            "with half HP or less."),
         .effect = EFFECT_BRINE,
         .power = 65,
         .type = TYPE_WATER,
@@ -10267,8 +10267,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Natural Gift"),
         .description = COMPOUND_STRING(
-            "Efektivitasnya bervariasi\n"
-            "sesuai Berry yang dipegang."),
+            "The effectiveness varies\n"
+            "with the held Berry."),
         .effect = EFFECT_NATURAL_GIFT,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -10288,8 +10288,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Feint"),
         .description = COMPOUND_STRING(
-            "Menyerang lawan yang berlindung\n"
-            "dan menghilangkan efek itu."),
+            "Hits a protecting foe\n"
+            "and lifts those effects."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 30 : 50,
         .type = TYPE_NORMAL,
@@ -10318,8 +10318,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pluck"),
         .description = COMPOUND_STRING(
-            "Memakan Berry yang dipegang lawan\n"
-            "dan mendapat efeknya."),
+            "Eats the foe's held Berry\n"
+            "and gains its effect."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_FLYING,
@@ -10343,11 +10343,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tailwind"),
         .description = COMPOUND_STRING(
-            "Menciptakan angin yang menaikkan\n"
+            "Whips up a wind that boosts\n"
         #if B_TAILWIND_TURNS >= GEN_5
-            "Speed sekutu selama 4 giliran."),
+            "allies' Speed for 4 turns."),
         #else
-            "Speed sekutu selama 3 giliran."),
+            "allies' Speed for 3 turns."),
         #endif
         .effect = EFFECT_TAILWIND,
         .power = 0,
@@ -10376,8 +10376,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Acupressure"),
         .description = COMPOUND_STRING(
-            "Salah satu stat pengguna naik\n"
-            "dengan tajam."),
+            "The user sharply raises\n"
+            "one of its stats."),
         .effect = EFFECT_ACUPRESSURE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -10401,8 +10401,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Metal Burst"),
         .description = COMPOUND_STRING(
-            "Membalas lawan yang terakhir\n"
-            "memberi kerusakan pada pengguna."),
+            "Retaliates against the foe\n"
+            "that last damaged the user."),
         .effect = EFFECT_REFLECT_DAMAGE,
         .power = 1,
         .type = TYPE_STEEL,
@@ -10428,8 +10428,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("U-turn"),
         .description = COMPOUND_STRING(
-            "Menyerang lalu segera kembali\n"
-            "untuk bertukar dengan Pokémon tim."),
+            "Attacks and rushes back to\n"
+            "switch with a party Pokémon."),
         .effect = EFFECT_HIT_ESCAPE,
         .power = 70,
         .type = TYPE_BUG,
@@ -10450,8 +10450,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Close Combat"),
         .description = COMPOUND_STRING(
-            "Bertarung jarak dekat. Ini\n"
-            "menurunkan stat pertahanan pengguna."),
+            "Fights up close. This lowers\n"
+            "the user's defensive stats."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_FIGHTING,
@@ -10478,8 +10478,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Payback"),
         .description = COMPOUND_STRING(
-            "Serangan yang makin kuat\n"
-            "jika pengguna bergerak terakhir."),
+            "An attack that gains power\n"
+            "if the user moves last."),
         .effect = EFFECT_PAYBACK,
         .power = 50,
         .type = TYPE_DARK,
@@ -10500,8 +10500,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Assurance"),
         .description = COMPOUND_STRING(
-            "Serangan yang makin kuat\n"
-            "jika lawan telah terluka."),
+            "An attack that gains power\n"
+            "if the foe has been hurt."),
         .effect = EFFECT_ASSURANCE,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 60 : 50,
         .type = TYPE_DARK,
@@ -10522,8 +10522,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Embargo"),
         .description = COMPOUND_STRING(
-            "Mencegah lawan memakai\n"
-            "item apa pun."),
+            "Prevents the foe from\n"
+            "using any items."),
         .effect = EFFECT_EMBARGO,
         .power = 0,
         .type = TYPE_DARK,
@@ -10548,8 +10548,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fling"),
         .description = COMPOUND_STRING(
-            "Efektivitasnya bervariasi\n"
-            "sesuai item yang dipegang."),
+            "The effectiveness varies\n"
+            "with the held item."),
         .effect = EFFECT_FLING,
         .power = 1,
         .type = TYPE_DARK,
@@ -10578,8 +10578,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psycho Shift"),
         .description = COMPOUND_STRING(
-            "Memindahkan masalah status\n"
-            "ke lawan."),
+            "Transfers status problems\n"
+            "to the foe."),
         .effect = EFFECT_PSYCHO_SHIFT,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -10603,8 +10603,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Trump Card"),
         .description = COMPOUND_STRING(
-            "Makin sedikit PP jurus ini,\n"
-            "makin besar kerusakannya."),
+            "The less PP the move has\n"
+            "the more damage it does."),
         .effect = EFFECT_TRUMP_CARD,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -10625,8 +10625,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Heal Block"),
         .description = COMPOUND_STRING(
-            "Mencegah lawan memulihkan\n"
-            "HP selama 5 giliran."),
+            "Prevents the foes from\n"
+            "recovering HP for 5 turns."),
         .effect = EFFECT_HEAL_BLOCK,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -10651,8 +10651,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wring Out"),
         .description = COMPOUND_STRING(
-            "Makin banyak HP lawan,\n"
-            "makin besar kekuatannya."),
+            "The more HP the foe has,\n"
+            "the greater the power."),
         .effect = EFFECT_POWER_BASED_ON_TARGET_HP,
         .power = 120,
         .type = TYPE_NORMAL,
@@ -10673,8 +10673,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Power Trick"),
         .description = COMPOUND_STRING(
-            "Pengguna menukar stat Attack\n"
-            "dan Defense-nya."),
+            "The user swaps its Attack\n"
+            "and Defense stats."),
         .effect = EFFECT_POWER_TRICK,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -10701,8 +10701,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Gastro Acid"),
         .description = COMPOUND_STRING(
-            "Asam lambung menekan\n"
-            "Ability lawan."),
+            "Stomach acid suppresses\n"
+            "the foe's Ability."),
         .effect = EFFECT_GASTRO_ACID,
         .power = 0,
         .type = TYPE_POISON,
@@ -10727,8 +10727,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lucky Chant"),
         .description = COMPOUND_STRING(
-            "Mencegah lawan melancarkan\n"
-            "serangan kritis."),
+            "Prevents the foe from\n"
+            "landing critical hits."),
         .effect = EFFECT_LUCKY_CHANT,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -10755,8 +10755,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Me First"),
         .description = COMPOUND_STRING(
-            "Melakukan serangan lawan\n"
-            "dengan kekuatan lebih besar."),
+            "Executes the foe's attack\n"
+            "with greater power."),
         .effect = EFFECT_ME_FIRST,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -10787,8 +10787,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Copycat"),
         .description = COMPOUND_STRING(
-            "Pengguna meniru jurus terakhir\n"
-            "yang dipakai lawan."),
+            "The user mimics the last\n"
+            "move used by a foe."),
         .effect = EFFECT_COPYCAT,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -10818,8 +10818,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Power Swap"),
         .description = COMPOUND_STRING(
-            "Menukar perubahan Attack\n"
-            "dan Sp. Atk dengan lawan."),
+            "Swaps changes to Attack\n"
+            "and Sp. Atk with the foe."),
         .effect = EFFECT_POWER_SWAP,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -10845,8 +10845,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Guard Swap"),
         .description = COMPOUND_STRING(
-            "Menukar perubahan Defense\n"
-            "dan Sp. Def dengan lawan."),
+            "Swaps changes to Defense\n"
+            "and Sp. Def with the foe."),
         .effect = EFFECT_GUARD_SWAP,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -10872,8 +10872,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Punishment"),
         .description = COMPOUND_STRING(
-            "Memberi kerusakan lebih besar\n"
-            "makin lawan memperkuat diri."),
+            "Does more damage the more\n"
+            "the foe has powered up."),
         .effect = EFFECT_PUNISHMENT,
         .power = 60,
         .type = TYPE_DARK,
@@ -10894,8 +10894,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Last Resort"),
         .description = COMPOUND_STRING(
-            "Hanya bisa dipakai jika semua\n"
-            "jurus lain telah dipakai."),
+            "Can only be used if every\n"
+            "other move has been used."),
         .effect = EFFECT_LAST_RESORT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 140 : 130,
         .type = TYPE_NORMAL,
@@ -10916,8 +10916,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Worry Seed"),
         .description = COMPOUND_STRING(
-            "Menanam benih pada lawan\n"
-            "dan memberinya Insomnia."),
+            "Plants a seed on the foe\n"
+            "giving it Insomnia."),
         .effect = EFFECT_OVERWRITE_ABILITY,
         .power = 0,
         .type = TYPE_GRASS,
@@ -10944,8 +10944,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sucker Punch"),
         .description = COMPOUND_STRING(
-            "Menyerang duluan jika lawan\n"
-            "sedang menyiapkan serangan."),
+            "Attacks first if the foe\n"
+            "is readying an attack."),
         .effect = EFFECT_SUCKER_PUNCH,
         .power = B_UPDATED_MOVE_DATA >= GEN_7 ? 70 : 80,
         .type = TYPE_DARK,
@@ -10966,8 +10966,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Toxic Spikes"),
         .description = COMPOUND_STRING(
-            "Memasang duri yang meracuni\n"
-            "lawan yang baru masuk."),
+            "Sets spikes that poison a\n"
+            "foe switching in."),
         .effect = EFFECT_TOXIC_SPIKES,
         .power = 0,
         .type = TYPE_POISON,
@@ -10996,8 +10996,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Heart Swap"),
         .description = COMPOUND_STRING(
-            "Menukar semua perubahan stat\n"
-            "dengan lawan."),
+            "Swaps any stat changes\n"
+            "with the foe."),
         .effect = EFFECT_HEART_SWAP,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -11023,8 +11023,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aqua Ring"),
         .description = COMPOUND_STRING(
-            "Membentuk selubung air\n"
-            "yang memulihkan HP."),
+            "Forms a veil of water\n"
+            "that restores HP."),
         .effect = EFFECT_AQUA_RING,
         .power = 0,
         .type = TYPE_WATER,
@@ -11051,8 +11051,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Magnet Rise"),
         .description = COMPOUND_STRING(
-            "Pengguna melayang dengan\n"
-            "elektromagnetisme."),
+            "The user levitates with\n"
+            "electromagnetism."),
         .effect = EFFECT_MAGNET_RISE,
         .power = 0,
         .type = TYPE_ELECTRIC,
@@ -11080,8 +11080,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flare Blitz"),
         .description = COMPOUND_STRING(
-            "Serbuan yang dapat membakar\n"
-            "lawan. Juga melukai pengguna."),
+            "A charge that may burn the\n"
+            "foe. Also hurts the user."),
         .effect = EFFECT_RECOIL,
         .power = 120,
         .type = TYPE_FIRE,
@@ -11108,8 +11108,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Force Palm"),
         .description = COMPOUND_STRING(
-            "Serangan gelombang kejut yang\n"
-            "dapat melumpuhkan lawan."),
+            "A shock wave attack that\n"
+            "may paralyze the foe."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_FIGHTING,
@@ -11134,8 +11134,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aura Sphere"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan ledakan aura\n"
-            "yang tak bisa dihindari."),
+            "Attacks with an aura blast\n"
+            "that cannot be evaded."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 80 : 90,
         .type = TYPE_FIGHTING,
@@ -11157,8 +11157,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rock Polish"),
         .description = COMPOUND_STRING(
-            "Memoles tubuh untuk\n"
-            "menaikkan Speed dengan tajam."),
+            "Polishes the body to\n"
+            "sharply raise Speed."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_ROCK,
@@ -11186,8 +11186,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Poison Jab"),
         .description = COMPOUND_STRING(
-            "Serangan menusuk yang\n"
-            "dapat meracuni lawan."),
+            "A stabbing attack that\n"
+            "may poison the foe."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_POISON,
@@ -11212,8 +11212,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dark Pulse"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan aura mengerikan.\n"
-            "Dapat membuat lawan gentar."),
+            "Attacks with a horrible\n"
+            "aura. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_DARK,
@@ -11238,8 +11238,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Night Slash"),
         .description = COMPOUND_STRING(
-            "Menyerang secepat mungkin.\n"
-            "Peluang serangan kritis tinggi."),
+            "Hits as soon as possible.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_DARK,
@@ -11262,8 +11262,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aqua Tail"),
         .description = COMPOUND_STRING(
-            "Pengguna mengayunkan ekornya\n"
-            "seperti gelombang untuk menyerang."),
+            "The user swings its tail\n"
+            "like a wave to attack."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_WATER,
@@ -11284,8 +11284,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Seed Bomb"),
         .description = COMPOUND_STRING(
-            "Rentetan biji keras\n"
-            "ditembakkan ke lawan."),
+            "A barrage of hard seeds\n"
+            "is fired at the foe."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_GRASS,
@@ -11306,8 +11306,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Air Slash"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan bilah udara.\n"
-            "Dapat membuat lawan gentar."),
+            "Attacks with a blade of\n"
+            "air. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_FLYING,
@@ -11332,8 +11332,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("X-Scissor"),
         .description = COMPOUND_STRING(
-            "Menebas lawan dengan sabit,\n"
-            "cakar, dll. yang menyilang."),
+            "Slashes the foe with crossed\n"
+            "scythes, claws, etc."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_BUG,
@@ -11355,8 +11355,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bug Buzz"),
         .description = COMPOUND_STRING(
-            "Gelombang suara merusak yang\n"
-            "dapat menurunkan Sp. Def."),
+            "A damaging sound wave that\n"
+            "may lower Sp. Def."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_BUG,
@@ -11383,8 +11383,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Pulse"),
         .description = COMPOUND_STRING(
-            "Menghasilkan gelombang kejut\n"
-            "untuk melukai lawan."),
+            "Generates a shock wave to\n"
+            "damage the foe."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 85 : 90,
         .type = TYPE_DRAGON,
@@ -11405,8 +11405,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Rush"),
         .description = COMPOUND_STRING(
-            "Menabrak lawan dengan ancaman.\n"
-            "Dapat membuat lawan gentar."),
+            "Tackles the foe with menace.\n"
+            "May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_DRAGON,
@@ -11432,8 +11432,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Power Gem"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan sinar cahaya\n"
-            "yang berkilau seperti berlian."),
+            "Attacks with rays of light\n"
+            "that sparkle like diamonds."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 80 : 70,
         .type = TYPE_ROCK,
@@ -11453,8 +11453,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Drain Punch"),
         .description = COMPOUND_STRING(
-            "Pukulan yang menyerap\n"
-            "setengah kerusakan yang diberi."),
+            "A punch that drains\n"
+            "half the damage inflicted."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 75 : 60,
         .type = TYPE_FIGHTING,
@@ -11481,8 +11481,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Vacuum Wave"),
         .description = COMPOUND_STRING(
-            "Memutar tinju untuk mengirim\n"
-            "gelombang yang menyerang duluan."),
+            "Whirls its fists to send\n"
+            "a wave that strikes first."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_FIGHTING,
@@ -11502,8 +11502,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Focus Blast"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan kekuatan penuh.\n"
-            "Dapat menurunkan Sp. Def."),
+            "Attacks at full power.\n"
+            "May lower Sp. Def."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_FIGHTING,
@@ -11529,8 +11529,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Energy Ball"),
         .description = COMPOUND_STRING(
-            "Kekuatan alam untuk menyerang.\n"
-            "Dapat menurunkan Sp. Def."),
+            "Draws power from nature to\n"
+            "attack. May lower Sp. Def."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 90 : 80,
         .type = TYPE_GRASS,
@@ -11556,8 +11556,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Brave Bird"),
         .description = COMPOUND_STRING(
-            "Serbuan dari ketinggian rendah\n"
-            "yang juga melukai pengguna."),
+            "A low altitude charge that\n"
+            "also hurts the user."),
         .effect = EFFECT_RECOIL,
         .power = 120,
         .type = TYPE_FLYING,
@@ -11579,8 +11579,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Earth Power"),
         .description = COMPOUND_STRING(
-            "Membuat tanah meletus dengan\n"
-            "kekuatan. Dapat menurunkan Sp. Def."),
+            "Makes the ground erupt with\n"
+            "power. May lower Sp. Def."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_GROUND,
@@ -11606,8 +11606,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Switcheroo"),
         .description = COMPOUND_STRING(
-            "Menukar item dengan lawan\n"
-            "lebih cepat dari kedipan mata."),
+            "Swaps items with the foe\n"
+            "faster than the eye can see."),
         .effect = EFFECT_TRICK,
         .power = 0,
         .type = TYPE_DARK,
@@ -11635,11 +11635,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Giga Impact"),
         .description = COMPOUND_STRING(
         #if B_SKIP_RECHARGE != GEN_1
-            "Kuat, tetapi membuat pengguna\n"
-            "tak bisa bergerak giliran berikut."),
+            "Powerful, but leaves the\n"
+            "user immobile the next turn."),
         #else
-            "Membuat pengguna tak bisa\n"
-            "bergerak jika tak KO target."),
+            "Leaves the user immobile if\n"
+            "it doesn't KO the target."),
         #endif
         .effect = EFFECT_HIT,
         .power = 150,
@@ -11665,8 +11665,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Nasty Plot"),
         .description = COMPOUND_STRING(
-            "Memikirkan hal buruk untuk\n"
-            "menaikkan Sp. Atk dengan tajam."),
+            "Thinks bad thoughts to\n"
+            "sharply raise Sp. Atk."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_DARK,
@@ -11694,8 +11694,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bullet Punch"),
         .description = COMPOUND_STRING(
-            "Pukulan secepat peluru.\n"
-            "Selalu menyerang duluan."),
+            "Punches as fast as a bul-\n"
+            "let. It always hits first."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_STEEL,
@@ -11717,8 +11717,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Avalanche"),
         .description = COMPOUND_STRING(
-            "Serangan yang makin kuat\n"
-            "jika dilukai lawan."),
+            "An attack that gains power\n"
+            "if injured by the foe."),
         .effect = EFFECT_REVENGE,
         .power = 60,
         .type = TYPE_ICE,
@@ -11739,8 +11739,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ice Shard"),
         .description = COMPOUND_STRING(
-            "Melempar bongkahan es yang\n"
-            "selalu menyerang duluan."),
+            "Hurls a chunk of ice that\n"
+            "always strikes first."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_ICE,
@@ -11760,8 +11760,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shadow Claw"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan cakar bayangan.\n"
-            "Peluang serangan kritis tinggi."),
+            "Strikes with a shadow claw.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_GHOST,
@@ -11784,8 +11784,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thunder Fang"),
         .description = COMPOUND_STRING(
-            "Dapat membuat lawan gentar\n"
-            "atau melumpuhkannya."),
+            "May cause flinching or\n"
+            "leave the foe paralyzed."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_ELECTRIC,
@@ -11815,11 +11815,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ice Fang"),
         .description = COMPOUND_STRING(
-            "Dapat membuat lawan gentar\n"
+            "May cause flinching or\n"
         #if B_USE_FROSTBITE
-            "atau memberinya radang dingin."),
+            "leave the foe with frostbite."),
         #else
-            "atau membekukannya."),
+            "leave the foe frozen."),
         #endif
         .effect = EFFECT_HIT,
         .power = 65,
@@ -11850,8 +11850,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fire Fang"),
         .description = COMPOUND_STRING(
-            "Dapat membuat lawan gentar\n"
-            "atau membakarnya."),
+            "May cause flinching or\n"
+            "leave the foe with a burn."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_FIRE,
@@ -11881,8 +11881,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shadow Sneak"),
         .description = COMPOUND_STRING(
-            "Memanjangkan bayangan pengguna\n"
-            "untuk menyerang duluan."),
+            "Extends the user's shadow\n"
+            "to strike first."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_GHOST,
@@ -11903,8 +11903,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mud Bomb"),
         .description = COMPOUND_STRING(
-            "Melempar gumpalan lumpur untuk\n"
-            "melukai dan menurunkan accuracy."),
+            "Throws a blob of mud to\n"
+            "damage and cut accuracy."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_GROUND,
@@ -11930,8 +11930,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psycho Cut"),
         .description = COMPOUND_STRING(
-            "Mencabik dengan bilah psikis.\n"
-            "Peluang serangan kritis tinggi."),
+            "Tears with psychic blades.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_PSYCHIC,
@@ -11953,8 +11953,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Zen Headbutt"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan sundulan kuat.\n"
-            "Dapat membuat lawan gentar."),
+            "Hits with a strong head-\n"
+            "butt. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_PSYCHIC,
@@ -11979,8 +11979,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mirror Shot"),
         .description = COMPOUND_STRING(
-            "Memancarkan kilatan energi untuk\n"
-            "melukai dan menurunkan accuracy."),
+            "Emits a flash of energy to\n"
+            "damage and cut accuracy."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_STEEL,
@@ -12005,8 +12005,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flash Cannon"),
         .description = COMPOUND_STRING(
-            "Melepaskan ledakan cahaya\n"
-            "yang dapat menurunkan Sp. Def."),
+            "Releases a blast of light\n"
+            "that may lower Sp. Def."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_STEEL,
@@ -12031,8 +12031,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rock Climb"),
         .description = COMPOUND_STRING(
-            "Serangan serbuan yang dapat\n"
-            "membingungkan lawan."),
+            "A charging attack that may\n"
+            "confuse the foe."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_NORMAL,
@@ -12057,8 +12057,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Defog"),
         .description = COMPOUND_STRING(
-            "Menghilangkan rintangan dan\n"
-            "menurunkan evasiveness."),
+            "Removes obstacles and\n"
+            "lowers evasion."),
         .effect = EFFECT_DEFOG,
         .power = 0,
         .type = TYPE_FLYING,
@@ -12085,8 +12085,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Trick Room"),
         .description = COMPOUND_STRING(
-            "Pokémon yang lebih lambat\n"
-            "bergerak duluan selama 5 giliran."),
+            "Slower Pokémon get to move\n"
+            "first for 5 turns."),
         .effect = EFFECT_TRICK_ROOM,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -12112,8 +12112,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Draco Meteor"),
         .description = COMPOUND_STRING(
-            "Memanggil komet dari langit,\n"
-            "tetapi Sp. Atk turun parah."),
+            "Summons comets from the sky,\n"
+            "but harshly lowers Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 130 : 140,
         .type = TYPE_DRAGON,
@@ -12138,8 +12138,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Discharge"),
         .description = COMPOUND_STRING(
-            "Menyetrum semua lainnya dengan\n"
-            "listrik. Dapat melumpuhkan."),
+            "Zaps all others with\n"
+            "electricity. May paralyze."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_ELECTRIC,
@@ -12163,8 +12163,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lava Plume"),
         .description = COMPOUND_STRING(
-            "Menyulut semua lainnya dengan\n"
-            "api merah. Dapat membakar."),
+            "Torches all others with\n"
+            "scarlet flames. May burn."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_FIRE,
@@ -12188,8 +12188,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Leaf Storm"),
         .description = COMPOUND_STRING(
-            "Menciptakan badai daun,\n"
-            "tetapi Sp. Atk turun parah."),
+            "Whips up a storm of leaves,\n"
+            "but harshly lowers Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 130 : 140,
         .type = TYPE_GRASS,
@@ -12214,8 +12214,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Power Whip"),
         .description = COMPOUND_STRING(
-            "Mencambuk lawan dengan keras\n"
-            "memakai sulur atau tentakel."),
+            "Violently lashes the foe\n"
+            "with vines or tentacles."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_GRASS,
@@ -12237,11 +12237,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Rock Wrecker"),
         .description = COMPOUND_STRING(
         #if B_SKIP_RECHARGE != GEN_1
-            "Kuat, tetapi membuat pengguna\n"
-            "tak bisa bergerak giliran berikut."),
+            "Powerful, but leaves the\n"
+            "user immobile the next turn."),
         #else
-            "Membuat pengguna tak bisa\n"
-            "bergerak jika tak KO target."),
+            "Leaves the user immobile if\n"
+            "it doesn't KO the target."),
         #endif
         .effect = EFFECT_HIT,
         .power = 150,
@@ -12267,8 +12267,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Cross Poison"),
         .description = COMPOUND_STRING(
-            "Tebasan yang dapat meracuni\n"
-            "lawan dan memberi serangan kritis."),
+            "A slash that may poison a\n"
+            "foe and do critical damage."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_POISON,
@@ -12295,8 +12295,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Gunk Shot"),
         .description = COMPOUND_STRING(
-            "Menembakkan sampah kotor ke\n"
-            "lawan. Dapat juga meracuni."),
+            "Shoots filthy garbage at\n"
+            "the foe. May also poison."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_POISON,
@@ -12320,8 +12320,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Iron Head"),
         .description = COMPOUND_STRING(
-            "Menghantam lawan dengan kepala\n"
-            "keras. Dapat membuat lawan gentar."),
+            "Slams the foe with a hard\n"
+            "head. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_STEEL,
@@ -12346,8 +12346,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Magnet Bomb"),
         .description = COMPOUND_STRING(
-            "Meluncurkan magnet yang\n"
-            "selalu mengenai sasaran."),
+            "Launches a magnet that\n"
+            "strikes without fail."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_STEEL,
@@ -12368,8 +12368,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stone Edge"),
         .description = COMPOUND_STRING(
-            "Menusuk lawan dengan batu.\n"
-            "Peluang serangan kritis tinggi."),
+            "Stabs the foe with stones.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_ROCK,
@@ -12390,8 +12390,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Captivate"),
         .description = COMPOUND_STRING(
-            "Membuat jenis kelamin berlawanan\n"
-            "menurunkan Sp. Atk dengan parah."),
+            "Makes the opposite gender\n"
+            "harshly lower its Sp. Atk."),
         .effect = EFFECT_CAPTIVATE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -12417,8 +12417,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stealth Rock"),
         .description = COMPOUND_STRING(
-            "Memasang batu melayang yang\n"
-            "melukai lawan yang baru masuk."),
+            "Sets floating stones that\n"
+            "hurt a foe switching in."),
         .effect = EFFECT_STEALTH_ROCK,
         .power = 0,
         .type = TYPE_ROCK,
@@ -12446,8 +12446,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Grass Knot"),
         .description = COMPOUND_STRING(
-            "Serangan jerat yang lebih\n"
-            "melukai lawan yang lebih berat."),
+            "A snare attack that does\n"
+            "more damage to a heavier foe."),
         .effect = EFFECT_LOW_KICK,
         .power = 1,
         .type = TYPE_GRASS,
@@ -12469,8 +12469,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Chatter"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan gelombang suara\n"
-            "yang menyebabkan kebingungan."),
+            "Attacks with a sound wave\n"
+            "that causes confusion."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 65 : 60,
         .type = TYPE_FLYING,
@@ -12510,8 +12510,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Judgment"),
         .description = COMPOUND_STRING(
-            "Tipenya berubah sesuai\n"
-            "jenis Plate yang dipegang."),
+            "The type varies with the\n"
+            "kind of Plate held."),
         .effect = EFFECT_CHANGE_TYPE_ON_ITEM,
         .power = 100,
         .type = TYPE_NORMAL,
@@ -12532,8 +12532,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bug Bite"),
         .description = COMPOUND_STRING(
-            "Memakan Berry lawan dan\n"
-            "mendapat efeknya."),
+            "Eats the foe's held Berry\n"
+            "and gains its effect."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_BUG,
@@ -12557,8 +12557,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Charge Beam"),
         .description = COMPOUND_STRING(
-            "Menembakkan sinar listrik.\n"
-            "Dapat menaikkan Sp. Atk."),
+            "Fires a beam of electricity.\n"
+            "May raise Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_ELECTRIC,
@@ -12584,8 +12584,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wood Hammer"),
         .description = COMPOUND_STRING(
-            "Menghantamkan tubuh ke lawan.\n"
-            "Pengguna ikut terluka."),
+            "Slams the body into a foe.\n"
+            "The user gets hurt too."),
         .effect = EFFECT_RECOIL,
         .power = 120,
         .type = TYPE_GRASS,
@@ -12607,8 +12607,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aqua Jet"),
         .description = COMPOUND_STRING(
-            "Menyerang dulu dengan melesat\n"
-            "ke lawan dengan cepat."),
+            "Strikes first by dashing\n"
+            "at the foe at a high speed."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_WATER,
@@ -12629,8 +12629,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Attack Order"),
         .description = COMPOUND_STRING(
-            "Bawahan menghajar lawan.\n"
-            "Peluang serangan kritis tinggi."),
+            "Underlings pummel the foe.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_BUG,
@@ -12651,8 +12651,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Defend Order"),
         .description = COMPOUND_STRING(
-            "Menaikkan Defense dan Sp. Def\n"
-            "dengan perisai hidup."),
+            "Raises Defense and Sp. Def\n"
+            "with a living shield."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_BUG,
@@ -12681,8 +12681,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Heal Order"),
         .description = COMPOUND_STRING(
-            "Bawahan pengguna memulihkan\n"
-            "hingga separuh HP maks."),
+            "The user's underlings heal\n"
+            "up to half of its max HP."),
         .effect = EFFECT_RESTORE_HP,
         .power = 0,
         .type = TYPE_BUG,
@@ -12711,8 +12711,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Head Smash"),
         .description = COMPOUND_STRING(
-            "Sundulan berisiko nyawa yang\n"
-            "sangat melukai pengguna."),
+            "A life-risking headbutt that\n"
+            "seriously hurts the user."),
         .effect = EFFECT_RECOIL,
         .power = 150,
         .type = TYPE_ROCK,
@@ -12734,8 +12734,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Double Hit"),
         .description = COMPOUND_STRING(
-            "Menghantam lawan dengan ekor\n"
-            "dll. Menyerang dua kali."),
+            "Slams the foe with a tail\n"
+            "etc. Strikes twice."),
         .effect = EFFECT_HIT,
         .power = 35,
         .type = TYPE_NORMAL,
@@ -12758,11 +12758,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Roar of Time"),
         .description = COMPOUND_STRING(
         #if B_SKIP_RECHARGE != GEN_1
-            "Kuat, tetapi membuat pengguna\n"
-            "tak bisa bergerak giliran depan."),
+            "Powerful, but leaves the\n"
+            "user immobile the next turn."),
         #else
-            "Membuat pengguna tak bergerak\n"
-            "jika tak meng-KO target."),
+            "Leaves the user immobile if\n"
+            "it doesn't KO the target."),
         #endif
         .effect = EFFECT_HIT,
         .power = 150,
@@ -12787,8 +12787,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spacial Rend"),
         .description = COMPOUND_STRING(
-            "Merobek lawan dan ruang.\n"
-            "Peluang serangan kritis tinggi."),
+            "Tears the foe, and space.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_DRAGON,
@@ -12809,8 +12809,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lunar Dance"),
         .description = COMPOUND_STRING(
-            "Pingsan untuk memulihkan HP,\n"
-            "PP, dan status Pokémon berikutnya."),
+            "Faints to heal the HP, PP, and\n"
+            "status of the next Pokémon."),
         .effect = EFFECT_LUNAR_DANCE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -12835,8 +12835,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Crush Grip"),
         .description = COMPOUND_STRING(
-            "Makin banyak HP lawan,\n"
-            "makin besar kekuatannya."),
+            "The more HP the foe has,\n"
+            "the greater the power."),
         .effect = EFFECT_POWER_BASED_ON_TARGET_HP,
         .power = 120,
         .type = TYPE_NORMAL,
@@ -12857,8 +12857,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Magma Storm"),
         .description = COMPOUND_STRING(
-            "Menjebak lawan dalam pusaran\n"
-            "api selama "BINDING_TURNS" giliran."),
+            "Traps the foe in a vortex\n"
+            "of fire for "BINDING_TURNS" turns."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 100 : 120,
         .type = TYPE_FIRE,
@@ -12882,8 +12882,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dark Void"),
         .description = COMPOUND_STRING(
-            "Menyeret lawan ke kegelapan\n"
-            "total, menidurkannya."),
+            "Drags the foes into total\n"
+            "darkness, inducing Sleep."),
         .effect = EFFECT_DARK_VOID,
         .power = 0,
         .type = TYPE_DARK,
@@ -12910,8 +12910,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Seed Flare"),
         .description = COMPOUND_STRING(
-            "Menghasilkan gelombang kejut\n"
-            "penurun Sp. Def yang parah."),
+            "Generates a shock wave that\n"
+            "harshly lowers Sp. Def."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_GRASS,
@@ -12936,8 +12936,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ominous Wind"),
         .description = COMPOUND_STRING(
-            "Serangan menjijikkan yang dapat\n"
-            "menaikkan semua stat."),
+            "A repulsive attack that may\n"
+            "raise all stats."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_GHOST,
@@ -12968,8 +12968,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shadow Force"),
         .description = COMPOUND_STRING(
-            "Menghilang, lalu menyerang\n"
-            "giliran depan. Abaikan perlindungan."),
+            "Vanishes, then strikes next\n"
+            "turn. Ignores protection."),
         .effect = EFFECT_SEMI_INVULNERABLE,
         .power = 120,
         .type = TYPE_GHOST,
@@ -13000,8 +13000,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hone Claws"),
         .description = COMPOUND_STRING(
-            "Mengasah cakar untuk menaikkan\n"
-            "Attack dan Accuracy."),
+            "Sharpens its claws to raise\n"
+            "Attack and Accuracy."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_DARK,
@@ -13030,8 +13030,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wide Guard"),
         .description = COMPOUND_STRING(
-            "Menghindari serangan luas\n"
-            "selama satu giliran."),
+            "Evades wide-ranging attacks\n"
+            "for one turn."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_ROCK,
@@ -13060,8 +13060,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Guard Split"),
         .description = COMPOUND_STRING(
-            "Meratakan perubahan Defense\n"
-            "dan Sp. Def dengan lawan."),
+            "Averages changes to Defense\n"
+            "and Sp. Def with the foe."),
         .effect = EFFECT_GUARD_SPLIT,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -13087,8 +13087,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Power Split"),
         .description = COMPOUND_STRING(
-            "Meratakan perubahan Attack\n"
-            "dan Sp. Atk dengan lawan."),
+            "Averages changes to Attack\n"
+            "and Sp. Atk with the foe."),
         .effect = EFFECT_POWER_SPLIT,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -13114,8 +13114,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wonder Room"),
         .description = COMPOUND_STRING(
-            "Stat Defense dan Sp. Def\n"
-            "ditukar selama 5 giliran."),
+            "Defense and Sp. Def stats\n"
+            "are swapped for 5 turns."),
         .effect = EFFECT_WONDER_ROOM,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -13141,8 +13141,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psyshock"),
         .description = COMPOUND_STRING(
-            "Gelombang psikis aneh yang\n"
-            "memberi kerusakan fisik."),
+            "An odd psychic wave that\n"
+            "deals physical damage."),
         .effect = EFFECT_PSYSHOCK,
         .power = 80,
         .type = TYPE_PSYCHIC,
@@ -13162,8 +13162,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Venoshock"),
         .description = COMPOUND_STRING(
-            "Kerusakan dua kali lipat jika\n"
-            "lawan teracuni."),
+            "Does double damage if the\n"
+            "foe is poisoned."),
         .effect = EFFECT_DOUBLE_POWER_ON_ARG_STATUS,
         .power = 65,
         .type = TYPE_POISON,
@@ -13184,8 +13184,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Autotomize"),
         .description = COMPOUND_STRING(
-            "Melepas berat tambahan untuk\n"
-            "menaikkan Speed dengan tajam."),
+            "Sheds additional weight to\n"
+            "sharply raise Speed."),
         .effect = EFFECT_AUTOTOMIZE,
         .power = 0,
         .type = TYPE_STEEL,
@@ -13213,8 +13213,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rage Powder"),
         .description = COMPOUND_STRING(
-            "Menyebar bubuk agar lawan\n"
-            "hanya menyerang pengguna."),
+            "Scatters powder to make\n"
+            "foes attack only the user."),
         .effect = EFFECT_FOLLOW_ME,
         .power = 0,
         .type = TYPE_BUG,
@@ -13244,8 +13244,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Telekinesis"),
         .description = COMPOUND_STRING(
-            "Membuat lawan melayang. Lebih\n"
-            "mudah kena selama 3 giliran."),
+            "Makes the foe float. It is\n"
+            "easier to hit for 3 turns."),
         .effect = EFFECT_TELEKINESIS,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -13271,8 +13271,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Magic Room"),
         .description = COMPOUND_STRING(
-            "Item yang dipegang kehilangan\n"
-            "efeknya selama 5 giliran."),
+            "Held items lose their\n"
+            "effects for 5 turns."),
         .effect = EFFECT_MAGIC_ROOM,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -13298,8 +13298,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Smack Down"),
         .description = COMPOUND_STRING(
-            "Melempar batu untuk menjatuhkan\n"
-            "lawan ke tanah."),
+            "Throws a rock to knock the\n"
+            "foe down to the ground."),
         .effect = EFFECT_SMACK_DOWN,
         .power = 50,
         .type = TYPE_ROCK,
@@ -13321,8 +13321,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Storm Throw"),
         .description = COMPOUND_STRING(
-            "Pukulan dahsyat ini selalu\n"
-            "menghasilkan serangan kritis."),
+            "This fierce blow always\n"
+            "lands a critical hit."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 60 : 40,
         .type = TYPE_FIGHTING,
@@ -13344,8 +13344,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flame Burst"),
         .description = COMPOUND_STRING(
-            "Api meledak yang memberi\n"
-            "kerusakan ke semua lawan."),
+            "A bursting flame that does\n"
+            "damage to all foes."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_FIRE,
@@ -13368,8 +13368,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sludge Wave"),
         .description = COMPOUND_STRING(
-            "Gelombang lumpur menenggelamkan\n"
-            "semua lain. Dapat meracuni."),
+            "Swamps all others with a wave\n"
+            "of sludge. May also poison."),
         .effect = EFFECT_HIT,
         .power = 95,
         .type = TYPE_POISON,
@@ -13393,8 +13393,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Quiver Dance"),
         .description = COMPOUND_STRING(
-            "Menari untuk menaikkan Sp. Atk,\n"
-            "Sp. Def, dan Speed."),
+            "Dances to raise Sp. Atk\n"
+            "Sp. Def and Speed."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_BUG,
@@ -13425,8 +13425,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Heavy Slam"),
         .description = COMPOUND_STRING(
-            "Makin pengguna lebih berat\n"
-            "dari lawan, makin kuat."),
+            "Greater power the more the\n"
+            "user outweighs the foe."),
         .effect = EFFECT_HEAT_CRASH,
         .power = 1,
         .type = TYPE_STEEL,
@@ -13449,8 +13449,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Synchronoise"),
         .description = COMPOUND_STRING(
-            "Gelombang kejut yang melukai\n"
-            "Pokémon setipe dengan pengguna."),
+            "A shock wave that hurts all\n"
+            "Pokémon of the user's type."),
         .effect = EFFECT_SYNCHRONOISE,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 120 : 70,
         .type = TYPE_PSYCHIC,
@@ -13470,8 +13470,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Electro Ball"),
         .description = COMPOUND_STRING(
-            "Melempar bola yang lebih\n"
-            "merusak lawan yang lambat."),
+            "Hurls an orb that does more\n"
+            "damage to a slower foe."),
         .effect = EFFECT_ELECTRO_BALL,
         .power = 1,
         .type = TYPE_ELECTRIC,
@@ -13492,8 +13492,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Soak"),
         .description = COMPOUND_STRING(
-            "Menyemprot air ke lawan,\n"
-            "mengubahnya jadi tipe Water."),
+            "Sprays water at the foe,\n"
+            "changing it to a Water-type."),
         .effect = EFFECT_OVERWRITE_TYPE,
         .power = 0,
         .type = TYPE_WATER,
@@ -13520,8 +13520,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flame Charge"),
         .description = COMPOUND_STRING(
-            "Menyerang dalam selubung\n"
-            "api. Menaikkan Speed."),
+            "Attacks in a cloak of\n"
+            "flames. Raises Speed."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_FIRE,
@@ -13548,8 +13548,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Coil"),
         .description = COMPOUND_STRING(
-            "Melingkar untuk menaikkan\n"
-            "Attack, Defense, Accuracy."),
+            "Coils up to raise Attack,\n"
+            "Defense and Accuracy."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_POISON,
@@ -13579,8 +13579,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Low Sweep"),
         .description = COMPOUND_STRING(
-            "Menyerang kaki lawan,\n"
-            "menurunkan Speed-nya."),
+            "Attacks the foe's legs\n"
+            "lowering its Speed."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 65 : 60,
         .type = TYPE_FIGHTING,
@@ -13606,8 +13606,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Acid Spray"),
         .description = COMPOUND_STRING(
-            "Menyemprot asam peleleh kulit.\n"
-            "Menurunkan Sp. Def dengan parah."),
+            "Sprays a hide-melting acid.\n"
+            "Harshly lowers Sp. Def."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_POISON,
@@ -13633,8 +13633,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Foul Play"),
         .description = COMPOUND_STRING(
-            "Makin tinggi Attack lawan,\n"
-            "makin besar kerusakannya."),
+            "The higher the foe's Attack\n"
+            "the more damage caused."),
         .effect = EFFECT_FOUL_PLAY,
         .power = 95,
         .type = TYPE_DARK,
@@ -13655,8 +13655,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Simple Beam"),
         .description = COMPOUND_STRING(
-            "Sinar yang mengubah Ability\n"
-            "lawan menjadi Simple."),
+            "A beam that changes the\n"
+            "foe's Ability to Simple."),
         .effect = EFFECT_OVERWRITE_ABILITY,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -13683,8 +13683,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Entrainment"),
         .description = COMPOUND_STRING(
-            "Membuat lawan meniru pengguna,\n"
-            "mendapat Ability-nya."),
+            "Makes the foe mimic the\n"
+            "user, gaining its Ability."),
         .effect = EFFECT_ENTRAINMENT,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -13709,8 +13709,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("After You"),
         .description = COMPOUND_STRING(
-            "Membantu target, membiarkannya\n"
-            "bergerak berikutnya."),
+            "Helps out the target, letting\n"
+            "it move next."),
         .effect = EFFECT_AFTER_YOU,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -13738,8 +13738,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Round"),
         .description = COMPOUND_STRING(
-            "Lagu yang memberi kerusakan.\n"
-            "Yang lain dapat ikut serta."),
+            "A song that inflicts damage.\n"
+            "Others can join in too."),
         .effect = EFFECT_ROUND,
         .power = 60,
         .type = TYPE_NORMAL,
@@ -13764,8 +13764,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Echoed Voice"),
         .description = COMPOUND_STRING(
-            "Kerusakan bertambah tiap\n"
-            "giliran dipakai."),
+            "Does more damage every turn\n"
+            "it is used."),
         .effect = EFFECT_ECHOED_VOICE,
         .power = 40,
         .type = TYPE_NORMAL,
@@ -13787,8 +13787,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Chip Away"),
         .description = COMPOUND_STRING(
-            "Perubahan stat lawan tak\n"
-            "memengaruhi kerusakan serangan ini."),
+            "The foe's stat changes don't\n"
+            "affect this attack's damage."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_NORMAL,
@@ -13810,8 +13810,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Clear Smog"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan kabut putih\n"
-            "yang menghapus semua perubahan stat."),
+            "Attacks with white haze that\n"
+            "eliminates all stat changes."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_POISON,
@@ -13834,8 +13834,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stored Power"),
         .description = COMPOUND_STRING(
-            "Makin stat pengguna naik,\n"
-            "makin besar kekuatannya."),
+            "Greater power the more the\n"
+            "user's stats are raised."),
         .effect = EFFECT_STORED_POWER,
         .power = 20,
         .type = TYPE_PSYCHIC,
@@ -13855,8 +13855,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Quick Guard"),
         .description = COMPOUND_STRING(
-            "Menghindari serangan prioritas\n"
-            "selama satu giliran."),
+            "Evades priority attacks\n"
+            "for one turn."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_FIGHTING,
@@ -13885,8 +13885,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ally Switch"),
         .description = COMPOUND_STRING(
-            "Pengguna bertukar tempat\n"
-            "dengan pasangannya."),
+            "The user switches places\n"
+            "with its partner."),
         .effect = EFFECT_ALLY_SWITCH,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -13909,8 +13909,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Scald"),
         .description = COMPOUND_STRING(
-            "Menembakkan air mendidih ke\n"
-            "lawan. Dapat membakarnya."),
+            "Shoots boiling water at the\n"
+            "foe. May inflict a burn."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_WATER,
@@ -13935,8 +13935,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shell Smash"),
         .description = COMPOUND_STRING(
-            "Menaikkan ofensif dan Speed\n"
-            "dengan tajam, pertahanan turun."),
+            "Sharply raises offenses and\n"
+            "Speed, but lowers defenses."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -13971,8 +13971,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Heal Pulse"),
         .description = COMPOUND_STRING(
-            "Memulihkan target hingga\n"
-            "separuh HP maks-nya."),
+            "Restores the target by up\n"
+            "to half their max HP."),
         .effect = EFFECT_HEAL_PULSE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -14001,8 +14001,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hex"),
         .description = COMPOUND_STRING(
-            "Kerusakan dua kali lipat jika\n"
-            "lawan bermasalah status."),
+            "Does double damage if the\n"
+            "foe has a status problem."),
         .effect = EFFECT_DOUBLE_POWER_ON_ARG_STATUS,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 65 : 50,
         .type = TYPE_GHOST,
@@ -14024,8 +14024,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sky Drop"),
         .description = COMPOUND_STRING(
-            "Membawa lawan ke langit,\n"
-            "lalu menjatuhkannya giliran depan."),
+            "Takes the foe into the sky\n"
+            "then drops it the next turn."),
         .effect = EFFECT_SKY_DROP,
         .power = 60,
         .type = TYPE_FLYING,
@@ -14051,8 +14051,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shift Gear"),
         .description = COMPOUND_STRING(
-            "Memutar rodanya untuk menaikkan\n"
-            "Attack dan Speed."),
+            "Rotates its gears to raise\n"
+            "Attack and Speed."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_STEEL,
@@ -14081,8 +14081,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Circle Throw"),
         .description = COMPOUND_STRING(
-            "Lawan dilempar untuk diganti\n"
-            "atau mengakhiri pertarungan liar."),
+            "The foe is thrown to switch\n"
+            "it out or end wild battles."),
         .effect = EFFECT_HIT_SWITCH_TARGET,
         .power = 60,
         .type = TYPE_FIGHTING,
@@ -14106,11 +14106,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Incinerate"),
         .description = COMPOUND_STRING(
         #if B_INCINERATE_GEMS >= GEN_6
-            "Membakar item tertentu,\n"
+            "Burns up certain items,\n"
         #else
-            "Membakar Berry,\n"
+            "Burns up Berries,\n"
         #endif
-            "membuatnya tak bisa dipakai."),
+            "making them unusable."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 60 : 30,
         .type = TYPE_FIRE,
@@ -14133,8 +14133,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Quash"),
         .description = COMPOUND_STRING(
-            "Menekan lawan, membuatnya\n"
-            "bergerak terakhir."),
+            "Suppresses the foe, making\n"
+            "it move last."),
         .effect = EFFECT_QUASH,
         .power = 0,
         .type = TYPE_DARK,
@@ -14159,8 +14159,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Acrobatics"),
         .description = COMPOUND_STRING(
-            "Kerusakan dua kali lipat jika\n"
-            "pengguna tak membawa item."),
+            "Does double damage if the\n"
+            "user has no item."),
         .effect = EFFECT_ACROBATICS,
         .power = 55,
         .type = TYPE_FLYING,
@@ -14181,8 +14181,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Reflect Type"),
         .description = COMPOUND_STRING(
-            "Pengguna mencerminkan tipe\n"
-            "lawan, menyalinnya."),
+            "The user reflects the foe's\n"
+            "type, copying it."),
         .effect = EFFECT_REFLECT_TYPE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -14208,8 +14208,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Retaliate"),
         .description = COMPOUND_STRING(
-            "Serangan yang lebih merusak\n"
-            "jika sekutu pingsan."),
+            "An attack that does more\n"
+            "damage if an ally fainted."),
         .effect = EFFECT_RETALIATE,
         .power = 70,
         .type = TYPE_NORMAL,
@@ -14230,8 +14230,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Final Gambit"),
         .description = COMPOUND_STRING(
-            "Pengguna pingsan untuk merusak\n"
-            "lawan sebesar HP-nya."),
+            "The user faints to damage\n"
+            "the foe equal to its HP."),
         .effect = EFFECT_FINAL_GAMBIT,
         .power = 1,
         .type = TYPE_FIGHTING,
@@ -14254,8 +14254,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bestow"),
         .description = COMPOUND_STRING(
-            "Pengguna memberikan item\n"
-            "pegangannya ke lawan."),
+            "The user gives its held\n"
+            "item to the foe."),
         .effect = EFFECT_BESTOW,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -14284,8 +14284,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Inferno"),
         .description = COMPOUND_STRING(
-            "Kuat dan pasti membakar,\n"
-            "tetapi tak akurat."),
+            "Powerful and sure to inflict\n"
+            "a burn, but inaccurate."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_FIRE,
@@ -14309,8 +14309,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Water Pledge"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan kolom air.\n"
-            "Dapat membuat pelangi."),
+            "Attacks with a column of\n"
+            "water. May make a rainbow."),
         .effect = EFFECT_PLEDGE,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 80 : 50,
         .type = TYPE_WATER,
@@ -14340,8 +14340,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fire Pledge"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan kolom api.\n"
-            "Dapat membakar rumput."),
+            "Attacks with a column of\n"
+            "fire. May burn the grass."),
         .effect = EFFECT_PLEDGE,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 80 : 50,
         .type = TYPE_FIRE,
@@ -14370,8 +14370,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Grass Pledge"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan kolom rumput.\n"
-            "Dapat membuat rawa."),
+            "Attacks with a column of\n"
+            "grass. May create a swamp."),
         .effect = EFFECT_PLEDGE,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 80 : 50,
         .type = TYPE_GRASS,
@@ -14400,8 +14400,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Volt Switch"),
         .description = COMPOUND_STRING(
-            "Menyerang dan bergegas kembali\n"
-            "untuk bertukar Pokémon tim."),
+            "Attacks and rushes back to\n"
+            "switch with a party Pokémon."),
         .effect = EFFECT_HIT_ESCAPE,
         .power = 70,
         .type = TYPE_ELECTRIC,
@@ -14421,8 +14421,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Struggle Bug"),
         .description = COMPOUND_STRING(
-            "Melawan, pengguna menyerang\n"
-            "lawan. Menurunkan Sp. Atk."),
+            "Resisting, the user attacks\n"
+            "the foes. Lowers Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 50 : 30,
         .type = TYPE_BUG,
@@ -14447,8 +14447,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bulldoze"),
         .description = COMPOUND_STRING(
-            "Menginjak tanah dengan keras.\n"
-            "Mengenai semua, menurunkan Speed."),
+            "Stomps down on the ground.\n"
+            "Hits all and lowers Speed."),
         .effect = EFFECT_EARTHQUAKE,
         .power = 60,
         .type = TYPE_GROUND,
@@ -14474,8 +14474,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Frost Breath"),
         .description = COMPOUND_STRING(
-            "Napas dingin ini selalu\n"
-            "menghasilkan serangan kritis."),
+            "This cold breath always\n"
+            "lands a critical hit."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 60 : 40,
         .type = TYPE_ICE,
@@ -14496,8 +14496,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Tail"),
         .description = COMPOUND_STRING(
-            "Memukul lawan pergi untuk\n"
-            "diganti/akhiri pertarungan liar."),
+            "Knocks away foe to switch\n"
+            "it out or end wild battles."),
         .effect = EFFECT_HIT_SWITCH_TARGET,
         .power = 60,
         .type = TYPE_DRAGON,
@@ -14520,8 +14520,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Work Up"),
         .description = COMPOUND_STRING(
-            "Pengguna terpacu semangat.\n"
-            "Menaikkan Attack dan Sp. Atk."),
+            "The user is roused.\n"
+            "Ups Attack and Sp. Atk."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -14550,8 +14550,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Electroweb"),
         .description = COMPOUND_STRING(
-            "Menjerat lawan dengan jaring\n"
-            "listrik. Menurunkan Speed."),
+            "Snares the foes with an\n"
+            "electric net. Lowers Speed."),
         .effect = EFFECT_HIT,
         .power = 55,
         .type = TYPE_ELECTRIC,
@@ -14576,8 +14576,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wild Charge"),
         .description = COMPOUND_STRING(
-            "Serudukan listrik yang juga\n"
-            "melukai pengguna."),
+            "An electrical tackle that\n"
+            "also hurts the user."),
         .effect = EFFECT_RECOIL,
         .power = 90,
         .type = TYPE_ELECTRIC,
@@ -14599,8 +14599,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Drill Run"),
         .description = COMPOUND_STRING(
-            "Memutar tubuh seperti bor.\n"
-            "Peluang serangan kritis tinggi."),
+            "Spins its body like a drill.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_GROUND,
@@ -14622,8 +14622,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dual Chop"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan hantaman brutal\n"
-            "yang mengenai dua kali."),
+            "Attacks with brutal hits\n"
+            "that strike twice."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_DRAGON,
@@ -14645,8 +14645,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Heart Stamp"),
         .description = COMPOUND_STRING(
-            "Pukulan tiba-tiba seusai aksi\n"
-            "imut. Dapat membuat gentar."),
+            "A sudden blow after a cute\n"
+            "act. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_PSYCHIC,
@@ -14671,8 +14671,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Horn Leech"),
         .description = COMPOUND_STRING(
-            "Memakai tanduk untuk menyerap\n"
-            "separuh kerusakan yang diberi."),
+            "Uses horns to drain\n"
+            "half the damage inflicted."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_GRASS,
@@ -14698,8 +14698,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sacred Sword"),
         .description = COMPOUND_STRING(
-            "Perubahan stat lawan tak\n"
-            "memengaruhi kerusakan serangan ini."),
+            "The foe's stat changes don't\n"
+            "affect this attack's damage."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_FIGHTING,
@@ -14722,8 +14722,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Razor Shell"),
         .description = COMPOUND_STRING(
-            "Merobek lawan dengan cangkang\n"
-            "tajam. Dapat menurunkan Defense."),
+            "Tears at the foe with sharp\n"
+            "shells. May lower Defense."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_WATER,
@@ -14750,8 +14750,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Heat Crash"),
         .description = COMPOUND_STRING(
-            "Makin pengguna lebih berat\n"
-            "dari lawan, makin kuat."),
+            "Greater power the more the\n"
+            "user outweighs the foe."),
         .effect = EFFECT_HEAT_CRASH,
         .power = 1,
         .type = TYPE_FIRE,
@@ -14773,8 +14773,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Leaf Tornado"),
         .description = COMPOUND_STRING(
-            "Mengelilingi lawan dengan daun\n"
-            "untuk merusak dan potong accuracy."),
+            "Circles the foe with leaves\n"
+            "to damage and cut accuracy."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_GRASS,
@@ -14799,8 +14799,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Steamroller"),
         .description = COMPOUND_STRING(
-            "Menghancurkan lawan dengan\n"
-            "tubuhnya. Dapat membuat gentar."),
+            "Crushes the foe with its\n"
+            "body. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_BUG,
@@ -14826,8 +14826,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Cotton Guard"),
         .description = COMPOUND_STRING(
-            "Membalut tubuh dengan kapas.\n"
-            "Menaikkan Defense dengan drastis."),
+            "Wraps its body in cotton.\n"
+            "Drastically raises Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_GRASS,
@@ -14855,8 +14855,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Night Daze"),
         .description = COMPOUND_STRING(
-            "Melepas gelombang kejut hitam\n"
-            "pekat. Dapat menurunkan accuracy."),
+            "Looses a pitch-black shock\n"
+            "wave. May lower accuracy."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 90 : 85,
         .type = TYPE_DARK,
@@ -14881,8 +14881,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psystrike"),
         .description = COMPOUND_STRING(
-            "Gelombang psikis aneh yang\n"
-            "memberi kerusakan fisik."),
+            "An odd psychic wave that\n"
+            "deals physical damage."),
         .effect = EFFECT_PSYSHOCK,
         .power = 100,
         .type = TYPE_PSYCHIC,
@@ -14902,8 +14902,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tail Slap"),
         .description = COMPOUND_STRING(
-            "Memukul lawan dengan ekornya\n"
-            "2 sampai 5 kali."),
+            "Strikes the foe with its\n"
+            "tail 2 to 5 times."),
         .effect = EFFECT_HIT,
         .power = 25,
         .type = TYPE_NORMAL,
@@ -14925,8 +14925,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hurricane"),
         .description = COMPOUND_STRING(
-            "Menjebak lawan dalam angin\n"
-            "dahsyat. Dapat membingungkan."),
+            "Traps the foe in a fierce\n"
+            "wind. May cause confusion."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 110 : 120,
         .type = TYPE_FLYING,
@@ -14954,8 +14954,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Head Charge"),
         .description = COMPOUND_STRING(
-            "Serudukan memakai bulu pelindung.\n"
-            "Melukai pengguna sedikit."),
+            "A charge using guard hair.\n"
+            "It hurts the user a little."),
         .effect = EFFECT_RECOIL,
         .power = 120,
         .type = TYPE_NORMAL,
@@ -14977,8 +14977,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Gear Grind"),
         .description = COMPOUND_STRING(
-            "Melempar dua roda baja\n"
-            "yang mengenai dua kali."),
+            "Throws two steel gears\n"
+            "that strike twice."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 60 : 50,
         .type = TYPE_STEEL,
@@ -15001,8 +15001,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Searing Shot"),
         .description = COMPOUND_STRING(
-            "Membakar semua yang lain\n"
-            "dengan api merah. Dapat membakar."),
+            "Torches all others with\n"
+            "scarlet flames. May burn."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_FIRE,
@@ -15027,8 +15027,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Techno Blast"),
         .description = COMPOUND_STRING(
-            "Tipenya berubah sesuai\n"
-            "jenis Drive yang dipegang."),
+            "The type varies with the\n"
+            "kind of Drive held."),
         .effect = EFFECT_CHANGE_TYPE_ON_ITEM,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 120 : 85,
         .type = TYPE_NORMAL,
@@ -15050,8 +15050,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Relic Song"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan lagu kuno.\n"
-            "Dapat menidurkan."),
+            "Attacks with an ancient\n"
+            "song. May induce sleep."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_NORMAL,
@@ -15079,8 +15079,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Secret Sword"),
         .description = COMPOUND_STRING(
-            "Memotong dengan tanduk panjang\n"
-            "yang memberi kerusakan fisik."),
+            "Cuts with a long horn that\n"
+            "does physical damage."),
         .effect = EFFECT_PSYSHOCK,
         .power = 85,
         .type = TYPE_FIGHTING,
@@ -15102,8 +15102,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Glaciate"),
         .description = COMPOUND_STRING(
-            "Meniup udara sangat dingin ke\n"
-            "lawan. Menurunkan Speed mereka."),
+            "Blows very cold air at the\n"
+            "foes. It lowers their Speed."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_ICE,
@@ -15128,8 +15128,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bolt Strike"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan banyak petir.\n"
-            "Dapat melumpuhkan."),
+            "Strikes with a great amount\n"
+            "of lightning. May paralyze."),
         .effect = EFFECT_HIT,
         .power = 130,
         .type = TYPE_ELECTRIC,
@@ -15154,8 +15154,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Blue Flare"),
         .description = COMPOUND_STRING(
-            "Menelan lawan dalam api biru.\n"
-            "Dapat membakar."),
+            "Engulfs the foe in a blue\n"
+            "flame. May inflict a burn."),
         .effect = EFFECT_HIT,
         .power = 130,
         .type = TYPE_FIRE,
@@ -15179,8 +15179,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fiery Dance"),
         .description = COMPOUND_STRING(
-            "Menari berselubung api.\n"
-            "Dapat menaikkan Sp. Atk."),
+            "Dances cloaked in flames.\n"
+            "May raise Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_FIRE,
@@ -15207,8 +15207,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Freeze Shock"),
         .description = COMPOUND_STRING(
-            "Jurus 2 giliran kuat yang\n"
-            "dapat melumpuhkan lawan."),
+            "A powerful 2-turn move that\n"
+            "may paralyze the foe."),
         .effect = EFFECT_TWO_TURNS_ATTACK,
         .power = 140,
         .type = TYPE_ICE,
@@ -15236,8 +15236,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ice Burn"),
         .description = COMPOUND_STRING(
-            "Jurus 2 giliran kuat yang\n"
-            "dapat membakar lawan."),
+            "A powerful 2-turn move that\n"
+            "may inflict a burn."),
         .effect = EFFECT_TWO_TURNS_ATTACK,
         .power = 140,
         .type = TYPE_ICE,
@@ -15265,8 +15265,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Snarl"),
         .description = COMPOUND_STRING(
-            "Berteriak dan mengamuk ke lawan,\n"
-            "menurunkan Sp. Atk-nya."),
+            "Yells and rants at the foe\n"
+            "lowering its Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 55,
         .type = TYPE_DARK,
@@ -15294,8 +15294,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Icicle Crash"),
         .description = COMPOUND_STRING(
-            "Menjatuhkan es besar ke lawan.\n"
-            "Dapat membuat gentar."),
+            "Drops large icicles on the\n"
+            "foe. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_ICE,
@@ -15319,8 +15319,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("V-create"),
         .description = COMPOUND_STRING(
-            "Sangat kuat, tetapi menurunkan\n"
-            "Defense, Sp. Def, dan Speed."),
+            "Very powerful, but lowers\n"
+            "Defense, Sp. Def and Speed."),
         .effect = EFFECT_HIT,
         .power = 180,
         .type = TYPE_FIRE,
@@ -15350,8 +15350,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fusion Flare"),
         .description = COMPOUND_STRING(
-            "Memanggil bola api. Bekerja\n"
-            "baik dengan petir."),
+            "Summons a fireball. Works\n"
+            "well with a thunderbolt."),
         .effect = EFFECT_FUSION_COMBO,
         .power = 100,
         .type = TYPE_FIRE,
@@ -15372,8 +15372,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fusion Bolt"),
         .description = COMPOUND_STRING(
-            "Memanggil petir.\n"
-            "Bekerja baik dengan bola api."),
+            "Summons a thunderbolt.\n"
+            "Works well with a fireball."),
         .effect = EFFECT_FUSION_COMBO,
         .power = 100,
         .type = TYPE_ELECTRIC,
@@ -15393,8 +15393,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flying Press"),
         .description = COMPOUND_STRING(
-            "Serangan ini memberi kerusakan\n"
-            "tipe Fighting dan Flying."),
+            "This attack does Fighting-\n"
+            "and Flying-type damage."),
         .effect = EFFECT_TWO_TYPED_MOVE,
         .power = B_UPDATED_MOVE_DATA >= GEN_7 ? 100 : 80,
         .type = TYPE_FIGHTING,
@@ -15420,8 +15420,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mat Block"),
         .description = COMPOUND_STRING(
-            "Menghindari jurus merusak.\n"
-            "Hanya bekerja di giliran ke-1."),
+            "Evades damaging moves.\n"
+            "Only works on 1st turn."),
         .effect = EFFECT_MAT_BLOCK,
         .power = 0,
         .type = TYPE_FIGHTING,
@@ -15453,8 +15453,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Belch"),
         .description = COMPOUND_STRING(
-            "Mengeluarkan sendawa keras.\n"
-            "Harus makan Berry untuk memakai."),
+            "Lets out a loud belch.\n"
+            "Must eat a Berry to use it."),
         .effect = EFFECT_BELCH,
         .power = 120,
         .type = TYPE_POISON,
@@ -15482,8 +15482,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rototiller"),
         .description = COMPOUND_STRING(
-            "Menaikkan Attack dan Sp. Atk\n"
-            "Pokémon tipe Grass."),
+            "Ups the Attack and Sp. Atk\n"
+            "of Grass-type Pokémon."),
         .effect = EFFECT_ROTOTILLER,
         .power = 0,
         .type = TYPE_GROUND,
@@ -15513,8 +15513,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sticky Web"),
         .description = COMPOUND_STRING(
-            "Merajut jaring lengket yang\n"
-            "memperlambat lawan yang masuk."),
+            "Weaves a sticky net that\n"
+            "slows foes switching in."),
         .effect = EFFECT_STICKY_WEB,
         .power = 0,
         .type = TYPE_BUG,
@@ -15542,11 +15542,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fell Stinger"),
         .description = COMPOUND_STRING(
-            "Jika lawan KO, Attack\n"
+            "If the foe is KO'd, Attack\n"
         #if B_FELL_STINGER_STAT_RAISE >= GEN_7
-            "naik dengan drastis."),
+            "is drastically raised."),
         #else
-            "naik dengan tajam."),
+            "is sharply raised."),
         #endif
         .effect = EFFECT_FELL_STINGER,
         .power = B_UPDATED_MOVE_DATA >= GEN_7 ? 50 : 30,
@@ -15568,8 +15568,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Phantom Force"),
         .description = COMPOUND_STRING(
-            "Menghilang, lalu menyerang\n"
-            "giliran depan. Abaikan perlindungan."),
+            "Vanishes, then strikes next\n"
+            "turn. Ignores protection."),
         .effect = EFFECT_SEMI_INVULNERABLE,
         .power = 90,
         .type = TYPE_GHOST,
@@ -15600,8 +15600,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Trick-or-Treat"),
         .description = COMPOUND_STRING(
-            "Pergi meminta permen,\n"
-            "menambah tipe Ghost ke lawan."),
+            "Goes trick-or-treating,\n"
+            "adding Ghost type to foe."),
         .effect = EFFECT_THIRD_TYPE,
         .power = 0,
         .type = TYPE_GHOST,
@@ -15628,8 +15628,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Noble Roar"),
         .description = COMPOUND_STRING(
-            "Mengintimidasi lawan untuk\n"
-            "memotong Attack dan Sp. Atk."),
+            "Intimidates the foe, to cut\n"
+            "Attack and Sp. Atk."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -15658,8 +15658,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ion Deluge"),
         .description = COMPOUND_STRING(
-            "Mengelektrikkan jurus tipe\n"
-            "Normal dengan atom bermuatan."),
+            "Electrifies Normal-type\n"
+            "moves with charged atoms."),
         .effect = EFFECT_ION_DELUGE,
         .power = 0,
         .type = TYPE_ELECTRIC,
@@ -15685,8 +15685,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Parabolic Charge"),
         .description = COMPOUND_STRING(
-            "Merusak semua yang lain dan\n"
-            "memulihkan separuhnya."),
+            "Damages all others and\n"
+            "restores by half of it."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_7 ? 65 : 50,
         .type = TYPE_ELECTRIC,
@@ -15711,8 +15711,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Forest's Curse"),
         .description = COMPOUND_STRING(
-            "Mengutuk lawan, menambah\n"
-            "tipe Grass padanya."),
+            "Puts a curse on the foe,\n"
+            "adding the Grass type."),
         .effect = EFFECT_THIRD_TYPE,
         .power = 0,
         .type = TYPE_GRASS,
@@ -15739,8 +15739,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Petal Blizzard"),
         .description = COMPOUND_STRING(
-            "Membangkitkan badai kelopak\n"
-            "dahsyat untuk menyerang semua."),
+            "Stirs up a violent storm\n"
+            "of petals to attack all."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_GRASS,
@@ -15762,16 +15762,16 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Freeze-Dry"),
         #if B_UPDATED_MOVE_DATA < GEN_CHAMPIONS
         .description = COMPOUND_STRING(
-            "Sangat efektif pada tipe\n"
+            "Super effective on Water-\n"
             #if B_USE_FROSTBITE == TRUE
-                "Water. Dapat memberi radang dingin."),
+                "types. May cause frostbite."),
             #else
-                "Water. Dapat membekukan."),
+                "types. May cause freezing."),
             #endif
         #else
         .description = COMPOUND_STRING(
-            "Sangat efektif pada tipe\n"
-            "Water."),
+            "Super effective on Water-\n"
+            "types."),
         #endif
         .effect = EFFECT_SUPER_EFFECTIVE_ON_ARG,
         .power = 70,
@@ -15799,8 +15799,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Disarming Voice"),
         .description = COMPOUND_STRING(
-            "Mengeluarkan tangisan menawan\n"
-            "yang tak bisa dihindari."),
+            "Lets out a charming cry\n"
+            "that cannot be evaded."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_FAIRY,
@@ -15822,8 +15822,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Parting Shot"),
         .description = COMPOUND_STRING(
-            "Menurunkan Attack dan Sp. Atk\n"
-            "lawan, lalu bertukar keluar."),
+            "Lowers the foe's Attack and\n"
+            "Sp. Atk, then switches out."),
         .effect = EFFECT_PARTING_SHOT,
         .power = 0,
         .type = TYPE_DARK,
@@ -15852,8 +15852,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Topsy-Turvy"),
         .description = COMPOUND_STRING(
-            "Menukar semua perubahan stat\n"
-            "yang memengaruhi target."),
+            "Swaps all stat changes that\n"
+            "affect the target."),
         .effect = EFFECT_TOPSY_TURVY,
         .power = 0,
         .type = TYPE_DARK,
@@ -15878,8 +15878,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Draining Kiss"),
         .description = COMPOUND_STRING(
-            "Ciuman yang mencuri lebih dari\n"
-            "separuh kerusakan yang diberi."),
+            "A kiss that steals over\n"
+            "half the damage inflicted."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_FAIRY,
@@ -15905,8 +15905,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Crafty Shield"),
         .description = COMPOUND_STRING(
-            "Menghindari jurus status\n"
-            "selama satu giliran."),
+            "Evades status moves for\n"
+            "one turn."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_FAIRY,
@@ -15934,8 +15934,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flower Shield"),
         .description = COMPOUND_STRING(
-            "Menaikkan Defense Pokémon\n"
-            "tipe Grass."),
+            "Raises the Defense of\n"
+            "Grass-type Pokémon."),
         .effect = EFFECT_FLOWER_SHIELD,
         .power = 0,
         .type = TYPE_FAIRY,
@@ -15963,8 +15963,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Grassy Terrain"),
         .description = COMPOUND_STRING(
-            "Tanah jadi rumput selama\n"
-            "5 giliran. Memulihkan HP."),
+            "The ground turns to grass\n"
+            "for 5 turns. Restores HP."),
         .effect = EFFECT_TERRAIN,
         .power = 0,
         .type = TYPE_GRASS,
@@ -15992,8 +15992,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Misty Terrain"),
         .description = COMPOUND_STRING(
-            "Menutupi tanah dengan kabut\n"
-            "selama 5 giliran. Blokir status."),
+            "Covers the ground with mist\n"
+            "for 5 turns. Blocks status."),
         .effect = EFFECT_TERRAIN,
         .power = 0,
         .type = TYPE_FAIRY,
@@ -16021,8 +16021,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Electrify"),
         .description = COMPOUND_STRING(
-            "Mengelektrikkan lawan, membuat\n"
-            "jurus berikutnya tipe Electric."),
+            "Electrifies the foe, making\n"
+            "its next move Electric-type."),
         .effect = EFFECT_ELECTRIFY,
         .power = 0,
         .type = TYPE_ELECTRIC,
@@ -16046,8 +16046,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Play Rough"),
         .description = COMPOUND_STRING(
-            "Bermain kasar dengan lawan.\n"
-            "Dapat menurunkan Attack."),
+            "Plays rough with the foe.\n"
+            "May lower Attack."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_FAIRY,
@@ -16073,8 +16073,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fairy Wind"),
         .description = COMPOUND_STRING(
-            "Membangkitkan angin peri\n"
-            "untuk menyerang lawan."),
+            "Stirs up a fairy wind to\n"
+            "strike the foe."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_FAIRY,
@@ -16095,8 +16095,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Moonblast"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan kekuatan\n"
-            "bulan. Dapat menurunkan Sp. Atk."),
+            "Attacks with the power of\n"
+            "the moon. May lower Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 95,
         .type = TYPE_FAIRY,
@@ -16121,8 +16121,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Boomburst"),
         .description = COMPOUND_STRING(
-            "Menyerang semuanya dengan\n"
-            "gelombang suara merusak."),
+            "Attacks everything with a\n"
+            "destructive sound wave."),
         .effect = EFFECT_HIT,
         .power = 140,
         .type = TYPE_NORMAL,
@@ -16144,8 +16144,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fairy Lock"),
         .description = COMPOUND_STRING(
-            "Mengunci medan pertarungan,\n"
-            "mencegah kabur giliran depan."),
+            "Locks down the battlefield\n"
+            "preventing escape next turn."),
         .effect = EFFECT_FAIRY_LOCK,
         .power = 0,
         .type = TYPE_FAIRY,
@@ -16172,11 +16172,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("King's Shield"),
         .description = COMPOUND_STRING(
         #if B_KINGS_SHIELD_LOWER_ATK >= GEN_8
-            "Menghindari kerusakan dan\n"
+            "Evades damage and\n"
         #else
-            "Menghindari kerusakan dan\n"
+            "Evades damage and harshly\n"
         #endif
-            "turunkan Attack parah saat kontak."),
+            "lowers Attack on contact."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_STEEL,
@@ -16207,8 +16207,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Play Nice"),
         .description = COMPOUND_STRING(
-            "Berteman dengan lawan, menurunkan\n"
-            "Attack-nya tanpa gagal."),
+            "Befriend the foe, lowering\n"
+            "its Attack without fail."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -16236,8 +16236,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Confide"),
         .description = COMPOUND_STRING(
-            "Berbagi rahasia dengan lawan,\n"
-            "menurunkan Sp. Atk."),
+            "Shares a secret with the\n"
+            "foe, lowering Sp. Atk."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -16266,8 +16266,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Diamond Storm"),
         .description = COMPOUND_STRING(
-            "Membangkitkan badai berlian.\n"
-            "Dapat menaikkan Defense."),
+            "Whips up a storm of\n"
+            "diamonds. May up Defense."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_ROCK,
@@ -16294,8 +16294,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Steam Eruption"),
         .description = COMPOUND_STRING(
-            "Merendam lawan dalam uap\n"
-            "panas. Dapat membakar."),
+            "Immerses the foe in heated\n"
+            "steam. May inflict a burn."),
         .effect = EFFECT_HIT,
         .power = 110,
         .type = TYPE_WATER,
@@ -16321,8 +16321,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hyperspace Hole"),
         .description = COMPOUND_STRING(
-            "Memakai lubang hyperspace untuk\n"
-            "menyerang. Abaikan perlindungan."),
+            "Uses a hyperspace hole to\n"
+            "attack. Ignores protection."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_PSYCHIC,
@@ -16349,8 +16349,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Water Shuriken"),
         .description = COMPOUND_STRING(
-            "Mengenai 2-5 kali dengan bintang\n"
-            "lempar. Selalu bergerak dulu."),
+            "Hits 2-5 times with throwing\n"
+            "stars. Always goes first."),
         .effect = EFFECT_SPECIES_POWER_OVERRIDE,
         .power = 15,
         .type = TYPE_WATER,
@@ -16376,8 +16376,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mystical Fire"),
         .description = COMPOUND_STRING(
-            "Mengembuskan api khusus panas.\n"
-            "Menurunkan Sp. Atk."),
+            "Breathes a special, hot\n"
+            "fire. Lowers Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_7 ? 75 : 65,
         .type = TYPE_FIRE,
@@ -16402,8 +16402,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spiky Shield"),
         .description = COMPOUND_STRING(
-            "Menghindari serangan, dan\n"
-            "merusak lawan jika terkena."),
+            "Evades attack, and damages\n"
+            "the foe if struck."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_GRASS,
@@ -16433,8 +16433,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aromatic Mist"),
         .description = COMPOUND_STRING(
-            "Menaikkan Sp. Def Pokémon\n"
-            "pasangan."),
+            "Raises the Sp. Def of a\n"
+            "partner Pokémon."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_FAIRY,
@@ -16462,8 +16462,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Eerie Impulse"),
         .description = COMPOUND_STRING(
-            "Memaparkan lawan ke denyut\n"
-            "yang memotong Sp. Atk parah."),
+            "Exposes the foe to a pulse\n"
+            "that harshly cuts Sp. Atk."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_ELECTRIC,
@@ -16489,8 +16489,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Venom Drench"),
         .description = COMPOUND_STRING(
-            "Menurunkan Attack, Sp. Atk,\n"
-            "dan Speed lawan teracuni."),
+            "Lowers the Attack, Sp. Atk\n"
+            "and Speed of poisoned foes."),
         .effect = EFFECT_STAT_CHANGE_ON_STATUS,
         .power = 0,
         .type = TYPE_POISON,
@@ -16519,8 +16519,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Powder"),
         .description = COMPOUND_STRING(
-            "Merusak lawan jika memakai\n"
-            "jurus tipe Fire."),
+            "Damages the foe if it uses\n"
+            "a Fire-type move."),
         .effect = EFFECT_POWDER,
         .power = 0,
         .type = TYPE_BUG,
@@ -16546,8 +16546,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Geomancy"),
         .description = COMPOUND_STRING(
-            "Menaikkan Sp. Atk, Sp. Def, dan\n"
-            "Speed pada giliran ke-2."),
+            "Raises Sp. Atk, Sp. Def and\n"
+            "Speed on the 2nd turn."),
         .effect = EFFECT_GEOMANCY,
         .power = 0,
         .type = TYPE_FAIRY,
@@ -16578,8 +16578,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Magnetic Flux"),
         .description = COMPOUND_STRING(
-            "Menaikkan pertahanan mereka\n"
-            "yang ber-Plus atau Minus."),
+            "Raises the defenses of\n"
+            "those with Plus or Minus."),
         .effect = EFFECT_STAT_CHANGE_MAGNETIC,
         .power = 0,
         .type = TYPE_ELECTRIC,
@@ -16609,8 +16609,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Happy Hour"),
         .description = COMPOUND_STRING(
-            "Menggandakan jumlah Prize\n"
-            "Money yang diterima."),
+            "Doubles the amount of\n"
+            "Prize Money received."),
         .effect = EFFECT_HAPPY_HOUR,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -16636,8 +16636,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Electric Terrain"),
         .description = COMPOUND_STRING(
-            "Mengelektrikkan tanah selama\n"
-            "5 giliran. Mencegah tidur."),
+            "Electrifies the ground for\n"
+            "5 turns. Prevents sleep."),
         .effect = EFFECT_TERRAIN,
         .power = 0,
         .type = TYPE_ELECTRIC,
@@ -16665,8 +16665,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dazzling Gleam"),
         .description = COMPOUND_STRING(
-            "Merusak lawan dengan\n"
-            "memancarkan kilatan terang."),
+            "Damages foes by emitting\n"
+            "a bright flash."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_FAIRY,
@@ -16686,8 +16686,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Celebrate"),
         .description = COMPOUND_STRING(
-            "Mengucapkan selamat atas\n"
-            "hari istimewa."),
+            "Congratulates you on your\n"
+            "special day."),
         .effect = EFFECT_CELEBRATE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -16719,8 +16719,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hold Hands"),
         .description = COMPOUND_STRING(
-            "Pengguna dan sekutu bergandeng\n"
-            "tangan, membuat mereka senang."),
+            "The user and ally hold hands\n"
+            "making them happy."),
         .effect = EFFECT_HOLD_HANDS,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -16749,8 +16749,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Baby-Doll Eyes"),
         .description = COMPOUND_STRING(
-            "Menurunkan Attack lawan\n"
-            "sebelum ia bisa bergerak."),
+            "Lowers the foe's Attack\n"
+            "before it can move."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_FAIRY,
@@ -16776,8 +16776,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Nuzzle"),
         .description = COMPOUND_STRING(
-            "Menggosokkan pipi ke lawan,\n"
-            "melumpuhkannya."),
+            "Rubs its cheeks against\n"
+            "the foe, paralyzing it."),
         .effect = EFFECT_HIT,
         .power = 20,
         .type = TYPE_ELECTRIC,
@@ -16802,8 +16802,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hold Back"),
         .description = COMPOUND_STRING(
-            "Serangan yang menyisakan\n"
-            "lawan dengan minimal 1 HP."),
+            "An attack that leaves the\n"
+            "foe with at least 1 HP."),
         .effect = EFFECT_FALSE_SWIPE,
         .power = 40,
         .type = TYPE_NORMAL,
@@ -16824,8 +16824,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Infestation"),
         .description = COMPOUND_STRING(
-            "Lawan dikerumuni dan\n"
-            "diserang selama "BINDING_TURNS" giliran."),
+            "The foe is infested and\n"
+            "attacked for "BINDING_TURNS" turns."),
         .effect = EFFECT_HIT,
         .power = 20,
         .type = TYPE_BUG,
@@ -16850,8 +16850,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Power-Up Punch"),
         .description = COMPOUND_STRING(
-            "Pukulan keras yang menaikkan\n"
-            "Attack pengguna."),
+            "A hard punch that raises\n"
+            "the user's Attack."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_FIGHTING,
@@ -16879,8 +16879,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Oblivion Wing"),
         .description = COMPOUND_STRING(
-            "Gelombang yang menyerap lebih\n"
-            "dari separuh luka ditimbulkan."),
+            "A wave that absorbs over\n"
+            "half the damage inflicted."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_FLYING,
@@ -16905,8 +16905,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thousand Arrows"),
         .description = COMPOUND_STRING(
-            "Dapat mengenai lawan Flying,\n"
-            "lalu menjatuhkannya ke tanah."),
+            "Can hit a Flying foe, then\n"
+            "knocks it to the ground."),
         .effect = EFFECT_SMACK_DOWN,
         .power = 90,
         .type = TYPE_GROUND,
@@ -16930,8 +16930,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thousand Waves"),
         .description = COMPOUND_STRING(
-            "Yang terkena gelombang tak\n"
-            "bisa lagi melarikan diri."),
+            "Those hit by the wave can\n"
+            "no longer escape."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_GROUND,
@@ -16956,8 +16956,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Land's Wrath"),
         .description = COMPOUND_STRING(
-            "Mengumpulkan energi tanah\n"
-            "untuk menyerang semua lawan."),
+            "Gathers the energy of the\n"
+            "land to attack every foe."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_GROUND,
@@ -16978,8 +16978,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Light Of Ruin"),
         .description = COMPOUND_STRING(
-            "Menembakkan sinar cahaya besar\n"
-            "yang juga melukai pengguna."),
+            "Fires a great beam of light\n"
+            "that also hurts the user."),
         .effect = EFFECT_RECOIL,
         .power = 140,
         .type = TYPE_FAIRY,
@@ -17001,8 +17001,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Origin Pulse"),
         .description = COMPOUND_STRING(
-            "Sinar cahaya biru menyala\n"
-            "menghantam kedua lawan."),
+            "Beams of glowing blue light\n"
+            "blast both foes."),
         .effect = EFFECT_HIT,
         .power = 110,
         .type = TYPE_WATER,
@@ -17024,8 +17024,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Precipice Blades"),
         .description = COMPOUND_STRING(
-            "Bilah batu menakutkan\n"
-            "menyerang kedua lawan."),
+            "Fearsome blades of stone\n"
+            "attack both foes."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_GROUND,
@@ -17047,8 +17047,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Ascent"),
         .description = COMPOUND_STRING(
-            "Menukik dari langit. Ini\n"
-            "menurunkan pertahanan pengguna."),
+            "Drops out of the sky. This\n"
+            "lowers the user's defenses."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_FLYING,
@@ -17076,8 +17076,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hyperspace Fury"),
         .description = COMPOUND_STRING(
-            "Mengabaikan perlindungan, tapi\n"
-            "menurunkan Defense pengguna."),
+            "Ignores protection, but\n"
+            "lowers the user's Defense."),
         .effect = EFFECT_HYPERSPACE_FURY,
         .power = 100,
         .type = TYPE_DARK,
@@ -17110,8 +17110,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shore Up"),
         .description = COMPOUND_STRING(
-            "Memulihkan HP pengguna.\n"
-            "Lebih banyak saat badai pasir."),
+            "Restores the user's HP.\n"
+            "More HP in a sandstorm."),
         .effect = EFFECT_SHORE_UP,
         .power = 0,
         .type = TYPE_GROUND,
@@ -17140,8 +17140,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("First Impression"),
         .description = COMPOUND_STRING(
-            "Menghantam keras dan duluan.\n"
-            "Hanya berhasil di giliran pertama."),
+            "Hits hard and first.\n"
+            "Only works first turn."),
         .effect = EFFECT_FIRST_TURN_ONLY,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 100 : 90,
         .type = TYPE_BUG,
@@ -17163,8 +17163,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Baneful Bunker"),
         .description = COMPOUND_STRING(
-            "Melindungi pengguna, meracuni\n"
-            "lawan saat bersentuhan."),
+            "Protects user and poisons\n"
+            "foes on contact."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_POISON,
@@ -17194,8 +17194,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spirit Shackle"),
         .description = COMPOUND_STRING(
-            "Setelah terkena, lawan tak\n"
-            "bisa lagi melarikan diri."),
+            "After being hit, a foe can\n"
+            "no longer escape."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 90 : 80,
         .type = TYPE_GHOST,
@@ -17219,8 +17219,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Darkest Lariat"),
         .description = COMPOUND_STRING(
-            "Mengayunkan lengan menyerang.\n"
-            "Mengabaikan perubahan stat."),
+            "Swings the arms to strike\n"
+            "It ignores stat changes."),
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_DARK,
@@ -17242,8 +17242,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sparkling Aria"),
         .description = COMPOUND_STRING(
-            "Bernyanyi dengan gelembung.\n"
-            "Menyembuhkan bakar saat kontak."),
+            "Sings with bubbles. Cures\n"
+            "burns on contact."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_WATER,
@@ -17270,8 +17270,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ice Hammer"),
         .description = COMPOUND_STRING(
-            "Mengayunkan tinju berat.\n"
-            "Menurunkan Speed pengguna."),
+            "Swings with a heavy fist.\n"
+            "Lowers the user's Speed."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_ICE,
@@ -17298,8 +17298,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Floral Healing"),
         .description = COMPOUND_STRING(
-            "Memulihkan HP target.\n"
-            "Lebih banyak di Grassy Terrain."),
+            "Restores the target's HP.\n"
+            "More HP on Grassy Terrain."),
         .effect = EFFECT_HEAL_PULSE,
         .power = 0,
         .type = TYPE_FAIRY,
@@ -17327,8 +17327,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("High Horsepower"),
         .description = COMPOUND_STRING(
-            "Menghantam lawan dengan keras\n"
-            "memakai seluruh tubuhnya."),
+            "Slams hard into the foe with\n"
+            "its entire body."),
         .effect = EFFECT_HIT,
         .power = 95,
         .type = TYPE_GROUND,
@@ -17349,8 +17349,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Strength Sap"),
         .description = COMPOUND_STRING(
-            "Memulihkan HP setara Attack\n"
-            "lawan dan menurunkannya."),
+            "Restores HP equal to the\n"
+            "foe's Attack and lowers it."),
         .effect = EFFECT_STRENGTH_SAP,
         .power = 0,
         .type = TYPE_GRASS,
@@ -17377,8 +17377,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Solar Blade"),
         .description = COMPOUND_STRING(
-            "Mengisi daya giliran pertama,\n"
-            "lalu menebas bilah cahaya."),
+            "Charges first turn, then\n"
+            "chops with a blade of light."),
         .effect = EFFECT_SOLAR_BEAM,
         .power = 125,
         .type = TYPE_GRASS,
@@ -17403,8 +17403,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Leafage"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan hujan\n"
-            "daun-daun kecil."),
+            "Attacks with a flurry of\n"
+            "small leaves."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_GRASS,
@@ -17424,8 +17424,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spotlight"),
         .description = COMPOUND_STRING(
-            "Membuat lawan menyerang\n"
-            "Pokémon yang disorot."),
+            "Makes the foe attack the\n"
+            "spotlighted Pokémon."),
         .effect = EFFECT_FOLLOW_ME,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -17454,8 +17454,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Toxic Thread"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan benang yang\n"
-            "meracuni dan menurunkan Speed."),
+            "Attacks with a thread that\n"
+            "poisons and lowers Speed."),
         .effect = EFFECT_TOXIC_THREAD,
         .power = 0,
         .type = TYPE_POISON,
@@ -17481,8 +17481,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Laser Focus"),
         .description = COMPOUND_STRING(
-            "Memastikan jurus berikutnya\n"
-            "adalah serangan kritis."),
+            "Guarantees the next move\n"
+            "will be a critical hit."),
         .effect = EFFECT_LASER_FOCUS,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -17509,8 +17509,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Gear Up"),
         .description = COMPOUND_STRING(
-            "Menaikkan Attack dan Sp. Atk\n"
-            "pemilik Plus atau Minus."),
+            "Raises the offenses of\n"
+            "those with Plus or Minus."),
         .effect = EFFECT_STAT_CHANGE_MAGNETIC,
         .power = 0,
         .type = TYPE_STEEL,
@@ -17540,8 +17540,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Throat Chop"),
         .description = COMPOUND_STRING(
-            "Menebas tenggorokan, hentikan\n"
-            "jurus suara selama 2 giliran."),
+            "Chops the throat to disable\n"
+            "sound moves for 2 turns."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_DARK,
@@ -17566,8 +17566,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pollen Puff"),
         .description = COMPOUND_STRING(
-            "Meledak pada lawan, tapi\n"
-            "memulihkan HP sekutu."),
+            "Explodes on a foe, but\n"
+            "restores ally's HP."),
         .effect = EFFECT_HIT_ENEMY_HEAL_ALLY,
         .power = 90,
         .type = TYPE_BUG,
@@ -17592,8 +17592,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Anchor Shot"),
         .description = COMPOUND_STRING(
-            "Mencekik lawan dengan rantai.\n"
-            "Lawan tak bisa melarikan diri."),
+            "Strangles the foe with a\n"
+            "chain. The foe can't escape."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 90 : 80,
         .type = TYPE_STEEL,
@@ -17618,8 +17618,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psychic Terrain"),
         .description = COMPOUND_STRING(
-            "Tanah menjadi aneh selama\n"
-            "5 giliran. Memblokir prioritas."),
+            "The ground turns weird for\n"
+            "5 turns. Blocks priority."),
         .effect = EFFECT_TERRAIN,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -17647,8 +17647,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lunge"),
         .description = COMPOUND_STRING(
-            "Menerjang lawan untuk\n"
-            "menurunkan stat Attack-nya."),
+            "Lunges at the foe to lower\n"
+            "its Attack stat."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_BUG,
@@ -17674,8 +17674,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fire Lash"),
         .description = COMPOUND_STRING(
-            "Mencambuk lawan dengan api,\n"
-            "menurunkan Defense-nya."),
+            "Whips the foe with fire\n"
+            "lowering its Defense."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 90 : 80,
         .type = TYPE_FIRE,
@@ -17701,8 +17701,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Power Trip"),
         .description = COMPOUND_STRING(
-            "Makin besar kekuatannya jika\n"
-            "stat pengguna makin naik."),
+            "Greater power the more the\n"
+            "user's stats are raised."),
         .effect = EFFECT_STORED_POWER,
         .power = 20,
         .type = TYPE_DARK,
@@ -17723,8 +17723,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Burn Up"),
         .description = COMPOUND_STRING(
-            "Membakar habis pengguna,\n"
-            "menghilangkan tipe Fire."),
+            "Burns out the user fully\n"
+            "removing the Fire type."),
         .effect = EFFECT_FAIL_IF_NOT_ARG_TYPE,
         .power = 130,
         .type = TYPE_FIRE,
@@ -17750,8 +17750,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Speed Swap"),
         .description = COMPOUND_STRING(
-            "Menukar Speed pengguna\n"
-            "dengan Speed target."),
+            "Swaps user's Speed with\n"
+            "the target's."),
         .effect = EFFECT_SPEED_SWAP,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -17776,8 +17776,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Smart Strike"),
         .description = COMPOUND_STRING(
-            "Menghantam dengan tanduk\n"
-            "akurat yang tak pernah meleset."),
+            "Hits with an accurate\n"
+            "horn that never misses."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_STEEL,
@@ -17798,8 +17798,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Purify"),
         .description = COMPOUND_STRING(
-            "Menyembuhkan status lawan\n"
-            "untuk memulihkan HP."),
+            "Cures the foe's status\n"
+            "to restore HP."),
         .effect = EFFECT_PURIFY,
         .power = 0,
         .type = TYPE_POISON,
@@ -17827,8 +17827,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Revelation Dance"),
         .description = COMPOUND_STRING(
-            "Menari dengan kekuatan mistis.\n"
-            "Sesuai tipe pertama pengguna."),
+            "Dances with mystical power.\n"
+            "Matches user's first type."),
         .effect = EFFECT_REVELATION_DANCE,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 100 : 90,
         .type = TYPE_NORMAL,
@@ -17849,8 +17849,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Core Enforcer"),
         .description = COMPOUND_STRING(
-            "Menghantam dengan sinar yang\n"
-            "meniadakan Ability lawan."),
+            "Hits with a ray that\n"
+            "nullifies the foe's Ability."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_DRAGON,
@@ -17874,8 +17874,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Trop Kick"),
         .description = COMPOUND_STRING(
-            "Tendangan hebat dari daerah\n"
-            "tropis. Menurunkan Attack."),
+            "An intense kick from the\n"
+            "tropics. Lowers Attack."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 85 : 70,
         .type = TYPE_GRASS,
@@ -17901,8 +17901,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Instruct"),
         .description = COMPOUND_STRING(
-            "Memerintahkan target memakai\n"
-            "jurus terakhirnya lagi."),
+            "Orders the target to use\n"
+            "its last move again."),
         .effect = EFFECT_INSTRUCT,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -17930,8 +17930,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Beak Blast"),
         .description = COMPOUND_STRING(
-            "Memanaskan paruh, menyerang\n"
-            "terakhir, bakar lawan saat kontak."),
+            "Heats beak to attack last.\n"
+            "Burns foe on contact."),
         .effect = EFFECT_BEAK_BLAST,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 120 : 100,
         .type = TYPE_FLYING,
@@ -17959,8 +17959,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Clanging Scales"),
         .description = COMPOUND_STRING(
-            "Membuat suara besar untuk\n"
-            "menyerang, tapi Defense turun."),
+            "Makes a huge noise to\n"
+            "attack, but lowers Defense."),
         .effect = EFFECT_HIT,
         .power = 110,
         .type = TYPE_DRAGON,
@@ -17987,8 +17987,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Hammer"),
         .description = COMPOUND_STRING(
-            "Mengayunkan seluruh tubuh\n"
-            "seperti palu untuk melukai."),
+            "Swings its whole body\n"
+            "like a hammer to damage."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 100 : 90,
         .type = TYPE_DRAGON,
@@ -18009,8 +18009,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Brutal Swing"),
         .description = COMPOUND_STRING(
-            "Mengayun liar ke sekeliling\n"
-            "untuk melukai semua di dekatnya."),
+            "Violently swings around\n"
+            "to hurt everyone nearby."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_DARK,
@@ -18032,14 +18032,14 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Aurora Veil"),
         .description = COMPOUND_STRING(
         #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Melemahkan semua serangan, tapi\n"
-            "hanya bisa dipakai saat salju."),
+            "Weakens all attacks, but\n"
+            "only usable with snow."),
         #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_BOTH
-            "Melemahkan semua serangan jika\n"
-            "dipakai saat hujan es/salju."),
+            "Weakens all attacks if\n"
+            "used in hail or snow."),
         #else
-            "Melemahkan semua serangan, tapi\n"
-            "hanya bisa dipakai saat hujan es."),
+            "Weakens all attacks, but\n"
+            "only usable with hail."),
         #endif
         .effect = EFFECT_AURORA_VEIL,
         .power = 0,
@@ -18067,8 +18067,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shell Trap"),
         .description = COMPOUND_STRING(
-            "Memasang perangkap cangkang\n"
-            "yang melukai saat kontak."),
+            "Sets a shell trap that\n"
+            "damages on contact."),
         .effect = EFFECT_SHELL_TRAP,
         .power = 150,
         .type = TYPE_FIRE,
@@ -18095,8 +18095,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fleur Cannon"),
         .description = COMPOUND_STRING(
-            "Melepaskan sinar kuat, tapi\n"
-            "menurunkan Sp. Atk dengan parah."),
+            "Unleashes a strong beam,\n"
+            "but harshly lowers Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 130,
         .type = TYPE_FAIRY,
@@ -18122,8 +18122,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psychic Fangs"),
         .description = COMPOUND_STRING(
-            "Menggigit dengan taring psikis.\n"
-            "Menghancurkan semua penghalang."),
+            "Chomps with psychic fangs.\n"
+            "Destroys any barriers."),
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_PSYCHIC,
@@ -18149,8 +18149,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stomping Tantrum"),
         .description = COMPOUND_STRING(
-            "Kekuatan berlipat jika jurus\n"
-            "pengguna sebelumnya gagal."),
+            "Power is doubled if the\n"
+            "user's previous move failed."),
         .effect = EFFECT_STOMPING_TANTRUM,
         .power = 75,
         .type = TYPE_GROUND,
@@ -18172,8 +18172,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shadow Bone"),
         .description = COMPOUND_STRING(
-            "Menghantam tulang berhantu.\n"
-            "Dapat menurunkan Defense."),
+            "Strikes with a haunted\n"
+            "bone. May lower Defense."),
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_GHOST,
@@ -18198,8 +18198,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Accelerock"),
         .description = COMPOUND_STRING(
-            "Menghantam batu berkecepatan\n"
-            "tinggi yang selalu duluan."),
+            "Hits with a high-speed\n"
+            "rock that always goes first."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_ROCK,
@@ -18220,8 +18220,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Liquidation"),
         .description = COMPOUND_STRING(
-            "Menghantam lawan dengan air.\n"
-            "Dapat menurunkan Defense."),
+            "Slams the foe with water.\n"
+            "Can lower Defense."),
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_WATER,
@@ -18247,8 +18247,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Prismatic Laser"),
         .description = COMPOUND_STRING(
-            "Laser berkekuatan tinggi yang\n"
-            "harus isi ulang giliran berikut."),
+            "A high power laser that\n"
+            "forces recharge next turn."),
         .effect = EFFECT_HIT,
         .power = 160,
         .type = TYPE_PSYCHIC,
@@ -18272,8 +18272,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spectral Thief"),
         .description = COMPOUND_STRING(
-            "Mencuri kenaikan stat target,\n"
-            "lalu menyerang."),
+            "Steals the target's stat\n"
+            "boosts, then attacks."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_GHOST,
@@ -18300,8 +18300,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sunsteel Strike"),
         .description = COMPOUND_STRING(
-            "Hantaman bertenaga matahari\n"
-            "yang mengabaikan Ability."),
+            "A sun-fueled strike that\n"
+            "ignores Abilities."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_STEEL,
@@ -18324,8 +18324,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Moongeist Beam"),
         .description = COMPOUND_STRING(
-            "Sinar bertenaga bulan yang\n"
-            "mengabaikan Ability."),
+            "A moon-powered beam that\n"
+            "ignores Abilities."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_GHOST,
@@ -18347,8 +18347,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tearful Look"),
         .description = COMPOUND_STRING(
-            "Pengguna berkaca-kaca,\n"
-            "menurunkan Attack dan Sp. Atk."),
+            "The user tears up, lowering\n"
+            "Attack and Sp. Atk."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -18376,8 +18376,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Zing Zap"),
         .description = COMPOUND_STRING(
-            "Hantaman listrik yang dapat\n"
-            "membuat lawan gentar."),
+            "An electrified impact that\n"
+            "can cause flinching."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_ELECTRIC,
@@ -18402,8 +18402,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Nature's Madness"),
         .description = COMPOUND_STRING(
-            "Memotong separuh HP lawan\n"
-            "dengan kekuatan alam."),
+            "Halves the foe's HP with\n"
+            "the power of nature."),
         .effect = EFFECT_FIXED_PERCENT_DAMAGE,
         .power = 1,
         .type = TYPE_FAIRY,
@@ -18425,8 +18425,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Multi-Attack"),
         .description = COMPOUND_STRING(
-            "Serangan yang berubah\n"
-            "sesuai Memories."),
+            "An attack that changes\n"
+            "with Memories."),
         .effect = EFFECT_CHANGE_TYPE_ON_ITEM,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 120 : 90,
         .type = TYPE_NORMAL,
@@ -18448,8 +18448,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mind Blown"),
         .description = COMPOUND_STRING(
-            "Meledakkan kepala pengguna\n"
-            "untuk melukai semua di sekitar."),
+            "It explodes the user's head\n"
+            "to damage everything around."),
         .effect = EFFECT_MAX_HP_50_RECOIL,
         .power = 150,
         .type = TYPE_FIRE,
@@ -18471,8 +18471,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Plasma Fists"),
         .description = COMPOUND_STRING(
-            "Menghantam tinju listrik.\n"
-            "Jurus Normal menjadi Electric."),
+            "Hits with electrical fists.\n"
+            "Normal moves turn Electric."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_ELECTRIC,
@@ -18498,8 +18498,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Photon Geyser"),
         .description = COMPOUND_STRING(
-            "Stat serangan tertinggi pengguna\n"
-            "menentukan kategorinya."),
+            "User's highest attack stat\n"
+            "determines its category."),
         .effect = EFFECT_PHOTON_GEYSER,
         .power = 100,
         .type = TYPE_PSYCHIC,
@@ -18522,11 +18522,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Zippy Zap"),
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA >= GEN_8
-            "Ledakan listrik selalu duluan\n"
-            "dan menaikkan evasiveness."),
+            "Electric bursts always go\n"
+            "first and raise evasion."),
         #else
-            "Ledakan listrik selalu duluan\n"
-            "dan jadi serangan kritis."),
+            "Electric bursts always go\n"
+            "first and land a critical hit."),
         #endif
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 80 : 50,
@@ -18554,8 +18554,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Splishy Splash"),
         .description = COMPOUND_STRING(
-            "Gelombang listrik besar yang\n"
-            "dapat melumpuhkan para lawan."),
+            "A huge electrified wave that\n"
+            "may paralyze the foes."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_WATER,
@@ -18577,8 +18577,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Floaty Fall"),
         .description = COMPOUND_STRING(
-            "Melayang dan menukik miring.\n"
-            "Dapat membuat lawan gentar."),
+            "Floats in air and dives at\n"
+            "angle. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_FLYING,
@@ -18603,8 +18603,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pika Papow"),
         .description = COMPOUND_STRING(
-            "Cinta Pikachu menaikkan\n"
-            "kekuatannya. Tak pernah meleset."),
+            "Pikachu's love increases its\n"
+            "power. It never misses."),
         .effect = EFFECT_RETURN,
         .power = 1,
         .type = TYPE_ELECTRIC,
@@ -18622,11 +18622,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bouncy Bubble"),
         .description = COMPOUND_STRING(
-            "Menembakkan gelembung penyerap\n"
+            "Shoots bubbles that absorb\n"
         #if B_UPDATED_MOVE_DATA >= GEN_8
-            "seluruh kerusakan ditimbulkan."),
+            "all the damage inflicted."),
         #else
-            "separuh kerusakan ditimbulkan."),
+            "half the damage inflicted."),
         #endif
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 60 : 90,
@@ -18650,8 +18650,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Buzzy Buzz"),
         .description = COMPOUND_STRING(
-            "Menembakkan sengatan listrik.\n"
-            "Ini selalu melumpuhkan."),
+            "Shoots a jolt of electricity.\n"
+            "This always paralyzes."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 60 : 90,
         .type = TYPE_ELECTRIC,
@@ -18672,8 +18672,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sizzly Slide"),
         .description = COMPOUND_STRING(
-            "Berselimut api dan menerjang.\n"
-            "Ini selalu memberi luka bakar."),
+            "Cloaks in fire and charges.\n"
+            "This always inflicts a burn."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 60 : 90,
         .type = TYPE_FIRE,
@@ -18696,8 +18696,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Glitzy Glow"),
         .description = COMPOUND_STRING(
-            "Kekuatan memasang dinding cahaya\n"
-            "untuk melemahkan jurus spesial."),
+            "Force puts up a wall of light\n"
+            "to weaken special moves."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 80 : 90,
         .type = TYPE_PSYCHIC,
@@ -18719,8 +18719,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Baddy Bad"),
         .description = COMPOUND_STRING(
-            "Bertindak jahat, memasang dinding\n"
-            "untuk melemahkan jurus fisik."),
+            "Acts bad and puts up a wall\n"
+            "to weaken physical moves."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 80 : 90,
         .type = TYPE_DARK,
@@ -18742,8 +18742,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sappy Seed"),
         .description = COMPOUND_STRING(
-            "Batang menyebarkan biji yang\n"
-            "menyerap HP tiap giliran."),
+            "A stalk scatters seeds\n"
+            "that drain HP every turn."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 100 : 90,
         .type = TYPE_GRASS,
@@ -18765,8 +18765,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Freezy Frost"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan kristal.\n"
-            "Menghilangkan semua perubahan stat."),
+            "Attacks with a crystal.\n"
+            "Eliminates all stat changes."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 100 : 90,
         .type = TYPE_ICE,
@@ -18787,8 +18787,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sparkly Swirl"),
         .description = COMPOUND_STRING(
-            "Membungkus lawan dengan pusaran\n"
-            "aroma. Menyembuhkan status tim."),
+            "Wraps foe with a whirlwind of\n"
+            "scent. Heals party's status."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 120 : 90,
         .type = TYPE_FAIRY,
@@ -18810,8 +18810,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Veevee Volley"),
         .description = COMPOUND_STRING(
-            "Cinta Eevee menaikkan\n"
-            "kekuatannya. Tak pernah meleset."),
+            "Eevee's love increases its\n"
+            "power. It never misses."),
         .effect = EFFECT_RETURN,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -18830,8 +18830,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Double Iron Bash"),
         .description = COMPOUND_STRING(
-            "Berputar menghantam dengan lengan.\n"
-            "Dapat membuat lawan gentar."),
+            "The user spins and hits with\n"
+            "its arms. May cause flinch."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_STEEL,
@@ -18860,8 +18860,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dynamax Cannon"),
         .description = COMPOUND_STRING(
-            "Melepaskan energi inti.\n"
-            "2x pada lawan yang Dynamax."),
+            "Unleashes core energy.\n"
+            "2x against a Dynamaxed foe."),
         .effect = EFFECT_DYNAMAX_DOUBLE_DMG,
         .power = 100,
         .type = TYPE_DRAGON,
@@ -18890,8 +18890,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Snipe Shot"),
         .description = COMPOUND_STRING(
-            "Pengguna mengabaikan efek\n"
-            "yang menarik jurus."),
+            "The user ignores effects\n"
+            "that draw in moves."),
         .effect = EFFECT_SNIPE_SHOT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 85 : 80,
         .type = TYPE_WATER,
@@ -18912,8 +18912,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Jaw Lock"),
         .description = COMPOUND_STRING(
-            "Mencegah pengguna dan\n"
-            "target melarikan diri."),
+            "Prevents the user and\n"
+            "the target from escaping."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_DARK,
@@ -18938,8 +18938,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stuff Cheeks"),
         .description = COMPOUND_STRING(
-            "Memakan Berry pengguna, lalu\n"
-            "menaikkan Defense dengan tajam."),
+            "Consumes the user's Berry,\n"
+            "then sharply raises Defense."),
         .effect = EFFECT_STUFF_CHEEKS,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -18966,8 +18966,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("No Retreat"),
         .description = COMPOUND_STRING(
-            "Menaikkan semua stat pengguna\n"
-            "tapi mencegah melarikan diri."),
+            "Raises all of the user's\n"
+            "stats but prevents escape."),
         .effect = EFFECT_NO_RETREAT,
         .power = 0,
         .type = TYPE_FIGHTING,
@@ -18998,8 +18998,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tar Shot"),
         .description = COMPOUND_STRING(
-            "Menurunkan Speed lawan dan\n"
-            "membuatnya lemah terhadap Fire."),
+            "Lowers the foe's Speed and\n"
+            "makes it weak to Fire."),
         .effect = EFFECT_TAR_SHOT,
         .power = 0,
         .type = TYPE_ROCK,
@@ -19024,8 +19024,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Magic Powder"),
         .description = COMPOUND_STRING(
-            "Bubuk ajaib mengubah target\n"
-            "menjadi tipe Psychic."),
+            "Magic powder changes the\n"
+            "target into a Psychic-type."),
         .effect = EFFECT_OVERWRITE_TYPE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -19052,8 +19052,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Darts"),
         .description = COMPOUND_STRING(
-            "Pengguna menyerang dua kali.\n"
-            "Masing-masing target kena sekali."),
+            "The user attacks twice. Two\n"
+            "targets are hit once each."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_DRAGON,
@@ -19075,8 +19075,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Teatime"),
         .description = COMPOUND_STRING(
-            "Semua Pokémon minum teh\n"
-            "dan memakan Berry mereka."),
+            "All Pokémon have teatime\n"
+            "and eat their Berries."),
         .effect = EFFECT_TEATIME,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -19102,8 +19102,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Octolock"),
         .description = COMPOUND_STRING(
-            "Mencegah lawan melarikan diri.\n"
-            "Menurunkan pertahanan tiap giliran."),
+            "Prevents the foe's escape.\n"
+            "Lowers defenses every turn."),
         .effect = EFFECT_OCTOLOCK,
         .power = 0,
         .type = TYPE_FIGHTING,
@@ -19126,8 +19126,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bolt Beak"),
         .description = COMPOUND_STRING(
-            "Kekuatan berlipat jika pengguna\n"
-            "bergerak sebelum lawan."),
+            "Power is doubled if the\n"
+            "user moves before the foe."),
         .effect = EFFECT_BOLT_BEAK,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 80 : 85,
         .type = TYPE_ELECTRIC,
@@ -19148,8 +19148,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fishious Rend"),
         .description = COMPOUND_STRING(
-            "Kekuatan berlipat jika pengguna\n"
-            "bergerak sebelum lawan."),
+            "Power is doubled if the\n"
+            "user moves before the foe."),
         .effect = EFFECT_BOLT_BEAK,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 80 : 85,
         .type = TYPE_WATER,
@@ -19171,8 +19171,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Court Change"),
         .description = COMPOUND_STRING(
-            "Pengguna menukar efek di\n"
-            "kedua sisi arena."),
+            "The user swaps effects on\n"
+            "either side of the field."),
         .effect = EFFECT_COURT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -19196,8 +19196,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Clangorous Soul"),
         .description = COMPOUND_STRING(
-            "Pengguna memakai sebagian HP\n"
-            "untuk menaikkan semua statnya."),
+            "The user uses some of its\n"
+            "HP to raise all its stats."),
         .effect = EFFECT_CLANGOROUS_SOUL,
         .power = 0,
         .type = TYPE_DRAGON,
@@ -19231,8 +19231,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Body Press"),
         .description = COMPOUND_STRING(
-            "Kerusakan makin besar jika\n"
-            "Defense pengguna makin tinggi."),
+            "Does more damage the\n"
+            "higher the user's Defense."),
         .effect = EFFECT_BODY_PRESS,
         .power = 80,
         .type = TYPE_FIGHTING,
@@ -19255,8 +19255,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Decorate"),
         .description = COMPOUND_STRING(
-            "Pengguna menaikkan Attack dan\n"
-            "Sp. Atk target dengan tajam."),
+            "The user sharply raises the\n"
+            "target's Attack and Sp. Atk."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_FAIRY,
@@ -19284,8 +19284,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Drum Beating"),
         .description = COMPOUND_STRING(
-            "Memukul drum untuk menyerang.\n"
-            "Speed lawan diturunkan."),
+            "Plays a drum to attack.\n"
+            "The foe's Speed is lowered."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_GRASS,
@@ -19311,8 +19311,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Snap Trap"),
         .description = COMPOUND_STRING(
-            "Menjebak target dalam perangkap\n"
-            "selama empat sampai lima giliran."),
+            "Snares the target in a snap\n"
+            "trap for four to five turns."),
         .effect = EFFECT_HIT,
         .power = 35,
         .type = B_UPDATED_MOVE_TYPES >= GEN_CHAMPIONS ? TYPE_STEEL : TYPE_GRASS,
@@ -19339,8 +19339,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pyro Ball"),
         .description = COMPOUND_STRING(
-            "Meluncurkan bola api ke target.\n"
-            "Dapat memberi luka bakar."),
+            "Launches a fiery ball at the\n"
+            "target. It may cause a burn."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_FIRE,
@@ -19367,8 +19367,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Behemoth Blade"),
         .description = COMPOUND_STRING(
-            "Menghantam bak pedang, memberi\n"
-            "2x kerusakan ke lawan Dynamax."),
+            "Strikes as a sword. Deals 2x\n"
+            "damage to a Dynamaxed foe."),
         .effect = EFFECT_DYNAMAX_DOUBLE_DMG,
         .power = 100,
         .type = TYPE_STEEL,
@@ -19394,8 +19394,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Behemoth Bash"),
         .description = COMPOUND_STRING(
-            "Menyerang bak perisai, memberi\n"
-            "2x kerusakan ke lawan Dynamax."),
+            "Attacks as a shield. Deals 2x\n"
+            "damage to a Dynamaxed foe."),
         .effect = EFFECT_DYNAMAX_DOUBLE_DMG,
         .power = 100,
         .type = TYPE_STEEL,
@@ -19420,8 +19420,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aura Wheel"),
         .description = COMPOUND_STRING(
-            "Menaikkan Speed lalu menyerang.\n"
-            "Tipenya berdasarkan wujudnya."),
+            "Raises Speed to attack. The\n"
+            "Type is based on its form."),
         .effect = EFFECT_AURA_WHEEL,
         .power = 110,
         .type = TYPE_ELECTRIC,
@@ -19448,8 +19448,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Breaking Swipe"),
         .description = COMPOUND_STRING(
-            "Mengayunkan ekor dan menyerang.\n"
-            "Ini menurunkan stat Attack."),
+            "Swings its tail and attacks.\n"
+            "This lowers Attack stats."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_DRAGON,
@@ -19476,8 +19476,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Branch Poke"),
         .description = COMPOUND_STRING(
-            "Pengguna menusuk target\n"
-            "dengan ranting runcing."),
+            "The user pokes the target\n"
+            "with a pointed branch."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_GRASS,
@@ -19499,8 +19499,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Overdrive"),
         .description = COMPOUND_STRING(
-            "Pengguna memetik gitarnya,\n"
-            "menimbulkan getaran kuat."),
+            "The user twangs its guitar,\n"
+            "causing strong vibrations."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_ELECTRIC,
@@ -19523,8 +19523,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Apple Acid"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan asam apel masam\n"
-            "untuk menurunkan Sp. Def lawan."),
+            "Attacks with tart apple acid\n"
+            "to lower the foe's Sp. Def."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 90 : 80,
         .type = TYPE_GRASS,
@@ -19550,8 +19550,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Grav Apple"),
         .description = COMPOUND_STRING(
-            "Menjatuhkan apel dari atas.\n"
-            "Menurunkan Defense lawan."),
+            "Drops an apple from above.\n"
+            "Lowers the foe's Defense."),
         .effect = EFFECT_GRAV_APPLE,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 90 : 80,
         .type = TYPE_GRASS,
@@ -19577,8 +19577,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spirit Break"),
         .description = COMPOUND_STRING(
-            "Menyerang kekuatan penghancur\n"
-            "semangat. Menurunkan Sp. Atk."),
+            "Attacks with spirit-breaking\n"
+            "force. Lowers Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_FAIRY,
@@ -19605,8 +19605,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Strange Steam"),
         .description = COMPOUND_STRING(
-            "Mengeluarkan uap aneh yang\n"
-            "dapat membingungkan lawan."),
+            "Emits a strange steam to\n"
+            "potentially confuse the foe."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_FAIRY,
@@ -19631,8 +19631,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Life Dew"),
         .description = COMPOUND_STRING(
-            "Menyebarkan air memulihkan\n"
-            "HP dirinya dan sekutu."),
+            "Scatters water to restore\n"
+            "the HP of itself and allies."),
         .effect = EFFECT_LIFE_DEW,
         .power = 0,
         .type = TYPE_WATER,
@@ -19662,8 +19662,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Obstruct"),
         .description = COMPOUND_STRING(
-            "Melindungi diri, Defense turun\n"
-            "dengan parah saat kontak."),
+            "Protects itself, harshly\n"
+            "lowering Defense on contact."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_DARK,
@@ -19691,8 +19691,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("False Surrender"),
         .description = COMPOUND_STRING(
-            "Membungkuk menusuk lawan\n"
-            "dengan rambut. Tak pernah meleset."),
+            "Bows to stab the foe\n"
+            "with hair. It never misses."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_DARK,
@@ -19714,8 +19714,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Meteor Assault"),
         .description = COMPOUND_STRING(
-            "Menyerang daun bawang tebal.\n"
-            "Pengguna lalu harus istirahat."),
+            "Attacks with a thick leek.\n"
+            "The user must then rest."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 170 : 150,
         .type = TYPE_FIGHTING,
@@ -19741,8 +19741,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Eternabeam"),
         .description = COMPOUND_STRING(
-            "Jurus terkuat Eternatus.\n"
-            "Pengguna istirahat giliran berikut."),
+            "Eternatus' strongest move.\n"
+            "The user rests next turn."),
         .effect = EFFECT_HIT,
         .power = 160,
         .type = TYPE_DRAGON,
@@ -19767,8 +19767,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Steel Beam"),
         .description = COMPOUND_STRING(
-            "Menembakkan sinar baja dari\n"
-            "tubuhnya. Melukai pengguna."),
+            "Fires a beam of steel from\n"
+            "its body. It hurts the user."),
         .effect = EFFECT_MAX_HP_50_RECOIL,
         .power = 140,
         .type = TYPE_STEEL,
@@ -19789,8 +19789,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Expanding Force"),
         .description = COMPOUND_STRING(
-            "Kekuatan naik dan melukai\n"
-            "semua lawan di Psychic Terrain."),
+            "Power goes up and damages\n"
+            "all foes on Psychic Terrain."),
         .effect = EFFECT_TERRAIN_BOOST,
         .power = 80,
         .type = TYPE_PSYCHIC,
@@ -19816,8 +19816,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Steel Roller"),
         .description = COMPOUND_STRING(
-            "Menghancurkan medan. Gagal jika\n"
-            "tanah bukan medan."),
+            "Destroys terrain. Fails if\n"
+            "ground isn't terrain."),
         .effect = EFFECT_STEEL_ROLLER,
         .power = 130,
         .type = TYPE_STEEL,
@@ -19839,8 +19839,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Scale Shot"),
         .description = COMPOUND_STRING(
-            "Menembakkan sisik 2 sampai 5 kali.\n"
-            "Speed naik, Defense turun."),
+            "Shoots scales 2 to 5 times.\n"
+            "Ups Speed, lowers Defense."),
         .effect = EFFECT_SCALE_SHOT,
         .power = 25,
         .type = TYPE_DRAGON,
@@ -19861,8 +19861,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Meteor Beam"),
         .description = COMPOUND_STRING(
-            "Jurus 2 giliran yang menaikkan\n"
-            "Sp. Atk sebelum menyerang."),
+            "A 2-turn move that raises\n"
+            "Sp. Atk before attacking."),
         .effect = EFFECT_TWO_TURNS_ATTACK,
         .power = 120,
         .type = TYPE_ROCK,
@@ -19891,8 +19891,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shell Side Arm"),
         .description = COMPOUND_STRING(
-            "Memberi kerusakan fisik/spesial\n"
-            "terbaik. Dapat meracuni."),
+            "Deals better of physical and\n"
+            "special damage. May poison."),
         .effect = EFFECT_SHELL_SIDE_ARM,
         .power = 90,
         .type = TYPE_POISON,
@@ -19916,8 +19916,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Misty Explosion"),
         .description = COMPOUND_STRING(
-            "Melukai semua lalu pingsan.\n"
-            "Makin kuat di Misty Terrain."),
+            "Hit everything and faint.\n"
+            "Powers up on Misty Terrain."),
         .effect = EFFECT_TERRAIN_BOOST,
         .power = 100,
         .type = TYPE_FAIRY,
@@ -19944,8 +19944,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Grassy Glide"),
         .description = COMPOUND_STRING(
-            "Meluncur di tanah, menghantam.\n"
-            "Duluan di Grassy Terrain."),
+            "Gliding on ground, hits. Goes\n"
+            "first on Grassy Terrain."),
         .effect = EFFECT_GRASSY_GLIDE,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 55 : 70,
         .type = TYPE_GRASS,
@@ -19967,8 +19967,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rising Voltage"),
         .description = COMPOUND_STRING(
-            "Kekuatan jurus ini berlipat\n"
-            "saat di Electric Terrain."),
+            "This move's power doubles\n"
+            "when on Electric Terrain."),
         .effect = EFFECT_TERRAIN_BOOST,
         .power = 70,
         .type = TYPE_ELECTRIC,
@@ -19993,8 +19993,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Terrain Pulse"),
         .description = COMPOUND_STRING(
-            "Tipe dan kekuatan berubah\n"
-            "tergantung medannya."),
+            "Type and power changes\n"
+            "depending on the terrain."),
         .effect = EFFECT_TERRAIN_PULSE,
         .power = 50,
         .type = TYPE_NORMAL,
@@ -20015,8 +20015,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Skitter Smack"),
         .description = COMPOUND_STRING(
-            "Menyelinap di belakang lawan lalu\n"
-            "menyerang, turunkan Sp. Atk lawan."),
+            "User skitters behind foe to\n"
+            "attack. Lowers foe's Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_BUG,
@@ -20042,8 +20042,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Burning Jealousy"),
         .description = COMPOUND_STRING(
-            "Lawan yang statnya naik selama\n"
-            "giliran ini akan terbakar."),
+            "Foes that have stats upped\n"
+            "during the turn get burned."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_FIRE,
@@ -20068,8 +20068,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lash Out"),
         .description = COMPOUND_STRING(
-            "Jika stat pengguna diturunkan\n"
-            "giliran ini, kekuatan berlipat."),
+            "If user's stats were lowered\n"
+            "this turn, power is doubled."),
         .effect = EFFECT_LASH_OUT,
         .power = 75,
         .type = TYPE_DARK,
@@ -20090,8 +20090,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Poltergeist"),
         .description = COMPOUND_STRING(
-            "Mengendalikan item lawan untuk\n"
-            "menyerang. Gagal jika tak ada item."),
+            "Control foe's item to attack.\n"
+            "Fails if foe has no item."),
         .effect = EFFECT_POLTERGEIST,
         .power = 110,
         .type = TYPE_GHOST,
@@ -20115,8 +20115,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Corrosive Gas"),
         .description = COMPOUND_STRING(
-            "Gas sangat asam melelehkan item\n"
-            "yang dibawa Pokémon di sekitar."),
+            "Highly acidic gas melts items\n"
+            "held by surrounding Pokémon."),
         .effect = EFFECT_CORROSIVE_GAS,
         .power = 0,
         .type = TYPE_POISON,
@@ -20140,8 +20140,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Coaching"),
         .description = COMPOUND_STRING(
-            "Melatih sekutu dengan benar\n"
-            "untuk naikkan Attack dan Defense."),
+            "Properly coaches allies to\n"
+            "up their Attack and Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_FIGHTING,
@@ -20169,8 +20169,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flip Turn"),
         .description = COMPOUND_STRING(
-            "Menyerang dan bergegas kembali\n"
-            "bertukar dengan Pokémon tim."),
+            "Attacks and rushes back to\n"
+            "switch with a party Pokémon."),
         .effect = EFFECT_HIT_ESCAPE,
         .power = 60,
         .type = TYPE_WATER,
@@ -20191,8 +20191,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Triple Axel"),
         .description = COMPOUND_STRING(
-            "Serangan 3 tendangan yang makin\n"
-            "kuat di setiap hantaman."),
+            "A 3-kick attack that gets\n"
+            "more powerful with each hit."),
         .effect = EFFECT_TRIPLE_KICK,
         .power = 20,
         .type = TYPE_ICE,
@@ -20214,8 +20214,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dual Wingbeat"),
         .description = COMPOUND_STRING(
-            "Pengguna menghantam target dengan\n"
-            "sayap dua kali berturut-turut."),
+            "User slams the target with\n"
+            "wings and hits twice in a row."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_FLYING,
@@ -20237,8 +20237,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Scorching Sands"),
         .description = COMPOUND_STRING(
-            "Melempar pasir membara ke\n"
-            "target. Dapat memberi luka bakar."),
+            "Throws scorching sand at\n"
+            "the target. May leave a burn."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_GROUND,
@@ -20263,8 +20263,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Jungle Healing"),
         .description = COMPOUND_STRING(
-            "Menyembuhkan HP dan status\n"
-            "dirinya dan sekutu bertarung."),
+            "Heals HP and status of\n"
+            "itself and allies in battle."),
         .effect = EFFECT_JUNGLE_HEALING,
         .power = 0,
         .type = TYPE_GRASS,
@@ -20296,8 +20296,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wicked Blow"),
         .description = COMPOUND_STRING(
-            "Menguasai gaya Dark,\n"
-            "menghantam dengan serangan kritis."),
+            "Mastering the Dark style,\n"
+            "strikes with a critical hit."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 75 : 80,
         .type = TYPE_DARK,
@@ -20321,8 +20321,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Surging Strikes"),
         .description = COMPOUND_STRING(
-            "Menguasai gaya Water,\n"
-            "menghantam 3 serangan kritis."),
+            "Mastering the Water style,\n"
+            "strikes with 3 critical hits."),
         .effect = EFFECT_HIT,
         .power = 25,
         .type = TYPE_WATER,
@@ -20347,8 +20347,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thunder Cage"),
         .description = COMPOUND_STRING(
-            "Menjebak lawan dalam sangkar\n"
-            "listrik selama "BINDING_TURNS" giliran."),
+            "Traps the foe in a cage of\n"
+            "electricity for "BINDING_TURNS" turns."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_ELECTRIC,
@@ -20373,8 +20373,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Energy"),
         .description = COMPOUND_STRING(
-            "Makin tinggi HP pengguna,\n"
-            "makin besar kerusakan."),
+            "The higher the user's HP,\n"
+            "the more damage caused."),
         .effect = EFFECT_POWER_BASED_ON_USER_HP,
         .power = 150,
         .type = TYPE_DRAGON,
@@ -20395,11 +20395,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Freezing Glare"),
         .description = COMPOUND_STRING(
-            "Menembakkan kekuatan psikis dari\n"
+            "Shoots psychic power from\n"
         #if B_USE_FROSTBITE
-            "mata. Dapat sebabkan radang dingin."),
+            "the eyes. May frostbite."),
         #else
-            "mata. Dapat membekukan lawan."),
+            "the eyes. May freeze the foe."),
         #endif
         .power = 90,
         .effect = EFFECT_HIT,
@@ -20425,8 +20425,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fiery Wrath"),
         .description = COMPOUND_STRING(
-            "Serangan berbahan amarahmu.\n"
-            "Dapat membuat lawan gentar."),
+            "An attack fueled by your\n"
+            "wrath. May cause flinching."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_DARK,
@@ -20451,8 +20451,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thunderous Kick"),
         .description = COMPOUND_STRING(
-            "Memakai tendangan bak petir,\n"
-            "menurunkan Defense lawan."),
+            "Uses a lightning-like kick\n"
+            "to hit. Lowers foe's Defense."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_FIGHTING,
@@ -20479,8 +20479,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Glacial Lance"),
         .description = COMPOUND_STRING(
-            "Melempar tombak es berselimut\n"
-            "badai salju ke lawan."),
+            "Hurls a blizzard-cloaked\n"
+            "icicle lance at foes."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 120 : 130,
         .type = TYPE_ICE,
@@ -20501,8 +20501,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Astral Barrage"),
         .description = COMPOUND_STRING(
-            "Mengirim sangat banyak hantu\n"
-            "kecil ke arah lawan."),
+            "Sends a frightful amount\n"
+            "of small ghosts at foes."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 110 : 120,
         .type = TYPE_GHOST,
@@ -20523,8 +20523,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Eerie Spell"),
         .description = COMPOUND_STRING(
-            "Menyerang dengan kekuatan psikis.\n"
-            "Jurus terakhir lawan dipotong 3 PP."),
+            "Attacks with psychic power.\n"
+            "Foe's last move has 3 PP cut."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_PSYCHIC,
@@ -20550,8 +20550,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dire Claw"),
         .description = COMPOUND_STRING(
-            "Peluang serangan kritis tinggi.\n"
-            "Dapat melumpuhkan, racuni, tidurkan."),
+            "High critical-hit ratio. May\n"
+            "paralyze, poison or sleep."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 80 : 60,
         .type = TYPE_POISON,
@@ -20574,8 +20574,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psyshield Bash"),
         .description = COMPOUND_STRING(
-            "Menghantam lawan energi psikis.\n"
-            "Dapat menaikkan Defense."),
+            "Hits a foe with psychic\n"
+            "energy. May raise Defense."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 90 : 70,
         .type = TYPE_PSYCHIC,
@@ -20598,8 +20598,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Power Shift"),
         .description = COMPOUND_STRING(
-            "Pengguna menukar stat Attack\n"
-            "dan Defense-nya."),
+            "The user swaps its Attack\n"
+            "and Defense stats."),
         .effect = EFFECT_POWER_TRICK,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -20622,7 +20622,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stone Axe"),
         .description = COMPOUND_STRING(
-            "Meninggalkan batu di bawah lawan."),
+            "Leaves stones under the foe."),
         .effect = EFFECT_STONE_AXE,
         .power = 65,
         .type = TYPE_ROCK,
@@ -20643,8 +20643,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Springtide Storm"),
         .description = COMPOUND_STRING(
-            "Membungkus lawan dalam angin deras.\n"
-            "Berubah sesuai wujud pengguna."),
+            "Wraps a foe in fierce winds.\n"
+            "Varies with the user's form."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 100 : 95,
         .type = TYPE_FAIRY,
@@ -20667,8 +20667,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mystical Power"),
         .description = COMPOUND_STRING(
-            "Kekuatan misterius menghantam,\n"
-            "menaikkan Sp. Atk pengguna."),
+            "A mysterious power strikes,\n"
+            "raising the user's Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_PSYCHIC,
@@ -20690,8 +20690,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Raging Fury"),
         .description = COMPOUND_STRING(
-            "Amukan selama 2 sampai 3 giliran\n"
-            "yang membingungkan pengguna."),
+            "A rampage of 2 to 3 turns\n"
+            "that confuses the user."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 120 : 90,
         .type = TYPE_FIRE,
@@ -20715,8 +20715,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wave Crash"),
         .description = COMPOUND_STRING(
-            "Hantaman berselimut air.\n"
-            "Juga melukai pengguna."),
+            "A slam shrouded in water.\n"
+            "It also hurts the user."),
         .effect = EFFECT_RECOIL,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 120 : 75,
         .type = TYPE_WATER,
@@ -20738,8 +20738,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Chloroblast"),
         .description = COMPOUND_STRING(
-            "Ledakan klorofil terkumpul\n"
-            "yang melukai pengguna."),
+            "A user-hurting blast of\n"
+            "amassed chlorophyll."),
         .effect = EFFECT_CHLOROBLAST,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 150 : 120,
         .type = TYPE_GRASS,
@@ -20755,8 +20755,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mountain Gale"),
         .description = COMPOUND_STRING(
-            "Bongkahan es besar melukai\n"
-            "lawan. Dapat membuatnya gentar."),
+            "Giant chunks of ice damage\n"
+            "the foe. It may flinch."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 120 : 100,
         .type = TYPE_ICE,
@@ -20776,8 +20776,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Victory Dance"),
         .description = COMPOUND_STRING(
-            "Menari untuk menaikkan\n"
-            "Attack, Defense, dan Speed."),
+            "Dances to raise Attack,\n"
+            "Defense and Speed."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_FIGHTING,
@@ -20806,8 +20806,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Headlong Rush"),
         .description = COMPOUND_STRING(
-            "Tabrakan sekuat tenaga.\n"
-            "Stat pertahanan pengguna turun."),
+            "A full-body tackle. Lowers\n"
+            "the user's defensive stats."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 120 : 100,
         .type = TYPE_GROUND,
@@ -20834,8 +20834,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Barb Barrage"),
         .description = COMPOUND_STRING(
-            "Dapat meracuni saat kena.\n"
-            "Makin kuat melawan lawan racun."),
+            "Can poison on impact. Powers\n"
+            "up against a poisoned foe."),
         .effect = EFFECT_DOUBLE_POWER_ON_ARG_STATUS,
         .power = 60,
         .type = TYPE_POISON,
@@ -20856,8 +20856,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Esper Wing"),
         .description = COMPOUND_STRING(
-            "Peluang serangan kritis tinggi.\n"
-            "Menaikkan Speed pengguna."),
+            "High critical-hit ratio.\n"
+            "Raises the user's Speed."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 80 : 75,
         .type = TYPE_PSYCHIC,
@@ -20880,8 +20880,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bitter Malice"),
         .description = COMPOUND_STRING(
-            "Dendam yang menusuk tulang.\n"
-            "Menurunkan Attack lawan."),
+            "A spine-chilling resentment.\n"
+            "Lowers the foe's Attack."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 75 : 60,
         .type = TYPE_GHOST,
@@ -20902,8 +20902,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shelter"),
         .description = COMPOUND_STRING(
-            "Pengguna mengeraskan kulit,\n"
-            "Defense-nya naik dengan tajam."),
+            "The user hardens their skin,\n"
+            "sharply raising its Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_STEEL,
@@ -20926,8 +20926,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Triple Arrows"),
         .description = COMPOUND_STRING(
-            "Peluang serangan kritis tinggi.\n"
-            "Dapat buat Defense turun/gentar."),
+            "High critical-hit ratio.\n"
+            "May lower Defense or flinch."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 90 : 50,
         .type = TYPE_FIGHTING,
@@ -20953,8 +20953,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Infernal Parade"),
         .description = COMPOUND_STRING(
-            "Lebih keras melukai lawan\n"
-            "berpenyakit. Dapat membakar."),
+            "Hurts a foe harder if it has\n"
+            "an ailment. May leave a burn."),
         .effect = EFFECT_DOUBLE_POWER_ON_ARG_STATUS,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 65 : 60,
         .type = TYPE_GHOST,
@@ -20975,7 +20975,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ceaseless Edge"),
         .description = COMPOUND_STRING(
-            "Meninggalkan duri di bawah lawan."),
+            "Leaves spikes under the foe."),
         .effect = EFFECT_CEASELESS_EDGE,
         .power = 65,
         .type = TYPE_DARK,
@@ -20996,8 +20996,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bleakwind Storm"),
         .description = COMPOUND_STRING(
-            "Angin dingin brutal menghantam.\n"
-            "Dapat menurunkan Speed lawan."),
+            "Hits with brutal, cold winds.\n"
+            "May lower foes' Speed."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 100 : 95,
         .type = TYPE_FLYING,
@@ -21020,8 +21020,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Wildbolt Storm"),
         .description = COMPOUND_STRING(
-            "Badai brutal menghantam.\n"
-            "Dapat melumpuhkan lawan."),
+            "Hits with a brutal tempest.\n"
+            "May inflict paralysis."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 100 : 95,
         .type = TYPE_ELECTRIC,
@@ -21043,8 +21043,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sandsear Storm"),
         .description = COMPOUND_STRING(
-            "Pasir panas brutal menghantam.\n"
-            "Dapat membakar lawan."),
+            "Hits with brutally hot sand.\n"
+            "May inflict a burn."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_9 ? 100 : 95,
         .type = TYPE_GROUND,
@@ -21066,8 +21066,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lunar Blessing"),
         .description = COMPOUND_STRING(
-            "Pengguna memulihkan dan\n"
-            "menyembuhkan diri dan sekutu."),
+            "The user heals and cures\n"
+            "itself and its ally."),
         .effect = EFFECT_JUNGLE_HEALING,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -21094,8 +21094,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Take Heart"),
         .description = COMPOUND_STRING(
-            "Menyembuhkan masalah status\n"
-            "dan menaikkan stat serangan."),
+            "Cures status problems and\n"
+            "raises offensive stats."),
         .effect = EFFECT_TAKE_HEART,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -21119,8 +21119,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tera Blast"),
         .description = COMPOUND_STRING(
-            "Jika pengguna Terastallized,\n"
-            "menyerang dengan tipe Tera-nya."),
+            "If the user's Terastallized,\n"
+            "it hits with its Tera type."),
         .effect = EFFECT_TERA_BLAST,
         .power = 80,
         .type = TYPE_NORMAL,
@@ -21141,8 +21141,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Silk Trap"),
         .description = COMPOUND_STRING(
-            "Melindungi diri, menurunkan\n"
-            "Speed lawan yang menyentuh."),
+            "Protects itself, lowering\n"
+            "Speed on contact."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_BUG,
@@ -21165,8 +21165,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Axe Kick"),
         .description = COMPOUND_STRING(
-            "Dapat meleset dan melukai diri.\n"
-            "Dapat membingungkan lawan."),
+            "May miss and hurt the kicker.\n"
+            "May cause confusion."),
         .effect = EFFECT_RECOIL_IF_MISS,
         .power = 120,
         .type = TYPE_FIGHTING,
@@ -21187,8 +21187,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Last Respects"),
         .description = COMPOUND_STRING(
-            "Jurus ini makin kuat untuk\n"
-            "tiap sekutu yang dikalahkan."),
+            "This move deals more damage\n"
+            "for each defeated ally."),
         .effect = EFFECT_LAST_RESPECTS,
         .power = 50,
         .type = TYPE_GHOST,
@@ -21204,8 +21204,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Lumina Crash"),
         .description = COMPOUND_STRING(
-            "Cahaya yang memengaruhi pikiran\n"
-            "Sp. Def turun dengan parah."),
+            "A mind-affecting light\n"
+            "harshly lowers Sp. Def."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_PSYCHIC,
@@ -21226,8 +21226,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Order Up"),
         .description = COMPOUND_STRING(
-            "Menaikkan stat pengguna\n"
-            "tergantung pada Tatsugiri."),
+            "Raises the user's stats\n"
+            "depending on Tatsugiri."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_DRAGON,
@@ -21250,8 +21250,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Jet Punch"),
         .description = COMPOUND_STRING(
-            "Tinju dilontarkan secepat\n"
-            "kilat untuk menyerang dulu."),
+            "A punch is thrown at blinding\n"
+            "speed to strike first."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_WATER,
@@ -21273,8 +21273,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spicy Extract"),
         .description = COMPOUND_STRING(
-            "Attack target naik dengan tajam,\n"
-            "Defense turun dengan parah."),
+            "Sharply ups target's Attack,\n"
+            "harshly lowers its Defense."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_GRASS,
@@ -21300,8 +21300,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Spin Out"),
         .description = COMPOUND_STRING(
-            "Memaksakan kakinya habis-habisan.\n"
-            "Speed pengguna turun parah."),
+            "Furiously strains its legs.\n"
+            "Harshly lowers user's Speed."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_STEEL,
@@ -21324,8 +21324,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Population Bomb"),
         .description = COMPOUND_STRING(
-            "Kawan-kawan pengguna memukul\n"
-            "1 hingga 10 kali berturut-turut."),
+            "The user's fellows hit one\n"
+            "to ten times in a row."),
         .effect = EFFECT_POPULATION_BOMB,
         .power = 20,
         .type = TYPE_NORMAL,
@@ -21345,8 +21345,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ice Spinner"),
         .description = COMPOUND_STRING(
-            "Kaki berlapis es memukul lawan\n"
-            "dan menghancurkan medan."),
+            "Ice-covered feet hit a foe\n"
+            "and destroy the terrain."),
         .effect = EFFECT_ICE_SPINNER,
         .power = 80,
         .type = TYPE_ICE,
@@ -21364,8 +21364,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Glaive Rush"),
         .description = COMPOUND_STRING(
-            "Serangan lawan giliran berikut\n"
-            "tak meleset, kerusakan ganda."),
+            "Foe attacks next turn can't\n"
+            "miss and do double damage."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_DRAGON,
@@ -21386,8 +21386,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Revival Blessing"),
         .description = COMPOUND_STRING(
-            "Menghidupkan kembali anggota\n"
-            "tim pingsan, separuh HP pulih."),
+            "Revives a fainted party\n"
+            "member and heals half its HP."),
         .effect = EFFECT_REVIVAL_BLESSING,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -21411,8 +21411,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Salt Cure"),
         .description = COMPOUND_STRING(
-            "Melukai lawan tiap giliran.\n"
-            "Ganda untuk tipe Steel/Water."),
+            "Hurts foe every turn. Double\n"
+            "damage to Steel and Water."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_ROCK,
@@ -21433,8 +21433,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Triple Dive"),
         .description = COMPOUND_STRING(
-            "Memukul target dengan cipratan\n"
-            "air 3 kali berturut-turut."),
+            "Hits target with splashes\n"
+            "of water 3 times in a row."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 35 : 30,
         .type = TYPE_WATER,
@@ -21452,8 +21452,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mortal Spin"),
         .description = COMPOUND_STRING(
-            "Menghapus jurus jebakan dan\n"
-            "Leech Seed. Meracuni semua lawan."),
+            "Erases trap moves and Leech\n"
+            "Seed. Poisons all foes."),
         .effect = EFFECT_RAPID_SPIN,
         .power = 30,
         .type = TYPE_POISON,
@@ -21474,8 +21474,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Doodle"),
         .description = COMPOUND_STRING(
-            "Mengubah Ability pengguna dan\n"
-            "sekutu menjadi Ability target."),
+            "Changes user's and ally's\n"
+            "Ability into the target's."),
         .effect = EFFECT_DOODLE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -21499,8 +21499,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fillet Away"),
         .description = COMPOUND_STRING(
-            "Serangan dan Speed naik tajam\n"
-            "dengan memakai HP sendiri."),
+            "Sharply raises offenses and\n"
+            "Speed by using its own HP."),
         .effect = EFFECT_STAT_CHANGE_HALF_HP,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -21527,8 +21527,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Kowtow Cleave"),
         .description = COMPOUND_STRING(
-            "Pengguna menebas lawan usai\n"
-            "bersujud. Tak pernah meleset."),
+            "User slashes the foe after\n"
+            "kowtowing. It never misses."),
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_DARK,
@@ -21546,8 +21546,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Flower Trick"),
         .description = COMPOUND_STRING(
-            "Buket curang. Selalu serangan\n"
-            "kritis dan tak pernah meleset."),
+            "Rigged bouquet. Always gets\n"
+            "a critical hit, never missing."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_GRASS,
@@ -21564,8 +21564,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Torch Song"),
         .description = COMPOUND_STRING(
-            "Api membakar hangus target.\n"
-            "Menaikkan Sp. Atk pengguna."),
+            "Flames scorch the target.\n"
+            "Raises the user's Sp. Atk."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_FIRE,
@@ -21589,8 +21589,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aqua Step"),
         .description = COMPOUND_STRING(
-            "Memukul dengan langkah dansa\n"
-            "ringan cair. Speed pengguna naik."),
+            "Hits with light, fluid dance\n"
+            "steps. Ups the user's Speed."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_WATER,
@@ -21614,8 +21614,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Raging Bull"),
         .description = COMPOUND_STRING(
-            "Tabrakan pemecah penghalang.\n"
-            "Tipe ditentukan wujud pengguna."),
+            "Tackle that breaks barriers.\n"
+            "User's form determines type."),
         .effect = EFFECT_RAGING_BULL,
         .power = 90,
         .type = TYPE_NORMAL,
@@ -21637,8 +21637,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Make It Rain"),
         .description = COMPOUND_STRING(
-            "Menurunkan Sp. Atk pengguna.\n"
-            "Uang didapat kembali sesudahnya."),
+            "Lowers the user's Sp. Atk.\n"
+            "Money is recovered after."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_STEEL,
@@ -21663,8 +21663,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ruination"),
         .description = COMPOUND_STRING(
-            "Memanggil bencana kehancuran\n"
-            "dan memangkas separuh HP lawan."),
+            "Summons a ruinous disaster\n"
+            "and cuts half the foe's HP."),
         .effect = EFFECT_FIXED_PERCENT_DAMAGE,
         .power = 1,
         .type = TYPE_DARK,
@@ -21685,8 +21685,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Collision Course"),
         .description = COMPOUND_STRING(
-            "Ledakan prasejarah yang lebih\n"
-            "kuat bila sangat efektif."),
+            "Prehistoric explosion that's\n"
+            "stronger if super effective."),
         .effect = EFFECT_COLLISION_COURSE,
         .power = 100,
         .type = TYPE_FIGHTING,
@@ -21704,8 +21704,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Electro Drift"),
         .description = COMPOUND_STRING(
-            "Listrik futuristik. Lebih kuat\n"
-            "bila sangat efektif."),
+            "Futuristic electricity. It's\n"
+            "stronger if super effective."),
         .effect = EFFECT_COLLISION_COURSE,
         .power = 100,
         .type = TYPE_ELECTRIC,
@@ -21723,8 +21723,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shed Tail"),
         .description = COMPOUND_STRING(
-            "Membuat Substitute untuk diri\n"
-            "sendiri sebelum bertukar keluar."),
+            "Creates a Substitute for\n"
+            "itself before switching out."),
         .effect = EFFECT_SHED_TAIL,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -21749,11 +21749,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Chilly Reception"),
         .description = COMPOUND_STRING(
         #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_HAIL
-            "Lelucon buruk memanggil hujan es.\n"
-            "Pengguna juga bertukar keluar."),
+            "Bad joke summons hailstorm.\n"
+            "The user also switches out."),
         #else
-            "Lelucon buruk memanggil badai salju.\n"
-            "Pengguna juga bertukar keluar."),
+            "Bad joke summons snowstorm.\n"
+            "The user also switches out."),
         #endif
         .effect = EFFECT_WEATHER_AND_SWITCH,
         .power = 0,
@@ -21778,8 +21778,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tidy Up"),
         .description = COMPOUND_STRING(
-            "Pengguna merapikan rintangan\n"
-            "Attack dan Speed-nya naik."),
+            "User tidies up hazards and\n"
+            "raises its Attack and Speed."),
         .effect = EFFECT_TIDY_UP,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -21804,11 +21804,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Snowscape"),
             .description = COMPOUND_STRING(
         #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_HAIL
-            "Memanggil badai hujan es yang\n"
-            "menghantam tiap giliran."),
+            "Summons a hailstorm that\n"
+            "strikes every turn."),
         #else
-            "Menaikkan Defense Pokémon\n"
-            "tipe Ice selama 5 giliran."),
+            "Boosts the Defense of Ice-\n"
+            "type Pokémon for 5 turns."),
         #endif
         .effect = EFFECT_WEATHER,
         .power = 0,
@@ -21837,8 +21837,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pounce"),
         .description = COMPOUND_STRING(
-            "Pengguna menerkam lawan,\n"
-            "menurunkan Speed-nya."),
+            "The user pounces on the foe,\n"
+            "lowering its Speed."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_BUG,
@@ -21861,8 +21861,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Trailblaze"),
         .description = COMPOUND_STRING(
-            "Pengguna menyerang tiba-tiba,\n"
-            "menaikkan Speed-nya."),
+            "The user attacks suddenly,\n"
+            "raising its Speed."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_GRASS,
@@ -21889,8 +21889,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Chilling Water"),
         .description = COMPOUND_STRING(
-            "Guyuran air sedingin es\n"
-            "menurunkan Attack target."),
+            "A shower with ice-cold water\n"
+            "lowers the target's Attack."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_WATER,
@@ -21915,8 +21915,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hyper Drill"),
         .description = COMPOUND_STRING(
-            "Bagian runcing berputar\n"
-            "menembus Protect lawan."),
+            "A spinning pointed part\n"
+            "bypasses a foe's Protect."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 120 : 100,
         .type = TYPE_NORMAL,
@@ -21935,8 +21935,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Twin Beam"),
         .description = COMPOUND_STRING(
-            "Sinar mata mistis memukul\n"
-            "target dua kali berturut-turut."),
+            "Mystical eye-beams that hit\n"
+            "the target twice in a row."),
         .effect = EFFECT_HIT,
         .power = 40,
         .type = TYPE_PSYCHIC,
@@ -21954,8 +21954,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Rage Fist"),
         .description = COMPOUND_STRING(
-            "Makin sering pengguna kena\n"
-            "pukul, makin kuat jurusnya."),
+            "The more the user has been\n"
+            "hit, the stronger the move."),
         .effect = EFFECT_RAGE_FIST,
         .power = 50,
         .type = TYPE_GHOST,
@@ -21974,8 +21974,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Armor Cannon"),
         .description = COMPOUND_STRING(
-            "Menembakkan zirahnya.\n"
-            "Stat pertahanan pengguna turun."),
+            "Shoots armor. This lowers\n"
+            "the user's defensive stats."),
         .effect = EFFECT_HIT,
         .power = 120,
         .type = TYPE_FIRE,
@@ -22001,8 +22001,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bitter Blade"),
         .description = COMPOUND_STRING(
-            "Tebasan yang menyerap\n"
-            "separuh kerusakan yang dibuat."),
+            "A slash that absorbs\n"
+            "half the damage inflicted."),
         .effect = EFFECT_HIT,
         .power = 90,
         .type = TYPE_FIRE,
@@ -22025,8 +22025,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Double Shock"),
         .description = COMPOUND_STRING(
-            "Melepaskan semua listrik,\n"
-            "kehilangan tipe Electric."),
+            "Discharges all electricity,\n"
+            "losing the Electric type."),
         .effect = EFFECT_FAIL_IF_NOT_ARG_TYPE,
         .power = 120,
         .type = TYPE_ELECTRIC,
@@ -22050,8 +22050,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Gigaton Hammer"),
         .description = COMPOUND_STRING(
-            "Mengayun palu raksasa. Tak bisa\n"
-            "dipakai dua kali berturut-turut."),
+            "Swings a huge hammer. Can't\n"
+            "be used twice in a row."),
         .effect = EFFECT_HIT,
         .power = 160,
         .type = TYPE_STEEL,
@@ -22068,8 +22068,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Comeuppance"),
         .description = COMPOUND_STRING(
-            "Membalas lawan yang terakhir\n"
-            "melukai pengguna."),
+            "Retaliates against the foe\n"
+            "that last damaged the user."),
         .effect = EFFECT_REFLECT_DAMAGE,
         .power = 1,
         .type = TYPE_DARK,
@@ -22095,8 +22095,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Aqua Cutter"),
         .description = COMPOUND_STRING(
-            "Air bertekanan memotong dengan\n"
-            "peluang serangan kritis tinggi."),
+            "Pressurized water cut with a\n"
+            "high critical-hit ratio."),
         .effect = EFFECT_HIT,
         .power = 70,
         .type = TYPE_WATER,
@@ -22259,8 +22259,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psyblade"),
         .description = COMPOUND_STRING(
-            "Kekuatan jurus ini naik\n"
-            "saat di Electric Terrain."),
+            "This move's power increases\n"
+            "when on Electric Terrain."),
         .effect = EFFECT_TERRAIN_BOOST,
         .power = 80,
         .type = TYPE_PSYCHIC,
@@ -22283,8 +22283,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hydro Steam"),
         .description = COMPOUND_STRING(
-            "Kekuatan jurus ini naik\n"
-            "di bawah sinar matahari terik."),
+            "This move's power increases\n"
+            "under harsh sunlight."),
         .effect = EFFECT_HYDRO_STEAM,
         .power = 80,
         .type = TYPE_WATER,
@@ -22301,8 +22301,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Blood Moon"),
         .description = COMPOUND_STRING(
-            "Melepaskan bulan darah.\n"
-            "Tak bisa dipakai dua kali berturut."),
+            "Unleashes the blood moon.\n"
+            "Can't be used twice in a row."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 130 : 140,
         .type = TYPE_NORMAL,
@@ -22319,8 +22319,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Matcha Gotcha"),
         .description = COMPOUND_STRING(
-            "Menyerap separuh kerusakan\n"
-            "yang dibuat. Dapat membakar."),
+            "Absorbs half the damage\n"
+            "inflicted. May cause a burn."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_GRASS,
@@ -22346,8 +22346,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Syrup Bomb"),
         .description = COMPOUND_STRING(
-            "Menurunkan Speed lawan\n"
-            "tiap giliran selama 3 giliran."),
+            "Lowers the foe's Speed\n"
+            "each turn for 3 turns."),
         .effect = EFFECT_HIT,
         .power = 60,
         .type = TYPE_GRASS,
@@ -22368,8 +22368,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Ivy Cudgel"),
         .description = COMPOUND_STRING(
-            "Tipe berubah sesuai topeng.\n"
-            "Peluang serangan kritis tinggi."),
+            "Type changes with held mask.\n"
+            "High critical-hit ratio."),
         .effect = EFFECT_IVY_CUDGEL,
         .power = 100,
         .type = TYPE_GRASS,
@@ -22386,8 +22386,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Electro Shot"),
         .description = COMPOUND_STRING(
-            "Mengumpulkan listrik, lalu\n"
-            "tembakan bertegangan tinggi."),
+            "Gathers electricity, then\n"
+            "fires a high-voltage shot."),
         .effect = EFFECT_TWO_TURNS_ATTACK,
         .power = 130,
         .type = TYPE_ELECTRIC,
@@ -22413,8 +22413,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tera Starstorm"),
         .description = COMPOUND_STRING(
-            "Dalam Wujud Stellar Terapagos,\n"
-            "menyerang semua lawan."),
+            "In Terapagos's Stellar\n"
+            "Form, it hits all foes."),
         .effect = EFFECT_TERA_STARSTORM,
         .power = 120,
         .type = TYPE_NORMAL,
@@ -22434,8 +22434,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Fickle Beam"),
         .description = COMPOUND_STRING(
-            "Menembakkan sinar cahaya.\n"
-            "Kadang dua kali lebih kuat."),
+            "Shoots a beam of light.\n"
+            "Sometimes twice as strong."),
         .effect = EFFECT_FICKLE_BEAM,
         .power = 80,
         .type = TYPE_DRAGON,
@@ -22451,8 +22451,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Burning Bulwark"),
         .description = COMPOUND_STRING(
-            "Menghindari serangan, membakar\n"
-            "lawan bila terkena serangan."),
+            "Evades attack, and burns\n"
+            "the foe if struck."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_FIRE,
@@ -22477,8 +22477,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Thunderclap"),
         .description = COMPOUND_STRING(
-            "Menyerang dulu bila lawan\n"
-            "sedang menyiapkan serangan."),
+            "Attacks first if the foe\n"
+            "is readying an attack."),
         .effect = EFFECT_SUCKER_PUNCH,
         .power = 70,
         .type = TYPE_ELECTRIC,
@@ -22497,8 +22497,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mighty Cleave"),
         .description = COMPOUND_STRING(
-            "Mengayun cahaya membelah\n"
-            "lawan. Mengabaikan perlindungan."),
+            "Wields light to cleave the\n"
+            "foe. Ignores protection."),
         .effect = EFFECT_HIT,
         .power = 95,
         .type = TYPE_ROCK,
@@ -22517,8 +22517,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tachyon Cutter"),
         .description = COMPOUND_STRING(
-            "Meluncurkan bilah partikel ke\n"
-            "target. Menyerang dua kali."),
+            "Launches particle blades at\n"
+            "the target. Strikes twice."),
         .effect = EFFECT_HIT,
         .power = 50,
         .type = TYPE_STEEL,
@@ -22536,8 +22536,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hard Press"),
         .description = COMPOUND_STRING(
-            "Makin banyak HP lawan,\n"
-            "makin besar kekuatannya."),
+            "The more HP the foe has,\n"
+            "the greater the power."),
         .effect = EFFECT_POWER_BASED_ON_TARGET_HP,
         .power = 100,
         .type = TYPE_STEEL,
@@ -22554,8 +22554,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Dragon Cheer"),
         .description = COMPOUND_STRING(
-            "Peluang serangan kritis sekutu\n"
-            "naik, tajam bila Dragon."),
+            "Raises allies' critical-hit\n"
+            "ratio, sharply if Dragons."),
         .effect = EFFECT_DRAGON_CHEER,
         .power = 0,
         .type = TYPE_DRAGON,
@@ -22576,8 +22576,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Alluring Voice"),
         .description = COMPOUND_STRING(
-            "Lawan bingung bila statnya\n"
-            "naik pada giliran ini."),
+            "Confuses foe if its stats\n"
+            "were raised this turn."),
         .effect = EFFECT_HIT,
         .power = 80,
         .type = TYPE_FAIRY,
@@ -22600,8 +22600,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Temper Flare"),
         .description = COMPOUND_STRING(
-            "Kekuatan berlipat ganda bila\n"
-            "jurus pengguna sebelumnya gagal."),
+            "Power is doubled if the\n"
+            "user's previous move failed."),
         .effect = EFFECT_STOMPING_TANTRUM,
         .power = 75,
         .type = TYPE_FIRE,
@@ -22618,8 +22618,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Supercell Slam"),
         .description = COMPOUND_STRING(
-            "Bantingan berlistrik. Bila\n"
-            "meleset, pengguna terluka."),
+            "An electrified slam. If it\n"
+            "misses, the user is hurt."),
         .effect = EFFECT_RECOIL_IF_MISS,
         .power = 100,
         .type = TYPE_ELECTRIC,
@@ -22640,8 +22640,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Psychic Noise"),
         .description = COMPOUND_STRING(
-            "Gelombang suara melukai dan\n"
-            "mencegah pemulihan 2 giliran."),
+            "Sound waves that damage and\n"
+            "prevent healing for 2 turns."),
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_PSYCHIC,
@@ -22664,8 +22664,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .effect = EFFECT_UPPER_HAND,
         .name = COMPOUND_STRING("Upper Hand"),
         .description = COMPOUND_STRING(
-            "Membuat target gentar bila\n"
-            "menyiapkan jurus prioritas."),
+            "Makes the target flinch if\n"
+            "readying a priority move."),
         .power = 65,
         .type = TYPE_FIGHTING,
         .accuracy = 100,
@@ -22685,8 +22685,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Malignant Chain"),
         .description = COMPOUND_STRING(
-            "Serangan rantai korosif yang\n"
-            "dapat meracuni parah."),
+            "A corrosive chain attack\n"
+            "that may badly poison."),
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_POISON,
@@ -22707,8 +22707,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Breakneck Blitz"),
         .description = COMPOUND_STRING(
-            "Membangun momentum dan menabrak\n"
-            "lawan. Kekuatan bervariasi."),
+            "Builds momentum and crashes\n"
+            "into the foe. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -22723,8 +22723,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("All-Out Pummeling"),
         .description = COMPOUND_STRING(
-            "Menghantamkan bola energi ke\n"
-            "target. Kekuatan bervariasi."),
+            "Rams an energy orb into\n"
+            "the target. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_FIGHTING,
@@ -22739,8 +22739,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Supersonic Skystrike"),
         .description = COMPOUND_STRING(
-            "Melambung lalu menukik ke\n"
-            "target. Kekuatan bervariasi."),
+            "Soars up and plummets toward\n"
+            "the target. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_FLYING,
@@ -22755,8 +22755,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Acid Downpour"),
         .description = COMPOUND_STRING(
-            "Menenggelamkan target di rawa\n"
-            "racun. Kekuatan bervariasi."),
+            "Sinks the target in a poison\n"
+            "swamp. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_POISON,
@@ -22771,8 +22771,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Tectonic Rage"),
         .description = COMPOUND_STRING(
-            "Menggali dalam dan membanting\n"
-            "target. Kekuatan bervariasi."),
+            "Burrows deep and slams into\n"
+            "the target. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_GROUND,
@@ -22788,8 +22788,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Continental Crush"),
         .description = COMPOUND_STRING(
-            "Menjatuhkan gunung batu besar\n"
-            "ke lawan. Kekuatan bervariasi."),
+            "Drops a huge rock mountain\n"
+            "on the foe. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_ROCK,
@@ -22804,8 +22804,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Savage Spin-Out"),
         .description = COMPOUND_STRING(
-            "Menyemburkan benang sutra untuk\n"
-            "mengikat lawan. Kekuatan bervariasi."),
+            "Spits threads of silk to\n"
+            "bind the foe. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_BUG,
@@ -22820,8 +22820,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Never-Ending Nightmare"),
         .description = COMPOUND_STRING(
-            "Dendam mendalam menjebak\n"
-            "target. Kekuatan bervariasi."),
+            "Deep-seated grudges trap\n"
+            "the target. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_GHOST,
@@ -22836,8 +22836,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Corkscrew Crash"),
         .description = COMPOUND_STRING(
-            "Berputar sangat cepat menabrak\n"
-            "target. Kekuatan bervariasi."),
+            "Spins very fast and rams\n"
+            "the target. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_STEEL,
@@ -22852,8 +22852,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Inferno Overdrive"),
         .description = COMPOUND_STRING(
-            "Mengembuskan api dahsyat ke\n"
-            "target. Kekuatan bervariasi."),
+            "Breathes intense fire at\n"
+            "the target. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_FIRE,
@@ -22868,8 +22868,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hydro Vortex"),
         .description = COMPOUND_STRING(
-            "Pusaran air besar menelan\n"
-            "target. Kekuatan bervariasi."),
+            "A huge whirlpool swallows\n"
+            "the target. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_WATER,
@@ -22884,8 +22884,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Bloom Doom"),
         .description = COMPOUND_STRING(
-            "Energi tumbuhan menyerang\n"
-            "target. Kekuatan bervariasi."),
+            "Uses plant energy to attack\n"
+            "the target. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_GRASS,
@@ -22900,8 +22900,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Gigavolt Havoc"),
         .description = COMPOUND_STRING(
-            "Memukul lawan dengan listrik\n"
-            "kuat. Kekuatan bervariasi."),
+            "Hits the foe with powerful\n"
+            "electricity. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_ELECTRIC,
@@ -22916,8 +22916,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Shattered Psyche"),
         .description = COMPOUND_STRING(
-            "Mengendalikan target untuk\n"
-            "melukainya. Kekuatan bervariasi."),
+            "Controls the target to\n"
+            "hurt it. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_PSYCHIC,
@@ -22932,8 +22932,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Subzero Slammer"),
         .description = COMPOUND_STRING(
-            "Menurunkan suhu dengan\n"
-            "Z-Power. Kekuatan bervariasi."),
+            "Drops the temperature with\n"
+            "Z-Power. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_ICE,
@@ -22948,8 +22948,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Devastating Drake"),
         .description = COMPOUND_STRING(
-            "Membentuk aura dan menyerang\n"
-            "target. Kekuatan bervariasi."),
+            "Develops aura and attacks\n"
+            "the target. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_DRAGON,
@@ -22964,8 +22964,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Black Hole Eclipse"),
         .description = COMPOUND_STRING(
-            "Menyedot target ke energi\n"
-            "gelap. Kekuatan bervariasi."),
+            "Sucks the target into dark\n"
+            "energy. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_DARK,
@@ -22980,8 +22980,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Twinkle Tackle"),
         .description = COMPOUND_STRING(
-            "Memainkan target di ruang\n"
-            "menawan. Kekuatan bervariasi."),
+            "Toys with the target in a\n"
+            "charming space. Power varies."),
         .effect = EFFECT_HIT,
         .power = 1,
         .type = TYPE_FAIRY,
@@ -22996,8 +22996,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Catastropika"),
         .description = COMPOUND_STRING(
-            "Pikachu memakai listrik\n"
-            "maksimum dan menerkam."),
+            "Pikachu uses the max amount\n"
+            "of electricity and pounces."),
         .effect = EFFECT_HIT,
         .power = 210,
         .type = TYPE_ELECTRIC,
@@ -23012,8 +23012,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("10,000,000 Volt Thunderbolt"),
         .description = COMPOUND_STRING(
-            "Pikachu bertopi melepaskan\n"
-            "sengatan. Peluang kritis tinggi."),
+            "Pikachu in a cap unleashes\n"
+            "jolt. High critical-hit rate."),
         .effect = EFFECT_HIT,
         .power = 195,
         .type = TYPE_ELECTRIC,
@@ -23029,8 +23029,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stoked Sparksurfer"),
         .description = COMPOUND_STRING(
-            "Alolan Raichu menyerang dengan\n"
-            "kekuatan penuh, melumpuhkan."),
+            "Alolan Raichu attacks with\n"
+            "full force. Causes paralysis."),
         .effect = EFFECT_HIT,
         .power = 175,
         .type = TYPE_ELECTRIC,
@@ -23049,8 +23049,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Extreme Evoboost"),
         .description = COMPOUND_STRING(
-            "Eevee mendapat energi dari\n"
-            "kawan-kawannya. Semua stat naik."),
+            "Eevee gets energy from its\n"
+            "friends. Raises all stats."),
         .effect = EFFECT_EXTREME_EVOBOOST,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -23076,8 +23076,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Pulverizing Pancake"),
         .description = COMPOUND_STRING(
-            "Snorlax bergerak penuh semangat\n"
-            "menyerang dengan kekuatan penuh."),
+            "Snorlax energetically moves\n"
+            "and attacks with full force."),
         .effect = EFFECT_HIT,
         .power = 210,
         .type = TYPE_NORMAL,
@@ -23092,8 +23092,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Genesis Supernova"),
         .description = COMPOUND_STRING(
-            "Mew menyerang sekuat tenaga.\n"
-            "Medan diisi energi psikis."),
+            "Mew attacks with full force.\n"
+            "Psychically charges terrain."),
         .effect = EFFECT_HIT,
         .power = 185,
         .type = TYPE_PSYCHIC,
@@ -23112,8 +23112,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sinister Arrow Raid"),
         .description = COMPOUND_STRING(
-            "Decidueye menembakkan panah\n"
-            "tak terhitung sekuat tenaga."),
+            "Decidueye shoots countless\n"
+            "arrows with full force."),
         .effect = EFFECT_HIT,
         .power = 180,
         .type = TYPE_GHOST,
@@ -23128,8 +23128,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Malicious Moonsault"),
         .description = COMPOUND_STRING(
-            "Incineroar menabrak target\n"
-            "dengan kekuatan penuh."),
+            "Incineroar crashes into\n"
+            "the target with full force."),
         .effect = EFFECT_HIT,
         .power = 180,
         .type = TYPE_DARK,
@@ -23145,8 +23145,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Oceanic Operetta"),
         .description = COMPOUND_STRING(
-            "Primarina memanggil air dalam\n"
-            "jumlah besar ke lawan."),
+            "Primarina summons a massive\n"
+            "amount of water at the foe."),
         .effect = EFFECT_HIT,
         .power = 195,
         .type = TYPE_WATER,
@@ -23161,8 +23161,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Splintered Stormshards"),
         .description = COMPOUND_STRING(
-            "Lycanroc menyerang dengan\n"
-            "kekuatan penuh. Hapus semua medan."),
+            "Lycanroc attacks with full\n"
+            "force. Removes all terrain."),
         .effect = EFFECT_ICE_SPINNER,
         .power = 190,
         .type = TYPE_ROCK,
@@ -23177,8 +23177,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Let's Snuggle Forever"),
         .description = COMPOUND_STRING(
-            "Mimikyu memukul target\n"
-            "dengan kekuatan penuh."),
+            "Mimikyu punches the target\n"
+            "with full force."),
         .effect = EFFECT_HIT,
         .power = 190,
         .type = TYPE_FAIRY,
@@ -23193,8 +23193,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Clangorous Soulblaze"),
         .description = COMPOUND_STRING(
-            "Kommo-o menyerang dengan\n"
-            "kekuatan penuh. Semua stat naik."),
+            "Kommo-o attacks with full\n"
+            "force. Raises all stats."),
         .effect = EFFECT_HIT,
         .power = 185,
         .type = TYPE_DRAGON,
@@ -23221,8 +23221,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Guardian of Alola"),
         .description = COMPOUND_STRING(
-            "Pokémon Roh Daratan mengurangi\n"
-            "HP lawan dengan sangat besar."),
+            "The Land Spirit Pokémon\n"
+            "greatly reduces the foe's HP."),
         .effect = EFFECT_FIXED_PERCENT_DAMAGE,
         .power = 1,
         .type = TYPE_FAIRY,
@@ -23238,8 +23238,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Searing Sunraze Smash"),
         .description = COMPOUND_STRING(
-            "Solgaleo menyerang dengan\n"
-            "kekuatan penuh. Abaikan Ability."),
+            "Solgaleo attacks with full\n"
+            "force. Ignores Abilities."),
         .effect = EFFECT_HIT,
         .power = 200,
         .type = TYPE_STEEL,
@@ -23255,8 +23255,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Menacing Moonraze Maelstrom"),
         .description = COMPOUND_STRING(
-            "Lunala menyerang dengan\n"
-            "kekuatan penuh. Abaikan Ability."),
+            "Lunala attacks with full\n"
+            "force. Ignores Abilities."),
         .effect = EFFECT_HIT,
         .power = 200,
         .type = TYPE_GHOST,
@@ -23272,8 +23272,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Light That Burns the Sky"),
         .description = COMPOUND_STRING(
-            "Memakai Atk atau Sp. Atk,\n"
-            "yang lebih tinggi. Abaikan Ability."),
+            "Uses Atk or Sp. Atk, whicher\n"
+            "is higher. Ignores Abilities."),
         .effect = EFFECT_PHOTON_GEYSER,
         .power = 200,
         .type = TYPE_PSYCHIC,
@@ -23289,8 +23289,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Soul-Stealing 7-Star Strike"),
         .description = COMPOUND_STRING(
-            "Marshadow memukul dan\n"
-            "menendang dengan kekuatan penuh."),
+            "Marshadow punches and\n"
+            "kicks with full force."),
         .effect = EFFECT_HIT,
         .power = 195,
         .type = TYPE_GHOST,
@@ -23306,8 +23306,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Guard"),
         .description = COMPOUND_STRING(
-            "Menghindari serangan, tapi dapat\n"
-            "gagal bila dipakai berturut."),
+            "Evades attack, but may fail\n"
+            "if used in succession."),
         .effect = EFFECT_PROTECT,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -23327,8 +23327,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Flare"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Fire.\n"
-            "Memanggil sinar matahari terik."),
+            "Fire Dynamax attack.\n"
+            "Summons harsh sunlight."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_FIRE,
@@ -23347,8 +23347,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Flutterby"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Bug.\n"
-            "Menurunkan Sp. Atk lawan."),
+            "Bug Dynamax attack.\n"
+            "Lowers foes' Sp. Atk."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_BUG,
@@ -23369,8 +23369,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Lightning"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Electric.\n"
-            "Membuat medan berlistrik."),
+            "Electric Dynamax attack.\n"
+            "Makes terrain electrified."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_ELECTRIC,
@@ -23389,8 +23389,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Strike"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Normal.\n"
-            "Menurunkan Speed lawan."),
+            "Normal Dynamax attack.\n"
+            "Lowers foes' Speed."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_NORMAL,
@@ -23411,8 +23411,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Knuckle"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Fighting.\n"
-            "Menaikkan Attack sekutu."),
+            "Fighting Dynamax attack.\n"
+            "Raises allies' Attack."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_FIGHTING,
@@ -23434,8 +23434,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Phantasm"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Ghost.\n"
-            "Menurunkan Defense lawan."),
+            "Ghost Dynamax attack.\n"
+            "Lowers foes' Defense."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_GHOST,
@@ -23456,11 +23456,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Hailstorm"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Ice.\n"
+            "Ice Dynamax attack.\n"
         #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Memanggil badai salju."),
+            "Summons a snowstorm."),
         #else
-            "Memanggil badai hujan es."),
+            "Summons a hailstorm."),
         #endif
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
@@ -23480,8 +23480,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Ooze"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Poison.\n"
-            "Menaikkan Sp. Atk sekutu."),
+            "Poison Dynamax attack.\n"
+            "Raises allies' Sp. Atk."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_POISON,
@@ -23503,8 +23503,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Geyser"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Water.\n"
-            "Memanggil hujan."),
+            "Water Dynamax attack.\n"
+            "Summons rain."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_WATER,
@@ -23523,8 +23523,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Airstream"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Flying.\n"
-            "Menaikkan Speed sekutu."),
+            "Flying Dynamax attack.\n"
+            "Raises allies' Speed."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_FLYING,
@@ -23546,8 +23546,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Starfall"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Fairy.\n"
-            "Membuat medan berkabut."),
+            "Fairy Dynamax attack.\n"
+            "Turns the terrain misty."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_FAIRY,
@@ -23566,8 +23566,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Wyrmwind"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Dragon.\n"
-            "Menurunkan Attack lawan."),
+            "Dragon Dynamax attack.\n"
+            "Lowers foes' Attack."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_DRAGON,
@@ -23588,8 +23588,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Mindstorm"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Psychic.\n"
-            "Membuat medan jadi aneh."),
+            "Psychic Dynamax attack.\n"
+            "Turns the terrain weird."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_PSYCHIC,
@@ -23608,8 +23608,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Rockfall"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Rock.\n"
-            "Memanggil badai pasir."),
+            "Rock Dynamax attack.\n"
+            "Summons a sandstorm."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_ROCK,
@@ -23628,8 +23628,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Quake"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Ground.\n"
-            "Menaikkan Sp. Def sekutu."),
+            "Ground Dynamax attack.\n"
+            "Raises allies' Sp. Def."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_GROUND,
@@ -23652,8 +23652,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Darkness"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Dark.\n"
-            "Menurunkan Sp. Def lawan."),
+            "Dark Dynamax attack.\n"
+            "Lowers foes' Sp. Def."),
         .effect = EFFECT_MAX_MOVE,
         .power = 1,
         .type = TYPE_DARK,
@@ -23674,8 +23674,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Overgrowth"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Grass.\n"
-            "Membuat medan berumput."),
+            "Grass Dynamax attack.\n"
+            "Turns the terrain grassy."),
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
         .type = TYPE_GRASS,
@@ -23694,8 +23694,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Max Steelspike"),
         .description = COMPOUND_STRING(
-            "Serangan Dynamax Steel.\n"
-            "Menaikkan Defense sekutu."),
+            "Steel Dynamax attack.\n"
+            "Raises allies' Defense."),
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
         .type = TYPE_STEEL,
@@ -23717,7 +23717,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Vine Lash"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Venusaur.\n"
+            "G-Max Venusaur attack.\n"
             "Hurts non-Grass for 4 turns."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23737,7 +23737,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Wildfire"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Charizard.\n"
+            "G-Max Charizard attack.\n"
             "Hurts non-Fire for 4 turns."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23757,7 +23757,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Cannonade"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Blastoise.\n"
+            "G-Max Blastoise attack.\n"
             "Hurts non-Water for 4 turns."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23777,7 +23777,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Befuddle"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Butterfree.\n"
+            "G-Max Butterfree attack.\n"
             "Poison/paralyze/sleep foes."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23799,7 +23799,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Volt Crash"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Pikachu.\n"
+            "G-Max Pikachu attack.\n"
             "Paralyzes opponents."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23820,7 +23820,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Gold Rush"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Meowth.\n"
+            "G-Max Meowth attack.\n"
             "Confuses opponents."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23844,7 +23844,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Chi Strike"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Machamp.\n"
+            "G-Max Machamp attack.\n"
             "Ups allies' critical ratio."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23866,7 +23866,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Terror"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Gengar.\n"
+            "G-Max Gengar attack.\n"
             "Prevents the foe's escape."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23887,7 +23887,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Foam Burst"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Kingler.\n"
+            "G-Max Kingler attack.\n"
             "Harshly lowers foes' Speed."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23909,7 +23909,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Resonance"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Lapras.\n"
+            "G-Max Lapras attack.\n"
             "Reduces damage for 5 turns."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23930,7 +23930,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Cuddle"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Eevee.\n"
+            "G-Max Eevee attack.\n"
             "Infatuates opponents."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23951,7 +23951,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Replenish"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Snorlax.\n"
+            "G-Max Snorlax attack.\n"
             "May restore eaten Berries."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23974,7 +23974,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Malodor"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Garbodor.\n"
+            "G-Max Garbodor attack.\n"
             "Poisons opponents."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -23995,7 +23995,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Meltdown"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Melmetal.\n"
+            "G-Max Melmetal attack.\n"
             "Torments opponents."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24016,7 +24016,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Drum Solo"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Rillaboom.\n"
+            "G-Max Rillaboom attack.\n"
             "Ignores target's Ability."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24037,7 +24037,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Fireball"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Cinderace.\n"
+            "G-Max Cinderace attack.\n"
             "Ignores target's Ability."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24058,7 +24058,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Hydrosnipe"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Inteleon.\n"
+            "G-Max Inteleon attack.\n"
             "Ignores target's Ability."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24079,7 +24079,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Wind Rage"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Corviknight.\n"
+            "G-Max Corviknight attack.\n"
             "Removes foe's walls of light."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24099,7 +24099,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Gravitas"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Orbeetle.\n"
+            "G-Max Orbeetle attack.\n"
             "Changes gravity for 5 turns."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24120,7 +24120,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Stonesurge"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Drednaw.\n"
+            "G-Max Drednaw attack.\n"
             "Scatters sharp rocks."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24140,7 +24140,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Volcalith"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Coalossal.\n"
+            "G-Max Coalossal attack.\n"
             "Hurts non-Rock for 4 turns."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24160,7 +24160,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Tartness"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Flapple.\n"
+            "G-Max Flapple attack.\n"
             "Lowers foes' evasiveness."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24182,7 +24182,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Sweetness"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Appletun.\n"
+            "G-Max Appletun attack.\n"
             "Heals suffering allies."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24203,7 +24203,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Sandblast"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Sandaconda.\n"
+            "G-Max Sandaconda attack.\n"
             "Traps the foe in a sandstorm."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24223,7 +24223,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Stun Shock"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Toxtricity.\n"
+            "G-Max Toxtricity attack.\n"
             "Poisons or paralyzes foes."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24245,7 +24245,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Centiferno"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Centiskorch.\n"
+            "G-Max Centiskorch attack.\n"
             "Traps the foe in flames."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24265,7 +24265,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Smite"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Hatterene.\n"
+            "G-Max Hatterene attack.\n"
             "Confuses opponents."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24287,7 +24287,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Snooze"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Grimmsnarl.\n"
+            "G-Max Grimmsnarl attack.\n"
             "Lulls the foe to sleep."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24308,7 +24308,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Finale"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Alcremie.\n"
+            "G-Max Alcremie attack.\n"
             "Heals allies' HP."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24331,7 +24331,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Steelsurge"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Copperajah.\n"
+            "G-Max Copperajah attack.\n"
             "Scatters sharp spikes."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24351,7 +24351,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Depletion"),
         .description = COMPOUND_STRING(
-            "Serangan G-Max Duraludon.\n"
+            "G-Max Duraludon attack.\n"
             "Reduces target's PP."),    //ANIM TODO
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
@@ -24371,8 +24371,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max One Blow"),
         .description = COMPOUND_STRING(    //ANIM TODO
-            "Serangan G-Max Urshifu.\n"
-            "Dapat mengabaikan Max Guard."),
+            "G-Max Urshifu attack.\n"
+            "Can ignore Max Guard."),
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
         .type = TYPE_DARK,
@@ -24389,8 +24389,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("G-Max Rapid Flow"),
         .description = COMPOUND_STRING(    //ANIM TODO
-            "Serangan G-Max Urshifu.\n"
-            "Dapat mengabaikan Max Guard."),
+            "G-Max Urshifu attack.\n"
+            "Can ignore Max Guard."),
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
         .type = TYPE_WATER,

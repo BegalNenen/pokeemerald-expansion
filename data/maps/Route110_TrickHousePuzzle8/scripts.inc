@@ -28,44 +28,44 @@ Route110_TrickHousePuzzle8_EventScript_Leroy::
 	end
 
 Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened::
-	.string "{PLAYER} menuliskan kode rahasia\n"
-	.string "di pintu.\p"
-	.string "“Aku cinta TRICK MASTER.”\n"
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“TRICK MASTER I love.”\n"
 	.string "… … … … … … … …\p"
-	.string "Kuncinya terbuka dengan bunyi klik!$"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle8_Text_VincentIntro:
-	.string "Tak banyak TRAINER yang sampai\n"
-	.string "sejauh ini.$"
+	.string "Not many TRAINERS have made it\n"
+	.string "this far.$"
 
 Route110_TrickHousePuzzle8_Text_VincentDefeat:
-	.string "Itu berarti kuat juga…$"
+	.string "That must mean you're tough, too…$"
 
 Route110_TrickHousePuzzle8_Text_VincentPostBattle:
-	.string "Sudah mengalahkan CHAMPION\n"
-	.string "POKéMON LEAGUE? Itu berlebihan!$"
+	.string "You've beaten the POKéMON LEAGUE\n"
+	.string "CHAMPION? That's too much!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraIntro:
-	.string "Anggap saja beruntung bisa\n"
-	.string "bertarung denganku!$"
+	.string "Consider yourself lucky to be\n"
+	.string "battling me!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraDefeat:
-	.string "Ini tak benar!\n"
-	.string "Aku tak bisa kalah!$"
+	.string "This isn't right!\n"
+	.string "I can't lose!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraPostBattle:
-	.string "Keajaiban bisa mengalahkanku.\n"
-	.string "Boleh menyombongkannya.$"
+	.string "It's a miracle that you beat me.\n"
+	.string "You can brag about it.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyIntro:
-	.string "Sudah berjuang melewati tantangan\n"
-	.string "TRICK HOUSE juga.$"
+	.string "You've been slugging through the TRICK\n"
+	.string "HOUSE challenge, too.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyDefeat:
-	.string "Aku paham…\n"
-	.string "Gaya yang luar biasa.$"
+	.string "I see…\n"
+	.string "You possess an extraordinary style.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyPostBattle:
-	.string "Melihat orang seperti itu pasti\n"
-	.string "menyenangkan TRICK MASTER.$"
+	.string "Seeing someone like you should please\n"
+	.string "the TRICK MASTER.$"
 

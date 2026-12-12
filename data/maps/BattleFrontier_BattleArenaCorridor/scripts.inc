@@ -85,6 +85,6 @@ BattleFrontier_BattleArenaCorridor_Movement_AttendantMoveOutOfWay:
 	step_end
 
 BattleFrontier_BattleArenaCorridor_Text_PleaseStepIn:
-	.string "Pertarungan Anda akan berlangsung\n"
-	.string "di ruang berikutnya. Silakan masuk!$"
+	.string "Your battles shall be waged in\n"
+	.string "the next room. Please step in!$"
 

@@ -33,14 +33,14 @@ SlateportCity_Mart_EventScript_Man::
 	end
 
 SlateportCity_Mart_Text_SomeItemsOnlyAtMart:
-	.string "MARKET memang punya barang\n"
-	.string "menarik.\p"
-	.string "Tapi ada item yang hanya bisa\n"
-	.string "didapat di POKéMON MART.$"
+	.string "The MARKET does have some interesting\n"
+	.string "merchandise.\p"
+	.string "But there are some items you can only\n"
+	.string "get at a POKéMON MART.$"
 
 SlateportCity_Mart_Text_GreatBallIsBetter:
-	.string "GREAT BALL lebih baik daripada\n"
-	.string "POKé BALL untuk menangkap POKéMON.\p"
-	.string "Dengan ini, aku pasti bisa dapat\n"
-	.string "POKéMON yang sulit ditangkap itu…$"
+	.string "A GREAT BALL is better than a POKé BALL\n"
+	.string "at catching POKéMON.\p"
+	.string "With this, I should be able to get that\n"
+	.string "elusive POKéMON…$"
 

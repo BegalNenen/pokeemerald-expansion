@@ -26,26 +26,26 @@ MossdeepCity_House3_EventScript_DeclineSuperRod::
 	end
 
 MossdeepCity_House3_Text_YouWantSuperRod:
-	.string "Hei, TRAINER!\n"
-	.string "SUPER ROD memang super!\p"
-	.string "Bilang apa pun, alat ini bisa\n"
-	.string "menangkap POKéMON di dasar laut!\p"
-	.string "Bagaimana menurut kau?\n"
-	.string "Kau mau, kan?$"
+	.string "Hey there, TRAINER!\n"
+	.string "A SUPER ROD really is super!\p"
+	.string "Say all you want, but this baby can\n"
+	.string "catch POKéMON off the seafloor!\p"
+	.string "What do you think?\n"
+	.string "You want it, don't you?$"
 
 MossdeepCity_House3_Text_SuperRodIsSuper:
-	.string "Tentu, tentu!\n"
-	.string "SUPER ROD memang benar-benar super!$"
+	.string "You bet, you bet!\n"
+	.string "After all, a SUPER ROD is really super!$"
 
 MossdeepCity_House3_Text_TryDroppingRodInWater:
-	.string "Kalau ada air, coba turunkan\n"
-	.string "ROD-mu dan lihat yang menyambar!$"
+	.string "If there's any water, try dropping in\n"
+	.string "your ROD and see what bites!$"
 
 MossdeepCity_House3_Text_DontYouLikeToFish:
-	.string "Hah?\n"
-	.string "Kau tidak suka memancing?$"
+	.string "Hunh?\n"
+	.string "Don't you like to fish?$"
 
 MossdeepCity_House3_Text_GoAfterSeafloorPokemon:
-	.string "Kejar POKéMON dasar laut dengan\n"
-	.string "SUPER ROD-mu.$"
+	.string "Go after the seafloor POKéMON with\n"
+	.string "your SUPER ROD.$"
 

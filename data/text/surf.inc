@@ -1,10 +1,10 @@
 gText_WantToUseSurf::
-	.string "Air itu berwarna biru pekat…\n"
-	.string "Maukah kamu SURF?$"
+	.string "The water is dyed a deep blue…\n"
+	.string "Would you like to SURF?$"
 
 gText_PlayerUsedSurf::
-	.string "{STR_VAR_1} memakai SURF!$"
+	.string "{STR_VAR_1} used SURF!$"
 
 Text_CurrentTooFast::
-	.string "Arusnya terlalu deras!\n"
-	.string "SURF tak bisa dipakai di sini…$"
+	.string "The current is much too fast!\n"
+	.string "SURF can't be used here…$"

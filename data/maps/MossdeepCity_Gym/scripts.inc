@@ -370,284 +370,284 @@ MossdeepCity_Gym_EventScript_RedFloorSwitch::
 	end
 
 MossdeepCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, bagaimana kabarnya, calon\n"
-	.string "CHAMPION {PLAYER}?\p"
-	.string "KETUA GYM di sini memakai\n"
-	.string "POKéMON tipe PSYCHIC.\p"
-	.string "Kalau kau melawan mereka dengan\n"
-	.string "POKéMON tipe FIGHTING atau POISON,\l"
-	.string "mereka akan memberi kerusakan parah!\p"
-	.string "Selain itu, mereka menyerang dengan\n"
-	.string "serangan kombinasi yang luar biasa.\p"
-	.string "Kalau kau mau menang, tunjukkan\n"
-	.string "betapa erat hubunganmu dengan\l"
-	.string "POKéMON-mu. Ayo semangat!$"
+	.string "Yo, how's it going, CHAMPION-bound\n"
+	.string "{PLAYER}?\p"
+	.string "The GYM LEADERS here use\n"
+	.string "PSYCHIC-type POKéMON.\p"
+	.string "If you go up against them with\n"
+	.string "FIGHTING- or POISON-type POKéMON,\l"
+	.string "they'll inflict horrible damage!\p"
+	.string "Plus, they'll come at you with\n"
+	.string "outstanding combination attacks.\p"
+	.string "If you want to win, you'll need to show\n"
+	.string "them how tight you are with your\l"
+	.string "POKéMON. Go for it!$"
 
 MossdeepCity_Gym_Text_GymGuidePostVictory:
-	.string "Wow, kau luar biasa!\n"
-	.string "Kau TRAINER yang hebat!$"
+	.string "Wow, you're astounding!\n"
+	.string "You're one great TRAINER!$"
 
 MossdeepCity_Gym_Text_PrestonIntro:
-	.string "Pertarungan bergantung pada kekuatan\n"
-	.string "semangat! Yang lemah takkan menang!$"
+	.string "Battles hinge on the strength of your\n"
+	.string "spirit! The weak-spirited will never win!$"
 
 MossdeepCity_Gym_Text_PrestonDefeat:
-	.string "Aku kalah!\n"
-	.string "Aku harus melatih semangatku lagi!$"
+	.string "I lost!\n"
+	.string "I must temper my spirit again!$"
 
 MossdeepCity_Gym_Text_PrestonPostBattle:
-	.string "Yang ragu-ragu akan kalah.\n"
-	.string "Itu peringatanku untuk kau.$"
+	.string "The indecisive lose.\n"
+	.string "That's my warning to you.$"
 
 MossdeepCity_Gym_Text_VirgilIntro:
-	.string "Perlihatkan bakatmu!$"
+	.string "Let me see your talent!$"
 
 MossdeepCity_Gym_Text_VirgilDefeat:
-	.string "Bakatmu luar biasa!$"
+	.string "You possess spectacular talent!$"
 
 MossdeepCity_Gym_Text_VirgilPostBattle:
-	.string "Kalau ada anak ajaib di dunia,\n"
-	.string "maka KETUA GYM kami itulah mereka!\p"
-	.string "Namun, kau mungkin lebih berbakat\n"
-	.string "daripada mereka…$"
+	.string "If there are prodigies in the world,\n"
+	.string "then our GYM LEADERS are them!\p"
+	.string "However, you may be even more talented\n"
+	.string "than them…$"
 
 MossdeepCity_Gym_Text_BlakeIntro:
-	.string "Fufufufu… Lihat aku melayangkan\n"
-	.string "POKé BALL dengan telekinesis!\p"
+	.string "Fufufufu… Watch me levitate a POKé\n"
+	.string "BALL telekinetically!\p"
 	.string "Wrooooooooaaaar!\n"
 	.string "… … … … … … …\p"
-	.string "Kadang, aku tak sinkron…$"
+	.string "Sometimes, I'm out of sync…$"
 
 MossdeepCity_Gym_Text_BlakeDefeat:
-	.string "Kemampuan bertarung POKéMON-ku\n"
-	.string "juga tak sinkron!$"
+	.string "My POKéMON battling skills are out\n"
+	.string "of sync, too!$"
 
 MossdeepCity_Gym_Text_BlakePostBattle:
-	.string "POKé BALL terlalu berat diangkat\n"
-	.string "dengan psikis. Tapi debu ini…\p"
+	.string "A POKé BALL was too heavy to lift\n"
+	.string "psychically. But this dust bunny…\p"
 	.string "Whoooooooooooooooh!\n"
 	.string "… … … … … …\p"
-	.string "Tidak, aku tak curang!\n"
-	.string "Aku tak meniupnya! Sungguh!$"
+	.string "No, I'm not cheating!\n"
+	.string "I didn't blow on it! Honestly!$"
 
 MossdeepCity_Gym_Text_HannahIntro:
-	.string "Saat kalah dariku, jangan terlalu\n"
-	.string "keras pada diri sendiri.\p"
-	.string "Bukan kau yang lemah--aku saja\n"
-	.string "yang terlalu kuat!$"
+	.string "When you lose to me, don't be too hard\n"
+	.string "on yourself.\p"
+	.string "It's not that you're weak--I'm just\n"
+	.string "too strong!$"
 
 MossdeepCity_Gym_Text_HannahDefeat:
-	.string "Kau memang terlalu kuat!$"
+	.string "You're just too strong!$"
 
 MossdeepCity_Gym_Text_HannahPostBattle:
-	.string "Aku takkan sedih karena kalah.\n"
-	.string "Aku perlu berlatih lebih keras.\p"
-	.string "Berpikir positif--itulah\n"
-	.string "kelebihanku!$"
+	.string "I'm not going to get down on myself for\n"
+	.string "losing. I just need to train harder.\p"
+	.string "Positive thinking--that's my strong\n"
+	.string "point!$"
 
 MossdeepCity_Gym_Text_SamanthaIntro:
-	.string "Aku melihatnya…\n"
-	.string "Aku melihat masa depanmu…\p"
-	.string "Kalau kau bisa mengalahkanku,\n"
-	.string "akan kuberitahu masa depanmu!$"
+	.string "I see it…\n"
+	.string "I see your future…\p"
+	.string "If you can beat me, I will tell you\n"
+	.string "your future!$"
 
 MossdeepCity_Gym_Text_SamanthaDefeat:
-	.string "Aku menyerah!$"
+	.string "I surrender!$"
 
 MossdeepCity_Gym_Text_SamanthaPostBattle:
-	.string "Kau akan bertarung sangat sengit\n"
-	.string "melawan KETUA GYM kami…\p"
-	.string "Hasilnya…\n"
-	.string "Takkan kuberitahu!$"
+	.string "You will wage a terrifically intense\n"
+	.string "battle with our GYM LEADERS…\p"
+	.string "The result…\n"
+	.string "You won't hear it from me!$"
 
 MossdeepCity_Gym_Text_MauraIntro:
-	.string "Jalan yang telah kau lalui…\n"
-	.string "Apa yang telah kau alami…\p"
-	.string "Hadapi aku dengan semua yang\n"
-	.string "telah kau pelajari!$"
+	.string "The roads you have traveled…\n"
+	.string "What you have experienced…\p"
+	.string "Come at me with everything you've\n"
+	.string "learned!$"
 
 MossdeepCity_Gym_Text_MauraDefeat:
-	.string "Kau telah menempuh jalan hebat!$"
+	.string "You've traveled a path of greatness!$"
 
 MossdeepCity_Gym_Text_MauraPostBattle:
-	.string "Masa depan cerah menanti mereka\n"
-	.string "yang bekerja tekun.\p"
-	.string "Bagi yang bermalas-malasan, hanya\n"
-	.string "ada keputusasaan di akhir.\p"
-	.string "Apa yang ditanam, itu dituai…$"
+	.string "A bright future awaits those who have\n"
+	.string "worked diligently.\p"
+	.string "For those who lazed idly, there is\n"
+	.string "only despair at the end.\p"
+	.string "What goes around comes around…$"
 
 MossdeepCity_Gym_Text_SylviaIntro:
-	.string "Meski nyawa taruhannya, aku akan\n"
-	.string "memenangkan pertarungan ini!$"
+	.string "Even at the risk of life, I will win\n"
+	.string "this battle!$"
 
 MossdeepCity_Gym_Text_SylviaDefeat:
-	.string "Apa yang kau lakukan…\n"
-	.string "Itu membuatku ngeri…$"
+	.string "What you do…\n"
+	.string "It horrifies me…$"
 
 MossdeepCity_Gym_Text_SylviaPostBattle:
-	.string "Berani-beraninya kau mengalahkanku…\p"
-	.string "Bukan salahku kalau hal mengerikan\n"
-	.string "menimpa kau…$"
+	.string "How dare you beat me…\p"
+	.string "It won't be my fault if something\n"
+	.string "horrible befalls you…$"
 
 MossdeepCity_Gym_Text_NateIntro:
 	.string "Hohoho.\p"
-	.string "Kau perlu kuperlihatkan betapa\n"
-	.string "uletnya tipe PSYCHIC.$"
+	.string "You need me to show you how tenacious\n"
+	.string "the PSYCHIC type can be.$"
 
 MossdeepCity_Gym_Text_NateDefeat:
-	.string "Oh! Astaga!\n"
-	.string "Gaya bertarungmu fantastis!$"
+	.string "Oh! My, my!\n"
+	.string "Your battle style is fantastic!$"
 
 MossdeepCity_Gym_Text_NatePostBattle:
-	.string "Aku… Aku tak goyah karena kalah,\n"
-	.string "seburuk apa pun.$"
+	.string "I… I don't let defeat rattle m-me,\n"
+	.string "however b-badly.$"
 
 MossdeepCity_Gym_Text_KathleenIntro:
-	.string "Biar kuperlihatkan waktu yang\n"
-	.string "sangat buruk dan mengerikan!$"
+	.string "Let me show you a perfectly awful,\n"
+	.string "horrifying time!$"
 
 MossdeepCity_Gym_Text_KathleenDefeat:
-	.string "T-tidaaaak!$"
+	.string "N-nooooo!$"
 
 MossdeepCity_Gym_Text_KathleenPostBattle:
-	.string "Semangatmu menular!\n"
-	.string "Menjauhlah dariku cepat!$"
+	.string "Your vitality is contagious!\n"
+	.string "Get away from me quickly!$"
 
 MossdeepCity_Gym_Text_CliffordIntro:
-	.string "Aku mungkin sudah lewat masa jaya,\n"
-	.string "tapi jangan remehkan aku.$"
+	.string "I may be past my prime, but I suggest\n"
+	.string "you not patronize me.$"
 
 MossdeepCity_Gym_Text_CliffordDefeat:
-	.string "Ah, kau meluap dengan kekuatan\n"
-	.string "masa muda!$"
+	.string "Ah, you overflow with the power\n"
+	.string "of youth!$"
 
 MossdeepCity_Gym_Text_CliffordPostBattle:
-	.string "Tampaknya aku tak bisa mengatasi\n"
-	.string "energi mudamu.$"
+	.string "It seems that I could not overcome\n"
+	.string "your youthful energy.$"
 
 MossdeepCity_Gym_Text_MaceyIntro:
-	.string "Kau takkan sampai ke akhir!\n"
-	.string "Tidak kalau aku bisa mencegahnya!$"
+	.string "You're not getting through to the end!\n"
+	.string "Not if I can help it!$"
 
 MossdeepCity_Gym_Text_MaceyDefeat:
-	.string "Bagaimana kau bisa begitu\n"
-	.string "kuat luar biasa?$"
+	.string "How could you be so ludicrously\n"
+	.string "strong?$"
 
 MossdeepCity_Gym_Text_MaceyPostBattle:
-	.string "Hmph! Kau mungkin kuat, tapi kau\n"
-	.string "tak cocok untuk tipe PSYCHIC!\p"
-	.string "Cara bertarungmu kasar sekali!$"
+	.string "Humph! You may be strong, but you're\n"
+	.string "not suitable for the PSYCHIC type!\p"
+	.string "The way you battle is somehow brutal!$"
 
 MossdeepCity_Gym_Text_NicholasIntro:
-	.string "Wroooar! Rasakan kekuatan bertarung\n"
-	.string "POKéMON superku yang hebat!$"
+	.string "Wroooar! Have a taste of my super\n"
+	.string "POKéMON hard-battling power!$"
 
 MossdeepCity_Gym_Text_NicholasDefeat:
 	.string "Oh!\n"
-	.string "Kalah!$"
+	.string "Done in!$"
 
 MossdeepCity_Gym_Text_NicholasPostBattle:
-	.string "Baiklah! Kurasa aku akan membuat\n"
-	.string "kekuatan POKéMON tak terkalahkan.$"
+	.string "All right! I think I'll develop a special\n"
+	.string "invincible POKéMON power next.$"
 
 MossdeepCity_Gym_Text_TateAndLizaIntro:
-	.string "TATE: Hehehe… Kamu terkejut?\p"
-	.string "LIZA: Fufufu… Kamu terkejut?\p"
-	.string "TATE: Bahwa KETUA GYM-nya dua?\n"
-	.string "LIZA: Bahwa KETUA GYM-nya dua?\p"
-	.string "TATE: Kami kembar!\n"
-	.string "LIZA: Kami kembar!\p"
-	.string "TATE: Kami nggak perlu bicara…\n"
-	.string "LIZA: Kami bisa tahu apa yang…\p"
-	.string "TATE: Dipikirkan yang lain…\n"
-	.string "LIZA: Semua di pikiran kami!\p"
-	.string "TATE: Kombinasi kami ini…\n"
-	.string "LIZA: Bisa kamu kalahkan?$"
+	.string "TATE: Hehehe… Were you surprised?\p"
+	.string "LIZA: Fufufu… Were you surprised?\p"
+	.string "TATE: That there are two GYM LEADERS?\n"
+	.string "LIZA: That there are two GYM LEADERS?\p"
+	.string "TATE: We're twins!\n"
+	.string "LIZA: We're twins!\p"
+	.string "TATE: We don't need to talk because…\n"
+	.string "LIZA: We can each determine what…\p"
+	.string "TATE: The other is thinking…\n"
+	.string "LIZA: All in our minds!\p"
+	.string "TATE: This combination of ours…\n"
+	.string "LIZA: Can you beat it?$"
 
 MossdeepCity_Gym_Text_TateAndLizaDefeat:
-	.string "TATE: Apa?! Kombinasi kami…\n"
-	.string "LIZA: Hancur!\p"
-	.string "TATE: Ya sudah. Kamu menang…\n"
-	.string "LIZA: Jadi, ambil ini sebagai bukti.$"
+	.string "TATE: What?! Our combination…\n"
+	.string "LIZA: Was shattered!\p"
+	.string "TATE: It can't be helped. You've won…\n"
+	.string "LIZA: So, in recognition, take this.$"
 
 MossdeepCity_Gym_Text_ReceivedMindBadge:
-	.string "{PLAYER} menerima MIND BADGE\n"
-	.string "dari TATE dan LIZA.$"
+	.string "{PLAYER} received the MIND BADGE\n"
+	.string "from TATE and LIZA.$"
 
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
-	.string "TATE: MIND BADGE menaikkan\n"
-	.string "SP. ATK dan SP. DEF POKéMON.\p"
-	.string "LIZA: Ini juga membuat kamu bisa\n"
-	.string "pakai HM DIVE di luar pertarungan.\p"
-	.string "TATE: Kamu juga harus ambil ini.$"
+	.string "TATE: The MIND BADGE enhances the\n"
+	.string "SP. ATK and SP. DEF of POKéMON.\p"
+	.string "LIZA: It also lets you use the HM move\n"
+	.string "DIVE outside of battle.\p"
+	.string "TATE: You should also take this, too.$"
 
 MossdeepCity_Gym_Text_ExplainCalmMind:
-	.string "TATE: TM04 itu berisi…\n"
+	.string "TATE: That TM04 contains…\n"
 	.string "LIZA: CALM MIND!\p"
-	.string "TATE: Ini menaikkan SP. ATK dan…\n"
-	.string "LIZA: Ini menaikkan SP. DEF!\p"
-	.string "TATE: Ini jurus yang sempurna…\n"
-	.string "LIZA: Untuk POKéMON PSYCHIC!\p"
+	.string "TATE: It raises SP. ATK and…\n"
+	.string "LIZA: It raises SP. DEF!\p"
+	.string "TATE: It's a move that's perfect…\n"
+	.string "LIZA: For PSYCHIC POKéMON!\p"
 	.string "… … … … … …$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:
-	.string "KETUA GYM TATE & LIZA terdaftar\n"
-	.string "di POKéNAV.$"
+	.string "Registered GYM LEADERS TATE & LIZA\n"
+	.string "in the POKéNAV.$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:
-	.string "TATE: Ikatan kamu dan POKéMON\n"
-	.string "kamu jauh lebih kuat daripada\l"
-	.string "ikatan kami sebagai kembar.\p"
-	.string "LIZA: Kamu akan jadi lebih kuat!\n"
-	.string "Kami sudah melawan kamu, jadi tahu.$"
+	.string "TATE: Looks like the bond between you\n"
+	.string "and your POKéMON is far stronger than\l"
+	.string "the bond that we share as twins.\p"
+	.string "LIZA: You will become even stronger!\n"
+	.string "We've battled you, so we know.$"
 
 MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:
-	.string "TATE: Hehehe… Kamu terkejut?\p"
-	.string "LIZA: Bahwa KETUA GYM-nya dua?\p"
-	.string "TATE: Ups, kamu cuma punya satu…\n"
-	.string "LIZA: POKéMON yang bisa bertarung.\p"
-	.string "TATE: Kami nggak bisa begitu!\p"
-	.string "LIZA: Kalau kamu mau menantang kami,\n"
-	.string "bawa POKéMON lagi.$"
+	.string "TATE: Hehehe… Were you surprised?\p"
+	.string "LIZA: That there are two GYM LEADERS?\p"
+	.string "TATE: Oops, you have only one…\n"
+	.string "LIZA: POKéMON that can battle.\p"
+	.string "TATE: We can't battle that way!\p"
+	.string "LIZA: If you want to challenge us,\n"
+	.string "bring some more POKéMON.$"
 
 MossdeepCity_Gym_Text_GymStatue:
 	.string "MOSSDEEP CITY POKéMON GYM$"
 
 MossdeepCity_Gym_Text_GymStatueCertified:
 	.string "MOSSDEEP CITY POKéMON GYM\p"
-	.string "TRAINER BERSERTIFIKAT LIZA & TATE:\n"
+	.string "LIZA AND TATE'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
 
 MossdeepCity_Gym_Text_TateAndLizaPreRematch:
 	.string "TATE: POKéMON…\n"
 	.string "LIZA: POKéMON…\p"
-	.string "TATE: Dengan mengubah susunan party…\n"
-	.string "LIZA: Gaya bertarung berubah.\p"
-	.string "TATE: Tapi aku…\n"
-	.string "LIZA: Tapi aku…\p"
-	.string "TATE: Aku akan selalu bersama LIZA!\n"
-	.string "LIZA: Aku akan selalu bersama TATE!\p"
-	.string "TATE: Kombinasi kami…\n"
-	.string "LIZA: Akan kami tunjukkan terus!$"
+	.string "TATE: By changing the party's mix…\n"
+	.string "LIZA: The battle style changes.\p"
+	.string "TATE: But me…\n"
+	.string "LIZA: But me…\p"
+	.string "TATE: I'll always be with LIZA!\n"
+	.string "LIZA: I'll always be with TATE!\p"
+	.string "TATE: Our combination…\n"
+	.string "LIZA: We'll show you again and again!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
-	.string "TATE: Kamu dan POKéMON kamu…\n"
-	.string "LIZA: Seperti saudara saja!$"
+	.string "TATE: You and your POKéMON…\n"
+	.string "LIZA: It's as if you were siblings!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
-	.string "TATE: Kamu bisa menjatuhkan kami,\n"
-	.string "tapi kami nggak akan tetap jatuh!\p"
-	.string "LIZA: Karena kami berdua,\n"
-	.string "kami selalu saling mendukung!$"
+	.string "TATE: You can knock us down,\n"
+	.string "but we'll never stay down!\p"
+	.string "LIZA: Because the two of us,\n"
+	.string "we always support each other!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons:
-	.string "TATE: Kamu kembali lagi…\n"
-	.string "LIZA: Kamu kembali lagi…\p"
-	.string "TATE: Untuk tanding ulang kami.\n"
-	.string "LIZA: Untuk tanding ulang kami.\p"
-	.string "TATE: Tapi…\n"
-	.string "LIZA: Untuk pertandingan kami…\p"
-	.string "TATE: Kamu cuma bawa satu POKéMON!\n"
-	.string "LIZA: Kamu cuma bawa satu POKéMON!\p"
-	.string "TATE: Kamu harus bawa setidaknya…\n"
-	.string "LIZA: Dua POKéMON saat kembali.$"
+	.string "TATE: You're back again…\n"
+	.string "LIZA: You're back again…\p"
+	.string "TATE: To give us a rematch.\n"
+	.string "LIZA: To give us a rematch.\p"
+	.string "TATE: But…\n"
+	.string "LIZA: For our match…\p"
+	.string "TATE: You brought just one POKéMON!\n"
+	.string "LIZA: You brought just one POKéMON!\p"
+	.string "TATE: We need you to bring at least…\n"
+	.string "LIZA: Two POKéMON when you come back.$"

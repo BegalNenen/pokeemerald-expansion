@@ -54,33 +54,33 @@ AbandonedShip_Corridors_B1F_EventScript_Duncan::
 	end
 
 AbandonedShip_Corridors_B1F_Text_DuncanIntro:
-	.string "Kalau kami melaut, kami para SAILOR\n"
-	.string "selalu membawa POKéMON kami.\l"
-	.string "Bagaimana kalau bertarung sebentar?$"
+	.string "When we go out to sea, we SAILORS\n"
+	.string "always bring our POKéMON.\l"
+	.string "How about a quick battle?$"
 
 AbandonedShip_Corridors_B1F_Text_DuncanDefeat:
-	.string "Aduh, aku tenggelam!$"
+	.string "Whoops, I'm sunk!$"
 
 AbandonedShip_Corridors_B1F_Text_DuncanPostBattle:
-	.string "Dasar kapal ini tenggelam ke\n"
-	.string "kedalaman.\p"
-	.string "Kalau ada POKéMON yang bisa\n"
-	.string "menyelam, kita mungkin bisa maju…$"
+	.string "The ship's bottom has sunk into the\n"
+	.string "depths.\p"
+	.string "If a POKéMON knew how to go underwater,\n"
+	.string "we might make some progress…$"
 
 AbandonedShip_Corridors_B1F_Text_YayItsAShip:
-	.string "Hore!\n"
-	.string "Ini kapal!$"
+	.string "Yay!\n"
+	.string "It's a ship!$"
 
 AbandonedShip_Corridors_B1F_Text_DoorIsLocked:
-	.string "Pintunya terkunci.\p"
-	.string "“STORAGE” tercat di pintu.$"
+	.string "The door is locked.\p"
+	.string "“STORAGE” is painted on the door.$"
 
 AbandonedShip_Corridors_B1F_Text_InsertedStorageKey:
-	.string "{PLAYER} memasukkan dan memutar\n"
+	.string "{PLAYER} inserted and turned the\n"
 	.string "STORAGE KEY.\p"
-	.string "KEY yang dimasukkan tersangkut,\n"
-	.string "tapi pintunya terbuka.$"
+	.string "The inserted KEY stuck fast,\n"
+	.string "but the door opened.$"
 
 AbandonedShip_Text_TheDoorIsOpen:
-	.string "Pintunya terbuka.$"
+	.string "The door is open.$"
 

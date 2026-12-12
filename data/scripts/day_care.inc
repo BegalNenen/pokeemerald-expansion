@@ -266,144 +266,144 @@ EventScript_EggHatch::
 	end
 
 Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon:
-	.string "Aku DAY-CARE MAN.\p"
-	.string "Aku membantu merawat POKéMON\n"
-	.string "kesayangan para TRAINER.\p"
-	.string "Kalau kau mau POKéMON-mu\n"
-	.string "kubesarkan, bicaralah dengan\nistriku.$"
+	.string "I'm the DAY-CARE MAN.\p"
+	.string "I help take care of the precious\n"
+	.string "POKéMON of TRAINERS.\p"
+	.string "If you'd like me to raise your POKéMON,\n"
+	.string "have a word with my wife.$"
 
 Route117_Text_DoYouWantEgg:
-	.string "Ah, kau rupanya!\p"
-	.string "Kami sedang membesarkan POKéMON-mu,\n"
-	.string "dan astaga, kami terkejut!\p"
-	.string "POKéMON-mu punya EGG!\p"
-	.string "Kami tidak tahu dari mana asalnya,\n"
-	.string "tapi POKéMON-mu membawanya.\p"
-	.string "Kau mau mengambilnya, kan?$"
+	.string "Ah, it's you!\p"
+	.string "We were raising your POKéMON,\n"
+	.string "and my goodness, were we surprised!\p"
+	.string "Your POKéMON had an EGG!\p"
+	.string "We don't know how it got there,\n"
+	.string "but your POKéMON had it.\p"
+	.string "You do want it, yes?$"
 
 Route117_Text_YourMonIsDoingFine:
-	.string "Ah, kau rupanya! Apa kabar?\n"
-	.string "{STR_VAR_1}-mu baik-baik saja.$"
+	.string "Ah, it's you! Good to see you.\n"
+	.string "Your {STR_VAR_1}'s doing fine.$"
 
 Route117_Text_IllKeepIt:
-	.string "Baiklah, akan kusimpan saja.\n"
-	.string "Terima kasih!$"
+	.string "Well then, I'll keep it.\n"
+	.string "Thanks!$"
 
 Route117_Text_YouHaveNoRoomForIt:
-	.string "Kau tidak punya ruang untuknya…\n"
-	.string "Kembalilah setelah ada ruang.$"
+	.string "You have no room for it…\n"
+	.string "Come back when you've made room.$"
 
 Route117_Text_ReceivedEgg:
-	.string "{PLAYER} menerima EGG dari\n"
-	.string "DAY-CARE MAN.$"
+	.string "{PLAYER} received the EGG from\n"
+	.string "the DAY-CARE MAN.$"
 
 Route117_Text_TakeGoodCareOfIt:
-	.string "Rawatlah baik-baik.$"
+	.string "Take good care of it.$"
 
 Route117_Text_FriendlyWithOtherTrainersMon:
-	.string "Ngomong-ngomong, soal {STR_VAR_1}-mu,\n"
-	.string "ia tampaknya akrab dengan\l"
-	.string "{STR_VAR_3} milik {STR_VAR_2}.\p"
-	.string "Aku bahkan mungkin melihatnya\n"
-	.string "menerima sepucuk SURAT.$"
+	.string "By the way, about your {STR_VAR_1},\n"
+	.string "it seemed to be friendly with\l"
+	.string "{STR_VAR_2}'s {STR_VAR_3}.\p"
+	.string "I may even have seen it receiving\n"
+	.string "a piece of MAIL.$"
 
 @ Unused
 Route117_Text_SeeWifeIfYouWantToPickUpMon:
-	.string "Kalau kau mau mengambil POKéMON-mu,\n"
-	.string "bicaralah dengan istriku.$"
+	.string "If you want to pick up your POKéMON,\n"
+	.string "have a word with my wife.$"
 
 Route117_Text_YourMonsAreDoingFine:
-	.string "Ah, kau rupanya! {STR_VAR_1}-mu dan\n"
-	.string "{STR_VAR_2} baik-baik saja.$"
+	.string "Ah, it's you! Your {STR_VAR_1} and\n"
+	.string "{STR_VAR_2} are doing fine.$"
 
 Route117_Text_IWillKeepDoYouWantIt:
-	.string "Sungguh akan kusimpan saja.\n"
-	.string "Kau mau ini, kan?$"
+	.string "I really will keep it.\n"
+	.string "You do want this, yes?$"
 
 Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon:
-	.string "Aku DAY-CARE LADY.\p"
-	.string "Kami bisa membesarkan POKéMON-mu.\p"
-	.string "Kamu mau kami besarkan satu?$"
+	.string "I'm the DAY-CARE LADY.\p"
+	.string "We can raise POKéMON for you.\p"
+	.string "Would you like us to raise one?$"
 
 Route117_PokemonDayCare_Text_WhichMonShouldWeRaise:
-	.string "POKéMON mana yang harus kami\n"
-	.string "besarkan untukmu?$"
+	.string "Which POKéMON should we raise for\n"
+	.string "you?$"
 
 Route117_PokemonDayCare_Text_WellRaiseYourMon:
-	.string "Baik, kami besarkan {STR_VAR_1}-mu\n"
-	.string "untuk sementara.\p"
-	.string "Kembalilah nanti mengambilnya.$"
+	.string "Fine, we'll raise your {STR_VAR_1}\n"
+	.string "for a while.\p"
+	.string "Come back for it later.$"
 
 Route117_PokemonDayCare_Text_WeCanRaiseOneMore:
-	.string "Kami bisa membesarkan dua\nPOKéMON-mu.\n"
-	.string "Kamu mau membesarkan satu lagi?$"
+	.string "We can raise two of your POKéMON.\n"
+	.string "Would you like us to raise one more?$"
 
 Route117_PokemonDayCare_Text_HusbandWasLookingForYou:
-	.string "Suamiku tadi mencarimu.$"
+	.string "My husband was looking for you.$"
 
 Route117_PokemonDayCare_Text_FineThenComeAgain:
-	.string "Oh, baiklah kalau begitu.\n"
-	.string "Datang lagi ya.$"
+	.string "Oh, fine, then.\n"
+	.string "Come again.$"
 
 Route117_PokemonDayCare_Text_NotEnoughMoney:
-	.string "Uangmu nggak cukup…$"
+	.string "You don't have enough money…$"
 
 Route117_PokemonDayCare_Text_TakeOtherOneBackToo:
-	.string "Kamu mau mengambil yang satunya\n"
-	.string "juga?$"
+	.string "Will you take back the other one,\n"
+	.string "too?$"
 
 Route117_PokemonDayCare_Text_ComeAgain:
-	.string "Baik.\n"
-	.string "Datang lagi ya.$"
+	.string "Fine.\n"
+	.string "Come again.$"
 
 Route117_PokemonDayCare_Text_GoodToSeeYou:
-	.string "Ah, kamu rupanya! Apa kabar?\n"
-	.string "POKéMON-mu pasti baik-baik saja!$"
+	.string "Ah, it's you! Good to see you.\n"
+	.string "Your POKéMON can only be doing good!$"
 
 Route117_PokemonDayCare_Text_YourMonHasGrownXLevels:
-	.string "Level {STR_VAR_1}-mu naik\n"
-	.string "sebanyak {STR_VAR_2}.$"
+	.string "By level, your {STR_VAR_1} has\n"
+	.string "grown by {STR_VAR_2}.$"
 
 Route117_PokemonDayCare_Text_YourTeamIsFull:
-	.string "Tim POKéMON-mu penuh.\n"
-	.string "Kosongkan ruang, lalu temui aku.$"
+	.string "Your POKéMON team is full.\n"
+	.string "Make room, then come see me.$"
 
 @ Unused
 Route117_PokemonDayCare_Text_TakeBackWhichMon:
-	.string "POKéMON mana yang akan kamu ambil?$"
+	.string "Which POKéMON will you take back?$"
 
 Route117_PokemonDayCare_Text_ItWillCostX:
-	.string "Kalau kamu mau {STR_VAR_1}-mu kembali,\n"
-	.string "biayanya ¥{STR_VAR_2}.$"
+	.string "If you want your {STR_VAR_1} back,\n"
+	.string "it will cost ¥{STR_VAR_2}.$"
 
 Route117_PokemonDayCare_Text_HeresYourMon:
-	.string "Sempurna!\n"
-	.string "Ini POKéMON-mu.$"
+	.string "Perfect!\n"
+	.string "Here's your POKéMON.$"
 
 Route117_PokemonDayCare_Text_TookBackMon:
-	.string "{PLAYER} mengambil {STR_VAR_1} kembali\n"
-	.string "dari DAY-CARE LADY.$"
+	.string "{PLAYER} took back {STR_VAR_1} from\n"
+	.string "the DAY-CARE LADY.$"
 
 Route117_PokemonDayCare_Text_YouHaveJustOneMon:
-	.string "Oh? Tapi kamu hanya punya satu\n"
+	.string "Oh? But you have just one\n"
 	.string "POKéMON.\p"
-	.string "Kembalilah lain waktu.$"
+	.string "Come back another time.$"
 
 Route117_PokemonDayCare_Text_TakeYourMonBack:
-	.string "Kamu mau mengambil POKéMON-mu?$"
+	.string "Will you take your POKéMON back?$"
 
 Route117_PokemonDayCare_Text_WhatWillYouBattleWith:
-	.string "Kalau kamu menitipkan POKéMON itu,\n"
-	.string "kamu bertarung pakai apa?\p"
-	.string "Kembalilah lain waktu.$"
+	.string "If you leave me that POKéMON,\n"
+	.string "what will you battle with?\p"
+	.string "Come back another time.$"
 
 Text_EggHatchHuh:
-	.string "Hah?$"
+	.string "Huh?$"
 
 Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne:
-	.string "Hah?\n"
-	.string "Sabar, sabar.\p"
-	.string "Kalau kamu menitipkan POKéMON itu\n"
-	.string "padaku, kamu hanya tersisa satu.\p"
-	.string "Lebih baik kamu menangkap\n"
-	.string "beberapa lagi, menurutku.$"
+	.string "Huh?\n"
+	.string "Now, now.\p"
+	.string "If you leave that POKéMON with\n"
+	.string "me, you'll be left with just one.\p"
+	.string "You will be better off if you catch\n"
+	.string "some more, I dare say.$"

@@ -1,26 +1,26 @@
 SecretBase_Text_TreeCanBeClimbed:
-	.string "Jika sulur turun, pohon ini\n"
-	.string "bisa dipanjat.$"
+	.string "If some vines drop down, this tree can\n"
+	.string "be climbed.$"
 
 SecretBase_Text_TreeUseSecretPower:
-	.string "Jika sulur turun, pohon ini\n"
-	.string "bisa dipanjat.\p"
-	.string "Pakai SECRET POWER?$"
+	.string "If some vines drop down, this tree can\n"
+	.string "be climbed.\p"
+	.string "Use the SECRET POWER?$"
 
 SecretBase_Text_VineDroppedDown:
-	.string "Sulur tebal menjuntai turun!$"
+	.string "A thick vine dropped down!$"
 
 SecretBase_Text_ClumpOfGrass:
-	.string "Jika rumpun rumput ini bisa digeser,\n"
-	.string "mungkin bisa masuk ke dalam.$"
+	.string "If this clump of grass can be moved,\n"
+	.string "it might be possible to go inside.$"
 
 SecretBase_Text_ClumpUseSecretPower:
-	.string "Jika rumpun rumput ini bisa digeser,\n"
-	.string "mungkin bisa masuk ke dalam.\p"
-	.string "Pakai SECRET POWER?$"
+	.string "If this clump of grass can be moved,\n"
+	.string "it might be possible to go inside.\p"
+	.string "Use the SECRET POWER?$"
 
 SecretBase_Text_DiscoveredSmallEntrance:
-	.string "Menemukan jalan masuk kecil!$"
+	.string "Discovered a small entrance!$"
 
 	.include "data/text/secret_base_trainers.inc"
 
@@ -671,66 +671,66 @@ SecretBase_EventScript_CushionInteract::
 	end
 
 SecretBase_Text_AllDecorationsWillBeReturned:
-	.string "Semua dekorasi dan furnitur\n"
-	.string "di MARKAS RAHASIA-mu kembali ke PC.\p"
-	.string "Tak apa-apa?$"
+	.string "All decorations and furniture in your\n"
+	.string "SECRET BASE will be returned to your PC.\p"
+	.string "Is that okay?$"
 
 SecretBase_Text_WantToRegisterSecretBase:
-	.string "Ingin mendaftarkan\n"
-	.string "MARKAS RAHASIA {STR_VAR_1}?$"
+	.string "Do you want to register\n"
+	.string "{STR_VAR_1}'s SECRET BASE?$"
 
 SecretBase_Text_AlreadyRegisteredDelete:
-	.string "Data ini sudah terdaftar.\n"
-	.string "Ingin menghapusnya?$"
+	.string "This data is already registered.\n"
+	.string "Would you like to delete it?$"
 
 SecretBase_Text_TooManyBasesDeleteSome:
-	.string "Hingga 10 lokasi bisa didaftarkan.\p"
-	.string "Hapus satu lokasi jika ingin\n"
-	.string "mendaftarkan lokasi lain.$"
+	.string "Up to 10 locations can be registered.\p"
+	.string "Delete a location if you want to\n"
+	.string "register another location.$"
 
 SecretBase_Text_RegistrationCompleted:
-	.string "Pendaftaran selesai.$"
+	.string "Registration completed.$"
 
 SecretBase_Text_DataUnregistered:
-	.string "Data telah dihapus dari daftar.$"
+	.string "Data has been unregistered.$"
 
 SecretBase_Text_BootUpPC:
-	.string "{PLAYER} menyalakan PC.$"
+	.string "{PLAYER} booted up the PC.$"
 
 SecretBase_Text_WhatWouldYouLikeToDo:
-	.string "Apa yang ingin kamu lakukan?$"
+	.string "What would you like to do?$"
 
 SecretBase_Text_RegistryInfo:
-	.string "Setelah terdaftar, MARKAS RAHASIA\n"
-	.string "tak hilang kecuali TRAINER lain\l"
-	.string "memindahkannya ke lokasi lain.\p"
-	.string "Jika MARKAS RAHASIA dihapus dari\n"
-	.string "daftar terdaftar, yang lain mungkin\l"
-	.string "menggantikan tempatnya.\p"
-	.string "Hingga sepuluh lokasi MARKAS RAHASIA\n"
-	.string "bisa didaftarkan.$"
+	.string "Once registered, a SECRET BASE will not\n"
+	.string "disappear unless the other TRAINER\l"
+	.string "moves it to a different location.\p"
+	.string "If a SECRET BASE is deleted from the\n"
+	.string "registered list, another one may take\l"
+	.string "its place.\p"
+	.string "Up to ten SECRET BASE locations\n"
+	.string "may be registered.$"
 
 SecretBase_Text_BattleTowerShield:
-	.string "Perisai {STR_VAR_2} penanda menang\n"
-	.string "{STR_VAR_1} kali beruntun di BATTLE TOWER.$"
+	.string "A shield of {STR_VAR_2} that marks winning\n"
+	.string "{STR_VAR_1} times in a row at the BATTLE TOWER.$"
 
 SecretBase_Text_ToyTV:
-	.string "TV mainan realistis. Bisa mudah\n"
-	.string "disangka TV asli.$"
+	.string "A realistic toy TV. It could be easily\n"
+	.string "mistaken for the real thing.$"
 
 SecretBase_Text_SeedotTV:
-	.string "TV mainan berbentuk SEEDOT.\n"
-	.string "Tampak siap menggelinding sendiri…$"
+	.string "A toy TV shaped like a SEEDOT.\n"
+	.string "It looks ready to roll away on its own…$"
 
 SecretBase_Text_SkittyTV:
-	.string "TV mainan berbentuk SKITTY.\n"
-	.string "Tampak siap berjalan pergi…$"
+	.string "A toy TV shaped like a SKITTY.\n"
+	.string "It looks ready to stroll away…$"
 
 SecretBase_Text_WouldYouLikeToMoveBases:
-	.string "Kamu hanya bisa membuat satu\nMARKAS RAHASIA.\p"
-	.string "Ingin pindah dari MARKAS RAHASIA\n"
-	.string "di dekat {STR_VAR_1}?$"
+	.string "You may only make one SECRET BASE.\p"
+	.string "Would you like to move from the SECRET\n"
+	.string "BASE near {STR_VAR_1}?$"
 
 SecretBase_Text_MovingCompletedUseSecretPower:
-	.string "Pemindahan selesai.\p"
-	.string "Ingin memakai SECRET POWER?$"
+	.string "Moving completed.\p"
+	.string "Would you like to use the SECRET POWER?$"

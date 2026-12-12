@@ -61,10 +61,10 @@ static u32 CalculateFishingTimeOfDayBoost(void);
     #define FISHING_SUPER_ROD_ODDS 50
 #endif
 
-static const u8 sText_OhABite[] = _("Oh! Ada gigitan!");
-static const u8 sText_PokemonOnHook[] = _("POKéMON terkait kail!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_NotEvenANibble[] = _("Bahkan tak ada gigitan…{PAUSE_UNTIL_PRESS}");
-static const u8 sText_ItGotAway[] = _("Ia kabur…{PAUSE_UNTIL_PRESS}");
+static const u8 sText_OhABite[] = _("Oh! A bite!");
+static const u8 sText_PokemonOnHook[] = _("A POKéMON's on the hook!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_NotEvenANibble[] = _("Not even a nibble…{PAUSE_UNTIL_PRESS}");
+static const u8 sText_ItGotAway[] = _("It got away…{PAUSE_UNTIL_PRESS}");
 
 struct FriendshipHookChanceBoost
 {

@@ -22,54 +22,54 @@ MagmaHideout_2F_1R_EventScript_Grunt5::
 	end
 
 MagmaHideout_2F_1R_Text_Grunt14Intro:
-	.string "Apa, apa, apa?\p"
-	.string "Hanya anggota TEAM MAGMA yang\n"
-	.string "boleh di sini!\p"
-	.string "Tapi kau tidak memakai seragam\n"
-	.string "TEAM MAGMA…\p"
-	.string "Kau membuatku curiga!\n"
-	.string "Bertarunglah denganku!$"
+	.string "What, what, what?\p"
+	.string "Only TEAM MAGMA members are supposed\n"
+	.string "to be in here!\p"
+	.string "But you're not dressed in TEAM MAGMA's\n"
+	.string "uniform…\p"
+	.string "You rouse my suspicion!\n"
+	.string "Battle with me!$"
 
 MagmaHideout_2F_1R_Text_Grunt14Defeat:
 	.string "Aiyiyi…\n"
-	.string "Harga diriku sebagai anggota\nTEAM MAGMA…$"
+	.string "My pride as a TEAM MAGMA member…$"
 
 MagmaHideout_2F_1R_Text_Grunt14PostBattle:
-	.string "Kalau kau kedinginan, sebaiknya\n"
-	.string "gabung TEAM MAGMA.$"
+	.string "If you suffer from chills, you should\n"
+	.string "join TEAM MAGMA.$"
 
 MagmaHideout_2F_1R_Text_Grunt3Intro:
-	.string "Berhenti di situ!\p"
-	.string "Kau kira aku akan diam saja dan\n"
-	.string "membiarkanmu lewat begitu saja?$"
+	.string "Hold it right there!\p"
+	.string "You don't really expect me to keep\n"
+	.string "my trap shut and let you waltz by me?$"
 
 MagmaHideout_2F_1R_Text_Grunt3Defeat:
 	.string "Ooh wow!\n"
-	.string "Aku menyerah!$"
+	.string "I concede!$"
 
 MagmaHideout_2F_1R_Text_Grunt3PostBattle:
-	.string "Mungkin lebih baik kalau kubiarkan\n"
-	.string "saja kau lewat tanpa kutantang…$"
+	.string "Maybe it would've been better if I did\n"
+	.string "just let you go unchallenged…$"
 
 MagmaHideout_2F_1R_Text_Grunt4Intro:
 	.string "Ahah!\n"
-	.string "Penyusup!$"
+	.string "An intruder!$"
 
 MagmaHideout_2F_1R_Text_Grunt4Defeat:
 	.string "Graaah!$"
 
 MagmaHideout_2F_1R_Text_Grunt4PostBattle:
-	.string "Aku sudah kalah.\p"
-	.string "Apa aku benar-benar harus terus\n"
-	.string "berlari memutar?$"
+	.string "I've already lost.\p"
+	.string "Do I really need to keep running\n"
+	.string "around in a circle?$"
 
 MagmaHideout_2F_1R_Text_Grunt5Intro:
 	.string "Oh, oh!\n"
-	.string "Penyusup!$"
+	.string "An intruder!$"
 
 MagmaHideout_2F_1R_Text_Grunt5Defeat:
-	.string "Gumam…$"
+	.string "Mutter…$"
 
 MagmaHideout_2F_1R_Text_Grunt5PostBattle:
-	.string "Sebenarnya, aku tidak ahli\nbertarung…$"
+	.string "Actually, I'm no expert at battling…$"
 

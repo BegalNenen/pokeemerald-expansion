@@ -65,20 +65,20 @@ RustboroCity_Mart_EventScript_BugCatcher::
 	end
 
 RustboroCity_Mart_Text_BuyingHealsInCaseOfShroomish:
-	.string "Aku membeli PARLYZ HEAL dan\n"
-	.string "ANTIDOTE.\p"
-	.string "Untuk jaga-jaga bertemu SHROOMISH\n"
-	.string "di PETALBURG WOODS.$"
+	.string "I'm buying some PARLYZ HEALS and\n"
+	.string "ANTIDOTES.\p"
+	.string "Just in case I run into SHROOMISH\n"
+	.string "in PETALBURG WOODS.$"
 
 RustboroCity_Mart_Text_ShouldBuySuperPotionsInstead:
-	.string "POKéMON-ku berevolusi.\n"
-	.string "HP-nya sekarang banyak.\p"
-	.string "Aku sebaiknya membeli SUPER POTION\n"
-	.string "untuknya, bukan POTION biasa.$"
+	.string "My POKéMON evolved.\n"
+	.string "It has a lot of HP now.\p"
+	.string "I should buy SUPER POTIONS for it\n"
+	.string "instead of ordinary POTIONS.$"
 
 RustboroCity_Mart_Text_GettingEscapeRopeJustInCase:
-	.string "Aku membeli ESCAPE ROPE untuk\n"
-	.string "jaga-jaga kalau tersesat di gua.\p"
-	.string "Aku tinggal memakainya untuk kembali\n"
-	.string "ke pintu masuk.$"
+	.string "I'm getting an ESCAPE ROPE just in\n"
+	.string "case I get lost in a cave.\p"
+	.string "I just need to use it to get back to\n"
+	.string "the entrance.$"
 

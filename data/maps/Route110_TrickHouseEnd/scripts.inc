@@ -249,108 +249,108 @@ Route110_TrickHouseEnd_Movement_TrickMasterSurprise:
 
 Route110_TrickHouseEnd_Text_YouveMadeItToMe:
 	.string "Aak!\n"
-	.string "Kau berhasil sampai padaku?\l"
-	.string "Hmm… Kau memang tajam!$"
+	.string "You've made it to me?\l"
+	.string "Hmmm… You're sharp!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPlantTrees:
-	.string "Aku semalaman menanam semua\n"
-	.string "pohon itu…\p"
-	.string "Kau hampir menyamai kehebatanku,\n"
-	.string "selisih satu, dua, tiga, empat,\nlima, enam tingkat!$"
+	.string "It took me all night to plant all those\n"
+	.string "trees…\p"
+	.string "You're almost my equal in greatness by\n"
+	.string "one, two, three, four, five, six places!$"
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMaze:
-	.string "Aku semalaman membuat labirin…\p"
-	.string "Kau hampir menyamai kehebatanku,\n"
-	.string "selisih satu, dua, tiga, empat,\nlima tingkat!$"
+	.string "It took me all night to make the maze…\p"
+	.string "You're almost my equal in greatness by\n"
+	.string "one, two, three, four, five places!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPreparePanels:
-	.string "Aku semalaman menyiapkan\n"
-	.string "panel-panel dinding…\p"
-	.string "Kau hampir menyamai kehebatanku,\n"
-	.string "selisih satu, dua, tiga,\nempat tingkat!$"
+	.string "It took me all night to prepare\n"
+	.string "the wall panels…\p"
+	.string "You're almost my equal in greatness by\n"
+	.string "one, two, three, four places!$"
 
 Route110_TrickHouseEnd_Text_AllNightToShoveBoulders:
-	.string "Aku semalaman mendorong masuk\n"
-	.string "batu-batu besar itu…\p"
-	.string "Kau hampir menyamai kehebatanku,\n"
-	.string "selisih satu, dua, tiga tingkat!$"
+	.string "It took me all night to shove in those\n"
+	.string "boulders…\p"
+	.string "You're almost my equal in greatness by\n"
+	.string "one, two, three places!$"
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls:
-	.string "Aku semalaman membuat MECHADOLL\n"
-	.string "dan semalam lagi memikirkan kuis…\p"
-	.string "Kau hampir menyamai kehebatanku,\n"
-	.string "selisih satu, dua tingkat!$"
+	.string "It took me all night to make MECHADOLLS\n"
+	.string "and another to think up the quiz…\p"
+	.string "You're almost my equal in greatness by\n"
+	.string "one, two places!$"
 
 Route110_TrickHouseEnd_Text_AllNightToInstallDoors:
-	.string "Aku semalaman memasang\n"
-	.string "pintu-pintu itu…\p"
-	.string "Kau hampir menyamai kehebatanku!$"
+	.string "It took me all night to install\n"
+	.string "the doors…\p"
+	.string "You're almost my equal in greatness!$"
 
 Route110_TrickHouseEnd_Text_AllNightSettingUpArrows:
-	.string "Aku semalaman memasang panah…\p"
-	.string "Kehebatanmu setara denganku!$"
+	.string "It took me all night setting up arrows…\p"
+	.string "You're my equal in greatness!$"
 
 Route110_TrickHouseEnd_Text_AllNightPolishingFloors:
-	.string "Aku semalaman memoles lantai…\p"
-	.string "Kau melampaui kehebatanku!\n"
-	.string "Mungkin…$"
+	.string "It took me all night polishing floors…\p"
+	.string "You're above me in greatness!\n"
+	.string "Possibly…$"
 
 Route110_TrickHouseEnd_Text_FountainOfIdeasRunDry:
-	.string "A-apa yang harus aku lakukan?\n"
-	.string "Mata air ide trikku sudah\l"
-	.string "mengering…\p"
-	.string "Mungkin saatnya aku berkeliling\n"
-	.string "negeri mencari trik baru…$"
+	.string "Wh-what should I do?\n"
+	.string "My fountain of ideas for tricks has\l"
+	.string "run dry…\p"
+	.string "Perhaps it is time I toured the country\n"
+	.string "on a quest to devise new tricks…$"
 
 Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
-	.string "Aku benci mengakui kalah, tapi kau\n"
-	.string "mengalahkan aku!\p"
-	.string "Namun, kau pasti terpikat oleh\n"
-	.string "karismaku sampai mengunjungiku\l"
-	.string "lagi dan lagi. Ya, pasti begitu!\p"
-	.string "Tapi itu tidak ada hubungannya\n"
-	.string "dengan kekalahanku!\p"
-	.string "Sebagai pengakuan persahabatan\n"
-	.string "antara kau yang gigih dan aku,\l"
-	.string "sang jenius, aku menuntut kau\l"
-	.string "menerima kenang-kenangan ini!\p"
-	.string "Sebenarnya ada dua--\n"
-	.string "RED TENT dan BLUE TENT.\l"
-	.string "Mana yang kau sukai?$"
+	.string "I hate to admit defeat, but you have\n"
+	.string "bested me!\p"
+	.string "Still, you must have been reeled in by\n"
+	.string "my charisma for you to visit me again\l"
+	.string "and again. Yes, you must have!\p"
+	.string "But that has nothing to do with my\n"
+	.string "losing!\p"
+	.string "In recognition of the friendship\n"
+	.string "between you, the driven, and the genius\l"
+	.string "that is myself, I demand that you take\l"
+	.string "this keepsake!\p"
+	.string "Actually there are two--\n"
+	.string "a RED TENT and a BLUE TENT.\l"
+	.string "Which do you prefer?$"
 
 Route110_TrickHouseEnd_Text_NoRoomInPC:
-	.string "Apa? Tidak ada ruang di PC-mu?\n"
-	.string "Apa maksudnya itu?\p"
-	.string "Aku ingin berkata begitu, tapi aku\n"
-	.string "terlalu baik dan peduli,\njadi kembalilah nanti!$"
+	.string "What? No room in your PC?\n"
+	.string "What am I to make of that?\p"
+	.string "I wish I could say that, but I am much\n"
+	.string "too kind and caring, so come back later!$"
 
 Route110_TrickHouseEnd_Text_LeavingOnJourney:
 	.string "… … … … … …\p"
-	.string "Aku pergi dalam perjalanan penemuan.\n"
-	.string "Pencarian trik-trik baru.\p"
-	.string "Aku harap suatu hari kau datang dan\n"
-	.string "menghiburku lagi.\p"
-	.string "Dan sekarang, selamat tinggal!$"
+	.string "I am leaving on a journey of discovery.\n"
+	.string "A quest in search of new tricks.\p"
+	.string "I wish that you will one day visit and\n"
+	.string "entertain me again.\p"
+	.string "And now, farewell!$"
 
 Route110_TrickHouseEnd_Text_YouHaveEarnedThisReward:
-	.string "Baiklah!\n"
-	.string "Kau telah meraih hadiah ini!$"
+	.string "Fine!\n"
+	.string "You have earned this reward!$"
 
 Route110_TrickHouseEnd_Text_NoRoomForThis:
-	.string "Apa? Kau tidak punya ruang?\n"
-	.string "Item macam apa yang kau bawa?\p"
-	.string "Tapi baiklah, karena kau\n"
-	.string "sampai padaku, hadiahmu\ntetap padaku sampai nanti.$"
+	.string "What? Have you no room for this?\n"
+	.string "What manner of items do you carry?\p"
+	.string "But fine, since you've reached me,\n"
+	.string "your reward will be with me till later.$"
 
 Route110_TrickHouseEnd_Text_MakeNewTricksToStumpYou:
-	.string "Hapus senyum sombong dari wajahmu!\n"
-	.string "Terlalu dini mengira kau menang!\p"
-	.string "Kubuat trik baru yang\nmembingungkan kau, pasti.\n"
-	.string "Kau boleh mengejekku\nsetelah kau selesai.\p"
-	.string "Kembalilah untuk episode seru\n"
-	.string "berikutnya!$"
+	.string "Scrub that smug smirk from your face!\n"
+	.string "It's much too early to think you've won!\p"
+	.string "I'll make new tricks to stump you, I will.\n"
+	.string "You may mock me only when you're done.\p"
+	.string "Come back for the next exciting\n"
+	.string "installment!$"
 
 Route110_TrickHouseEnd_Text_YoureIgnoringMe:
-	.string "Nah, nah! Kau mengabaikan aku?\n"
-	.string "Itu, menurutku, menyayat hati!$"
+	.string "Now, now! You're ignoring me now?\n"
+	.string "Now that, I consider heartbreaking!$"
 

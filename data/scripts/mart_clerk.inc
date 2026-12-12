@@ -1,13 +1,13 @@
 gText_HowMayIServeYou::
-	.string "Selamat datang!\p"
-	.string "Ada yang bisa saya bantu?$"
+	.string "Welcome!\p"
+	.string "How may I serve you?$"
 
 gText_PleaseComeAgain::
-	.string "Silakan datang lagi!$"
+	.string "Please come again!$"
 
 gText_PlayerWhatCanIDoForYou::
-	.string "{PLAYER}{KUN}, selamat datang!\p"
-	.string "Ada yang bisa saya bantu?$"
+	.string "{PLAYER}{KUN}, welcome!\p"
+	.string "What can I do for you?$"
 
 Pokemart_DefaultItemList::
 	.2byte ITEM_ULTRA_BALL

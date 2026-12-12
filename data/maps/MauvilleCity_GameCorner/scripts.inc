@@ -627,152 +627,152 @@ MauvilleCity_GameCorner_EventScript_NoCoinCase::
 	end
 
 MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner:
-	.string "Ini MAUVILLE GAME CORNER.$"
+	.string "This is MAUVILLE GAME CORNER.$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
-	.string "Baik, kau ingin KOIN untuk\n"
-	.string "permainan?\p"
-	.string "Tapi kau tidak punya COIN CASE\n"
-	.string "untuk menyimpan KOIN.$"
+	.string "Okay, you wanted some COINS for\n"
+	.string "the games?\p"
+	.string "But you don't have a COIN CASE for\n"
+	.string "stowing the COINS.$"
 
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
-	.string "Kau mencari KOIN?\p"
-	.string "Harganya ¥1000 untuk 50 KOIN.\n"
-	.string "Apakah kau mau?$"
+	.string "Were you looking for COINS?\p"
+	.string "It's ¥1000 for 50 COINS.\n"
+	.string "Would you like some?$"
 
 MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins:
-	.string "Terima kasih banyak!\n"
-	.string "Ini KOIN-mu!$"
+	.string "Thank you very much!\n"
+	.string "Here are your COINS!$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoney:
-	.string "Um… Sepertinya uangmu tidak\n"
-	.string "cukup…$"
+	.string "Um… You don't appear to have\n"
+	.string "enough money…$"
 
 MauvilleCity_GameCorner_Text_CoinCaseIsFull:
 	.string "Oh?\n"
-	.string "COIN CASE-mu penuh.$"
+	.string "Your COIN CASE is full.$"
 
 MauvilleCity_GameCorner_Text_DontNeedCoinsThen:
-	.string "Oh… Jadi kau tidak perlu KOIN?\n"
-	.string "Semoga sukses petualanganmu!$"
+	.string "Oh… You don't need COINS, then?\n"
+	.string "Good luck on your adventure!$"
 
 MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes:
-	.string "Selamat datang.\p"
-	.string "Kau bisa menukar KOIN-mu\n"
-	.string "dengan hadiah di sini.$"
+	.string "Welcome.\p"
+	.string "You can exchange your COINS for\n"
+	.string "prizes here.$"
 
 MauvilleCity_GameCorner_Text_WhichPrize:
-	.string "Hadiah mana yang kau inginkan?$"
+	.string "Which prize would you like?$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX:
-	.string "Jadi pilihanmu adalah\n"
-	.string "{STR_VAR_1} {STR_VAR_2}?$"
+	.string "So your choice is\n"
+	.string "the {STR_VAR_1} {STR_VAR_2}?$"
 
 MauvilleCity_GameCorner_Text_SendToYourHomePC:
-	.string "Terima kasih!\n"
-	.string "Kami kirim ke PC-mu di rumah.$"
+	.string "Thank you!\n"
+	.string "We'll send it to your PC at home.$"
 
 MauvilleCity_GameCorner_Text_NotEnoughCoins:
-	.string "KOIN-mu tidak cukup.$"
+	.string "You don't have enough COINS.$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
-	.string "Tidak ada ruang tersedia untuk\n"
-	.string "menaruh {STR_VAR_1}.$"
+	.string "There isn't any room available for\n"
+	.string "placing {STR_VAR_1}.$"
 
 MauvilleCity_GameCorner_Text_OhIsThatSo:
-	.string "Oh, begitu? \n"
-	.string "Kau perlu menabung KOIN sebelum\l"
-	.string "kembali ke sini.$"
+	.string "Oh, is that so? \n"
+	.string "You need to save some COINS before\l"
+	.string "coming back here.$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsX:
-	.string "Jadi pilihanmu {STR_VAR_1}?$"
+	.string "So your choice is {STR_VAR_1}?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo:
-	.string "Silakan!$"
+	.string "Here you go!$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_CantCarryAnyMore:
-	.string "Oh, kau tidak bisa membawa lebih\ndari itu.$"
+	.string "Oh, you can't carry any more than that.$"
 
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne:
-	.string "Aku salah dan dapat dua\n"
-	.string "DOLL yang sama.\p"
-	.string "Mau satu?$"
+	.string "I made a mistake and got two of\n"
+	.string "the same DOLLS.\p"
+	.string "Would you like one of them?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo2:
-	.string "Ini, ambil!$"
+	.string "Here you go!$"
 
 MauvilleCity_GameCorner_Text_YouWantItButNotNow:
-	.string "Hah?\n"
-	.string "Mau, tapi tidak sekarang?$"
+	.string "Huh?\n"
+	.string "You want it, but not right now?$"
 
 MauvilleCity_GameCorner_Text_DontBeNegative:
-	.string "Oh, jangan pesimis begitu!\n"
-	.string "Ambil saja ini!$"
+	.string "Oh, don't be so negative!\n"
+	.string "You can have this!$"
 
 MauvilleCity_GameCorner_Text_CantWinJackpot:
-	.string "Ada hadiah yang aku inginkan, tapi\n"
-	.string "aku tak bisa menang jackpot.$"
+	.string "There's a prize I want, but I can't win\n"
+	.string "the jackpot.$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseGoNextDoor:
-	.string "Hei, Nak, kalau kau mau main,\n"
-	.string "kau perlu COIN CASE.\p"
-	.string "Kurasa perempuan muda di sebelah\n"
-	.string "punya satu. Temui dia!$"
+	.string "Hey, kid, if you want to play here,\n"
+	.string "you need a COIN CASE.\p"
+	.string "I think the young lady next door\n"
+	.string "had one. Go see her!$"
 
 MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins:
-	.string "Keberuntungan aku tidak akan lama.\n"
-	.string "Ini terlalu banyak untuk aku.\l"
-	.string "Ini, ambil beberapa KOIN!$"
+	.string "My luck can only last so long.\n"
+	.string "This is too much for me.\l"
+	.string "Here, take some COINS!$"
 
 MauvilleCity_GameCorner_Text_MauvilleSomethingForEveryone:
-	.string "MAUVILLE punya sesuatu untuk\n"
-	.string "semua orang.\p"
-	.string "Bagiku, itu GAME CORNER.$"
+	.string "MAUVILLE has something for\n"
+	.string "everyone.\p"
+	.string "For me, it's the GAME CORNER.$"
 
 MauvilleCity_GameCorner_Text_RouletteTablesDifferentRates:
-	.string "Meja ROULETTE punya tarif\n"
-	.string "yang berbeda-beda.\p"
-	.string "Periksa KOIN kalau mau\n"
-	.string "memilih meja.$"
+	.string "The ROULETTE tables have different\n"
+	.string "rates.\p"
+	.string "Check your COINS if you're going to\n"
+	.string "pick a table.$"
 
 MauvilleCity_GameCorner_Text_EasyToLoseTrackOfTime:
-	.string "Mudah lupa waktu di sini. \n"
-	.string "Aku harus kembali bekerja.$"
+	.string "It's easy to lose track of time in here. \n"
+	.string "I should get back to work.$"
 
 MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay:
-	.string "KOIN diperlukan untuk bermain di\n"
-	.string "GAME CORNER.$"
+	.string "COINS are needed to play here\n"
+	.string "in the GAME CORNER.$"
 
 MauvilleCity_GameCorner_Text_RouletteOnlyLuck:
-	.string "ROULETTE ini…\n"
-	.string "Cukup menuntut.\p"
-	.string "Menang atau kalah, hanya soal\nkeberuntungan.$"
+	.string "This ROULETTE thing…\n"
+	.string "It's rather demanding.\p"
+	.string "Win or lose, it's only by luck.$"
 
 MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed:
-	.string "Hingga tiga KOIN bisa dipakai\n"
-	.string "untuk bermain SLOTS.$"
+	.string "Up to three COINS can be used to play\n"
+	.string "the SLOTS.$"
 
 MauvilleCity_GameCorner_Text_DifficultToStopOn7:
-	.string "Sangat sulit membuatnya berhenti\n"
-	.string "tepat di “7.”\p"
-	.string "Jika berhenti di “7” saat bonus\n"
-	.string "REEL TIME, kamu dapat KOIN ekstra.$"
+	.string "It's very difficult to make it stop\n"
+	.string "right on “7.”\p"
+	.string "If it stops on “7” during the REEL TIME\n"
+	.string "bonus game, you'll receive extra COINS.$"
 
 MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
-	.string "Ini informasi untuk kamu\n"
-	.string "tentang SLOTS.\p"
-	.string "Makin banyak petir yang disimpan,\n"
-	.string "makin banyak peluang REEL TIME.\p"
-	.string "Dalam permainan dengan maksimal\n"
-	.string "lima peluang REEL TIME…\p"
-	.string "Mungkin dapat empat bonus biasa,\n"
-	.string "lalu satu bonus besar.\p"
-	.string "Totalnya 660 KOIN, tapi sangat\n"
-	.string "sulit didapat.$"
+	.string "Here's some information for you\n"
+	.string "about the SLOTS.\p"
+	.string "The more lightning bolts you stock,\n"
+	.string "the more REEL TIME chances you get.\p"
+	.string "In a game with the maximum five\n"
+	.string "REEL TIME chances…\p"
+	.string "It is possible to receive four regular\n"
+	.string "bonuses, then a big bonus.\p"
+	.string "That would total 660 COINS, but it's\n"
+	.string "very difficult to get.$"
 
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
-	.string "Kamu tak bisa main kalau tak punya\n"
-	.string "COIN CASE.$"
+	.string "You can't play if you don't have\n"
+	.string "a COIN CASE.$"
 

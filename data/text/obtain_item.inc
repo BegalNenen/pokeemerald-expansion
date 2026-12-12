@@ -1,57 +1,57 @@
 gText_ObtainedTheItem::
-	.string "Memperoleh {STR_VAR_2}!$"
+	.string "Obtained the {STR_VAR_2}!$"
 
 gText_TheBagIsFull::
-	.string "TAS penuh…$"
+	.string "The BAG is full…$"
 
 gText_PutItemInPocket::
-	.string "{PLAYER} menyimpan {STR_VAR_2}\n"
-	.string "di POCKET {STR_VAR_3}.$"
+	.string "{PLAYER} put away the {STR_VAR_2}\n"
+	.string "in the {STR_VAR_3} POCKET.$"
 
 gText_PlayerFoundOneItem::
-	.string "{PLAYER} menemukan satu {STR_VAR_2}!$"
+	.string "{PLAYER} found one {STR_VAR_2}!$"
 
 gText_TooBadBagIsFull::
-	.string "Sayang sekali!\n"
-	.string "TAS penuh…$"
+	.string "Too bad!\n"
+	.string "The BAG is full…$"
 
 gText_PlayerPutItemInBag::
-	.string "{PLAYER} menyimpan {STR_VAR_2}\n"
-	.string "di TAS.$"
+	.string "{PLAYER} put away the {STR_VAR_2}\n"
+	.string "in the BAG.$"
 
 gText_ObtainedTheDecor::
-	.string "Memperoleh {STR_VAR_2}!$"
+	.string "Obtained the {STR_VAR_2}!$"
 
 gText_NoRoomLeftForAnother::
-	.string "Sayang sekali! Tak ada ruang lagi\n"
-	.string "untuk {STR_VAR_2} lain…$"
+	.string "Too bad! There's no room left for\n"
+	.string "another {STR_VAR_2}…$"
 
 gText_TheDecorWasTransferredToThePC::
-	.string "{STR_VAR_2} dipindahkan\n"
-	.string "ke PC.$"
+	.string "The {STR_VAR_2} was transferred\n"
+	.string "to the PC.$"
 
 gText_ObtainedTheItems::
-	.string "Memperoleh {STR_VAR_1} {STR_VAR_2}!$"
+	.string "Obtained {STR_VAR_1} {STR_VAR_2}!$"
 
 gText_PlayerFoundItems::
-	.string "{PLAYER} menemukan {STR_VAR_1} {STR_VAR_2}!$"
+	.string "{PLAYER} found {STR_VAR_1} {STR_VAR_2}!$"
 
 gText_PutCoinsAwayInCoinCase::
-	.string "{PLAYER} menyimpan KOIN di\n"
-	.string "dalam COIN CASE.$"
+	.string "{PLAYER} put the COINS away in\n"
+	.string "the COIN CASE.$"
 
 gText_FoundXCoins::
-	.string "{PLAYER} menemukan\n"
+	.string "{PLAYER} found\n"
 	.string "{STR_VAR_1} {STR_VAR_2}!$"
 
 gText_FoundXItems::
-	.string "{PLAYER} menemukan\n"
-	.string "{STR_VAR_1} {STR_VAR_2}!$"
+	.string "{PLAYER} found\n"
+	.string "{STR_VAR_1} {STR_VAR_2}(s)!$"
 
 gText_CoinCaseIsFull::
-	.string "Sayang sekali!\n"
-	.string "COIN CASE penuh…$"
+	.string "Too bad!\n"
+	.string "The COIN CASE is full…$"
 
 gText_NothingToPutThemIn::
-	.string "Sayang sekali!\n"
-	.string "Tak ada tempat untuk menyimpannya…$"
+	.string "Too bad!\n"
+	.string "There's nothing to put them in…$"

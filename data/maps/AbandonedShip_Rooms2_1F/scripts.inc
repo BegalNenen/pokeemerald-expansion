@@ -50,100 +50,100 @@ AbandonedShip_Rooms2_1F_EventScript_Garrison::
 	end
 
 AbandonedShip_Rooms2_1F_Text_DanIntro:
-	.string "DAN: Sambil mencari harta karun,\n"
-	.string "kami menemukan TRAINER!$"
+	.string "DAN: While searching for treasures,\n"
+	.string "we discovered a TRAINER!$"
 
 AbandonedShip_Rooms2_1F_Text_DanDefeat:
-	.string "DAN: Kami tidak bisa menang meski\n"
-	.string "sudah bekerja sama…$"
+	.string "DAN: We couldn't win even though\n"
+	.string "we worked together…$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostBattle:
-	.string "DAN: Kami tidak menemukan harta…\n"
-	.string "Apa seseorang sudah mengambilnya?$"
+	.string "DAN: We can't find any treasures…\n"
+	.string "I wonder if someone got them already?$"
 
 AbandonedShip_Rooms2_1F_Text_DanNotEnoughMons:
-	.string "DAN: Kau bahkan tidak punya dua\n"
-	.string "POKéMON. Kau tidak bisa menang\nmelawan kami begitu saja.$"
+	.string "DAN: You don't even have two POKéMON.\n"
+	.string "You can't expect to beat us like that.$"
 
 AbandonedShip_Rooms2_1F_Text_KiraIntro:
 	.string "KIRA: Oh?\n"
-	.string "Kami sedang mencari harta karun.\l"
-	.string "Tapi kami malah menemukan TRAINER!$"
+	.string "We were searching for treasures.\l"
+	.string "But we discovered a TRAINER instead!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraDefeat:
-	.string "KIRA: Ooh, kuat sekali!$"
+	.string "KIRA: Ooh, so strong!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraPostBattle:
-	.string "KIRA: Di mana harta karunnya?\p"
-	.string "Aku sudah memutuskan mau beli apa\n"
-	.string "kalau kami menemukan hartanya!$"
+	.string "KIRA: Where could the treasures be?\p"
+	.string "I've already decided what I'm buying\n"
+	.string "when we find the treasures!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraNotEnoughMons:
-	.string "KIRA: Oh, kamu nggak punya dua\n"
-	.string "POKéMON?\nKita bertarung lain kali saja!$"
+	.string "KIRA: Oh, you don't have two POKéMON?\n"
+	.string "We'll have to battle some other time!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRegister:
-	.string "KIRA: Oh, kamu membuatku kesal!\n"
-	.string "Aku akan mendaftarkanmu karena itu!$"
+	.string "KIRA: Oh, you make me so angry!\n"
+	.string "I'm going to register you for that!$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchIntro:
-	.string "DAN: Kami sudah mencari harta\n"
-	.string "selama ini.\p"
-	.string "POKéMON kami juga makin kuat.\n"
-	.string "Biar kami tunjukkan, ya?$"
+	.string "DAN: We've been searching for\n"
+	.string "treasures all this time.\p"
+	.string "Our POKéMON have grown stronger, too.\n"
+	.string "Let us show you, okay?$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchDefeat:
-	.string "DAN: Kau kuat seperti biasa!$"
+	.string "DAN: You're strong, as usual!$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostRematch:
-	.string "DAN: Kami tidak menemukan harta,\n"
-	.string "kami kalah di POKéMON…\p"
-	.string "Aku ingin pulang… Tapi kalau\n"
-	.string "kubilang, dia akan marah padaku…$"
+	.string "DAN: We can't find any treasures,\n"
+	.string "we lose at POKéMON…\p"
+	.string "I want to go home… But if I say that,\n"
+	.string "she gets all angry with me…$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchNotEnoughMons:
-	.string "DAN: Kau bahkan tidak punya dua\n"
-	.string "POKéMON. Kau tidak bisa menang\nmelawan kami begitu saja.$"
+	.string "DAN: You don't even have two POKéMON.\n"
+	.string "You can't expect to beat us like that.$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchIntro:
-	.string "KIRA: Oh? Kita bertemu lagi!\p"
-	.string "Sama seperti kami, kamu masih\n"
-	.string "belum menyerah mencari harta, kan?\p"
-	.string "Mau yang kalah harus berhenti\n"
-	.string "mencari?$"
+	.string "KIRA: Oh? We meet again!\p"
+	.string "Just like us, you still haven't given up\n"
+	.string "searching for treasures, have you?\p"
+	.string "Want to make it so the loser has\n"
+	.string "to give up searching?$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchDefeat:
-	.string "KIRA: Oh, kami kalah lagi…$"
+	.string "KIRA: Oh, we lost again…$"
 
 AbandonedShip_Rooms2_1F_Text_KiraPostRematch:
-	.string "KIRA: Kami nggak akan pergi sampai\n"
-	.string "POKéMON kami lebih kuat dan kami\l"
-	.string "menemukan harta di sini!$"
+	.string "KIRA: We're not leaving until we raise\n"
+	.string "our POKéMON some more and we find\l"
+	.string "the treasures here!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchNotEnoughMons:
-	.string "KIRA: Oh, kamu nggak punya dua\n"
-	.string "POKéMON?\nKita bertarung lain kali saja!$"
+	.string "KIRA: Oh, you don't have two POKéMON?\n"
+	.string "We'll have to battle some other time!$"
 
 AbandonedShip_Rooms2_1F_Text_JaniIntro:
-	.string "Aku tak pandai berenang,\n"
-	.string "tapi aku pandai bertarung!$"
+	.string "I'm not good at swimming,\n"
+	.string "but I am good at battles!$"
 
 AbandonedShip_Rooms2_1F_Text_JaniDefeat:
-	.string "Ups.\n"
-	.string "Itu tak berjalan baik.$"
+	.string "Oops.\n"
+	.string "That didn't go very well.$"
 
 AbandonedShip_Rooms2_1F_Text_JaniPostBattle:
-	.string "Jalan tanpa alas kaki di kapal ini\n"
-	.string "rasanya menjijikkan.$"
+	.string "Walking around barefoot in this ship\n"
+	.string "is kind of gross.$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonIntro:
-	.string "Kekuatan dan kasih sayang…\n"
-	.string "Itulah harta TRAINER!$"
+	.string "Strength and compassion…\n"
+	.string "Those are a TRAINER's treasures!$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonDefeat:
-	.string "Ah, ada sesuatu yang berkilau\n"
-	.string "pada sosok di hadapanku.$"
+	.string "Ah, there is something about you\n"
+	.string "that sparkles.$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonPostBattle:
-	.string "Di kabin entah di mana di kapal ini,\n"
-	.string "aku melihat sesuatu berkilau.$"
+	.string "In a cabin somewhere on board,\n"
+	.string "I saw something sparkle.$"

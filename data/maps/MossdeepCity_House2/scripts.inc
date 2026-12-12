@@ -52,16 +52,16 @@ MossdeepCity_House2_Movement_WingullExitEast:
 	step_end
 
 MossdeepCity_House2_Text_SisterMailsBoyfriendInFortree:
-	.string "Adik perempuanku bertukar SURAT\n"
-	.string "dengan pacarnya di FORTREE.\p"
-	.string "Aku nggak iri sama sekali.$"
+	.string "My little sister exchanges MAIL with\n"
+	.string "her boyfriend in FORTREE.\p"
+	.string "I don't envy her one bit at all.$"
 
 MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth:
-	.string "Meski aku nggak bisa bertemu\n"
-	.string "temanku di FORTREE, POKéMON-ku\l"
-	.string "mengantar SURAT bolak-balik.\p"
-	.string "Aku nggak kesepian, meski kami\n"
-	.string "berjauhan.$"
+	.string "Even though I can't see my friend in\n"
+	.string "FORTREE, my POKéMON carries MAIL\l"
+	.string "back and forth for us.\p"
+	.string "I'm not lonesome, even though we're\n"
+	.string "apart.$"
 
 MossdeepCity_House2_Text_Wingull:
 	.string "WINGULL: Pihyoh!$"

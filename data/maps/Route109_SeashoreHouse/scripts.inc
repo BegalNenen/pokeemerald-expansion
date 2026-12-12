@@ -102,81 +102,81 @@ Route109_SeashoreHouse_EventScript_TrainersNotCompleted::
 	end
 
 Route109_SeashoreHouse_Text_SeashoreHouseIntro:
-	.string "Aku pemilik SEASHORE HOUSE.\n"
-	.string "Tapi kau bisa memanggilku MR. SEA!\p"
-	.string "Yang paling kusuka adalah melihat\n"
-	.string "pertarungan POKéMON yang panas.\p"
-	.string "Tunjukkan hatimu membara panas!\p"
-	.string "Jika kau mengalahkan semua\n"
-	.string "TRAINER di sini, akan kuberi hadiah.$"
+	.string "I'm the owner of the SEASHORE HOUSE.\n"
+	.string "But you can call me MR. SEA!\p"
+	.string "What I love above all is to see hot\n"
+	.string "POKéMON battles.\p"
+	.string "Let me see that your heart burns hot!\p"
+	.string "If you can defeat all the TRAINERS\n"
+	.string "here, I'll reward your efforts.$"
 
 Route109_SeashoreHouse_Text_ShowMeSomeHotMatches:
-	.string "Tunjukkan pertandingan panas!\p"
-	.string "Aku menjalankan SEASHORE HOUSE\n"
-	.string "hanya untuk alasan itu saja!$"
+	.string "Show me some hot matches!\p"
+	.string "I run this SEASHORE HOUSE just for\n"
+	.string "that reason alone!$"
 
 Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles:
-	.string "Kau membara panas!\n"
-	.string "Pertarungan itu berkobar!\l"
-	.string "Aku lebih dari sekadar puas!\p"
-	.string "Terima kasih sudah menunjukkan\n"
-	.string "rentetan panasmu, ambil ini.\p"
-	.string "Ini setengah lusin botol SODA POP!$"
+	.string "You're scorching hot!\n"
+	.string "Those battles blazed!\l"
+	.string "I'm more than just satisfied!\p"
+	.string "As thanks for showing me your hot\n"
+	.string "streak, I want you to take these.\p"
+	.string "It's half a dozen bottles of SODA POP!$"
 
 Route109_SeashoreHouse_Text_BagFull:
-	.string "Oh, tapi hei, TAS-mu penuh sesak.\n"
-	.string "Akan kusimpan ini untuk kau.$"
+	.string "Oh, but hey, your BAG's jammed full.\n"
+	.string "I'll hang on to these for you.$"
 
 Route109_SeashoreHouse_Text_WantToBuySodaPop:
-	.string "Mau membeli SODA POP?\n"
-	.string "POKéMON menyukainya!\p"
-	.string "Hanya ¥300 sebotol!\n"
-	.string "Belilah!$"
+	.string "Want to buy some SODA POP?\n"
+	.string "POKéMON love it!\p"
+	.string "Just ¥300 a bottle!\n"
+	.string "Buy some!$"
 
 Route109_SeashoreHouse_Text_HereYouGo:
-	.string "Ini untuk kau!$"
+	.string "Here you go!$"
 
 Route109_SeashoreHouse_Text_NotEnoughMoney:
-	.string "Kau tidak punya uangnya.$"
+	.string "You don't have the money.$"
 
 Route109_SeashoreHouse_Text_ThatsTooBad:
-	.string "Tidak?\n"
-	.string "Sayang sekali.$"
+	.string "No?\n"
+	.string "That's too bad.$"
 
 Route109_SeashoreHouse_Text_DwayneIntro:
-	.string "Jika kau mencari pertarungan di\n"
-	.string "SEASHORE HOUSE, tidak ada\l"
-	.string "TRAINER lebih panas dariku, kawan!$"
+	.string "If you're looking for a battle in the\n"
+	.string "SEASHORE HOUSE, you'll find no\l"
+	.string "hotter TRAINER than me, matey!$"
 
 Route109_SeashoreHouse_Text_DwayneDefeated:
-	.string "Itu pertarungan panas!\n"
-	.string "Aku bisa menerima kalah itu, kawan!$"
+	.string "That was a hot battle!\n"
+	.string "I can accept that loss, matey!$"
 
 Route109_SeashoreHouse_Text_DwaynePostBattle:
-	.string "Setiap di SLATEPORT, aku menikmati\n"
-	.string "pertarungan panas dan\nSODA POP dingin!$"
+	.string "Whenever I'm in SLATEPORT, I enjoy\n"
+	.string "hot battles and ice-cold SODA POP!$"
 
 Route109_SeashoreHouse_Text_JohannaIntro:
-	.string "Pertarungan membosankan nggak\nsebanding usahanya.\p"
-	.string "Pertarungan membara yang membuat\n"
-	.string "TRAINER dan POKéMON tangguh!$"
+	.string "Boring battles aren't worth the effort.\p"
+	.string "Fiery hot battles are what toughen up\n"
+	.string "TRAINERS and POKéMON!$"
 
 Route109_SeashoreHouse_Text_JohannaDefeated:
-	.string "Itu panas!$"
+	.string "That's hot!$"
 
 Route109_SeashoreHouse_Text_JohannaPostBattle:
-	.string "Fiuh, aku haus sekali.\n"
-	.string "Mungkin aku akan minum SODA POP.$"
+	.string "Whew, I'm all thirsty.\n"
+	.string "Maybe I'll have a SODA POP.$"
 
 Route109_SeashoreHouse_Text_SimonIntro:
-	.string "Aku akan menunjukkan betapa hebat\n"
-	.string "POKéMON-ku, tapi jangan menangis!$"
+	.string "I'm going to show you how great\n"
+	.string "my POKéMON are, but don't cry!$"
 
 Route109_SeashoreHouse_Text_SimonDefeated:
-	.string "…Aku kalah, tapi nggak menangis…$"
+	.string "…I lost, but I won't cry…$"
 
 Route109_SeashoreHouse_Text_SimonPostBattle:
-	.string "Jika POKéMON-ku tahu jurus untuk\n"
-	.string "membawaku menyeberangi air di\l"
-	.string "punggungnya, ban ini bisa kubuang.$"
+	.string "If one of my POKéMON knew the move\n"
+	.string "for carrying me across water on its\l"
+	.string "back, I could get rid of this inner tube.$"
 

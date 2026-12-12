@@ -634,205 +634,205 @@ BattleFrontier_BattlePikeRoomNormal_Movement_CameraPanDown:
 	step_end
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreToFullHealth:
-	.string "Selamat datang…\n"
-	.string "Keberuntungan Anda patut dipuji…\p"
-	.string "POKéMON Anda akan dipulihkan\n"
-	.string "sepenuhnya…$"
+	.string "Welcome…\n"
+	.string "You must be commended for your luck…\p"
+	.string "Your POKéMON shall be restored\n"
+	.string "to full health…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge:
-	.string "Silakan nikmati sisa tantangan\n"
-	.string "Battle Choice Anda…$"
+	.string "I urge you to enjoy the rest of your\n"
+	.string "Battle Choice challenge…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon:
-	.string "Ah, Anda beruntung.\n"
-	.string "Suasana hati saya cukup baik kini.\p"
-	.string "Saya akan memulihkan satu POKéMON\n"
-	.string "Anda sepenuhnya.$"
+	.string "Ah, you're a lucky one.\n"
+	.string "I'm in somewhat-good spirits now.\p"
+	.string "I will restore one of your POKéMON\n"
+	.string "to full health.$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell:
-	.string "Semoga Anda beruntung.\n"
-	.string "Selamat tinggal.$"
+	.string "The best of luck to you.\n"
+	.string "Farewell.$"
 
 @ Seems there was a planned room type where the player could choose to battle and would be healed if they won
 @ Possibly replaced/superseded by the hard battle room, which is the same but the battle isnt optional
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons:
-	.string "Permisi…\p"
-	.string "Maukah Anda bertarung dengan saya?\n"
-	.string "Jika menang, POKéMON Anda pulih.$"
+	.string "Excuse me…\p"
+	.string "Would you care for a battle?\n"
+	.string "I'll restore your POKéMON if you win.$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe:
-	.string "Baiklah…\n"
-	.string "Kalau begitu, mari mulai?$"
+	.string "Very well…\n"
+	.string "Now, shall we?$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou:
-	.string "Begitu ya…\n"
-	.string "Anda kurang sportif…$"
+	.string "I see…\n"
+	.string "How unsporting of you…$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised:
-	.string "Hebat…\p"
-	.string "Sesuai janji, saya akan memulihkan\n"
-	.string "POKéMON Anda sepenuhnya.$"
+	.string "Magnificent…\p"
+	.string "As promised, I shall restore your\n"
+	.string "POKéMON to full health.$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell2:
-	.string "Semoga Anda beruntung.\n"
-	.string "Selamat tinggal.$"
+	.string "The best of luck to you.\n"
+	.string "Farewell.$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WatchOut:
-	.string "Astaga!\p"
-	.string "Awas!$"
+	.string "Oh, my!\p"
+	.string "Watch out!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop:
-	.string "Hei, hei!\n"
-	.string "KIRLIA, hentikan itu!$"
+	.string "Now, now!\n"
+	.string "KIRLIA, stop that!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop:
-	.string "Hei, hei!\n"
-	.string "DUSCLOPS, hentikan itu!$"
+	.string "Now, now!\n"
+	.string "DUSCLOPS, stop that!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedToxic:
-	.string "KIRLIA memakai TOXIC!$"
+	.string "KIRLIA used TOXIC!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedHypnosis:
-	.string "KIRLIA memakai HYPNOSIS!$"
+	.string "KIRLIA used HYPNOSIS!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedThunderWave:
-	.string "KIRLIA memakai THUNDER WAVE!$"
+	.string "KIRLIA used THUNDER WAVE!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp:
-	.string "KIRLIA memakai WILL-O-WISP!$"
+	.string "KIRLIA used WILL-O-WISP!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp:
-	.string "DUSCLOPS memakai WILL-O-WISP!$"
+	.string "DUSCLOPS used WILL-O-WISP!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam:
-	.string "DUSCLOPS memakai ICE BEAM!$"
+	.string "DUSCLOPS used ICE BEAM!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ThatsEnough:
-	.string "Hei!\n"
-	.string "Cukup sudah!$"
+	.string "Look here!\n"
+	.string "That's quite enough!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForKirlia:
-	.string "Saya harus meminta maaf kepada Anda…\p"
-	.string "KIRLIA saya sifatnya TIMID…$"
+	.string "I must apologize to you…\p"
+	.string "My KIRLIA has a TIMID nature…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops:
-	.string "Saya harus meminta maaf kepada Anda…\p"
-	.string "DUSCLOPS saya sifatnya TIMID…$"
+	.string "I must apologize to you…\p"
+	.string "My DUSCLOPS has a TIMID nature…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled:
-	.string "Ia menyerang tanpa peringatan bila\n"
-	.string "terkejut oleh orang lain…\p"
-	.string "Apakah Anda dan POKéMON Anda sehat?$"
+	.string "It attacks without warning if it is\n"
+	.string "startled by another person…\p"
+	.string "Are you and your POKéMON all right?$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine:
-	.string "Saya sungguh minta maaf atas itu…\n"
-	.string "Semoga POKéMON Anda baik-baik saja.$"
+	.string "I do apologize for what happened…\n"
+	.string "I do hope your POKéMON are fine.$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_Silence:
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_BattleSomewhatToughTrainer:
-	.string "Selamat datang…\p"
-	.string "Di sini, Anda akan melawan\n"
-	.string "TRAINER yang cukup tangguh…$"
+	.string "Welcome…\p"
+	.string "Here, we will have you battle\n"
+	.string "a somewhat-tough TRAINER…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_RestoreToFullHealth:
-	.string "Sungguh menyenangkan…\p"
-	.string "Untuk menghormati kemenangan Anda,\n"
-	.string "POKéMON Anda akan dipulihkan penuh…$"
+	.string "How wonderful…\p"
+	.string "To honor your victory, your POKéMON\n"
+	.string "shall be restored to full health…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge2:
-	.string "Silakan nikmati sisa tantangan\n"
-	.string "Battle Choice Anda…$"
+	.string "I urge you to enjoy the rest of your\n"
+	.string "Battle Choice challenge…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen:
-	.string "Aku LUCY…\n"
-	.string "Akulah hukum di sini…\l"
-	.string "Karena akulah PIKE QUEEN…\p"
-	.string "Kau sudah tahu, tapi untuk maju,\n"
-	.string "kau harus mengalahkanku…\p"
-	.string "…Aku tidak suka basa-basi.\n"
-	.string "Cepat. Ayo…$"
+	.string "I am LUCY…\n"
+	.string "I am the law here…\l"
+	.string "For I am the PIKE QUEEN…\p"
+	.string "You already know it, but to advance,\n"
+	.string "you must defeat me…\p"
+	.string "…I'm not one for idle chatter.\n"
+	.string "Hurry. Come on…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck:
-	.string "Keberuntunganmu…\n"
-	.string "Kuharap tidak kau habiskan di sini…$"
+	.string "Your luck…\n"
+	.string "I hope you didn't use it all up here…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass:
 	.string "LUCY: … … … … … …\n"
-	.string "Tunjukkan FRONTIER PASS-mu…$"
+	.string "Show me your FRONTIER PASS…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol:
-	.string "Luck Symbol tercetak pada\n"
-	.string "FRONTIER PASS!$"
+	.string "The Luck Symbol was embossed on\n"
+	.string "the FRONTIER PASS!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_AllThereIsDisappear:
-	.string "…Hanya itu saja…\n"
-	.string "Pergi sana…$"
+	.string "…That's all there is…\n"
+	.string "Disappear already…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain:
-	.string "LUCY: …Kau lagi…\p"
+	.string "LUCY: …You again…\p"
 	.string "… … … … … …\p"
-	.string "…Aku telah menginjak bunga dan\n"
-	.string "menghadapi badai untuk sampai sini…\p"
-	.string "Aku tidak merasa harus terus\n"
-	.string "kalah dari lawan yang sama…\p"
+	.string "…I've trampled flowers and braved\n"
+	.string "storms to get to where I am…\p"
+	.string "I don't feel any compulsion to keep\n"
+	.string "losing to the same opponent…\p"
 	.string "… … … … … …\n"
-	.string "Baik… Akan kulakukan…$"
+	.string "Fine… I'll do it…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn:
-	.string "Sekarang!\n"
-	.string "Ayo!$"
+	.string "Now!\n"
+	.string "Come on!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass:
 	.string "LUCY: … … … … … …\p"
 	.string "…FRONTIER PASS…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine:
-	.string "Luck Symbol bersinar\n"
-	.string "keemasan!$"
+	.string "The Luck Symbol took on\n"
+	.string "a golden shine!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_IWontForget:
-	.string "…Kau, tidak akan kulupakan…\n"
-	.string "…Selamanya…$"
+	.string "…You, I won't forget…\n"
+	.string "…Ever…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal:
-	.string "Selamat datang…\p"
-	.string "Hihi…\n"
-	.string "Anda tampaknya tidak beruntung…\p"
-	.string "Seandainya Anda tidak memilih ruang\n"
-	.string "ini, POKéMON Anda bisa disembuhkan…$"
+	.string "I welcome you…\p"
+	.string "Giggle…\n"
+	.string "You seem to be bereft of luck…\p"
+	.string "If only you hadn't chosen this room,\n"
+	.string "your POKéMON could have been healed…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne:
-	.string "Selamat datang…\p"
-	.string "Karena Anda memilih ruang ini, saya\n"
-	.string "akan memulihkan satu POKéMON penuh…$"
+	.string "I welcome you…\p"
+	.string "Since you have chosen this room, I will\n"
+	.string "restore one POKéMON to full health…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo:
-	.string "Selamat datang…\p"
-	.string "Karena Anda memilih ruang ini, saya\n"
-	.string "akan memulihkan dua POKéMON penuh…$"
+	.string "I welcome you…\p"
+	.string "Since you have chosen this room, I will\n"
+	.string "restore two POKéMON to full health…$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons:
-	.string "Selamat datang…\p"
-	.string "Hihi…\n"
-	.string "Syukuri keberuntungan Anda…\p"
-	.string "Karena Anda memilih ruang ini,\n"
-	.string "semua POKéMON Anda akan dipulihkan…$"
+	.string "I welcome you…\p"
+	.string "Giggle…\n"
+	.string "You should thank your lucky stars…\p"
+	.string "Since you have chosen this room,\n"
+	.string "all your POKéMON will be restored…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster:
-	.string "Saya akan memanggil atasan kami…$"
+	.string "I shall go fetch our master…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons:
-	.string "Ah, Anda beruntung!\n"
-	.string "Suasana hati saya sedang baik kini.\p"
-	.string "Saya akan memulihkan dua POKéMON\n"
-	.string "Anda sepenuhnya!$"
+	.string "Ah, you're a lucky one!\n"
+	.string "I'm in good spirits now.\p"
+	.string "I will restore two of your POKéMON\n"
+	.string "to full health!$"
 

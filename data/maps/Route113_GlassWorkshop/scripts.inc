@@ -292,89 +292,89 @@ Route113_GlassWorkshop_EventScript_NinjaBoy::
 	end
 
 Route113_GlassWorkshop_Text_GoCollectAshWithThis:
-	.string "Daerah ini tertutup abu vulkanik,\n"
+	.string "This area is covered in volcanic ash,\n"
 	.string "huff-puff!\p"
-	.string "Aku punya bakat khusus, huff-puff.\p"
-	.string "Aku membuat kaca dari abu vulkanik\n"
-	.string "dan membuat item, huff-puff.\p"
-	.string "Kumpulkan abu dengan ini, huff-puff.$"
+	.string "I'm specially gifted, huff-puff.\p"
+	.string "I make glass out of volcanic ash\n"
+	.string "and make items, huff-puff.\p"
+	.string "Go collect ashes with this, huff-puff.$"
 
 Route113_GlassWorkshop_Text_ExplainSootSack:
-	.string "Bawa SOOT SACK itu dan berjalanlah\n"
-	.string "melewati tumpukan abu, huff-puff.\p"
-	.string "Nanti akan terisi abu vulkanik,\n"
+	.string "Just take that SOOT SACK and walk\n"
+	.string "through piles of ash, huff-puff.\p"
+	.string "And it will fill up with the volcanic ash,\n"
 	.string "huff-puff.\p"
-	.string "Kalau kau rasa sudah terkumpul cukup\n"
-	.string "banyak, temui aku, huff-puff.$"
+	.string "Once you think you've collected a good\n"
+	.string "amount, come see me, huff-puff.$"
 
 Route113_GlassWorkshop_Text_LetsSeeCollectedAshes:
-	.string "Sudah mengumpulkan abu, huff-puff?\n"
-	.string "Coba kulihat, huff-puff.$"
+	.string "Have you collected ashes, huff-puff?\n"
+	.string "Let me see, huff-puff.$"
 
 Route113_GlassWorkshop_Text_NotEnoughAshNeedX:
 	.string "Hmmm…\n"
-	.string "Abunya tidak cukup, huff-puff.\l"
-	.string "Tidak bisa buat kaca, huff-puff.\p"
-	.string "Coba lihat… {STR_VAR_1} adalah jumlah\n"
-	.string "langkah yang perlu kau tempuh agar\l"
-	.string "kubuatkan BLUE FLUTE, huff-puff.$"
+	.string "There's not enough ash here, huff-puff.\l"
+	.string "I can't make glass with this, huff-puff.\p"
+	.string "Let's see… {STR_VAR_1} is the number of steps\n"
+	.string "you'll need to walk for me to make you\l"
+	.string "a BLUE FLUTE, huff-puff.$"
 
 Route113_GlassWorkshop_Text_WhichGlassItemWoudYouLike:
 	.string "Oh!\n"
-	.string "Abumu banyak sekali, huff-puff!\p"
-	.string "Akan kubuatkan item kaca, huff-puff!\n"
-	.string "Kau mau yang mana, huff-puff?$"
+	.string "You've got a lot of ashes, huff-puff!\p"
+	.string "I'll make you a glass item, huff-puff!\n"
+	.string "Which one would you like, huff-puff?$"
 
 Route113_GlassWorkshop_Text_IsThatTheItemForYou:
-	.string "{STR_VAR_1}, huff-puff?\n"
-	.string "Itu yang kau mau, huff-puff?$"
+	.string "A {STR_VAR_1}, huff-puff?\n"
+	.string "Is that the one for you, huff-puff?$"
 
 Route113_GlassWorkshop_Text_WhichWouldYouLike:
-	.string "Kau mau yang mana, huff-puff?$"
+	.string "Which one would you like, huff-puff?$"
 
 Route113_GlassWorkshop_Text_IllMakeItemForYou:
-	.string "{STR_VAR_1}, ya, huff-puff!\p"
-	.string "Baik! Akan kubuatkan, huff-puff.\n"
-	.string "Tunggu sebentar saja, huff-puff.$"
+	.string "A {STR_VAR_1} it is, then, huff-puff!\p"
+	.string "Okay! I'll make it for you, huff-puff.\n"
+	.string "Just wait a little while, huff-puff.$"
 
 Route113_GlassWorkshop_Text_NotEnoughAshToMakeItem:
-	.string "{STR_VAR_1}, huff-puff?\p"
-	.string "Abu di sini tidak cukup untuk\n"
-	.string "membuat itu, huff-puff.\p"
-	.string "Coba lihat… {STR_VAR_2} adalah jumlah\n"
-	.string "langkah melewati abu vulkanik agar\l"
-	.string "kubuatkan item itu, huff-puff.\p"
-	.string "Item apa lagi yang kau ingin\n"
-	.string "kubuatkan gantinya, huff-puff?$"
+	.string "A {STR_VAR_1}, huff-puff?\p"
+	.string "There's not enough ash here to make\n"
+	.string "that, though, huff-puff.\p"
+	.string "Let's see… {STR_VAR_2} is the number of steps\n"
+	.string "you'll need to walk through volcanic ash\l"
+	.string "for me to make that item, huff-puff.\p"
+	.string "Which item would you rather have me\n"
+	.string "make instead, huff-puff?$"
 
 Route113_GlassWorkshop_Text_AllThatAshButDontWantAnything:
-	.string "Kau sudah mengumpulkan abu itu, tapi\n"
-	.string "tidak mau apa-apa, huff-puff?$"
+	.string "You've collected all that ash, but you\n"
+	.string "don't want anything, huff-puff?$"
 
 Route113_GlassWorkshop_Text_IveFinishedGlassItem:
-	.string "Ah, {STR_VAR_1}-mu sudah selesai.\n"
-	.string "Ambillah, huff-puff.$"
+	.string "Ah, I've finished your {STR_VAR_1}.\n"
+	.string "Take it, huff-puff.$"
 
 Route113_GlassWorkshop_Text_NoRoomInBag:
 	.string "Oh?\n"
-	.string "Tidak ada ruang di TAS, huff-puff.\p"
-	.string "Kusimpan, datang lagi nanti,\n"
+	.string "You've no room in your BAG, huff-puff.\p"
+	.string "I'll hold on to it, so come back later,\n"
 	.string "huff-puff.$"
 
 Route113_GlassWorkshop_Text_NoRoomInPC:
 	.string "Oh?\n"
-	.string "Tidak ada ruang di PC, huff-puff?\p"
-	.string "Kusimpan, datang lagi nanti,\n"
+	.string "You've no room in your PC, huff-puff?\p"
+	.string "I'll hold on to it, so come back later,\n"
 	.string "huff-puff.$"
 
 Route113_GlassWorkshop_Text_HaventGotYourSootSack:
-	.string "Hah? Kau tidak membawa SOOT SACK-mu\n"
-	.string "huff-puff.\p"
-	.string "Kau harus selalu membawanya untuk\n"
-	.string "mengumpulkan abu, huff-puff.$"
+	.string "Hah? You haven't got your SOOT SACK\n"
+	.string "with you, huff-puff.\p"
+	.string "You have to keep it with you to collect\n"
+	.string "volcanic ash, huff-puff.$"
 
 Route113_GlassWorkshop_Text_FunToBlowGlassFlute:
-	.string "Seru meniup seruling kaca saat\n"
-	.string "bosku sedang bicara.\p"
+	.string "It's fun to blow a glass flute while\n"
+	.string "my boss is talking.\p"
 	.string "Huff-huff! Puff-puff!$"
 

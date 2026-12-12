@@ -43,32 +43,32 @@ VerdanturfTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
-	.string "CONTEST mana yang akan diikuti?\n"
-	.string "Mau dengar saran?\p"
-	.string "Di CONTEST apa pun, misalnya\n"
-	.string "CONTEST LUCU, kurasa penilaian\l"
-	.string "bukan cuma soal kelucuan di awal.\p"
-	.string "Perlu dicari cara membesarkan\n"
-	.string "POKéMON dengan lebih baik.$"
+	.string "Which CONTEST are you entering?\n"
+	.string "Want a piece of advice?\p"
+	.string "In any CONTEST, for example, a CUTE\n"
+	.string "CONTEST, I don't think they judge you\l"
+	.string "only on cuteness in the first round.\p"
+	.string "You need to work out ways for raising\n"
+	.string "POKéMON better.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
-	.string "Kubesarkan POKéMON-ku jadi lucu.\p"
-	.string "Ternyata POKéMON bisa diikutkan\n"
-	.string "CONTEST kelucuan!\p"
-	.string "Senang sekali kubesarkan POKéMON-ku\n"
-	.string "dengan penuh kasih…$"
+	.string "I raised my POKéMON to be cute.\p"
+	.string "I found out you can put POKéMON in\n"
+	.string "a CONTEST for cuteness!\p"
+	.string "I'm so glad I raised my POKéMON with\n"
+	.string "loving care…$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_MyMonRules:
-	.string "POKéMON-ku hebat!\p"
-	.string "KEREN, TANGGUH, tapi juga CANTIK,\n"
-	.string "LUCU, dan CERDAS. Lengkap!\p"
-	.string "Mungkin sekalian saja kumenangi\n"
-	.string "semua CONTEST.$"
+	.string "My POKéMON rules!\p"
+	.string "It's cool, tough yet beautiful, cute,\n"
+	.string "and smart. It's complete!\p"
+	.string "I may as well go for wins in every\n"
+	.string "single CONTEST.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_NormalRankStage:
-	.string "POKéMON CONTEST\n"
-	.string "PANGGUNG NORMAL RANK!$"
+	.string "POKéMON CONTESTS\n"
+	.string "NORMAL RANK STAGE!$"
 

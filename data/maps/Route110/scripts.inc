@@ -739,86 +739,86 @@ Route110_Movement_BirchExit4:
 	step_end
 
 Route110_Text_WeCantTalkAboutAquaActivities:
-	.string "Kegiatan TEAM AQUA…\n"
-	.string "Kami tidak bisa bicara soal itu.$"
+	.string "TEAM AQUA's activities…\n"
+	.string "We can't talk about them yet.$"
 
 Route110_Text_KickUpARuckus:
-	.string "Aku ingin pergi ke SLATEPORT dan\n"
-	.string "membuat keributan!$"
+	.string "I want to get going to SLATEPORT and\n"
+	.string "kick up a ruckus!$"
 
 Route110_Text_MyFirstJobInAqua:
-	.string "Ini tugas pertamaku setelah masuk\n"
-	.string "TEAM AQUA. Sedikit menakutkan.$"
+	.string "This is my first job after joining\n"
+	.string "TEAM AQUA. It's a little scary.$"
 
 Route110_Text_AquaActionsBringSmiles:
-	.string "Tindakan TEAM AQUA pasti membuat\n"
-	.string "orang tersenyum!$"
+	.string "TEAM AQUA's actions should bring\n"
+	.string "smiles to people's faces!$"
 
 Route110_Text_MayLetsBattle:
-	.string "MAY: Hai, {PLAYER}{KUN}, lama nggak jumpa!\p"
-	.string "Saat aku mencari POKéMON lain,\n"
-	.string "POKéMON-ku jadi lebih kuat.\p"
-	.string "Jadi…\n"
-	.string "Bagaimana kalau bertarung sebentar?$"
+	.string "MAY: Hi, {PLAYER}{KUN}, long time no see!\p"
+	.string "While I was searching for other\n"
+	.string "POKéMON, my POKéMON grew stronger.\p"
+	.string "So…\n"
+	.string "How about a little battle?$"
 
 Route110_Text_MayDefeated:
-	.string "Aduh!\n"
-	.string "Kamu lebih hebat dari dugaanku!$"
+	.string "Yikes!\n"
+	.string "You're better than I expected!$"
 
 Route110_Text_MayTakeThis:
-	.string "MAY: {PLAYER}{KUN}, kamu juga sibuk\n"
-	.string "berlatih, kan?\p"
-	.string "Kurasa kamu pantas dapat hadiah!\n"
-	.string "Ini dariku!$"
+	.string "MAY: {PLAYER}{KUN}, you've been busy\n"
+	.string "training, too, haven't you?\p"
+	.string "I think you deserve a reward!\n"
+	.string "This is from me!$"
 
 Route110_Text_MayExplainItemfinder:
-	.string "MAY: Itu ITEMFINDER.\p"
-	.string "Cobalah. Kalau ada item yang\n"
-	.string "nggak terlihat, alat itu berbunyi.\p"
-	.string "Oke, {PLAYER}{KUN}, sampai jumpa lagi!\p"
-	.string "Aku tahu ini terdengar\nkonyol dariku,\n"
-	.string "tapi kurasa kamu harus berlatih jauh\l"
-	.string "lebih keras untuk lain kali.$"
+	.string "MAY: That's an ITEMFINDER.\p"
+	.string "Try it out. If there is an item that's\n"
+	.string "not visible, it emits a sound.\p"
+	.string "Okay, {PLAYER}{KUN}, let's meet again!\p"
+	.string "I know it's a little silly coming from\n"
+	.string "me, but I think you should train a lot\l"
+	.string "harder for the next time.$"
 
 Route110_Text_BrendanLetsBattle:
-	.string "BRENDAN: Hei, {PLAYER}.\n"
-	.string "Ternyata kamu di sini.\l"
-	.string "Bagaimana kabarmu?\p"
-	.string "Apa kamu melatih POKéMON-mu?\n"
-	.string "Akan kuperiksa untukmu.$"
+	.string "BRENDAN: Hey, {PLAYER}.\n"
+	.string "So this is where you were.\l"
+	.string "How's it going?\p"
+	.string "Have you been raising your POKéMON?\n"
+	.string "I'll check for you.$"
 
 Route110_Text_BrendanDefeated:
 	.string "Hmm…\n"
-	.string "Kamu cukup hebat.$"
+	.string "You're pretty good.$"
 
 Route110_Text_BrendanTakeThis:
-	.string "BRENDAN: {PLAYER}, kamu sudah berlatih\n"
-	.string "tanpa kusadari…\p"
-	.string "Bagus sekali!\n"
-	.string "Ini, ambillah.$"
+	.string "BRENDAN: {PLAYER}, you've trained\n"
+	.string "without me noticing…\p"
+	.string "Good enough!\n"
+	.string "Here, take this.$"
 
 Route110_Text_BrendanExplainItemfinder:
-	.string "BRENDAN: Itu ITEMFINDER.\p"
-	.string "Pakai untuk mencari item yang\n"
-	.string "nggak terlihat.\p"
-	.string "Kalau alat itu merasakan sesuatu,\n"
-	.string "ia mengeluarkan bunyi.\p"
-	.string "Pokoknya, aku pergi mencari\n"
-	.string "POKéMON baru.$"
+	.string "BRENDAN: That's an ITEMFINDER.\p"
+	.string "Use it to root around for items that\n"
+	.string "aren't visible.\p"
+	.string "If it senses something, it emits\n"
+	.string "a sound.\p"
+	.string "Anyway, I'm off to look for new\n"
+	.string "POKéMON.$"
 
 Route110_Text_RideBikeAtFullSpeed:
-	.string "Bukankah hebat naik BIKE dengan\n"
-	.string "kecepatan penuh di CYCLING ROAD?$"
+	.string "Wouldn't it be great to ride a BIKE\n"
+	.string "at full speed on CYCLING ROAD?$"
 
 Route110_Text_HairStreamsBehindMe:
-	.string "Bagaimana menurutmu rambut hitamku\n"
-	.string "berkibar di belakangku?\p"
-	.string "Aku memanjangkan rambutku untuk itu.$"
+	.string "How do you like the way my raven-\n"
+	.string "colored hair streams behind me?\p"
+	.string "I grew my hair out just for that.$"
 
 Route110_Text_YouGotBikeFromRydel:
-	.string "Oh, hei, kau dapat BIKE itu\ndari RYDEL!\p"
-	.string "Oh, itu sangat jelas terlihat.\n"
-	.string "Tertulis di BIKE-mu…\p"
+	.string "Oh, hey, you got that BIKE from RYDEL!\p"
+	.string "Oh, it's glaringly obvious.\n"
+	.string "It says right on your bike…\p"
 	.string "RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\n"
 	.string "RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\p"
 	.string "RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\n"
@@ -828,85 +828,85 @@ Route110_Text_YouGotBikeFromRydel:
 	.string "RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\n"
 	.string "RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\p"
 	.string "RYDEL, RYDEL, RYDEL, RYDEL, RYDEL…\n"
-	.string "Nama itu ada di mana-mana.\p"
-	.string "Kau harus memakainya ke mana-mana--\n"
-	.string "itu iklan yang bagus!$"
+	.string "That name's everywhere.\p"
+	.string "You should ride it around all over\n"
+	.string "the place--it's good advertising!$"
 
 Route110_Text_TwoRoads:
-	.string "Dua jalan, satu di atas,\nsatu di bawah…\p"
-	.string "Jalan masing-masing untuk orang dan\n"
-	.string "POKéMON. Mungkin itu benar dan adil.$"
+	.string "The two roads, one above, one below…\p"
+	.string "A road each for people and POKéMON.\n"
+	.string "Perhaps that is right and fair.$"
 
 Route110_Text_WalkOnTheLowRoad:
-	.string "Aku nggak punya BIKE, jadi aku akan\n"
-	.string "jalan santai di jalan bawah.$"
+	.string "I don't have a BIKE, so I'll take\n"
+	.string "a leisurely walk on the low road.$"
 
 Route110_Text_BikeTechniques:
-	.string "Mempelajari teknik akan membuat\n"
-	.string "naik BIKE jadi lebih menyenangkan.\p"
-	.string "Ada tempat yang hanya bisa kau capai\n"
-	.string "dengan teknik BIKE.$"
+	.string "Learning techniques will make BIKE\n"
+	.string "riding even more fun.\p"
+	.string "There are some places that you can\n"
+	.string "reach only by using a BIKE technique.$"
 
 Route110_Text_WhichShouldIChoose:
-	.string "Mana yang harus kupilih?\p"
-	.string "Melaju langsung ke MAUVILLE lewat\n"
-	.string "CYCLING ROAD, atau jalan bawah\l"
-	.string "dan mencari POKéMON?$"
+	.string "Which should I choose?\p"
+	.string "Make a beeline for MAUVILLE on\n"
+	.string "CYCLING ROAD, or take the low road\l"
+	.string "and look for POKéMON?$"
 
 Route110_Text_CyclingChallengeResultSummary:
-	.string "Jumlah tabrakan:\n"
+	.string "Number of collisions:\n"
 	.string "… … {STR_VAR_1}!\p"
-	.string "Total waktu:\n"
+	.string "Total time:\n"
 	.string "… … {STR_VAR_2}!$"
 
 Route110_Text_ChallengeReactionBest:
-	.string "Bravo! Penampilan yang luar biasa!\p"
-	.string "Cintamu pada bersepeda\nberasal dari\n"
-	.string "lubuk hatimu.\l"
-	.string "Kau mengguncang jiwaku!$"
+	.string "Bravo! Splendid showing!\p"
+	.string "Your love of cycling comes from deep\n"
+	.string "within your heart.\l"
+	.string "You've shaken me to my very soul!$"
 
 Route110_Text_ChallengeReactionGood:
-	.string "Teknikmu luar biasa.\p"
-	.string "Kusarankan kau sedikit lebih cepat\n"
-	.string "sambil tetap menghindari tabrakan.$"
+	.string "Your technique is remarkable.\p"
+	.string "I suggest you speed up a bit while\n"
+	.string "still avoiding collisions.$"
 
 Route110_Text_ChallengeReactionOk:
-	.string "Menurutku kau masih dalam\n"
-	.string "proses.\p"
-	.string "Meski begitu, kuharap kau tidak lupa\n"
-	.string "keseruan murni bersepeda.$"
+	.string "I would consider you a work in\n"
+	.string "progress.\p"
+	.string "Still, I hope you don't forget the\n"
+	.string "sheer pleasure of cycling.$"
 
 Route110_Text_ChallengeReactionBad:
-	.string "Astaga… Kemampuan bersepedamu\n"
-	.string "hampir menakutkan.\p"
-	.string "Pasti, kau butuh jauh lebih banyak\n"
-	.string "latihan bersepeda.$"
+	.string "My word… Your cycling skills border\n"
+	.string "on terrifying.\p"
+	.string "Most certainly, you need much more\n"
+	.string "practice riding.$"
 
 Route110_Text_ChallengeReactionWorst:
-	.string "…Aku terkejut…\p"
-	.string "Kau mungkin tidak cocok untuk urusan\n"
-	.string "bersepeda yang malang ini.\p"
-	.string "Kau sebaiknya berpikir serius untuk\n"
-	.string "mengembalikan BIKE itu ke RYDEL.$"
+	.string "…I am aghast…\p"
+	.string "You're perhaps not cut out for this\n"
+	.string "unfortunate cycling business.\p"
+	.string "You ought to give serious thought to\n"
+	.string "returning that BIKE to RYDEL.$"
 
 Route110_Text_RatedForNumberOfCollisions:
-	.string "Ini CYCLING ROAD.\p"
-	.string "Kalau kau naik dari MAUVILLE ke\n"
-	.string "SLATEPORT dengan MACH BIKE, kau akan\l"
-	.string "dinilai dari jumlah tabrakanmu\l"
-	.string "dan total waktumu.$"
+	.string "This is CYCLING ROAD.\p"
+	.string "If you were to ride from MAUVILLE to\n"
+	.string "SLATEPORT on a MACH BIKE, you would\l"
+	.string "be rated for the number of collisions\l"
+	.string "and your total time.$"
 
 Route110_Text_AlwaysAimHigher:
-	.string "Apa pun hasilnya, aku menantikan\n"
-	.string "tantangan berikutnya dari kau.\l"
-	.string "Selalu bidik lebih tinggi!$"
+	.string "Regardless of the results, I count on\n"
+	.string "seeing more challenges from you.\l"
+	.string "Always aim higher!$"
 
 Route110_Text_AcroBikesDoNotQualify:
-	.string "Di CYCLING ROAD ini, pengendara\n"
-	.string "MACH BIKE dinilai dari jumlah\l"
-	.string "tabrakan dan total waktu mereka.\p"
-	.string "ACRO BIKE tidak memenuhi syarat.\n"
-	.string "Mudah dibelokkan, jadi tidak adil.$"
+	.string "On this CYCLING ROAD, those riding\n"
+	.string "MACH BIKES are rated for their number\l"
+	.string "of collisions and their total times.\p"
+	.string "ACRO BIKES do not qualify for rating.\n"
+	.string "They are easy to turn, so it's not fair.$"
 
 Route110_Text_SlateportCitySign:
 	.string "ROUTE 110\n"
@@ -916,11 +916,11 @@ Route110_Text_CyclingRoadSign:
 	.string "SEASIDE CYCLING ROAD$"
 
 Route110_Text_AquaWasHere:
-	.string "“TEAM AQUA pernah di sini!”\p"
-	.string "Seseorang melukis itu di papan ini,\n"
-	.string "tapi orang lain menimpanya.\p"
-	.string "“TEAM MAGMA yang berkuasa!” begitu\n"
-	.string "bunyinya sekarang.$"
+	.string "“TEAM AQUA was here!”\p"
+	.string "Someone painted that onto this sign,\n"
+	.string "but then someone else painted over it.\p"
+	.string "“TEAM MAGMA rules!” is what it\n"
+	.string "says now.$"
 
 Route110_Text_Route103Sign:
 	.string "ROUTE 110\n"
@@ -934,56 +934,56 @@ Route110_Text_MauvilleCitySign:
 	.string "{UP_ARROW} MAUVILLE CITY$"
 
 Route110_Text_TrainerTipsPrlzSleep:
-	.string "TIPS TRAINER\p"
-	.string "Musuh bisa dibuat tak berdaya dengan\n"
-	.string "melumpuhkannya atau\nmembuatnya tidur.\p"
-	.string "Itu teknik penting untuk\n"
-	.string "pertarungan POKéMON.$"
+	.string "TRAINER TIPS\p"
+	.string "The foe can be made helpless by\n"
+	.string "paralyzing it or causing it to sleep.\p"
+	.string "It is an important technique for\n"
+	.string "POKéMON battles.$"
 
 Route110_Text_TrainerTipsRegisterItems:
-	.string "TIPS TRAINER\p"
-	.string "Item di TAS bisa diatur ulang\n"
-	.string "dengan menekan SELECT.$"
+	.string "TRAINER TIPS\p"
+	.string "The items in the BAG can be reorganized\n"
+	.string "by pressing SELECT.$"
 
 Route110_Text_TrickHouseSign:
-	.string "“Tiga langkah {RIGHT_ARROW} dan dua langkah {UP_ARROW}\n"
-	.string "untuk mencapai TRICK HOUSE ajaib.”$"
+	.string "“Three steps {RIGHT_ARROW} and two steps {UP_ARROW}\n"
+	.string "to reach the wondrous TRICK HOUSE.”$"
 
 Route110_Text_BestRecord:
-	.string "REKOR TERBAIK SAMPAI SAAT INI…\p"
-	.string "Jumlah tabrakan: {STR_VAR_1}\p"
-	.string "Waktu berlalu: {STR_VAR_2}$"
+	.string "THE BEST RECORD TO DATE…\p"
+	.string "No. of collisions: {STR_VAR_1}\p"
+	.string "Elapsed time: {STR_VAR_2}$"
 
 Route110_Text_ThereIsNoRecord:
-	.string "REKOR TERBAIK SAMPAI SAAT INI…\p"
-	.string "Sepertinya belum ada yang mencoba\n"
-	.string "tantangannya. Tak ada catatan…$"
+	.string "THE BEST RECORD TO DATE…\p"
+	.string "No one seems to have taken the\n"
+	.string "challenge. There is no record…$"
 
 Route110_Text_ImagineSeeingYouHere:
 	.string "PROF. BIRCH: Oh, {PLAYER}{KUN}!\n"
-	.string "Tidak kusangka bertemu kau di sini!\p"
-	.string "Dan di mana {RIVAL}-ku berada?$"
+	.string "Imagine seeing you here!\p"
+	.string "And where might my {RIVAL} be?$"
 
 Route110_Text_HeardYouInstallMatchCall:
-	.string "Oh, begitu!\n"
-	.string "Kalian berjalan sendiri-sendiri.\l"
-	.string "Ya, itu tidak apa-apa.\p"
-	.string "Oh, ya, kudengar POKéNAV-mu\n"
-	.string "sudah dipasangi sistem MATCH CALL.\p"
-	.string "Kalau begitu, aku juga harus\n"
-	.string "mendaftarkan kau di POKéNAV-ku.\p"
-	.string "Dengan begitu, meski kita berpisah,\n"
-	.string "aku bisa menilai\nPOKéDEX-mu kapan pun.\p"
+	.string "Oh, I see!\n"
+	.string "You two are running separately.\l"
+	.string "Well, that's fine.\p"
+	.string "Oh, yes, I heard that your POKéNAV\n"
+	.string "had the MATCH CALL system installed.\p"
+	.string "Well, then, I should register you in\n"
+	.string "my POKéNAV as well.\p"
+	.string "That way, even when we're apart,\n"
+	.string "I can rate your POKéDEX anytime.\p"
 	.string "… … … … … …$"
 
 Route110_Text_RegisteredBirchInPokenav:
-	.string "PROF. BIRCH terdaftar\n"
-	.string "di POKéNAV.$"
+	.string "Registered PROF. BIRCH\n"
+	.string "in the POKéNAV.$"
 
 Route110_Text_KeepAnEyeOutForRival:
 	.string "PROF. BIRCH: {PLAYER}{KUN}…\p"
-	.string "Tolong awasi {RIVAL}-ku.\n"
+	.string "Please keep an eye out for my {RIVAL}.\n"
 	.string "… … … … … …\p"
-	.string "Ya, aku harus pergi.\n"
-	.string "Sampai jumpa lagi, {PLAYER}{KUN}!$"
+	.string "Well, I had better get going.\n"
+	.string "See you again, {PLAYER}{KUN}!$"
 

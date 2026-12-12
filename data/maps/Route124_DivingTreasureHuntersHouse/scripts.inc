@@ -284,55 +284,55 @@ Route124_DivingTreasureHuntersHouse_EventScript_ShardTradeBoard::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_Greeting:
-	.string "Aku DIVING TREASURE HUNTER!\p"
-	.string "Aku pria hebat yang menyelam ke\n"
-	.string "laut dalam mengumpulkan harta\l"
-	.string "yang tergeletak di dasar.$"
+	.string "I'm the DIVING TREASURE HUNTER!\p"
+	.string "I'm the awesome dude who makes\n"
+	.string "deep-sea dives to gather treasures\l"
+	.string "resting at the bottom.$"
 
 Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards:
-	.string "Katakan, pernah lihat SHARD dari\n"
-	.string "alat buatan zaman kuno?$"
+	.string "Tell me, have you seen any SHARDS of\n"
+	.string "tools made in ancient times?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards:
-	.string "Kau tidak punya harta\n"
-	.string "untukku…\p"
-	.string "Kalau kau lihat SHARD, seperti\n"
-	.string "RED SHARD, kau harus menukarnya\ndenganku!$"
+	.string "You haven't got any treasures\n"
+	.string "for me…\p"
+	.string "If you see any SHARDS, like the RED\n"
+	.string "SHARD, you've got to trade it with me!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou:
-	.string "Oh, hei! Itu…\n"
-	.string "Itu SHARD! Aku mencari itu!\p"
-	.string "Oh, kawan, kau harus menukar itu\n"
-	.string "denganku! Kuberi yang bagus!$"
+	.string "Oh, hey! That…\n"
+	.string "That's a SHARD! I'm looking for those!\p"
+	.string "Oh, man, you've got to trade that\n"
+	.string "with me! I'll give you something good!$"
 
 Route124_DivingTreasureHuntersHouse_Text_WhatDoYouWantToTrade:
-	.string "Mau menukar apa?$"
+	.string "What do you want to trade?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YoullTradeShardForStone:
-	.string "Kau menukar {STR_VAR_1} milikmu\n"
-	.string "dengan {STR_VAR_2} milikku, ya?$"
+	.string "You'll trade your {STR_VAR_1} for\n"
+	.string "my {STR_VAR_2}, then?$"
 
 Route124_DivingTreasureHuntersHouse_Text_ItsADeal:
-	.string "Sepakat!\n"
-	.string "Gunakan dengan bijak!$"
+	.string "It's a done deal!\n"
+	.string "Use that wisely!$"
 
 Route124_DivingTreasureHuntersHouse_Text_TradeSomethingElse:
-	.string "Mau menukar yang lain?$"
+	.string "Do you want to trade something else?$"
 
 Route124_DivingTreasureHuntersHouse_Text_BagFull:
-	.string "Ups, TAS-mu penuh.\n"
-	.string "Buang beberapa item, kawan!$"
+	.string "Whoops, your BAG's full.\n"
+	.string "Get rid of some items, friend!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind:
-	.string "Tidak? Sayang sekali.\n"
-	.string "Yah, kalau kau berubah pikiran,\nkembalilah.$"
+	.string "No? That's a downer.\n"
+	.string "Well, if you change your mind, come back.$"
 
 Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard:
-	.string "{CLEAR_TO 10}Item dicari{CLEAR_TO 124}Item tukar\n"
+	.string "{CLEAR_TO 10}Wanted item{CLEAR_TO 124}Trade item\n"
 	.string "{CLEAR_TO 15}RED SHARD{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 123}FIRE STONE{CLEAR_TO 200}\p"
-	.string "{CLEAR_TO 10}Item dicari{CLEAR_TO 124}Item tukar\n"
+	.string "{CLEAR_TO 10}Wanted item{CLEAR_TO 124}Trade item\n"
 	.string "{CLEAR_TO 6}YELLOW SHARD{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 115}THUNDERSTONE{CLEAR_TO 200}\p"
-	.string "{CLEAR_TO 10}Item dicari{CLEAR_TO 124}Item tukar\n"
+	.string "{CLEAR_TO 10}Wanted item{CLEAR_TO 124}Trade item\n"
 	.string "{CLEAR_TO 12}BLUE SHARD{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 121}WATER STONE{CLEAR_TO 200}\p"
-	.string "{CLEAR_TO 10}Item dicari{CLEAR_TO 124}Item tukar\n"
+	.string "{CLEAR_TO 10}Wanted item{CLEAR_TO 124}Trade item\n"
 	.string "{CLEAR_TO 8}GREEN SHARD{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 123}LEAF STONE$"

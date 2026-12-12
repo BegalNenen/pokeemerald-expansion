@@ -1,51 +1,51 @@
 gText_WouldYouLikeToRestYourPkmn::
-	.string "Halo, selamat datang di\n"
-	.string "POKéMON CENTER.\p"
-	.string "Kami memulihkan POKéMON Anda yang\n"
-	.string "lelah hingga sehat sepenuhnya.\p"
-	.string "Maukah Anda mengistirahatkan\nPOKéMON Anda?$"
+	.string "Hello, and welcome to\n"
+	.string "the POKéMON CENTER.\p"
+	.string "We restore your tired POKéMON\n"
+	.string "to full health.\p"
+	.string "Would you like to rest your POKéMON?$"
 
 gText_IllTakeYourPkmn::
-	.string "Baik, saya ambil POKéMON Anda\n"
-	.string "selama beberapa detik.$"
+	.string "Okay, I'll take your POKéMON\n"
+	.string "for a few seconds.$"
 
 gText_RestoredPkmnToFullHealth::
-	.string "Terima kasih sudah menunggu.\p"
-	.string "Kami telah memulihkan POKéMON Anda\n"
-	.string "hingga sehat sepenuhnya.$"
+	.string "Thank you for waiting.\p"
+	.string "We've restored your POKéMON\n"
+	.string "to full health.$"
 
 gText_WeHopeToSeeYouAgain::
-	.string "Kami harap bertemu Anda lagi!$"
+	.string "We hope to see you again!$"
 
 gText_WelcomeCutShort::
-	.string "Halo, selamat datang di\n"
-	.string "POKéMON CENTER.\p"
-	.string "Kami memulihkan POKéMON Anda yang\n"
-	.string "lelah hingga sehat sepenuhnya.\p"
-	.string "Maukah Anda…$"
+	.string "Hello, and welcome to\n"
+	.string "the POKéMON CENTER.\p"
+	.string "We restore your tired POKéMON\n"
+	.string "to full health.\p"
+	.string "Would you like to…$"
 
 gText_NoticesGoldCard::
-	.string "Ka-kartu itu…\n"
-	.string "Mungkinkah… GOLD CARD?!\p"
-	.string "Oh, warna emasnya sungguh indah!\n"
-	.string "Empat bintangnya tampak berkilau!\p"
-	.string "Saya pernah melihat beberapa TRAINER\n"
-	.string "dengan SILVER CARD, tetapi, {PLAYER},\l"
-	.string "Anda TRAINER pertama yang saya\l"
-	.string "lihat dengan GOLD CARD!\p"
-	.string "Baik, {PLAYER}, bagi saya ini\n"
-	.string "suatu kehormatan untuk merawat\nPOKéMON Anda!$"
+	.string "Th-that card…\n"
+	.string "Could it be… The GOLD CARD?!\p"
+	.string "Oh, the gold color is brilliant!\n"
+	.string "The four stars seem to sparkle!\p"
+	.string "I've seen several TRAINERS with\n"
+	.string "a SILVER CARD before, but, {PLAYER},\l"
+	.string "you're the first TRAINER I've ever\l"
+	.string "seen with a GOLD CARD!\p"
+	.string "Okay, {PLAYER}, please allow me\n"
+	.string "the honor of resting your POKéMON!$"
 
 gText_YouWantTheUsual::
-	.string "Saya senang bertemu Anda, {PLAYER}!\n"
-	.string "Anda mau yang biasa, benar?$"
+	.string "I'm delighted to see you, {PLAYER}!\n"
+	.string "You want the usual, am I right?$"
 
 gText_IllTakeYourPkmn2::
-	.string "Baik, saya ambil POKéMON Anda\n"
-	.string "selama beberapa detik.$"
+	.string "Okay, I'll take your POKéMON\n"
+	.string "for a few seconds.$"
 
 gText_ThankYouForWaiting::
-	.string "Terima kasih sudah menunggu.$"
+	.string "Thank you for waiting.$"
 
 gText_WeHopeToSeeYouAgain2::
-	.string "Kami harap bertemu Anda lagi!$"
+	.string "We hope to see you again!$"

@@ -125,99 +125,99 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "Aku juga ingin melihat GROUDON, tapi\n"
-	.string "mereka tidak membiarkanku melihat\nbahkan ekornya…\p"
-	.string "Itu membuatku sangat frustrasi.\p"
-	.string "Oh, tidak!\n"
-	.string "Aku membocorkan soal GROUDON!$"
+	.string "I want to see GROUDON, too, but they\n"
+	.string "won't let me see even its tail…\p"
+	.string "It's got me feeling really frustrated.\p"
+	.string "Oh, no!\n"
+	.string "I blabbed about GROUDON!$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
-	.string "Kurasa mustahil menang kalau\n"
-	.string "pikiran tidak tenang…$"
+	.string "I guess it's impossible to win if one\n"
+	.string "doesn't have a calm mind…$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
-	.string "Apa GROUDON punya ekor ya?$"
+	.string "I wonder if GROUDON even has a tail?$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
 	.string "Fuhahaha!\n"
-	.string "Segera! Sangat segera!\l"
-	.string "Tujuan besar kami akan tercapai!$"
+	.string "Soon! Very soon!\l"
+	.string "Our grand objective will be achieved!$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
 	.string "Grrr…\n"
-	.string "Sudah sejauh ini, tapi sekarang ini?$"
+	.string "I've come so far, but now this?$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
-	.string "MAXIE, Tuan!\n"
-	.string "Penyusup menuju ke arah kau!$"
+	.string "MAXIE, sir!\n"
+	.string "An intruder is headed your way!$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "Kau belum selesai!\n"
-	.string "Kau tidak akan mudah melewatiku!$"
+	.string "You're not finished yet!\n"
+	.string "You're not getting by me easily!$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
-	.string "Apa aku semudah itu dijatuhkan?$"
+	.string "Was I that easy to knock down?$"
 
 MagmaHideout_4F_Text_Grunt13PostBattle:
-	.string "A-ayo, satu pertandingan lagi…$"
+	.string "C-come on, one more match…$"
 
 MagmaHideout_4F_Text_TabithaIntro:
 	.string "Hehehe!\n"
-	.string "Kau sampai sejauh ini, jadi\nkuberitahu!\p"
-	.string "Benar!\n"
-	.string "Di depan, GROUDON sedang tidur!\p"
-	.string "MAXIE pergi ke GROUDON beberapa\n"
-	.string "detik lalu!\p"
-	.string "Dia akan segera terbangun!\n"
+	.string "You made it this far, so I'll tell you!\p"
+	.string "That's right!\n"
+	.string "Up ahead, GROUDON is sleeping!\p"
+	.string "MAXIE went to GROUDON just seconds\n"
+	.string "ago!\p"
+	.string "It's going to awaken real soon!\n"
 	.string "Hehe! Hehehe!$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
-	.string "Dikalahkan lagi…\n"
+	.string "Taken down again…\n"
 	.string "Hehe…$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "…Dan selagi kau membuang waktu\n"
-	.string "denganku, MAXIE pasti sudah\nmembangunkan GROUDON…$"
+	.string "…And while you wasted time with me,\n"
+	.string "MAXIE should have awakened GROUDON…$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
 	.string "MAXIE: GROUDON…\p"
-	.string "Tidak ada yang bisa membangunkan kau\n"
-	.string "dari tidurmu di magma…\p"
-	.string "BLUE ORB ini yang kau cari.\n"
-	.string "Bukan begitu?\p"
-	.string "Aku membawakan BLUE ORB untuk kau.\n"
-	.string "Biar sinarnya membangunkan kau!\p"
-	.string "Dan tunjukkan padaku…\n"
-	.string "Tunjukkan seluruh kekuatanmu!$"
+	.string "Nothing could awaken you from your\n"
+	.string "sleep bathed in magma…\p"
+	.string "This BLUE ORB is what you sought.\n"
+	.string "Wasn't it?\p"
+	.string "I have brought you the BLUE ORB.\n"
+	.string "Let its shine awaken you!\p"
+	.string "And show me…\n"
+	.string "Show me the full extent of your power!$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
 	.string "MAXIE: GROUDON!\n"
-	.string "Ada apa?\p"
-	.string "Bukankah BLUE ORB kuncinya?\p"
+	.string "What's wrong?\p"
+	.string "Wasn't the BLUE ORB the key?\p"
 	.string "GROUDON!\n"
-	.string "Ke mana kau pergi…$"
+	.string "Where have you gone…$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "MAXIE: Oh, jadi kau rupanya?\p"
-	.string "Aku melihat kau berkeliaran tanpa\n"
-	.string "undangan sana-sini…\p"
-	.string "Aku paham sekarang!\n"
-	.string "Kau pasti melakukan trik murahan!$"
+	.string "MAXIE: Oh, so it was you?\p"
+	.string "I've seen you poking around uninvited\n"
+	.string "here and there…\p"
+	.string "I get it now!\n"
+	.string "You must have pulled a cheap stunt!$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "Apa yang membuat kau begitu pandai\n"
-	.string "menangani POKéMON?$"
+	.string "What makes you so adept at handling\n"
+	.string "POKéMON?$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "MAXIE: Pasti ada alasan kenapa\n"
-	.string "GROUDON kabur…\p"
-	.string "Itu yang ingin kau katakan,\n"
-	.string "bukan?\p"
+	.string "MAXIE: There has to be some reason\n"
+	.string "why GROUDON fled…\p"
+	.string "That's what you're trying to say,\n"
+	.string "aren't you?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
 	.string "Humph…\n"
-	.string "Kau kira aku tidak tahu itu?\p"
-	.string "Dengan GROUDON pergi, gunung berapi\n"
-	.string "sialan ini tidak lagi dibutuhkan.\p"
-	.string "Aku akan mengejar GROUDON, jadi\n"
-	.string "di sinilah kita berpisah!$"
+	.string "You think I didn't know that?\p"
+	.string "With GROUDON gone, there is no longer\n"
+	.string "any need for this blasted volcano.\p"
+	.string "I am going after GROUDON, so this\n"
+	.string "is where we part!$"

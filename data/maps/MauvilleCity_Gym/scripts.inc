@@ -257,165 +257,165 @@ MauvilleCity_Gym_EventScript_GymStatue::
 	end
 
 MauvilleCity_Gym_Text_GymGuideAdvice:
-	.string "Hei, bagaimana kabarmu,\n"
-	.string "{PLAYER} calon CHAMPION?\p"
-	.string "WATTSON, LEADER MAUVILLE\n"
-	.string "GYM, memakai POKéMON tipe ELECTRIC.\p"
-	.string "Kalau kau menantangnya dengan\n"
-	.string "POKéMON tipe WATER,\nakan disetrum! Bzzt!\p"
-	.string "Dan dia memasang pintu ber-sakelar\n"
-	.string "di seluruh GYM dia! Aneh!\p"
-	.string "Hei, semangat!$"
+	.string "Hey, how's it going, CHAMPION-\n"
+	.string "bound {PLAYER}?\p"
+	.string "WATTSON, the LEADER of MAUVILLE\n"
+	.string "GYM, uses ELECTRIC-type POKéMON.\p"
+	.string "If you challenge him with WATER-type\n"
+	.string "POKéMON, he'll zap them! Bzzt!\p"
+	.string "And, he's put in switch-controlled\n"
+	.string "doors all over his GYM! Eccentric!\p"
+	.string "Hey, go for it!$"
 
 MauvilleCity_Gym_Text_GymGuidePostVictory:
-	.string "Wah, penuh listrik!\n"
-	.string "Pintunya terbuka karena daya itu!$"
+	.string "Whoa, you're electrifying!\n"
+	.string "You've powered the door open!$"
 
 MauvilleCity_Gym_Text_KirkIntro:
-	.string "Jiwa listrikku akan menghancurkan\n"
-	.string "mimpi itu habis, whoa-yeahah!$"
+	.string "My electric soul, it'll shatter your\n"
+	.string "dreams whole, whoa-yeahah!$"
 
 MauvilleCity_Gym_Text_KirkDefeat:
-	.string "Itu tadi beraliran, berdaya,\n"
-	.string "listrik over-drive, kawan!$"
+	.string "That was plugged in, amped up,\n"
+	.string "over-driven electric, man!$"
 
 MauvilleCity_Gym_Text_KirkPostBattle:
-	.string "POKéMON dan rock, soal hati,\n"
+	.string "POKéMON and rock, it's all about heart,\n"
 	.string "whoa-yeah!$"
 
 MauvilleCity_Gym_Text_ShawnIntro:
-	.string "Aku berlatih di bawah WATTSON!\n"
-	.string "Aku nggak akan kalah semudah itu!$"
+	.string "I trained under WATTSON!\n"
+	.string "There ain't no way I'll lose easily!$"
 
 MauvilleCity_Gym_Text_ShawnDefeat:
-	.string "Tercabut dan mati…$"
+	.string "Unplugged and turned off…$"
 
 MauvilleCity_Gym_Text_ShawnPostBattle:
-	.string "WATTSON, KETUA GYM kami, sudah\n"
-	.string "lama sekali ada di sini.\p"
-	.string "Dia bertarung bahkan sebelum\n"
-	.string "ayahmu lahir, tua tangguh itu.$"
+	.string "WATTSON, our GYM LEADER, has been\n"
+	.string "around for a long, long time.\p"
+	.string "He was battling even before your\n"
+	.string "daddy was born, that tough coot.$"
 
 MauvilleCity_Gym_Text_BenIntro:
-	.string "GYM ini punya teka-teki!\n"
-	.string "Seru, kan?$"
+	.string "This GYM's got puzzles!\n"
+	.string "Isn't it fun?$"
 
 MauvilleCity_Gym_Text_BenDefeat:
-	.string "Kalah itu nggak seru…$"
+	.string "It's no fun to lose…$"
 
 MauvilleCity_Gym_Text_BenPostBattle:
-	.string "WATTSON bilang dia suka memasang\n"
-	.string "jebakan kecil dengan sakelar.$"
+	.string "WATTSON says he likes setting up\n"
+	.string "little traps with switches.$"
 
 MauvilleCity_Gym_Text_VivianIntro:
-	.string "Dengan pesonaku dan jurus POKéMONku,\n"
-	.string "kamu akan tersengat!$"
+	.string "With my charm and my POKéMON's moves,\n"
+	.string "you'll be shocked!$"
 
 MauvilleCity_Gym_Text_VivianDefeat:
-	.string "Aku tersengat kekuatan kamu!$"
+	.string "I'm shocked by your power!$"
 
 MauvilleCity_Gym_Text_VivianPostBattle:
-	.string "Kudengar MAUVILLE didirikan\n"
-	.string "oleh WATTSON.\p"
-	.string "Dia TRAINER jauh sebelum kami\n"
-	.string "jadi TRAINER.\l"
-	.string "Dia pasti tahu banyak hal!$"
+	.string "I've heard that MAUVILLE was founded\n"
+	.string "by WATTSON.\p"
+	.string "He was a TRAINER long before we\n"
+	.string "became TRAINERS.\l"
+	.string "He must know all sorts of things!$"
 
 MauvilleCity_Gym_Text_AngeloIntro:
-	.string "Aku suka benda berkilau!$"
+	.string "I love shiny things!$"
 
 MauvilleCity_Gym_Text_AngeloDefeat:
 	.string "Oh…\n"
-	.string "Mataku silau…$"
+	.string "My eyes are frazzled…$"
 
 MauvilleCity_Gym_Text_AngeloPostBattle:
-	.string "WATTSON dari MAUVILLE GYM punya\n"
-	.string "dahi berkilau. Itu membuatku senang!$"
+	.string "MAUVILLE GYM's WATTSON has a shiny\n"
+	.string "forehead. It makes me happy!$"
 
 MauvilleCity_Gym_Text_WattsonIntro:
-	.string "Aku sudah menyerah pada rencanaku\n"
-	.string "mengubah kota ini, sungguh.\p"
-	.string "Jadi, aku memakai waktuku membuat\n"
-	.string "jebakan pintu di GYM aku.\p"
-	.string "Oh? Sekarang, kau apa di sini?\p"
-	.string "Apa? Kau bilang kau sudah melewati\n"
-	.string "semua pintu jebakan aku?\p"
+	.string "I've given up on my plans to convert\n"
+	.string "the city, I have.\p"
+	.string "And so, I put my time into making\n"
+	.string "door traps in my GYM.\p"
+	.string "Oh? Now, what are you doing here?\p"
+	.string "What's that? You say you've gotten\n"
+	.string "past all my rigged doors?\p"
 	.string "Wahahahah!\n"
-	.string "Nah, itu menghibur!\p"
-	.string "Kalau begitu, aku WATTSON, LEADER\n"
-	.string "MAUVILLE GYM, akan menyetrum kau!$"
+	.string "Now, that is amusing!\p"
+	.string "Then, I, WATTSON, the LEADER of\n"
+	.string "MAUVILLE GYM, shall electrify you!$"
 
 MauvilleCity_Gym_Text_WattsonDefeat:
 	.string "Wahahahah!\n"
-	.string "Baik, aku kalah!\p"
-	.string "Kau akhirnya membuat aku berdebar!\n"
-	.string "Ambil LENCANA ini!$"
+	.string "Fine, I lost!\p"
+	.string "You ended up giving me a thrill!\n"
+	.string "Take this BADGE!$"
 
 MauvilleCity_Gym_Text_ReceivedDynamoBadge:
-	.string "{PLAYER} menerima DYNAMO BADGE\n"
-	.string "dari WATTSON.$"
+	.string "{PLAYER} received the DYNAMO BADGE\n"
+	.string "from WATTSON.$"
 
 MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
-	.string "Dengan DYNAMO BADGE, POKéMON bisa\n"
-	.string "memakai ROCK SMASH di luar battle.\p"
-	.string "Dan itu akan membuat POKéMON-mu\n"
-	.string "sedikit lebih cepat juga.\p"
+	.string "With the DYNAMO BADGE, POKéMON can\n"
+	.string "use ROCK SMASH out of battle.\p"
+	.string "And, it will make your POKéMON a little\n"
+	.string "bit faster, too.\p"
 	.string "Hmm…\n"
-	.string "Kau juga harus ambil ini!$"
+	.string "You should take this, too!$"
 
 MauvilleCity_Gym_Text_ExplainShockWave:
-	.string "TM34 itu berisi SHOCK WAVE.\p"
-	.string "Jurus tepercaya yang tidak pernah\n"
-	.string "meleset! Kau bisa mengandalkannya!\p"
+	.string "That TM34 there contains SHOCK WAVE.\p"
+	.string "It's a trustworthy move that never\n"
+	.string "misses! You can count on it!\p"
 	.string "… … … … … …$"
 
 MauvilleCity_Gym_Text_RegisteredWattson:
-	.string "KETUA GYM WATTSON terdaftar\n"
-	.string "di POKéNAV.$"
+	.string "Registered GYM LEADER WATTSON\n"
+	.string "in the POKéNAV.$"
 
 MauvilleCity_Gym_Text_WattsonPostBattle:
-	.string "Aku optimis melihat TRAINER muda\n"
-	.string "menjanjikan seperti kau!$"
+	.string "I swell with optimism, seeing a promising\n"
+	.string "young TRAINER like you!$"
 
 MauvilleCity_Gym_Text_WattsonGoForthAndEndeavor:
 	.string "Wahahahah!\n"
-	.string "Maju dan berusahalah, anak muda!$"
+	.string "Go forth and endeavor, youngster!$"
 
 MauvilleCity_Gym_Text_GymStatue:
 	.string "MAUVILLE CITY POKéMON GYM$"
 
 MauvilleCity_Gym_Text_GymStatueCertified:
 	.string "MAUVILLE CITY POKéMON GYM\p"
-	.string "TRAINER BERSERTIFIKAT WATTSON:\n"
+	.string "WATTSON'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
 
 MauvilleCity_Gym_Text_WattsonPreRematch:
-	.string "WATTSON: Ah-ha! Akhirnya sampai!\n"
-	.string "Aku tahu apa yang kau mau.\l"
-	.string "Kau mau lawan POKéMON aku!\p"
+	.string "WATTSON: Ah-ha! Here at last!\n"
+	.string "I know what you want.\l"
+	.string "You want to battle my POKéMON!\p"
 	.string "Wahahahaha!\p"
-	.string "Percikan akan beterbangan dari kau!\n"
-	.string "Jangan bilang aku tidak\nmemperingatkan kau!$"
+	.string "I'll make sparks fly from you!\n"
+	.string "Don't say I didn't warn you!$"
 
 MauvilleCity_Gym_Text_WattsonRematchDefeat:
-	.string "Aduh…\n"
-	.string "Baterai kami habis…$"
+	.string "Oof…\n"
+	.string "Our batteries ran dry…$"
 
 MauvilleCity_Gym_Text_WattsonPostRematch:
-	.string "WATTSON: Kami harus mengisi ulang\n"
-	.string "baterai kami lagi.\p"
-	.string "Saat terisi penuh, kami dengan\n"
-	.string "senang menerima tantanganmu.\p"
-	.string "Jadi, datang lagi kapan-kapan,\n"
-	.string "ya?$"
+	.string "WATTSON: We'll have to recharge our\n"
+	.string "batteries again.\p"
+	.string "When we're fully charged up, we'll\n"
+	.string "gladly accept your challenge.\p"
+	.string "So, come back again sometime,\n"
+	.string "won't you?$"
 
 MauvilleCity_Gym_Text_WattsonRematchNeedTwoMons:
-	.string "WATTSON: Ah-ha! Akhirnya sampai!\n"
-	.string "Aku tahu apa yang kau mau.\l"
-	.string "Kau mau lawan POKéMON aku!\p"
+	.string "WATTSON: Ah-ha! Here at last!\n"
+	.string "I know what you want.\l"
+	.string "You want to battle my POKéMON!\p"
 	.string "Wahahahaha!\p"
-	.string "Ups! Tunggu!\n"
-	.string "Kau hanya bawa satu POKéMON!\p"
-	.string "Temui aku dengan dua POKéMON\n"
-	.string "atau lebih, ya?$"
+	.string "Oops! Wait!\n"
+	.string "You've only one POKéMON with you!\p"
+	.string "Come see me with two or more\n"
+	.string "POKéMON, all right?$"
 

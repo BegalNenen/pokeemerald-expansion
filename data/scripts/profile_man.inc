@@ -92,75 +92,75 @@ ProfileMan_EventScript_Ret::
 	return
 
 ProfileMan_Text_CollectTrainerProfiles:
-	.string "Halo, TRAINER!\n"
-	.string "Senyummu sungguh menawan.\p"
-	.string "Aku punya hobi--mengumpulkan\n"
-	.string "profil para TRAINER POKéMON.$"
+	.string "Hello there, TRAINER!\n"
+	.string "You've got a wonderful smile, there.\p"
+	.string "I have a hobby--collecting the profiles\n"
+	.string "of POKéMON TRAINERS.$"
 
 ProfileMan_Text_MayISeeYourProfile:
-	.string "Jadi, bagaimana?\n"
-	.string "Bolehkah aku melihat profilmu?$"
+	.string "So, how about it?\n"
+	.string "May I see your profile?$"
 
 ProfileMan_Text_EasyChatExplanation:
-	.string "Kau membuat profil sendiri dari\n"
-	.string "empat kata atau frasa.\p"
-	.string "Ini, akan kutunjukkan contoh\n"
-	.string "profil memakai empat potong teks.\p"
-	.string "Kau bisa menukar empat potong itu\n"
-	.string "dengan potong teks lain sesukamu\l"
-	.string "untuk membuat profilmu sendiri.\p"
-	.string "Ada banyak potong teks yang\n"
-	.string "bisa kau pakai.\p"
-	.string "Diatur dalam kelompok seperti\n"
-	.string "POKéMON, gaya hidup, dan hobi\l"
-	.string "agar mudah dicari.\p"
-	.string "Jadi, pertama pilih kelompoknya\n"
-	.string "untuk menampilkan daftar pilihan.\p"
-	.string "Lalu, pilih yang kau inginkan.\p"
-	.string "Ulangi untuk pilihan teks sisanya,\n"
-	.string "dan jadilah profilmu sendiri.$"
+	.string "You make your own profile by putting\n"
+	.string "together four words or phrases.\p"
+	.string "Here, I'll show you an example of a\n"
+	.string "profile using four pieces of text.\p"
+	.string "You can switch those four pieces with\n"
+	.string "other text pieces any which way you\l"
+	.string "like to make your own profile.\p"
+	.string "There are a lot of text pieces that\n"
+	.string "you can use.\p"
+	.string "They are arranged in groups like\n"
+	.string "POKéMON, lifestyles, and hobbies so\l"
+	.string "it is easier to look them up.\p"
+	.string "So, first, choose the group of text\n"
+	.string "pieces to display a list of choices.\p"
+	.string "Then, pick the choice you want.\p"
+	.string "Repeat for the remaining text choices,\n"
+	.string "and you'll have your very own profile.$"
 
 ProfileMan_Text_LetsSeeItThen:
-	.string "Ya! Terima kasih!\n"
-	.string "Jadi, ayo kita lihat.$"
+	.string "Yes! Thank you!\n"
+	.string "So, let's see it, then.$"
 
 ProfileMan_Text_ImagineYouWouldHaveWonderfulProfile:
-	.string "Oh, tidak, sungguh?\p"
-	.string "Kubayangkan orang sepertimu punya\n"
-	.string "profil yang menawan…$"
+	.string "Oh, no, really?\p"
+	.string "I imagine someone like you would have\n"
+	.string "a wonderful profile…$"
 
 ProfileMan_Text_NotIntoItRightNow:
-	.string "Oh? Kau sedang tidak berminat?\p"
-	.string "Yah, kapan pun boleh bagiku!$"
+	.string "Oh? You're not into it right now?\p"
+	.string "Well, anytime is good by me!$"
 
 ProfileMan_Text_YouHaveWonderfulSmile:
-	.string "Halo, TRAINER!\n"
-	.string "Senyummu sungguh menawan.$"
+	.string "Hello there, TRAINER!\n"
+	.string "You've got a wonderful smile.$"
 
 ProfileMan_Text_MayISeeYourNewProfile:
-	.string "Bolehkah aku melihat profil barumu?$"
+	.string "May I see your new profile?$"
 
 ProfileMan_Text_EvenBetterThanLastProfile:
-	.string "Ya! Terima kasih!\p"
-	.string "Kuharap lebih baik dari profil\n"
-	.string "yang kau tunjukkan sebelumnya.$"
+	.string "Yes! Thank you!\p"
+	.string "I hope it's even better than the profile\n"
+	.string "you showed me before.$"
 
 ProfileMan_Text_LikeProfileWayItIs:
-	.string "Oh, kau suka profilmu seperti itu.\p"
-	.string "Aku tidak menyalahkanmu--profil itu\n"
-	.string "menawan seperti sekarang.$"
+	.string "Oh, you like your profile the way it is.\p"
+	.string "I don't blame you--it's a wonderful\n"
+	.string "profile the way it is now.$"
 
 ProfileMan_Text_FantasticProfile:
-	.string "L-luar biasa!\p"
-	.string "Profilmu, sungguh menawan!\n"
-	.string "Itu sungguh menunjukkan dirimu.\p"
-	.string "Siapa pun yang mendengar profil ini\n"
-	.string "akan terpikat olehmu!\p"
-	.string "Terima kasih!$"
+	.string "F-fantastic!\p"
+	.string "Your profile, it's wonderful!\n"
+	.string "It really says what you're about.\p"
+	.string "Why, anyone hearing this profile would\n"
+	.string "be captivated by you!\p"
+	.string "Thank you!$"
 
 @ Unused
 ProfileMan_Text_YouKnowSecretSaying:
 	.string "Oh?\n"
-	.string "Kau tahu ucapan rahasianya!\p"
-	.string "Itu berarti sekarang kau sesama\n"
-	.string "anggota MYSTERY EVENT CLUB!$"
+	.string "You know the secret saying!\p"
+	.string "That means you're now a fellow member\n"
+	.string "of the MYSTERY EVENT CLUB!$"

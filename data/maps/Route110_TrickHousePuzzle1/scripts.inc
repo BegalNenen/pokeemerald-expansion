@@ -37,41 +37,41 @@ Route110_TrickHousePuzzle1_EventScript_Robin::
 	end
 
 Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened::
-	.string "{PLAYER} menuliskan kode rahasia\n"
-	.string "di pintu.\p"
-	.string "“TRICK MASTER itu luar biasa.”\n"
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“TRICK MASTER is fabulous.”\n"
 	.string "… … … … … … … …\p"
-	.string "Kuncinya terbuka dengan bunyi klik!$"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle1_Text_SallyIntro:
-	.string "Aku akan menebas jalan menuju\n"
-	.string "kemenangan dengan CUT yang baru\nkami pelajari!$"
+	.string "I'll hack and slash my way to victory\n"
+	.string "with the CUT we just learned!$"
 
 Route110_TrickHousePuzzle1_Text_SallyDefeat:
-	.string "Kenapa kamu begitu serius?$"
+	.string "Why are you so serious?$"
 
 Route110_TrickHousePuzzle1_Text_SallyPostBattle:
-	.string "Aku nggak pernah bosan menebas\n"
-	.string "dan membelah!$"
+	.string "I never get tired of hacking\n"
+	.string "and slashing!$"
 
 Route110_TrickHousePuzzle1_Text_EddieIntro:
-	.string "Aku masuk ke rumah aneh ini\n"
-	.string "tanpa sengaja…$"
+	.string "I wandered into this weird house\n"
+	.string "by accident…$"
 
 Route110_TrickHousePuzzle1_Text_EddieDefeat:
-	.string "Dan sekarang aku kalah…$"
+	.string "And now I've lost…$"
 
 Route110_TrickHousePuzzle1_Text_EddiePostBattle:
-	.string "Aku tersesat, kalah bertarung, dan\n"
-	.string "sekarang makin tersesat…\nAku nggak bisa keluar…$"
+	.string "I lost my way, I lost a battle, and I'm\n"
+	.string "now even more lost… I can't get out…$"
 
 Route110_TrickHousePuzzle1_Text_RobinIntro:
-	.string "Siapa sebenarnya TRICK MASTER?$"
+	.string "Just who is the TRICK MASTER?$"
 
 Route110_TrickHousePuzzle1_Text_RobinDefeat:
-	.string "Aku kalah saat sedang melamun!$"
+	.string "I lost while I was lost in thought!$"
 
 Route110_TrickHousePuzzle1_Text_RobinPostBattle:
-	.string "Kamu kuat!\n"
-	.string "Sebenarnya siapa kamu?$"
+	.string "You're strong!\n"
+	.string "Just who are you?$"
 

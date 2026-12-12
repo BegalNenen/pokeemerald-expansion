@@ -91,57 +91,57 @@ PacifidlogTown_House2_EventScript_UnhappyAzurill::
 	end
 
 PacifidlogTown_House2_Text_ChairmansYoungerBrotherOnVacation:
-	.string "Ehem!\p"
-	.string "Aku orang terpenting di POKéMON\n"
-	.string "FAN CLUB, yaitu adik dari sang\l"
-	.string "CHAIRMAN.\p"
-	.string "Aku di sini menikmati liburan dengan\n"
-	.string "POKéMON, ya, benar.$"
+	.string "Er-hem!\p"
+	.string "I am the POKéMON FAN CLUB's most\n"
+	.string "important person, the CHAIRMAN's\l"
+	.string "younger brother.\p"
+	.string "I'm here enjoying my vacation with\n"
+	.string "POKéMON, yes, indeed.$"
 
 PacifidlogTown_House2_Text_AhYourPokemon:
 	.string "Ah!\n"
-	.string "POKéMON-mu…$"
+	.string "Your POKéMON…$"
 
 PacifidlogTown_House2_Text_AdoringPokemonTakeThis:
-	.string "Jelas ia sangat menyukai kau.\p"
-	.string "POKéMON semenyayang dan selucu itu\n"
-	.string "pantas mendapat TM seperti ini, kan?$"
+	.string "It clearly likes you very much.\p"
+	.string "A POKéMON that adoring and adorable\n"
+	.string "deserves a TM like this, no?$"
 
 PacifidlogTown_House2_Text_PutInSomeMoreEffort:
 	.string "Hmm…\n"
-	.string "Tidak buruk, tapi juga tidak bagus.\p"
-	.string "Kau, sebagai TRAINER, perlu berusaha\n"
-	.string "lebih keras lagi.$"
+	.string "It's not bad, but it's also not good.\p"
+	.string "You, as the TRAINER, need to put in\n"
+	.string "some more effort.$"
 
 PacifidlogTown_House2_Text_ViciousPokemonTakeThis:
-	.string "Penampilannya ganas.\p"
-	.string "POKéMON menakutkan seperti itu\n"
-	.string "pantas mendapat TM seperti ini.$"
+	.string "It has a vicious look to it.\p"
+	.string "A frightening POKéMON like that\n"
+	.string "deserves a TM like this.$"
 
 PacifidlogTown_House2_Text_ExplainReturnFrustration:
-	.string "Kalau POKéMON sangat menyukai kau,\n"
-	.string "kekuatan RETURN bertambah.\p"
-	.string "Kalau ia tidak suka kau, kekuatan\n"
-	.string "FRUSTRATION naik.$"
+	.string "If a POKéMON likes you a lot, RETURN's\n"
+	.string "power is enhanced.\p"
+	.string "If it doesn't like you, FRUSTRATION's\n"
+	.string "power goes up.$"
 
 PacifidlogTown_House2_Text_GetGoodTMInXDays:
-	.string "Oh, ya. Dalam sekitar {STR_VAR_1} hari lagi,\n"
-	.string "aku akan mendapat TM bagus satu-dua.\p"
-	.string "Kau harus datang menemuiku saat itu.\n"
-	.string "Aku akan memberi kau TM yang cocok\l"
-	.string "untuk POKéMON-mu.$"
+	.string "Oh, yes. In about {STR_VAR_1} or so days,\n"
+	.string "I should be getting a good TM or two.\p"
+	.string "You should come see me then.\n"
+	.string "I'll give you a TM that's suitable for\l"
+	.string "your POKéMON.$"
 
 PacifidlogTown_House2_Text_Rurii:
 	.string "AZURILL: Rurii.$"
 
 PacifidlogTown_House2_Text_VeryFriendlyWithTrainer:
-	.string "Ia tampak sangat ramah dengan\n"
+	.string "It appears to be very friendly with the\n"
 	.string "TRAINER.$"
 
 PacifidlogTown_House2_Text_Rururi:
 	.string "AZURILL: Rururi!$"
 
 PacifidlogTown_House2_Text_DoesntLikeTrainerVeryMuch:
-	.string "Ia tampaknya tak begitu suka\n"
-	.string "pada TRAINER.$"
+	.string "It doesn't appear to like the TRAINER\n"
+	.string "very much.$"
 

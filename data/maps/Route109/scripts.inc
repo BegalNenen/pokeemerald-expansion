@@ -478,87 +478,87 @@ Route109_EventScript_Elijah::
 
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:
 	.string "MR. BRINEY: Ahoy!\n"
-	.string "Kita sudah mendarat di SLATEPORT!\p"
-	.string "Kau pasti mau mengunjungi CAPT.\n"
-	.string "STERN dan mengantar DEVON GOODS?$"
+	.string "We've made land in SLATEPORT!\p"
+	.string "I suppose you're going to visit CAPT.\n"
+	.string "STERN and deliver the DEVON GOODS?$"
 
 Route109_Text_BrineySailToDewfordQuestion:
-	.string "MR. BRINEY: Kukira kau harus\n"
-	.string "mengantar DEVON GOODS.\p"
-	.string "Maukah kau berlayar kembali ke\n"
-	.string "DEWFORD, kalau begitu?$"
+	.string "MR. BRINEY: I thought you're supposed\n"
+	.string "to deliver the DEVON GOODS.\p"
+	.string "Would you like to sail back to\n"
+	.string "DEWFORD, then?$"
 
 Route109_Text_BrineyDewfordItIs:
-	.string "MR. BRINEY: Ke DEWFORD, ya!\p"
-	.string "Angkat sauh!\n"
-	.string "PEEKO, kita berlayar, sayangku!$"
+	.string "MR. BRINEY: DEWFORD it is, then!\p"
+	.string "Anchors aweigh!\n"
+	.string "PEEKO, we're setting sail, my darling!$"
 
 Route109_Text_BrineyDeliverDevonGoods:
-	.string "MR. BRINEY: Kalau begitu, antar\n"
-	.string "DEVON GOODS itu. Aku akan menunggu.$"
+	.string "MR. BRINEY: Then you go on and deliver\n"
+	.string "the DEVON GOODS. I'll be waiting.$"
 
 DewfordTown_Text_BrineyLandedInSlateport:
-	.string "MR. BRINEY: Ahoy! Kita mendarat di\n"
+	.string "MR. BRINEY: Ahoy! We've made land in\n"
 	.string "SLATEPORT!\p"
-	.string "Bilang saja padaku kapan pun kau\n"
-	.string "mau berlayar lagi!$"
+	.string "You just go on and tell me whenever\n"
+	.string "you want to set sail again!$"
 
 Route109_Text_BrineyWhereAreWeBound:
 	.string "MR. BRINEY: Ahoy!\n"
-	.string "Demi kau, aku melaut kapan saja!\p"
-	.string "Nah, temanku, kita mau ke mana?$"
+	.string "For you, I'll go out to sea anytime!\p"
+	.string "Now, my friend, where are we bound?$"
 
 Route109_Text_BrineyTellMeWhenYouNeedToSail:
-	.string "MR. BRINEY: Bilang saja kapan pun\n"
-	.string "kau perlu berlayar lagi!$"
+	.string "MR. BRINEY: You just tell me whenever\n"
+	.string "you need to set sail again!$"
 
 Route109_Text_ChillAtMyPapasSpot:
-	.string "Yo, TRAINER!\n"
-	.string "Mau kamu lagi semangat,\l"
-	.string "atau santai saja,\l"
-	.string "santai di tempat papaku!$"
+	.string "Yo, TRAINERS!\n"
+	.string "Whether you're hot to trot,\l"
+	.string "or cool cat not,\l"
+	.string "chill at my papa's spot!$"
 
 Route109_Text_LittleKidsDartAround:
-	.string "Anak kecil bisa berlari cepat…\p"
-	.string "Kamu nggak boleh lengah mengawasi\n"
-	.string "mereka sesaat pun.\nSangat melelahkan.\p"
-	.string "Anakku bersama POKéMON-ku, jadi\n"
-	.string "mereka pasti baik-baik saja, tapi…$"
+	.string "Little kids can dart around so quickly…\p"
+	.string "You don't dare take your eyes off them\n"
+	.string "for an instant. It's very taxing.\p"
+	.string "Mine are with my POKéMON, so they\n"
+	.string "should be okay, but…$"
 
 Route109_Text_SandCastleTakingLongTime:
-	.string "Istana pasir kami lama sekali\n"
-	.string "dibuatnya.$"
+	.string "Our sand castle's taking a long time\n"
+	.string "to make.$"
 
 Route109_Text_YouCanHaveThis:
-	.string "Ini untuk kamu!$"
+	.string "You can have this!$"
 
 Route109_Text_WereGoingToMakeBigCastle:
-	.string "Kami akan mengambil semua pasir\n"
-	.string "pantai dan membuat istana besar!\p"
-	.string "Lalu kami akan jadi raja dan\n"
-	.string "ratu.\p"
-	.string "Kamu boleh jadi pelayan.$"
+	.string "We're going to get all the sand from\n"
+	.string "the beach and make a big castle!\p"
+	.string "And then we're going to be a king and\n"
+	.string "queen.\p"
+	.string "We'll let you be a servant.$"
 
 Route109_Text_ZigzagoonPicksUpLitter:
-	.string "Air di daerah ini bersih.\p"
-	.string "Tapi, aku menyuruh ZIGZAGOON-ku\n"
-	.string "kadang memungut sampah pantai.\p"
-	.string "Air kotor menjadi hujan dan masuk\n"
-	.string "ke sungai kita, yang kita minum…\p"
-	.string "Jika kita mencemari laut, semua\n"
-	.string "akan kembali menghantui kita nanti.$"
+	.string "The water around these parts is clean.\p"
+	.string "But, I get my ZIGZAGOON to pick up\n"
+	.string "litter from the shoreline at times.\p"
+	.string "Dirty water becomes rain and joins our\n"
+	.string "rivers, which we drink from…\p"
+	.string "If we pollute the sea, it all comes\n"
+	.string "back to haunt us eventually.$"
 
 Route109_Text_ZigzagoonCry:
 	.string "ZIGZAGOON: Guguu?$"
 
 Route109_Text_SeashoreHouseSign:
 	.string "SEASHORE HOUSE\p"
-	.string "“Semoga pertarungan panas berkobar\n"
-	.string "di pasir panas!\nTempat TRAINER panas!”$"
+	.string "“May hot battles rage on hot sands!\n"
+	.string "The place for hot TRAINERS!”$"
 
 Route109_Text_TrainerTipsSign:
-	.string "TIPS TRAINER\p"
-	.string "POKéMON di level yang sama belum\n"
-	.string "tentu stat-nya identik.\p"
-	.string "POKéMON asuhan TRAINER dikatakan\n"
-	.string "tumbuh lebih kuat dari\lPOKéMON liar.$"
+	.string "TRAINER TIPS\p"
+	.string "POKéMON at the same level may not\n"
+	.string "always have identical stats.\p"
+	.string "POKéMON raised by TRAINERS are said\n"
+	.string "to grow stronger than wild POKéMON.$"

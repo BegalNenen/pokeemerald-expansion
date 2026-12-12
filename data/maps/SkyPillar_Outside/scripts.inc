@@ -137,33 +137,33 @@ SkyPillar_Outside_EventScript_ClosedDoor::
 	end
 
 SkyPillar_Outside_Text_DoorIsClosed:
-	.string "Pintunya tertutup.$"
+	.string "The door is closed.$"
 
 SkyPillar_Outside_Text_OpenedDoorToSkyPillar:
-	.string "WALLACE: Oh, astaga, maafkan aku!\p"
-	.string "Karena terburu-buru, aku tidak\n"
-	.string "sadar sudah meninggalkan kau!\p"
-	.string "Aku sudah membuka pintu terkunci\n"
-	.string "SKY PILLAR.\p"
-	.string "{PLAYER}{KUN}, ayo kita berangkat!$"
+	.string "WALLACE: Oh, my, I'm terribly sorry!\p"
+	.string "In my haste, I didn't notice that\n"
+	.string "I'd left you behind!\p"
+	.string "I've opened the locked door of\n"
+	.string "the SKY PILLAR.\p"
+	.string "{PLAYER}{KUN}, let's be on our way!$"
 
 SkyPillar_Outside_Text_EarthquakeNotMomentToWaste:
-	.string "WALLACE: Gempa bumi!\p"
-	.string "Tidak ada waktu untuk dibuang!\n"
-	.string "Kita harus buru-buru!$"
+	.string "WALLACE: It's an earthquake!\p"
+	.string "There's not a moment to waste!\n"
+	.string "We've got to hurry!$"
 
 SkyPillar_Outside_Text_SituationGettingWorse:
 	.string "WALLACE: Hmm…\n"
-	.string "Situasinya makin buruk…$"
+	.string "The situation is getting worse…$"
 
 SkyPillar_Outside_Text_GotToGoBackForSootopolis:
-	.string "WALLACE: Ini tidak bagus…\p"
-	.string "Distorsi cuaca menyebar sampai\n"
-	.string "ke sini…\p"
+	.string "WALLACE: This isn't good…\p"
+	.string "The weather distortion is spreading\n"
+	.string "even here…\p"
 	.string "{PLAYER}{KUN}.\p"
-	.string "RAYQUAZA pasti lebih jauh ke atas\n"
-	.string "dari sini.\p"
-	.string "Aku khawatir soal SOOTOPOLIS.\n"
-	.string "Aku harus kembali.\p"
-	.string "Semuanya kini di tanganmu.\n"
-	.string "Jangan gagalkan kami!$"
+	.string "RAYQUAZA should be farther up\n"
+	.string "from here.\p"
+	.string "I'm worried about SOOTOPOLIS.\n"
+	.string "I've got to go back.\p"
+	.string "Everything is in your hands now.\n"
+	.string "Don't fail us!$"

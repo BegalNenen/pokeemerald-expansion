@@ -212,31 +212,31 @@ Route23_Movement_WalkDown::
 	step_end
 
 Text_OnlySkilledTrainersAllowedThrough::
-	.string "Hanya TRAINER yang sungguh ahli\n"
-	.string "yang boleh lewat.\p"
-	.string "Kau tidak punya {STR_VAR_1}\n"
-	.string "itu!$"
+	.string "Only truly skilled TRAINERS are\n"
+	.string "allowed through.\p"
+	.string "You don't have the {STR_VAR_1}\n"
+	.string "yet!$"
 
 Text_CantLetYouPass::
-	.string "Aturan tetap aturan.\n"
-	.string "Aku tidak bisa membiarkanmu lewat.$"
+	.string "Rules are rules.\n"
+	.string "I can't let you pass.$"
 
 Text_OhThatsBadgeGoRightAhead::
-	.string "Oh! Itu {STR_VAR_1}!\n"
-	.string "Silakan lewat.$"
+	.string "Oh! That is the {STR_VAR_1}!\n"
+	.string "Go right ahead.$"
 
 Text_OnlyPassWithBadgeDontHaveYet::
-	.string "Kau hanya bisa lewat di sini jika\n"
-	.string "punya {STR_VAR_1}.\p"
-	.string "Kau tidak punya {STR_VAR_1}\n"
-	.string "itu.\p"
-	.string "Kau harus memilikinya untuk sampai\n"
-	.string "ke POKéMON LEAGUE.$"
+	.string "You can pass here only if you have\n"
+	.string "the {STR_VAR_1}.\p"
+	.string "You don't have the {STR_VAR_1}\n"
+	.string "yet.\p"
+	.string "You have to have it to get to\n"
+	.string "the POKéMON LEAGUE.$"
 
 Text_OnlyPassWithBadgeOhGoAhead::
-	.string "Kau hanya bisa lewat di sini jika\n"
-	.string "punya {STR_VAR_1}.\p"
-	.string "Oh! Itu {STR_VAR_1}!{PAUSE_MUSIC}{PLAY_BGM}{MUS_LEVEL_UP}{PAUSE 0x60}{RESUME_MUSIC}\p"
-	.string "Baiklah, kalau begitu.\n"
-	.string "Silakan, lewat saja.$"
+	.string "You can pass here only if you have\n"
+	.string "the {STR_VAR_1}.\p"
+	.string "Oh! That is the {STR_VAR_1}!{PAUSE_MUSIC}{PLAY_BGM}{MUS_LEVEL_UP}{PAUSE 0x60}{RESUME_MUSIC}\p"
+	.string "Okay, then.\n"
+	.string "Please, go right ahead.$"
 

@@ -302,44 +302,44 @@ Route110_TrickHousePuzzle3_EventScript_Alan::
 	end
 
 Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER} menuliskan kode rahasia\n"
-	.string "di pintu.\p"
-	.string "“TRICK MASTER itu didambakan.”\n"
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“TRICK MASTER is coveted.”\n"
 	.string "… … … … … … … …\p"
-	.string "Kuncinya terbuka dengan bunyi klik!$"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle3_Text_JustinIntro:
-	.string "Aku terus kembali ke\ntempat yang sama!$"
+	.string "I keep coming back to this same place!$"
 
 Route110_TrickHousePuzzle3_Text_JustinDefeat:
-	.string "Aku sudah kesulitan, lalu kamu\n"
-	.string "harus mengalahkanku? Nggak adil!$"
+	.string "I'm already having trouble, and then\n"
+	.string "you have to beat me? It's not fair!$"
 
 Route110_TrickHousePuzzle3_Text_JustinPostBattle:
-	.string "Di sini penuh pintu!\n"
-	.string "Terlalu sempit dan gelap! Tolong!$"
+	.string "It's full of doors here!\n"
+	.string "It's too small and dark in here! Help!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaIntro:
-	.string "Aku nggak tahu apa yang terjadi.\n"
-	.string "Aku mulai merasa sedih…$"
+	.string "I don't know what's going on here.\n"
+	.string "I'm starting to feel sad…$"
 
 Route110_TrickHousePuzzle3_Text_MarthaDefeat:
-	.string "Kamu… Kamu jahat!$"
+	.string "You… You're awful!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaPostBattle:
-	.string "Aku tahu aku lemah!\n"
-	.string "Dan, aku nggak tahu arah!$"
+	.string "I know I'm weak!\n"
+	.string "And, I have no sense of direction!$"
 
 Route110_TrickHousePuzzle3_Text_AlanIntro:
-	.string "Aku tidak paham. Untuk apa orang\n"
-	.string "mau rumah seaneh ini?$"
+	.string "I don't get it. What would anyone want\n"
+	.string "with a house this bizarre?$"
 
 Route110_TrickHousePuzzle3_Text_AlanDefeat:
-	.string "Aku tidak paham.\n"
-	.string "Bagaimana aku bisa kalah?$"
+	.string "I don't get it.\n"
+	.string "How did I lose?$"
 
 Route110_TrickHousePuzzle3_Text_AlanPostBattle:
-	.string "Aku tidak paham.\n"
-	.string "Berapa jebakan di rumah ini?\p"
-	.string "Mungkin kau yang bisa memecahkannya.$"
+	.string "I don't get it.\n"
+	.string "How many traps are in this house?\p"
+	.string "You may be the one to solve that.$"
 

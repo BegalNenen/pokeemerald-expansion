@@ -244,51 +244,51 @@ Route118_EventScript_Deandre::
 	end
 
 Route118_Text_StevenQuestions:
-	.string "STEVEN: Hai, {PLAYER}{KUN}!\p"
-	.string "Ini aku, STEVEN!\n"
-	.string "Kita bertemu di gua dekat DEWFORD.\p"
-	.string "Sudahkah kau bertemu banyak jenis\n"
-	.string "POKéMON sejak terakhir\nkita bertemu?\p"
-	.string "Ada sangat banyak jenis POKéMON\n"
-	.string "di dunia kita yang luas ini.\p"
-	.string "Kalau kau hanya ingin membesarkan\n"
-	.string "favoritmu, itu tidak apa-apa.\p"
-	.string "Mungkin kau merasa lebih seru\n"
-	.string "membesarkan segala jenis POKéMON.\p"
-	.string "Sebagai TRAINER POKéMON,\n"
-	.string "bagaimana menurut kau?\p"
-	.string "Tentu saja, itu bukan urusanku.\p"
-	.string "Akan menyenangkan kalau kita bisa\n"
-	.string "bertemu lagi di suatu tempat.$"
+	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
+	.string "It's me, STEVEN!\n"
+	.string "We met in the cave near DEWFORD.\p"
+	.string "Have you met many kinds of POKéMON\n"
+	.string "since I last saw you?\p"
+	.string "There are many, many kinds of POKéMON\n"
+	.string "in this wide world of ours.\p"
+	.string "If you wanted to raise only your\n"
+	.string "favorites, that's fine.\p"
+	.string "Perhaps you find it more fun to raise\n"
+	.string "all sorts of POKéMON.\p"
+	.string "As a TRAINER of POKéMON,\n"
+	.string "what do you think?\p"
+	.string "Of course, it's not any of my business.\p"
+	.string "It would be nice if we were to meet\n"
+	.string "again somewhere.$"
 
 Route118_Text_YouAgreeGoodRodIsGood:
 	.string "Hmm!\n"
-	.string "GOOD ROD memang bagus!\p"
-	.string "Kau setuju, kan?$"
+	.string "A GOOD ROD is really good!\p"
+	.string "Wouldn't you agree?$"
 
 Route118_Text_IdenticalMindsTakeThis:
 	.string "Hmm!\n"
-	.string "Pikiran kita sama persis!\p"
+	.string "We're of identical minds!\p"
 	.string "Hmm!\n"
-	.string "Ambil GOOD ROD ini!$"
+	.string "Take this GOOD ROD!$"
 
 Route118_Text_TryYourLuckFishing:
-	.string "Di mana pun ada air, coba\n"
-	.string "keberuntungan memancing.$"
+	.string "Wherever there's water, try your luck\n"
+	.string "at fishing.$"
 
 Route118_Text_DontYouLikeToFish:
-	.string "Kau tidak suka memancing?$"
+	.string "Don't you like to fish?$"
 
 Route118_Text_TryCatchingMonWithGoodRod:
-	.string "Cobalah tangkap segala jenis\n"
-	.string "POKéMON dengan GOOD ROD-mu.$"
+	.string "Try catching all sorts of POKéMON\n"
+	.string "with your GOOD ROD.$"
 
 Route118_Text_CanCrossRiversWithSurf:
-	.string "Meski tidak ada perahu, sungai dan\n"
-	.string "laut bisa diseberangi kalau ada\l"
-	.string "POKéMON yang tahu SURF.\p"
-	.string "POKéMON bisa diandalkan untuk\n"
-	.string "banyak hal!$"
+	.string "Even if there isn't a boat, you can\n"
+	.string "cross rivers and the sea if you have\l"
+	.string "a POKéMON that knows SURF.\p"
+	.string "POKéMON can be counted on to do so\n"
+	.string "much!$"
 
 Route118_Text_RouteSignMauville:
 	.string "ROUTE 118\n"

@@ -1,63 +1,63 @@
 @ Only contains the text for the Mauville Man named Giddy. The rest is in scripts/mauville_man.inc
 GiddyText_SoPretty::
-	.string " sangat cantik!$"
+	.string " so pretty!$"
 
 GiddyText_SoDarling::
-	.string " sangat menggemaskan!$"
+	.string " so darling!$"
 
 GiddyText_SoRelaxed::
-	.string " sangat santai!$"
+	.string " so relaxed!$"
 
 GiddyText_SoSunny::
-	.string " sangat cerah!$"
+	.string " so sunny!$"
 
 GiddyText_SoDesirable::
-	.string " sangat diinginkan!$"
+	.string " so desirable!$"
 
 GiddyText_SoExciting::
-	.string " sangat seru!$"
+	.string " so exciting!$"
 
 GiddyText_SoAmusing::
-	.string " sangat lucu!$"
+	.string " so amusing!$"
 
 GiddyText_SoMagical::
-	.string " sangat ajaib!$"
+	.string " so magical!$"
 
 GiddyText_Is::
-	.string " adalah$"
+	.string " is$"
 
 GiddyText_DontYouAgree::
 	.string "\n"
-	.string "Kau setuju, kan?$"
+	.string "Don't you agree?$"
 
 GiddyText_ISoWantToGoOnAVacation::
-	.string "Aku sangat ingin pergi berlibur.\n"
-	.string "Kau tahu tempat yang bagus?$"
+	.string "I so want to go on a vacation.\n"
+	.string "Would you happen to know a nice place?$"
 
 GiddyText_IBoughtCrayonsWith120Colors::
-	.string "Aku membeli krayon 120 warna!\n"
-	.string "Menurutmu itu bagus, kan?$"
+	.string "I bought crayons with 120 colors!\n"
+	.string "Don't you think that's nice?$"
 
 GiddyText_WouldntItBeNiceIfWeCouldFloat::
-	.string "Bukankah menyenangkan jika kita bisa\n"
-	.string "melayang di awan gelembung?$"
+	.string "Wouldn't it be nice if we could float\n"
+	.string "away on a cloud of bubbles?$"
 
 GiddyText_WhenYouWriteOnASandyBeach::
-	.string "Saat kau menulis di pantai berpasir,\n"
-	.string "tulisannya terhapus. Aku sedih.$"
+	.string "When you write on a sandy beach,\n"
+	.string "they wash away. It makes me sad.$"
 
 GiddyText_WhatsTheBottomOfTheSeaLike::
-	.string "Seperti apa dasar laut itu?\n"
-	.string "Sekali saja aku sangat ingin pergi!$"
+	.string "What's the bottom of the sea like?\n"
+	.string "Just once I would so love to go!$"
 
 GiddyText_WhenYouSeeTheSettingSunDoesIt::
-	.string "Saat melihat matahari terbenam,\n"
-	.string "apakah kau ingin pulang?$"
+	.string "When you see the setting sun, does it\n"
+	.string "make you want to go home?$"
 
 GiddyText_LyingBackInTheGreenGrass::
-	.string "Berbaring di rumput hijau…\n"
-	.string "Oh, sangat, sangat menyenangkan!$"
+	.string "Lying back in the green grass…\n"
+	.string "Oh, it's so, so nice!$"
 
 GiddyText_SecretBasesAreSoWonderful::
-	.string "MARKAS RAHASIA sangat menakjubkan!\n"
-	.string "Kau bisa merasakan serunya, kan?$"
+	.string "SECRET BASES are so wonderful!\n"
+	.string "Can't you feel the excitement?$"

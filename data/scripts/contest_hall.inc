@@ -1356,430 +1356,430 @@ LilycoveCity_ContestLobby_EventScript_DelayForRSPlayer::
 	return
 
 LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase:
-	.string "Halo!\p"
-	.string "Ini meja pendaftaran untuk\n"
+	.string "Hello!\p"
+	.string "This is the reception counter for\n"
 	.string "POKéMON CONTESTS.\p"
-	.string "Oh? Tampaknya kamu belum punya\n"
-	.string "{POKEBLOCK} CASE.\p"
-	.string "Kalau begitu, kami perlu\n"
-	.string "memberikan ini padamu!$"
+	.string "Oh? It appears that you don't have\n"
+	.string "a {POKEBLOCK} CASE yet.\p"
+	.string "In that case, we need to provide you\n"
+	.string "with this!$"
 
 LilycoveCity_ContestLobby_Text_NowThatWeveClearedThatUp:
-	.string "Baik, setelah itu\n"
-	.string "beres…\p"
-	.string "Halo!\p"
-	.string "Ini meja pendaftaran untuk\n"
+	.string "Okay, now that we've cleared that\n"
+	.string "up…\p"
+	.string "Hello!\p"
+	.string "This is the reception counter for\n"
 	.string "POKéMON CONTESTS.$"
 
 LilycoveCity_ContestLobby_Text_ContestReception:
-	.string "Halo!\p"
-	.string "Ini meja pendaftaran untuk\n"
+	.string "Hello!\p"
+	.string "This is the reception counter for\n"
 	.string "POKéMON CONTESTS.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests:
-	.string "Halo!\p"
-	.string "Meja pendaftaran ini hanya\n"
-	.string "untuk POKéMON CONTEST 4 pemain.$"
+	.string "Hello!\p"
+	.string "This reception counter is only\n"
+	.string "for 4-player POKéMON CONTESTS.$"
 
 LilycoveCity_ContestLobby_Text_EnterContest1:
-	.string "Mau ikutkan POKéMON-mu dalam\n"
-	.string "CONTEST kami?$"
+	.string "Would you like to enter your POKéMON\n"
+	.string "in our CONTESTS?$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic1:
-	.string "Topik mana yang kamu mau?$"
+	.string "Which topic would you like?$"
 
 LilycoveCity_ContestLobby_Text_ExplainContests:
-	.string "POKéMON CONTEST melibatkan empat\n"
-	.string "TRAINER, satu POKéMON tiap orang,\l"
-	.string "untuk dinilai bersaing.\p"
-	.string "CONTEST punya dua tahap penilaian,\n"
-	.string "tahap pertama dan kedua.\p"
-	.string "Penilaian pertama adalah jajak\n"
-	.string "pendapat popularitas penonton.\p"
-	.string "Penilaian kedua menampilkan\n"
-	.string "pesona POKéMON memakai jurusnya.\p"
-	.string "Rencanakan pesona baik-baik agar\n"
-	.string "menarik perhatian JUDGE dan\l"
-	.string "membuat penonton bersemangat.\l"
-	.string "Berusahalah tampil menonjol.\p"
-	.string "Nilai pertama dan kedua\n"
-	.string "dijumlahkan di akhir.\p"
-	.string "POKéMON dengan nilai tertinggi\n"
-	.string "dinyatakan sebagai pemenang.$"
+	.string "A POKéMON CONTEST involves four\n"
+	.string "TRAINERS entering one POKéMON each\l"
+	.string "in competitive judging.\p"
+	.string "A CONTEST has two stages of judging,\n"
+	.string "primary and secondary.\p"
+	.string "Primary judging is a popularity poll\n"
+	.string "involving the audience.\p"
+	.string "Secondary judging features appeals\n"
+	.string "by the POKéMON using their moves.\p"
+	.string "Plan appeals carefully to earn the\n"
+	.string "most attention of the JUDGE and\l"
+	.string "excite the audience.\l"
+	.string "Do your best to stand out.\p"
+	.string "The primary and secondary scores are\n"
+	.string "added at the end.\p"
+	.string "The POKéMON garnering the highest\n"
+	.string "score is declared the winner.$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestTypes:
-	.string "Ada lima jenis CONTEST.\p"
-	.string "KEREN, CANTIK, LUCU, CERDAS, dan\n"
-	.string "TANGGUH adalah lima kategorinya.\p"
-	.string "Pilih CONTEST yang tepat untuk\n"
-	.string "POKéMON yang akan kamu ikutkan.$"
+	.string "There are five kinds of CONTESTS.\p"
+	.string "COOL, BEAUTY, CUTE, SMART, and\n"
+	.string "TOUGH are the five categories.\p"
+	.string "Choose the CONTEST that is right for\n"
+	.string "the POKéMON you plan to enter.$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestRanks:
-	.string "Ada empat peringkat POKéMON\n"
-	.string "CONTEST.\p"
-	.string "NORMAL, SUPER, HYPER, dan MASTER\n"
-	.string "adalah empat peringkatnya.\p"
-	.string "Di peringkat NORMAL, POKéMON apa\n"
-	.string "pun boleh ikut.\p"
-	.string "POKéMON yang menang CONTEST\n"
-	.string "peringkat NORMAL bisa naik ke\l"
-	.string "peringkat SUPER kategori sama.\p"
-	.string "Begitu pula, pemenang SUPER bisa\n"
-	.string "naik ke peringkat HYPER, dan\l"
-	.string "pemenang HYPER bisa lanjut ke\l"
-	.string "peringkat MASTER kategori sama.\p"
-	.string "POKéMON yang menang di MASTER\n"
-	.string "boleh bertanding di MASTER\l"
-	.string "sesering yang TRAINER-nya mau.$"
+	.string "There are four ranks of POKéMON\n"
+	.string "CONTESTS.\p"
+	.string "NORMAL, SUPER, HYPER, and MASTER\n"
+	.string "are the four ranks.\p"
+	.string "In the NORMAL Rank, any POKéMON may\n"
+	.string "enter.\p"
+	.string "Any POKéMON that won a NORMAL Rank\n"
+	.string "CONTEST may move up to the SUPER Rank\l"
+	.string "in the same category.\p"
+	.string "In the same way, a SUPER Rank winner\n"
+	.string "can move up to the HYPER Rank, and\l"
+	.string "a HYPER Rank winner can advance to\l"
+	.string "the MASTER Rank in the same category.\p"
+	.string "A POKéMON that won in the MASTER Rank\n"
+	.string "may compete in the MASTER Rank as\l"
+	.string "often as its TRAINER wants.$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichRank:
-	.string "Peringkat mana yang mau kamu ikuti?$"
+	.string "Which Rank would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest1:
-	.string "CONTEST mana yang mau kamu ikuti?$"
+	.string "Which CONTEST would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon1:
-	.string "POKéMON mana yang mau kamu ikutkan?$"
+	.string "Which POKéMON would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank:
-	.string "Maaf sekali, tapi POKéMON-mu\n"
-	.string "belum memenuhi syarat peringkat\l"
-	.string "ini…$"
+	.string "I'm terribly sorry, but your POKéMON\n"
+	.string "is not qualified to compete at this\l"
+	.string "Rank yet…$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart:
-	.string "Maaf, EGG nggak bisa ikut\n"
-	.string "POKéMON CONTEST.$"
+	.string "I'm sorry, but an EGG cannot take part\n"
+	.string "in a POKéMON CONTEST.$"
 
 LilycoveCity_ContestLobby_Text_MonInNoConditionForContest:
-	.string "POKéMON-mu tampaknya nggak dalam\n"
-	.string "kondisi untuk ikut CONTEST…$"
+	.string "Your POKéMON appears to be in no\n"
+	.string "condition to take part in a CONTEST…$"
 
 LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway:
-	.string "Oh, tapi RIBBON itu…\p"
-	.string "POKéMON-mu sudah pernah menang\n"
-	.string "CONTEST ini, kan?\p"
-	.string "Mau tetap mengikutkannya dalam\n"
-	.string "CONTEST ini?$"
+	.string "Oh, but that RIBBON…\p"
+	.string "Your POKéMON has won this CONTEST\n"
+	.string "before, hasn't it?\p"
+	.string "Would you like to enter it in this\n"
+	.string "CONTEST anyway?$"
 
 LilycoveCity_ContestLobby_Text_ConfirmContestMon:
-	.string "Itu POKéMON CONTEST-mu?$"
+	.string "Is that your CONTEST POKéMON?$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4:
-	.string "Baik, POKéMON-mu akan diikutkan\n"
-	.string "dalam CONTEST ini.\p"
-	.string "POKéMON-mu peserta No. 4.\n"
-	.string "CONTEST akan segera dimulai.$"
+	.string "Okay, your POKéMON will be entered\n"
+	.string "in this CONTEST.\p"
+	.string "Your POKéMON is Entry No. 4.\n"
+	.string "The CONTEST will begin shortly.$"
 
 LilycoveCity_ContestLobby_Text_ComeThroughHere:
-	.string "Silakan masuk lewat sini.\n"
-	.string "Semoga beruntung!$"
+	.string "Please come in through here.\n"
+	.string "Good luck!$"
 
 LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize:
-	.string "Selamat! POKéMON-mu pemenang\n"
-	.string "CONTEST!\p"
-	.string "Hadiahmu ada di sini.\n"
-	.string "Silakan, lewat sini!$"
+	.string "Congratulations! Your POKéMON is the\n"
+	.string "CONTEST winner!\p"
+	.string "We have your prize right here.\n"
+	.string "Please, right this way!$"
 
 LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater:
-	.string "Silakan kembali untuk hadiahmu\n"
-	.string "nanti saja.$"
+	.string "Please come back for your prize\n"
+	.string "later on.$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollows:
-	.string "MC: Halo! Kita baru mulai\n"
-	.string "dengan peringkat {STR_VAR_3} POKéMON\l"
+	.string "MC: Hello! We're just getting started\n"
+	.string "with a {STR_VAR_3} Rank POKéMON\l"
 	.string "{STR_VAR_2}!\p"
-	.string "TRAINER peserta dan POKéMON\n"
-	.string "mereka adalah sebagai berikut:$"
+	.string "The participating TRAINERS and their\n"
+	.string "POKéMON are as follows:$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollowsLink:
-	.string "MC: Halo! Kita baru mulai\n"
-	.string "dengan 4 pemain terhubung POKéMON\l"
+	.string "MC: Hello! We're just getting started\n"
+	.string "with a 4-player linked POKéMON\l"
 	.string "{STR_VAR_2}!\p"
-	.string "TRAINER peserta dan POKéMON\n"
-	.string "mereka adalah sebagai berikut:$"
+	.string "The participating TRAINERS and their\n"
+	.string "POKéMON are as follows:$"
 
 ContestHall_Text_EntryXTrainersMon:
-	.string "MC: Peserta No. {STR_VAR_2}!\n"
-	.string "POKéMON {STR_VAR_1}, {STR_VAR_3}!$"
+	.string "MC: Entry No. {STR_VAR_2}!\n"
+	.string "{STR_VAR_1}'s {STR_VAR_3}!$"
 
 ContestHall_Text_SeenContestantsAudienceWillVote:
-	.string "MC: Kita baru melihat empat\n"
-	.string "POKéMON peserta.\p"
-	.string "Sekarang waktunya penilaian pertama!\p"
-	.string "Penonton akan memilih POKéMON\n"
-	.string "peserta favorit mereka.\p"
-	.string "Tanpa berlama-lama, mari\n"
-	.string "mulai pemungutan suara!$"
+	.string "MC: We've just seen the four POKéMON\n"
+	.string "contestants.\p"
+	.string "Now it's time for primary judging!\p"
+	.string "The audience will vote on their\n"
+	.string "favorite POKéMON contestants.\p"
+	.string "Without any further ado, let the\n"
+	.string "voting begin!$"
 
 ContestHall_Text_VotingUnderWay:
-	.string "Pemungutan suara berlangsung…$"
+	.string "Voting under way…$"
 
 ContestHall_Text_VotingCompleteLetsAppeal:
-	.string "Pemungutan suara selesai!\p"
-	.string "Selagi suara dihitung,\n"
-	.string "mari lanjut ke penilaian kedua!\p"
-	.string "Tahap penilaian kedua adalah\n"
-	.string "waktu pesona yang dinanti!\p"
-	.string "Semoga peserta memukau kita\n"
-	.string "dengan pesona jurus mempesona!\p"
-	.string "Tunjukkan semangat sedikit!\n"
-	.string "Mari berpesona!$"
+	.string "Voting is now complete!\p"
+	.string "While the votes are being tallied,\n"
+	.string "let's move on to secondary judging!\p"
+	.string "The second stage of judging is the\n"
+	.string "much anticipated appeal time!\p"
+	.string "May the contestants amaze us with\n"
+	.string "superb appeals of dazzling moves!\p"
+	.string "Let's see a little enthusiasm!\n"
+	.string "Let's appeal!$"
 
 ContestHall_Text_ThatsItForJudging:
-	.string "MC: Penilaian selesai!$"
+	.string "MC: That's it for judging!$"
 
 ContestHall_Text_ThankYouForAppeals:
-	.string "Terima kasih atas tampilan\n"
-	.string "pesona berkualitas yang indah!\p"
-	.string "Ini mengakhiri semua penilaian!\n"
-	.string "Terima kasih atas usaha kalian!$"
+	.string "Thank you all for a most wonderful\n"
+	.string "display of quality appeals!\p"
+	.string "This concludes all judging!\n"
+	.string "Thank you for your fine efforts!$"
 
 ContestHall_Text_JudgeLooksReady:
-	.string "Sekarang tinggal pengumuman\n"
-	.string "pemenang yang menegangkan.\p"
-	.string "JUDGE tampak siap membuat\n"
-	.string "pengumuman!$"
+	.string "Now, all that remains is the pulse-\n"
+	.string "pounding proclamation of the winner.\p"
+	.string "The JUDGE looks ready to make\n"
+	.string "the announcement!$"
 
 ContestHall_Text_WeWillNowDeclareWinner:
-	.string "JUDGE: Kami umumkan pemenangnya!$"
+	.string "JUDGE: We will now declare the winner!$"
 
 ContestHall_Text_CongratsTrainerXandMon:
-	.string "MC: Peserta No. {STR_VAR_2}!\p"
-	.string "{STR_VAR_3} dan {STR_VAR_1},\n"
-	.string "selamat!$"
+	.string "MC: Entry No. {STR_VAR_2}!\p"
+	.string "{STR_VAR_3} and {STR_VAR_1},\n"
+	.string "congratulations!$"
 
 ContestHall_Text_CongratsPleaseCompeteAgain:
-	.string "MC: Selamat!\n"
-	.string "Silakan bertanding lagi!$"
+	.string "MC: Congratulations!\n"
+	.string "Please do compete again!$"
 
 ContestHall_Text_AcceptYourPrize:
-	.string "MC: Ini dia!\n"
-	.string "Silakan terima hadiahnya!$"
+	.string "MC: Here you are!\n"
+	.string "Please accept your prize!$"
 
 ContestHall_Text_ConferRibbonAsPrize:
-	.string "Kami anugerahkan RIBBON ini\n"
-	.string "sebagai hadiah!$"
+	.string "We confer on you this RIBBON\n"
+	.string "as your prize!$"
 
 ContestHall_Text_ReceivedRibbon:
-	.string "{PLAYER} menerima RIBBON.$"
+	.string "{PLAYER} received a RIBBON.$"
 
 ContestHall_Text_PutRibbonOnMon:
-	.string "{PLAYER} memasangkan RIBBON pada\n"
+	.string "{PLAYER} put the RIBBON on\n"
 	.string "{STR_VAR_1}.$"
 
 ContestHall_Text_PickUpPrizeAtCounterLater:
-	.string "Silakan ambil hadiah di meja\n"
-	.string "pendaftaran nanti.\l"
-	.string "Silakan bertanding lagi!$"
+	.string "Please pick up your prize at\n"
+	.string "the reception counter later.\l"
+	.string "Please do compete again!$"
 
 @ Unused
 ContestHall_Text_OnlyRegister4Players:
-	.string "Aku hanya mendaftarkan empat\n"
-	.string "pemain untuk POKéMON CONTESTS.\p"
-	.string "Jika tiga pemain lain terhubung,\n"
-	.string "keempatnya bisa ikut CONTEST sama.\p"
-	.string "Mau ikut serta?$"
+	.string "I only register four players for\n"
+	.string "POKéMON CONTESTS.\p"
+	.string "If three other players link up, all\n"
+	.string "four may enter the same CONTEST.\p"
+	.string "Would you like to take part?$"
 
 LilycoveCity_ContestLobby_Text_ProgressWillBeSaved:
-	.string "Sebelum ikut CONTEST, kemajuan\n"
-	.string "permainanmu akan disimpan.$"
+	.string "Before entering a CONTEST, your\n"
+	.string "progress will be saved.$"
 
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime:
-	.string "Kami harap kamu ikut lain\n"
-	.string "waktu.$"
+	.string "We hope you will participate another\n"
+	.string "time.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterContest2:
-	.string "Mau ikut CONTEST?$"
+	.string "Would you like to enter a CONTEST?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_Explain4PlayerContest:
-	.string "Saat empat pemain siap, hubungkan\n"
-	.string "kabel Game Link, lalu daftar\l"
-	.string "padaku, ya.\p"
-	.string "Silakan pilih CONTEST yang sama\n"
-	.string "dengan peserta lain.\p"
-	.string "CONTEST dimulai begitu semua\n"
-	.string "pemain mendaftarkan diri.\p"
-	.string "Setelah itu, aturan CONTEST\n"
-	.string "biasa berlaku.$"
+	.string "When four players are ready, connect\n"
+	.string "over a Game Link cable, and register\l"
+	.string "with me, please.\p"
+	.string "Please choose the same CONTEST\n"
+	.string "as your fellow contestants.\p"
+	.string "The CONTEST begins as soon as all\n"
+	.string "players register their entry.\p"
+	.string "After that, the usual CONTEST rules\n"
+	.string "apply.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichContest2:
-	.string "CONTEST mana yang mau kamu ikuti?$"
+	.string "Which CONTEST would you like to enter?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon2:
-	.string "POKéMON mana yang mau kamu ikutkan?$"
+	.string "Which POKéMON would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_Transmitting:
-	.string "Mengirim…$"
+	.string "Transmitting…$"
 
 LilycoveCity_ContestLobby_Text_TransmissionError:
-	.string "Kesalahan pengiriman…$"
+	.string "Transmission error…$"
 
 LilycoveCity_ContestLobby_Text_PlayersChoseDifferentContest:
-	.string "Kamu mungkin memilih CONTEST\n"
-	.string "berbeda dari pemain lain.$"
+	.string "You may have chosen a different\n"
+	.string "CONTEST than another player.$"
 
 LilycoveCity_ContestLobby_Text_PlayersMadeDifferentChoice:
-	.string "Kamu mungkin membuat pilihan\n"
-	.string "berbeda dari pemain lain.$"
+	.string "You may have made a different\n"
+	.string "choice than another player.$"
 
 LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel:
-	.string "Mohon tunggu.\n"
-	.string "… … Tombol B: Batal$"
+	.string "Please wait.\n"
+	.string "… … B Button: Cancel$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2:
-	.string "Kami harap kamu ikut lain\n"
-	.string "waktu.$"
+	.string "We hope you will participate another\n"
+	.string "time.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain:
-	.string "Kesalahan pengiriman.\n"
-	.string "Silakan coba lagi.$"
+	.string "Transmission error.\n"
+	.string "Please try again.$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX:
-	.string "POKéMON-mu akan diikutkan dalam\n"
-	.string "CONTEST.\p"
-	.string "POKéMON-mu peserta No. {STR_VAR_2}.$"
+	.string "Your POKéMON will be entered in\n"
+	.string "the CONTEST.\p"
+	.string "Your POKéMON is Entry No. {STR_VAR_2}.$"
 
 LilycoveCity_ContestLobby_Text_ContestBeginShortly:
-	.string "CONTEST akan segera dimulai.$"
+	.string "The CONTEST will begin shortly.$"
 
 LilycoveCity_ContestLobby_Text_LinkContestReception:
-	.string "Selamat datang! Ini meja\n"
-	.string "pendaftaran link POKéMON CONTEST.\p"
-	.string "Kamu bisa ikut CONTEST bersama\n"
-	.string "satu teman atau lebih.$"
+	.string "Welcome! This is the POKéMON CONTEST\n"
+	.string "link reception counter.\p"
+	.string "You may enter CONTESTS together with\n"
+	.string "one or more friends.$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic2:
-	.string "Topik mana yang kamu mau?$"
+	.string "Which topic would you like?$"
 
 LilycoveCity_ContestLobby_Text_EnterContest3:
-	.string "Mau ikut CONTEST?$"
+	.string "Would you like to enter a CONTEST?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest3:
-	.string "CONTEST mana yang mau kamu ikuti?$"
+	.string "Which CONTEST would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_MonInNoCondition2:
-	.string "POKéMON-mu tampaknya nggak dalam\n"
-	.string "kondisi untuk ikut CONTEST…$"
+	.string "Your POKéMON appears to be in no\n"
+	.string "condition to take part in a CONTEST…$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart2:
-	.string "Maaf, EGG nggak bisa ikut\n"
-	.string "POKéMON CONTEST.$"
+	.string "I'm sorry, but an EGG cannot take part\n"
+	.string "in a POKéMON CONTEST.$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon3:
-	.string "POKéMON mana yang mau kamu ikutkan?$"
+	.string "Which POKéMON would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_PleaseDecideLinkLeader:
-	.string "Silakan tentukan siapa di antara\n"
-	.string "kalian yang jadi GROUP LEADER.\p"
-	.string "Pemain lain lalu harus memilih\n"
+	.string "Please decide which of you will\n"
+	.string "become the GROUP LEADER.\p"
+	.string "The other players must then choose\n"
 	.string "“JOIN GROUP.”$"
 
 LilycoveCity_ContestLobby_Text_PlayerAt4PCounterUseGMode:
-	.string "Setidaknya satu pemain masuk\n"
-	.string "lewat meja pendaftaran 4 pemain.\p"
-	.string "Harus ada empat pemain terhubung\n"
-	.string "memakai kabel GBA Game Link.\p"
-	.string "Saat empat pemain siap,\n"
-	.string "pilih G-MODE (GLOBAL MODE),\l"
-	.string "lalu daftar masuk lagi, ya.$"
+	.string "At least one player has entered using\n"
+	.string "the 4-player reception counter.\p"
+	.string "There must be four players connected\n"
+	.string "using a GBA Game Link cable.\p"
+	.string "When the four players are ready,\n"
+	.string "select G-MODE (GLOBAL MODE),\l"
+	.string "then register to enter again, please.$"
 
 LilycoveCity_ContestLobby_Text_ExplainLinkContest:
-	.string "Ini CONTEST untuk dua sampai\n"
-	.string "empat pemain terhubung memakai\l"
-	.string "Wireless Adapter atau Game Link.\p"
-	.string "Peserta pertama diminta memilih\n"
-	.string "mode yang ingin diikuti.\p"
-	.string "Ada dua mode berbeda.\p"
-	.string "E-MODE (EMERALD MODE) untuk 2-4\n"
-	.string "pemain, masing-masing dengan\l"
+	.string "This is a CONTEST for two to four\n"
+	.string "players linked using a Wireless\l"
+	.string "Adapter or a GBA Game Link cable.\p"
+	.string "Participants are first asked to choose\n"
+	.string "the mode they wish to enter.\p"
+	.string "There are two different modes.\p"
+	.string "E-MODE (EMERALD MODE) is for\n"
+	.string "two to four players, each with a\l"
 	.string "POKéMON Emerald Game Pak.\p"
-	.string "G-MODE (GLOBAL MODE) hanya untuk\n"
-	.string "empat pemain, masing-masing bawa\l"
-	.string "Game Pak Emerald/Ruby/Sapphire.\p"
-	.string "Pemain sebaiknya bahas mode yang\n"
-	.string "diinginkan, lalu pilih yang sama.\p"
-	.string "Setelah semua pemain memilih\n"
-	.string "CONTEST sama dalam mode sama,\l"
-	.string "pendaftaran peserta selesai.\p"
-	.string "Setelah itu, CONTEST dimulai\n"
-	.string "seperti biasa.$"
+	.string "G-MODE (GLOBAL MODE) is only for\n"
+	.string "four players, each with a POKéMON\l"
+	.string "Emerald, Ruby, or Sapphire Game Pak.\p"
+	.string "The players should discuss which mode\n"
+	.string "they want, then choose the same mode.\p"
+	.string "Once all the players have chosen\n"
+	.string "the same CONTEST in the same mode,\l"
+	.string "the entry registration is complete.\p"
+	.string "After that, a CONTEST will start in\n"
+	.string "the usual manner.$"
 
 LilycoveCity_ContestLobby_Text_ExplainEMode:
-	.string "Di E-MODE (EMERALD MODE),\n"
-	.string "LINK CONTEST bisa diadakan\l"
-	.string "dengan 2-4 pemain. Masing-masing\l"
-	.string "bawa POKéMON Emerald Game Pak.\p"
-	.string "Pemain harus terhubung satu sama\n"
-	.string "lain memakai Wireless Adapter\l"
-	.string "atau kabel GBA Game Link.\p"
-	.string "Jika pemain kurang dari empat,\n"
-	.string "TRAINER di aula akan ikut mengisi\l"
-	.string "susunan CONTEST 4 pemain.\p"
-	.string "Harap tahu, E-MODE nggak tersedia\n"
-	.string "di POKéMON Ruby atau Sapphire.$"
+	.string "In E-MODE (EMERALD MODE),\n"
+	.string "a LINK CONTEST can be held with\l"
+	.string "two to four players. Each player must\l"
+	.string "have a POKéMON Emerald Game Pak.\p"
+	.string "The players must be linked with each\n"
+	.string "other using Wireless Adapters or\l"
+	.string "GBA Game Link cables.\p"
+	.string "If there are fewer than four players,\n"
+	.string "TRAINERS in the hall will join to fill\l"
+	.string "the 4-player CONTEST lineup.\p"
+	.string "Please be aware that E-MODE is not\n"
+	.string "available in POKéMON Ruby or Sapphire.$"
 
 LilycoveCity_ContestLobby_Text_ExplainGMode:
-	.string "G-MODE (GLOBAL MODE) khusus\n"
-	.string "untuk empat pemain terhubung\l"
-	.string "memakai kabel GBA Game Link.\p"
-	.string "Tiap pemain harus punya POKéMON\n"
-	.string "Game Pak Emerald/Ruby/Sapphire.\p"
-	.string "CONTEST dimulai setelah semua\n"
-	.string "pemain pilih G-MODE (POKéMON\l"
-	.string "Emerald) atau masuk lewat meja\l"
-	.string "4 pemain (Ruby atau Sapphire).$"
+	.string "G-MODE (GLOBAL MODE) is specifically\n"
+	.string "for four players who are linked using\l"
+	.string "GBA Game Link cables.\p"
+	.string "Each player must have a POKéMON\n"
+	.string "Emerald, Ruby, or Sapphire Game Pak.\p"
+	.string "The CONTEST starts after all players\n"
+	.string "choose G-MODE (POKéMON Emerald) or\l"
+	.string "enter through the 4-player reception\l"
+	.string "counter (POKéMON Ruby or Sapphire).$"
 
 LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode:
-	.string "Maaf sekali.\p"
-	.string "G-MODE nggak berfungsi\n"
-	.string "dengan Wireless Adapter.\p"
-	.string "Silakan pilih E-MODE atau coba\n"
-	.string "lagi memakai kabel GBA Game Link.$"
+	.string "I'm terribly sorry.\p"
+	.string "G-MODE does not function\n"
+	.string "with Wireless Adapters.\p"
+	.string "Please select E-MODE or try\n"
+	.string "again using a GBA Game Link cable.$"
 
 LilycoveCity_ContestLobby_Text_WhichContestMode:
-	.string "MODE CONTEST mana yang ingin\n"
-	.string "diikuti?$"
+	.string "Which CONTEST MODE would you like\n"
+	.string "to enter?$"
 
 ContestHall_Text_GettingStartedWireless:
-	.string "MC: Halo! Kita baru mulai\n"
-	.string "dengan 4 pemain terhubung POKéMON\l"
+	.string "MC: Hello! We're just getting started\n"
+	.string "with a 4-player linked POKéMON\l"
 	.string "{STR_VAR_2}!$"
 
 ContestHall_Text_ParticipantsAsFollows:
-	.string "TRAINER peserta dan POKéMON\n"
-	.string "mereka adalah sebagai berikut:$"
+	.string "The participating TRAINERS and their\n"
+	.string "POKéMON are as follows:$"
 
 ContestHall_Text_WeveSeenContestants:
-	.string "MC: Kita baru melihat empat\n"
-	.string "POKéMON peserta.\p"
-	.string "Sekarang waktunya penilaian pertama!$"
+	.string "MC: We've just seen the four POKéMON\n"
+	.string "contestants.\p"
+	.string "Now it's time for primary judging!$"
 
 ContestHall_Text_AudienceWillVote:
-	.string "Penonton akan memilih POKéMON\n"
-	.string "peserta favorit mereka.$"
+	.string "The audience will vote on their\n"
+	.string "favorite POKéMON contestants.$"
 
 ContestHall_Text_LetVotingBegin:
-	.string "Tanpa berlama-lama,\n"
-	.string "mari mulai pemungutan suara!$"
+	.string "Without any further ado,\n"
+	.string "let the voting begin!$"
 
 ContestHall_Text_VotingComplete:
-	.string "Pemungutan suara selesai!\p"
-	.string "Selagi suara dihitung,\n"
-	.string "mari lanjut ke penilaian kedua!$"
+	.string "Voting is now complete!\p"
+	.string "While the votes are being tallied,\n"
+	.string "let's move on to secondary judging!$"
 
 ContestHall_Text_SecondStageOfJudging:
-	.string "Tahap penilaian kedua adalah\n"
-	.string "waktu pesona yang dinanti!\p"
-	.string "Semoga peserta memukau kita\n"
-	.string "dengan pesona jurus mempesona!$"
+	.string "The second stage of judging is\n"
+	.string "the much-anticipated appeal time!\p"
+	.string "May the contestants amaze us with\n"
+	.string "superb appeals of dazzling moves!$"
 
 ContestHall_Text_LetsAppeal:
-	.string "Tunjukkan semangat sedikit!\n"
-	.string "Mari berpesona!$"
+	.string "Let's see a little enthusiasm!\n"
+	.string "Let's appeal!$"

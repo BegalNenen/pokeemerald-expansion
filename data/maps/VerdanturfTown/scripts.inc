@@ -62,64 +62,64 @@ VerdanturfTown_EventScript_RusturfTunnelSign::
 	end
 
 VerdanturfTown_Text_ManTryingToDigTunnel:
-	.string "Kata papaku.\p"
-	.string "Katanya terowongan ini penuh\n"
-	.string "POKéMON penakut.\p"
-	.string "Mereka takut suara keras dan\n"
-	.string "membuat keributan besar.\p"
-	.string "Jadi proyek terowongan besar itu\n"
-	.string "harus dihentikan.\p"
-	.string "Tapi ada satu pria. Dia mencoba\n"
-	.string "menggali terowongan sendirian!$"
+	.string "My papa told me.\p"
+	.string "He says this tunnel is full of\n"
+	.string "timid POKéMON.\p"
+	.string "They get all scared of loud noise and\n"
+	.string "make a big uproar.\p"
+	.string "So they had to stop the big tunnel\n"
+	.string "project.\p"
+	.string "But there's one man. He's trying to dig\n"
+	.string "the tunnel by himself!$"
 
 VerdanturfTown_Text_ManDugTunnelForLove:
-	.string "Ada pria yang menggali terowongan\n"
-	.string "untuk wanita yang dicintainya.\p"
-	.string "Aku nggak begitu paham, tapi ya!$"
+	.string "There was a man who dug a tunnel for\n"
+	.string "a lady he loved.\p"
+	.string "I don't really get it, but hey!$"
 
 VerdanturfTown_Text_AirCleanHere:
-	.string "Karena arah angin, abu vulkanik\n"
-	.string "tak pernah tertiup ke arah ini.\p"
-	.string "Udara di sini bersih dan enak.\n"
-	.string "Tinggal di sini bermanfaat bagi\l"
-	.string "orang yang lemah dan sakit-sakitan.$"
+	.string "The way the winds blow, volcanic ash\n"
+	.string "is never blown in this direction.\p"
+	.string "The air is clean and delicious here.\n"
+	.string "Living here should do wonders for even\l"
+	.string "frail and sickly people.$"
 
 VerdanturfTown_Text_MakeBattleTentDebut:
-	.string "Aku dan POKéMON-ku sedang dalam\n"
-	.string "rentetan kemenangan panas.\p"
-	.string "Jadi kuputuskan debut BATTLE TENT\n"
-	.string "di kota ini.$"
+	.string "My POKéMON and I, we've been riding\n"
+	.string "a hot winning streak.\p"
+	.string "So I decided to make my BATTLE TENT\n"
+	.string "debut in this town.$"
 
 VerdanturfTown_Text_GuyTryingToBustThroughCave:
-	.string "Sudah lihat gua di sebelah\n"
+	.string "Did you see the cave next to the\n"
 	.string "POKéMON MART?\p"
-	.string "Ada pria di sana yang mencoba\n"
-	.string "menghancurkan batu besar agar bisa\l"
-	.string "menembus ke sisi lain.\p"
-	.string "Senang kalau kita bisa lewat…\n"
-	.string "Jadi mudah mengunjungi RUSTBORO.$"
+	.string "There's a guy in there who's trying to\n"
+	.string "bust up boulders so he can bust out\l"
+	.string "through to the other side.\p"
+	.string "It'd be great if we could go through…\n"
+	.string "It'll make it easy to visit RUSTBORO.$"
 
 VerdanturfTown_Text_EasyToGetToRustboroNow:
-	.string "Gua di sebelah POKéMON MART itu\n"
-	.string "sekarang terowongan ke seberang.\p"
-	.string "Senang--sekarang mudah belanja\n"
-	.string "produk DEVON baru di RUSTBORO.$"
+	.string "That cave next to the POKéMON MART\n"
+	.string "is now a tunnel to the other side.\p"
+	.string "It's great--it's easy to go shop for\n"
+	.string "new DEVON products in RUSTBORO now.$"
 
 VerdanturfTown_Text_TownSign:
 	.string "VERDANTURF TOWN\p"
-	.string "“Dataran tinggi berangin dengan\n"
-	.string "harum manis rumput.”$"
+	.string "“The windswept highlands with the\n"
+	.string "sweet fragrance of grass.”$"
 
 VerdanturfTown_Text_WandasHouse:
-	.string "RUMAH WANDA$"
+	.string "WANDA'S HOUSE$"
 
 VerdanturfTown_Text_BattleTentSign:
 	.string "BATTLE TENT VERDANTURF SITE\n"
-	.string "“Saksikan Pertarungan Seru!”$"
+	.string "“Feast Your Eyes on Battles!”$"
 
 VerdanturfTown_Text_RusturfTunnelSign:
 	.string "RUSTURF TUNNEL\n"
-	.string "“Menghubungkan RUSTBORO\ndan VERDANTURF\p"
-	.string "“Proyek terowongan telah\n"
-	.string "dibatalkan.”$"
+	.string "“Linking RUSTBORO and VERDANTURF\p"
+	.string "“The tunnel project has been\n"
+	.string "canceled.”$"
 

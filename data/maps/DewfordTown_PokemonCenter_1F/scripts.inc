@@ -25,13 +25,13 @@ DewfordTown_PokemonCenter_1F_EventScript_Man::
 	end
 
 DewfordTown_PokemonCenter_1F_Text_StoneCavern:
-	.string "Ada gua batu di tepi\n"
-	.string "kota.\p"
-	.string "Kudengar batu langka bisa\n"
-	.string "ditemukan di sana.$"
+	.string "There's a stone cavern at the edge\n"
+	.string "of town.\p"
+	.string "I've heard you can find rare stones\n"
+	.string "there.$"
 
 DewfordTown_PokemonCenter_1F_Text_FaintedMonCanUseHM:
-	.string "Bahkan jika POKéMON pingsan dan\n"
-	.string "tak bisa bertarung, ia tetap bisa\l"
-	.string "memakai jurus HIDDEN MACHINE (HM).$"
+	.string "Even if a POKéMON faints and can't\n"
+	.string "battle, it can still use a move learned\l"
+	.string "from a HIDDEN MACHINE (HM).$"
 

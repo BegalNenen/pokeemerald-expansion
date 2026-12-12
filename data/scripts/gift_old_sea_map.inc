@@ -35,24 +35,24 @@ OldSeaMap_Obtained:
 	end
 
 sText_MysteryGiftOldSeaMapForYou:
-	.string "Terima kasih telah memakai Sistem\n"
-	.string "MYSTERY GIFT.\p"
-	.string "Izinkan saya memastikan--Anda\n{PLAYER}?\p"
-	.string "Kami menerima OLD SEA MAP ini\n"
-	.string "yang dialamatkan kepada Anda.$"
+	.string "Thank you for using the MYSTERY\n"
+	.string "GIFT System.\p"
+	.string "Let me confirm--you are {PLAYER}?\p"
+	.string "We received this OLD SEA MAP\n"
+	.string "addressed to you.$"
 
 sText_MysteryGiftOldSeaMapUseAtPort:
-	.string "Tampaknya tiket ini untuk dipakai\n"
-	.string "di pelabuhan LILYCOVE CITY.\p"
-	.string "Mengapa tidak Anda coba dan lihat\n"
-	.string "untuk apa tiket ini?$"
+	.string "It appears to be for use at the\n"
+	.string "LILYCOVE CITY port.\p"
+	.string "Why not give it a try and see what\n"
+	.string "it is about?$"
 
 sText_MysteryGiftOldSeaMapThankYou:
-	.string "Terima kasih telah memakai Sistem\n"
-	.string "MYSTERY GIFT.$"
+	.string "Thank you for using the MYSTERY\n"
+	.string "GIFT System.$"
 
 sText_MysteryGiftOldSeaMapBagFull:
-	.string "Oh, maafkan saya, {PLAYER}.\n"
-	.string "POCKET KEY ITEMS TAS Anda penuh.\p"
-	.string "Silakan simpan sesuatu di PC Anda,\n"
-	.string "lalu kembalilah untuk ini.$"
+	.string "Oh, I'm sorry, {PLAYER}.\n"
+	.string "Your BAG's KEY ITEMS POCKET is full.\p"
+	.string "Please store something on your PC,\n"
+	.string "then come back for this.$"

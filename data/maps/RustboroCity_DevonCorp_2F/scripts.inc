@@ -269,114 +269,114 @@ RustboroCity_DevonCorp_2F_EventScript_WorkOnNext::
 	end
 
 RustboroCity_DevonCorp_2F_Text_DeviceForTalkingToPokemon:
-	.string "Kami mengembangkan alat untuk bicara\n"
-	.string "dengan POKéMON.\p"
-	.string "Tapi belum banyak berhasil…$"
+	.string "We're developing a device for talking\n"
+	.string "with POKéMON.\p"
+	.string "But we haven't had much success…$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopingNewBalls:
-	.string "Aku mengembangkan jenis baru\n"
-	.string "POKé BALL…\p"
-	.string "Tapi belum banyak kemajuan…$"
+	.string "I'm developing new kinds of\n"
+	.string "POKé BALLS…\p"
+	.string "But I haven't made much headway…$"
 
 RustboroCity_DevonCorp_2F_Text_WeFinallyMadeNewBalls:
-	.string "Akhirnya kami membuat jenis baru\n"
-	.string "POKé BALL!\p"
-	.string "REPEAT BALL memudahkan kau menangkap\n"
-	.string "POKéMON yang pernah kau tangkap.\p"
-	.string "TIMER BALL makin bagus menangkap\n"
-	.string "POKéMON makin lama battle berjalan.\p"
-	.string "Keduanya bangga dikembangkan oleh\n"
-	.string "DEVON CORPORATION.\p"
-	.string "Silakan dicoba!$"
+	.string "We finally made new kinds of\n"
+	.string "POKé BALLS!\p"
+	.string "The REPEAT BALL makes it easier to\n"
+	.string "catch POKéMON you've caught before.\p"
+	.string "The TIMER BALL gets better at catching\n"
+	.string "POKéMON the longer a battle runs.\p"
+	.string "Both are proudly developed by\n"
+	.string "the DEVON CORPORATION.\p"
+	.string "Please give them a try!$"
 
 RustboroCity_DevonCorp_2F_Text_IMadePokenav:
-	.string "Aku yang membuat POKéNAV!\p"
-	.string "Sebagai insinyur, aku bersyukur bisa\n"
-	.string "membuat sesuatu sehebat ini!$"
+	.string "I made the POKéNAV!\p"
+	.string "As an engineer, I feel blessed to have\n"
+	.string "made something so great!$"
 
 RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav:
 	.string "Oh, wow!\n"
-	.string "Itu POKéNAV!\p"
-	.string "Alat itu lahir dari keinginan\n"
-	.string "PRESIDENT kami untuk memahami\l"
-	.string "perasaan POKéMON.\p"
-	.string "Mau kujelaskan fitur-fiturnya\n"
-	.string "secara rinci?\p"
-	.string "Tidak usah. Kau pasti paham hanya\n"
-	.string "dengan mencoba POKéNAV itu.$"
+	.string "That's a POKéNAV!\p"
+	.string "It came about as a result of our\n"
+	.string "PRESIDENT's desire to learn about\l"
+	.string "the feelings of POKéMON.\p"
+	.string "Would you like me to describe its\n"
+	.string "features in detail?\p"
+	.string "No, no. I think you'll find out just by\n"
+	.string "trying the POKéNAV out.$"
 
 RustboroCity_DevonCorp_2F_Text_DeviceToVisualizePokemonDreams:
-	.string "Aku mencoba mengembangkan alat yang\n"
-	.string "menampilkan mimpi POKéMON secara\l"
-	.string "visual…\p"
-	.string "Tapi tidak berjalan lancar.$"
+	.string "I'm trying to develop a device that\n"
+	.string "visually reproduces the dreams of\l"
+	.string "POKéMON…\p"
+	.string "But it's not going well.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopDeviceToResurrectFossils:
-	.string "Aku mencoba mengembangkan alat\n"
-	.string "yang menghidupkan POKéMON\ndari fosil…\p"
-	.string "Dan, berhasil!$"
+	.string "I've been trying to develop a device\n"
+	.string "that resurrects POKéMON from fossils…\p"
+	.string "And, it's working!$"
 
 RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife:
-	.string "Tunggu! Benda yang kau bawa itu…\n"
-	.string "Apa itu fosil POKéMON?\p"
-	.string "Mau menghidupkan kembali POKéMON\n"
-	.string "itu?\p"
-	.string "Aku bisa dengan FOSSIL REGENERATOR\n"
-	.string "buatanku yang baru dikembangkan.$"
+	.string "Wait! That thing you have there…\n"
+	.string "Is that a POKéMON fossil?\p"
+	.string "Would you like to bring that POKéMON\n"
+	.string "back to life?\p"
+	.string "I can with my newly developed\n"
+	.string "FOSSIL REGENERATOR.$"
 
 RustboroCity_DevonCorp_2F_Text_OhIsThatSo:
-	.string "Oh, begitu ya?\p"
-	.string "Keahlian teknologi DEVON memang\n"
-	.string "luar biasa, kubilang.$"
+	.string "Oh, is that so?\p"
+	.string "DEVON's technological expertise\n"
+	.string "is outstanding, I tell you.$"
 
 RustboroCity_DevonCorp_2F_Text_TwoFossilsPickOne:
-	.string "Oh, ini mengejutkan!\n"
-	.string "Kau punya bukan satu,\ntapi dua fosil?\p"
-	.string "Sayangnya, mesinku hanya bisa\n"
-	.string "menghidupkan satu POKéMON saja\nsekali jalan.\p"
-	.string "Mau memilih salah satu fosilmu\n"
-	.string "untuk dihidupkan kembali?$"
+	.string "Oh, now that's a surprise!\n"
+	.string "You have not one, but two, fossils?\p"
+	.string "Unfortunately, my machine can only\n"
+	.string "regenerate one POKéMON at a time.\p"
+	.string "Would you like to pick one of your\n"
+	.string "fossils for regeneration?$"
 
 RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher:
-	.string "Bagus!\n"
-	.string "Ayo langsung kita lakukan.\p"
-	.string "{PLAYER} menyerahkan {STR_VAR_1} kepada\n"
-	.string "DEVON RESEARCHER.$"
+	.string "Excellent!\n"
+	.string "Let's do this right away.\p"
+	.string "{PLAYER} handed the {STR_VAR_1} to\n"
+	.string "the DEVON RESEARCHER.$"
 
 RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime:
-	.string "FOSSIL REGENERATOR buatanku ini\n"
-	.string "luar biasa.\p"
-	.string "Tapi ada satu kekurangannya--\n"
-	.string "prosesnya lama sekali.\p"
-	.string "Jadi, eh… Bagaimana kalau kau jalan\n"
-	.string "dan lihat-lihat dulu sebentar?$"
+	.string "The FOSSIL REGENERATOR, which I made,\n"
+	.string "is incredible.\p"
+	.string "But it has one drawback--it takes\n"
+	.string "a long time to work.\p"
+	.string "So, uh… How about you go for a stroll\n"
+	.string "and look around for a while?$"
 
 RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife:
-	.string "Terima kasih sudah menunggu!\p"
-	.string "POKéMON fosilmu sudah\n"
-	.string "dihidupkan kembali!\p"
-	.string "Fosil itu POKéMON kuno.\n"
-	.string "{STR_VAR_2}, itulah dia!$"
+	.string "Thanks for waiting!\p"
+	.string "Your fossilized POKéMON has been\n"
+	.string "brought back to life!\p"
+	.string "The fossil was an ancient POKéMON.\n"
+	.string "{STR_VAR_2}, it was!$"
 
 RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher:
-	.string "{PLAYER} menerima {STR_VAR_2} dari\n"
-	.string "DEVON RESEARCHER.$"
+	.string "{PLAYER} received {STR_VAR_2} from\n"
+	.string "the DEVON RESEARCHER.$"
 
 @ Unused
 RustboroCity_DevonCorp_2F_Text_TooManyPokemon:
-	.string "Wah, POKéMON-mu terlalu banyak.\n"
-	.string "Tidak ada tempat untuk yang ini.$"
+	.string "Uh-oh, you've got too many POKéMON.\n"
+	.string "You have no room for this one.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature:
-	.string "Aku mencoba mengembangkan fitur baru\n"
-	.string "untuk POKéNAV…\p"
-	.string "Tapi tidak berjalan lancar.$"
+	.string "I'm trying to develop a new feature\n"
+	.string "for the POKéNAV…\p"
+	.string "But it's not going well.$"
 
 RustboroCity_DevonCorp_2F_Text_WhatToWorkOnNext:
-	.string "Nah, selanjutnya aku mengembangkan\n"
-	.string "apa lagi, ya?\p"
-	.string "Perusahaan kami membiarkan kami\n"
-	.string "mewujudkan inspirasi kami.\p"
-	.string "Tidak ada lingkungan yang lebih baik\n"
-	.string "bagi seorang insinyur.$"
+	.string "Well, now what shall I work on\n"
+	.string "developing next?\p"
+	.string "Our company allows us to make our\n"
+	.string "inspirations into reality.\p"
+	.string "One couldn't ask for a better\n"
+	.string "environment as an engineer.$"
 

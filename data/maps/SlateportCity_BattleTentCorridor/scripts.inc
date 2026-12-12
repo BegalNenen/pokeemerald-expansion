@@ -154,122 +154,122 @@ SlateportCity_BattleTentCorridor_Movement_AttendantExit:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 SlateportCity_ContestHall_Text_AdviceForContests:
-	.string "Mau saran kecil yang berguna\n"
-	.string "untuk CONTEST?\p"
-	.string "Memakai jurus tertentu setelah\n"
-	.string "jurus jenis tertentu kadang\l"
-	.string "membuat lebih diperhatikan.\p"
-	.string "Kalau tahu caranya,\n"
-	.string "bisa dapat nilai PESONA besar.\p"
-	.string "Tentu, lawan mungkin mencoba\n"
-	.string "mengganggu penampilan POKéMON.$"
+	.string "Want a tasty little bit of advice\n"
+	.string "for CONTESTS?\p"
+	.string "Using a certain move after another\n"
+	.string "certain kind of move sometimes gets\l"
+	.string "you extra attention.\p"
+	.string "If you know what you're doing,\n"
+	.string "you can score big in appeal.\p"
+	.string "Of course, your opponents might try\n"
+	.string "disrupting your POKéMON's showing.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MyPapaIsContestJudge:
-	.string "Papa aku JUDGE CONTEST.\p"
-	.string "Kalau besar, aku jadi apa, ya,\n"
-	.string "JUDGE atau KETUA GYM?$"
+	.string "My papa, he's a CONTEST JUDGE.\p"
+	.string "I wonder what I should be when I\n"
+	.string "grow up, a JUDGE or a GYM LEADER?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ImLikeMajorlyCheesed:
-	.string "Hei, aku kesal sekali, tahu.\n"
-	.string "Aku cuma ingin tahu kenapa\l"
-	.string "POKéMON-ku tidak pernah menang,\l"
-	.string "tahu?\p"
-	.string "Jadi kusampaikan pendapatku ke\n"
-	.string "JUDGE, gratis pula.\p"
-	.string "Dan dia tidak mau mendengarkanku!\n"
-	.string "Kesal sekali, pokoknya!\p"
-	.string "Hei, kau! Diam, ya?\n"
-	.string "Ambil ini saja!$"
+	.string "Hey, man, I'm like majorly cheesed,\n"
+	.string "you know. Like, you know, I just\l"
+	.string "wanted to know why my POKéMON\l"
+	.string "never won, you know, like, hey?\p"
+	.string "So, like, I gave the JUDGE my two\n"
+	.string "cents, you know, they're free.\p"
+	.string "And he wouldn't hear me out, like, hey!\n"
+	.string "So, like, total bummer, man!\p"
+	.string "Hey, like, you! Zip it, you know?\n"
+	.string "Just, you know, take this!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ExplainTorment:
-	.string "Itu TM41, tahu?\n"
-	.string "Hei, itu TORMENT, dengar?\p"
-	.string "Jurus itu tidak membiarkan lawan\n"
-	.string "memakai jurus yang sama dua kali.\p"
-	.string "Hei, dengar, aku tidak sedang\n"
-	.string "menyiksamu!$"
+	.string "That's, like, TM41, you know?\n"
+	.string "Hey, it's TORMENT, you hearing me?\p"
+	.string "Like, it won't let the other guy\n"
+	.string "use the same move twice in a row, see?\p"
+	.string "Hey, now, you listen here, like,\n"
+	.string "I'm not laying a torment on you!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MCStepUpTakePartInContest:
-	.string "MC: Wah, wah!\n"
-	.string "POKéMON yang hebat, ya?\p"
-	.string "Silakan! Maju dan ikut serta\n"
-	.string "dalam CONTEST kami yang meriah!\p"
-	.string "Anda pasti berhasil! Saya yakin!\n"
-	.string "Mata saya tidak pernah salah!$"
+	.string "MC: Oh, my, my!\n"
+	.string "Now isn't that a dandy of a POKéMON?\p"
+	.string "Please! Do step right up and take\n"
+	.string "part in our splendid CONTESTS!\p"
+	.string "You'll do well! I'm sure of it!\n"
+	.string "My eyes have never failed me!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_JudgeWouldntDoToMissContest:
-	.string "JUDGE: Halo!\n"
-	.string "Anda TRAINER, ya!\p"
-	.string "Kalau begitu, Anda tidak boleh\n"
-	.string "melewatkan POKéMON CONTEST!\p"
-	.string "Ambil CONTEST PASS di VERDANTURF\n"
-	.string "CITY dan ikut kapan saja!$"
+	.string "JUDGE: Well, hello there!\n"
+	.string "I see that you're a TRAINER!\p"
+	.string "Then, it just wouldn't do for you\n"
+	.string "to miss a POKéMON CONTEST!\p"
+	.string "Get a CONTEST PASS in VERDANTURF\n"
+	.string "CITY and enter anytime!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ItsAppealTime:
-	.string "Saatnya tampil!\n"
-	.string "Aku mulai dengan apa, ya?$"
+	.string "It's appeal time!\n"
+	.string "What should I lead with?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_DidntPayAttentionToAppeal:
-	.string "Mereka kurang memperhatikan\n"
-	.string "penampilan POKéMON-ku…\p"
-	.string "Huh, JUDGE itu tidak tahu mana\n"
-	.string "yang bagus kalau melihatnya.$"
+	.string "They didn't pay much attention to\n"
+	.string "my POKéMON's appeal…\p"
+	.string "Humph, that JUDGE, he doesn't know\n"
+	.string "a good thing when he sees it.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_RewardWithSageAdvice:
-	.string "Oh, hai! Pasti penggemar serius\n"
-	.string "sampai sedekat ini dengan aksinya.\p"
-	.string "Semangat itu akan kubalas dengan\n"
-	.string "nasihat bijak ini.\p"
-	.string "Kalau jurus berjalan sangat baik,\n"
-	.string "penonton akan bersemangat.\p"
-	.string "POKéMON yang tampil tepat saat\n"
-	.string "semua bersemangat…\p"
-	.string "Pasti ada hal bagus yang\n"
-	.string "terjadi!$"
+	.string "Oh, hi! You must be a serious fan to get\n"
+	.string "this close to the action.\p"
+	.string "I'll reward your enthusiasm with\n"
+	.string "this sage advice.\p"
+	.string "If a move goes over really well,\n"
+	.string "the audience will get excited.\p"
+	.string "The POKéMON that makes its appeal\n"
+	.string "right when everyone's excited…\p"
+	.string "Well, you'd think something good has\n"
+	.string "to happen!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MoreFreakedOutThanMon:
-	.string "Aku nggak bisa! Aku lebih gugup\n"
-	.string "daripada POKéMON-ku.\p"
-	.string "Aku gemetar dan jantungku berdebar!$"
+	.string "I can't do this! I'm more freaked out\n"
+	.string "than my POKéMON.\p"
+	.string "I'm shivering and my heart is racing!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_BattleAndContestAlike:
-	.string "Battle dan CONTEST tidak sama,\n"
-	.string "tapi juga mirip.\p"
-	.string "Kau harus bekerja keras dan percaya\n"
-	.string "pada POKéMON yang kau besarkan.$"
+	.string "A battle and a CONTEST aren't the\n"
+	.string "same, but they are alike, too.\p"
+	.string "You need to work hard and believe\n"
+	.string "in the POKéMON you've raised.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MonLooksOnTopOfGame:
-	.string "POKéMON itu kelihatan sedang\n"
-	.string "dalam performa terbaik, ya?\p"
-	.string "POKéMON yang bagus di penilaian\n"
-	.string "kedua kelihatan lebih santai saat\l"
-	.string "tampil.$"
+	.string "That POKéMON looks like it's on top\n"
+	.string "of its game, huh?\p"
+	.string "A POKéMON that does good in the\n"
+	.string "secondary judging seems to be more\l"
+	.string "relaxed when it's doing appeals.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MyMonBetterThanThatLot:
-	.string "Lihat pemandangan menyedihkan itu?\p"
-	.string "Heh, POKéMON-ku jelas lebih baik\n"
-	.string "daripada mereka!$"
+	.string "Will you look at that sorry sight?\p"
+	.string "Heh, my POKéMON's absolutely better\n"
+	.string "than that lot!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_GetUrgeToMoveWithMon:
-	.string "Ingin ikut bergerak bersama\n"
-	.string "POKéMON kalau tampilannya\l"
-	.string "bersemangat?$"
+	.string "Don't you get the urge to move with\n"
+	.string "POKéMON if they're putting on an\l"
+	.string "energetic appeal?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_HyperRankStage:
-	.string "POKéMON CONTEST\n"
-	.string "PANGGUNG HYPER RANK!$"
+	.string "POKéMON CONTESTS\n"
+	.string "HYPER RANK STAGE!$"
 

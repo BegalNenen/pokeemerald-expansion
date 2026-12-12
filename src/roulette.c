@@ -416,18 +416,18 @@ static void SetBallStuck(struct Sprite *);
 static void SpriteCB_Shroomish(struct Sprite *);
 static void SpriteCB_Taillow(struct Sprite *);
 
-static const u8 Roulette_Text_PlayMinimumWagerIsX[] = _("Taruhan minimum di meja ini\nadalah {STR_VAR_1}. Mau main?");
-static const u8 Roulette_Text_NotEnoughCoins[] = _("KOIN-mu tidak cukup.");
-static const u8 Roulette_Text_SpecialRateTable[] = _("Meja tarif khusus saat ini!");
-static const u8 Roulette_Text_ControlsInstruction[] = _("Pasang taruhanmu dengan + Tombol\nArah, lalu tekan Tombol A.");
-static const u8 Roulette_Text_ItsAHit[] = _("Kena!");
+static const u8 Roulette_Text_PlayMinimumWagerIsX[] = _("The minimum wager at this table\nis {STR_VAR_1}. Do you want to play?");
+static const u8 Roulette_Text_NotEnoughCoins[] = _("You don't have enough COINS.");
+static const u8 Roulette_Text_SpecialRateTable[] = _("Special rate table right now!");
+static const u8 Roulette_Text_ControlsInstruction[] = _("Place your wager with the + Control\nPad, then press the A Button.");
+static const u8 Roulette_Text_ItsAHit[] = _("It's a hit!");
 static const u8 Roulette_Text_Jackpot[] = _("Jackpot!");
-static const u8 Roulette_Text_NothingDoing[] = _("Tidak dapat apa-apa!");
-static const u8 Roulette_Text_YouveWonXCoins[] = _("Kau menang {STR_VAR_1} KOIN!");
-static const u8 Roulette_Text_NoCoinsLeft[] = _("Tidak ada KOIN tersisa…");
-static const u8 Roulette_Text_KeepPlaying[] = _("Terus bermain?");
-static const u8 Roulette_Text_BoardWillBeCleared[] = _("Papan ROULETTE akan dibersihkan.");
-static const u8 Roulette_Text_CoinCaseIsFull[] = _("COIN CASE-mu penuh!\nKOIN bisa ditukar dengan hadiah.");
+static const u8 Roulette_Text_NothingDoing[] = _("Nothing doing!");
+static const u8 Roulette_Text_YouveWonXCoins[] = _("You've won {STR_VAR_1} COINS!");
+static const u8 Roulette_Text_NoCoinsLeft[] = _("No COINS left…");
+static const u8 Roulette_Text_KeepPlaying[] = _("Keep playing?");
+static const u8 Roulette_Text_BoardWillBeCleared[] = _("The ROULETTE board will be cleared.");
+static const u8 Roulette_Text_CoinCaseIsFull[] = _("Your COIN CASE is full!\nCoins can be exchanged for prizes.");
 
 static const u16 sWheel_Pal[] = INCGFX_U16("graphics/roulette/wheel.png", ".gbapal"); // also palette for grid
 static const u32 sGrid_Tilemap[] = INCGFX_U32("graphics/roulette/grid.bin", ".smolTM");

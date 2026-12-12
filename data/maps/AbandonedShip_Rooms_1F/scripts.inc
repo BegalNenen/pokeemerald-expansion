@@ -32,46 +32,46 @@ AbandonedShip_Rooms_1F_EventScript_ThaliaRematch::
 	end
 
 AbandonedShip_Rooms_1F_Text_TakingALookAround:
-	.string "Kapal seperti ini langka, jadi aku\n"
-	.string "sedang melihat-lihat.\p"
+	.string "Ships of this sort are rare, so I'm\n"
+	.string "taking a look around.\p"
 	.string "Hmhm…\n"
-	.string "Sepertinya ada kabin lain…$"
+	.string "There appear to be other cabins…$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaIntro:
-	.string "Apa yang membuat kau datang ke sini?\n"
-	.string "Kau pasti penasaran!$"
+	.string "What on earth would compel you to\n"
+	.string "come here? You must be curious!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaDefeat:
-	.string "Tidak cuma penasaran, juga kuat…$"
+	.string "Not just curious, but also strong…$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaPostBattle:
-	.string "Pria di sebelah…\p"
-	.string "Dia bilang cuma jalan-jalan,\n"
-	.string "tapi aku tidak tahu soal itu.$"
+	.string "The man next door…\p"
+	.string "He says he's just sightseeing,\n"
+	.string "but I don't know about that.$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRegister:
-	.string "Kau TRAINER yang tangguh!\n"
-	.string "Biar aku mendaftarkan kau sebagai\nkenang-kenangan!$"
+	.string "You're such a tough TRAINER!\n"
+	.string "Let me register you as a memento!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchIntro:
-	.string "Apa yang membuat kau kembali?\n"
-	.string "Kau pasti sangat penasaran!$"
+	.string "What on earth would compel you to\n"
+	.string "come back? You must really be curious!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchDefeat:
-	.string "Bukankah kau terlalu kuat?$"
+	.string "Aren't you too strong?$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaPostRematch:
-	.string "Pria itu pasti merencanakan sesuatu!\n"
-	.string "Dia bertingkah sangat mencurigakan!$"
+	.string "I'm sure that man's up to something!\n"
+	.string "He just acts so suspiciously!$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusIntro:
 	.string "Waaah!\n"
-	.string "Aku ketahuan! …Hah?$"
+	.string "I've been found! …Huh?$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusDefeat:
-	.string "Oh, kamu bukan ibuku.$"
+	.string "Oh, you're not my mom.$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusPostBattle:
-	.string "Aku sedang dimarahi ibu, jadi aku\n"
-	.string "kabur. Tolong rahasiakan tempatku!$"
+	.string "I'm in trouble with my mom, so I ran.\n"
+	.string "Keep it a secret where I am!$"
 

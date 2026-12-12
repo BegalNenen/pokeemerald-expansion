@@ -6,8 +6,8 @@ AbandonedShip_Rooms2_B1F_EventScript_Camper::
 	end
 
 AbandonedShip_Rooms2_B1F_Text_PerfectPlaceToGoExploring:
-	.string "Ini tempat sempurna untuk\n"
-	.string "menjelajah! Seru sekali di sini!\p"
-	.string "Aku yakin ada harta karun luar biasa\n"
-	.string "di kapal ini.$"
+	.string "This is a perfect place to go exploring!\n"
+	.string "It's exciting here!\p"
+	.string "I bet there're amazing treasures on\n"
+	.string "board.$"
 

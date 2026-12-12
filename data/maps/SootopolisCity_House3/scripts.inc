@@ -20,23 +20,23 @@ SootopolisCity_House3_EventScript_Girl::
 	end
 
 SootopolisCity_House3_Text_JuanHasManyFansDoYou:
-	.string "TRAINER POKéMON, ya?\p"
-	.string "JUAN dari SOOTOPOLIS punya banyak\n"
-	.string "penggemar, melebihi muridnya\nWALLACE!\p"
-	.string "Punya penggemar?$"
+	.string "You're a POKéMON TRAINER, aren't you?\p"
+	.string "SOOTOPOLIS's JUAN has many fans.\n"
+	.string "Even more than his student WALLACE!\p"
+	.string "Do you have any?$"
 
 SootopolisCity_House3_Text_YouMustBePrettyStrong:
-	.string "Oh, berarti cukup kuat.$"
+	.string "Oh, then you must be pretty strong.$"
 
 SootopolisCity_House3_Text_LonesomeTryWorkingHarder:
-	.string "Oh, astaga…\n"
-	.string "Itu terasa sepi.\p"
-	.string "Coba berusaha lebih keras supaya\n"
-	.string "punya banyak penggemar.$"
+	.string "Oh, dear…\n"
+	.string "That's a little lonesome.\p"
+	.string "Try working a little harder to get\n"
+	.string "a fan following.$"
 
 SootopolisCity_House3_Text_TrainerFanClubWasWild:
-	.string "Penggemar setia datang bahkan dari\n"
-	.string "luar HOENN.\p"
-	.string "Benar-benar ramai saat aku ke\n"
-	.string "TRAINER FAN CLUB di LILYCOVE.$"
+	.string "Dedicated fans come over from even\n"
+	.string "outside of HOENN.\p"
+	.string "It was really wild when I went to the\n"
+	.string "TRAINER FAN CLUB in LILYCOVE.$"
 

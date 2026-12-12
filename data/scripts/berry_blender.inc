@@ -1,238 +1,238 @@
 .set NUM_OPPONENTS, VAR_0x8009
 
 BerryBlender_Text_WantToMakePokeblocks:
-	.string "Oh? Kau mau membuat {POKEBLOCK}\n"
-	.string "dengan orang tua ini?$"
+	.string "Oh? Did you want to make some {POKEBLOCK}S\n"
+	.string "with this old-timer?$"
 
 BerryBlender_Text_Excellent:
-	.string "Hebat!$"
+	.string "Excellent!$"
 
 BerryBlender_Text_MadeOldTimerSad:
 	.string "Oh…\n"
-	.string "Kau membuat orang tua ini sedih…$"
+	.string "You've made this old-timer sad…$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks:
-	.string "Kau tahu cara membuat {POKEBLOCK}?$"
+	.string "Do you know how to make a {POKEBLOCK}?$"
 
 BerryBlender_Text_LetsBerryBlender:
-	.string "Kalau begitu, ayo mulai!\p"
-	.string "Ayo BERRY BLENDER!$"
+	.string "Let's get started, then!\p"
+	.string "Let's BERRY BLENDER!$"
 
 BerryBlender_Text_ExplainBerryBlending:
-	.string "Baik, kujelaskan sedikit dulu.\p"
-	.string "Oh, jangan khawatir, ini mudah.\p"
-	.string "Saat panah BLENDER sampai ke\n"
-	.string "penandamu, tekan saja Tombol A.\p"
-	.string "Hanya itu yang perlu kaulakukan.\n"
-	.string "Nanti kau paham betapa mudahnya.$"
+	.string "Okay, a little explanation, then.\p"
+	.string "Oh, don't worry, it's quite simple.\p"
+	.string "When the BLENDER's arrow comes to\n"
+	.string "your marker, just press the A Button.\p"
+	.string "That's all you have to do.\n"
+	.string "You'll see how easy it is when you try.$"
 
 BerryBlender_Text_DontHaveAnyBerries:
 	.string "Oh?\n"
-	.string "Kau tidak punya BERRIES?\p"
-	.string "Jika kau tidak punya BERRIES,\n"
-	.string "kau tidak bisa membuat {POKEBLOCK}.$"
+	.string "You don't have any BERRIES?\p"
+	.string "If you don't have any BERRIES,\n"
+	.string "you can't make any {POKEBLOCK}S.$"
 
 BerryBlender_Text_CanHaveOneOfMyBerries:
-	.string "Wah, itu tidak bisa dibiarkan, ya?\p"
-	.string "Kalau kau tidak keberatan sisa,\n"
-	.string "ambillah satu BERRY milikku.\p"
-	.string "Begitu kita bisa membuat {POKEBLOCK}\n"
-	.string "bersama dengan BERRY BLENDER.$"
+	.string "Well, that won't do at all now, will it?\p"
+	.string "If you don't mind leftovers, you can\n"
+	.string "have one of my BERRIES.\p"
+	.string "That way, we could make some {POKEBLOCK}S\n"
+	.string "together using the BERRY BLENDER.$"
 
 BerryBlender_Text_DontHaveAnyBerriesToSpare:
-	.string "Jika aku punya BERRIES tersisa,\n"
-	.string "dengan senang hati kuberikan padamu…\p"
-	.string "Tapi hari ini aku tidak punya sisa.\n"
-	.string "Kita lakukan lain kali saja.$"
+	.string "If I had some BERRIES left over,\n"
+	.string "I'd gladly give you one…\p"
+	.string "But, I don't have any to spare today.\n"
+	.string "We'll have to do this another time.$"
 
 BerryBlender_Text_PokeblockCaseIsFull:
-	.string "Tapi {POKEBLOCK} CASE-mu penuh.\p"
-	.string "Pakailah beberapa {POKEBLOCK} dulu\n"
-	.string "sebelum menemuiku lagi.$"
+	.string "But your {POKEBLOCK} CASE is full.\p"
+	.string "You should use some {POKEBLOCK}S before\n"
+	.string "you come see me again.$"
 
 BerryBlender_Text_DontHavePokeblockCase:
-	.string "Tapi kau tidak punya {POKEBLOCK} CASE.\p"
-	.string "Ambillah {POKEBLOCK} CASE, lalu\n"
-	.string "datang menemuiku.$"
+	.string "But you don't have a {POKEBLOCK} CASE.\p"
+	.string "You should get a {POKEBLOCK} CASE and then\n"
+	.string "come see me.$"
 
 BerryBlender_Text_LetsGetBlendingAlready:
-	.string "Ayo mulai memblender!$"
+	.string "Let's get blending already!$"
 
 BerryBlender_Text_WhatKindOfPokeblockWillIGet:
-	.string "{POKEBLOCK} seperti apa yang kudapat?\n"
-	.string "Ini seru sekali!$"
+	.string "I wonder what kind of {POKEBLOCK} I'll get?\n"
+	.string "This is so exciting!$"
 
 BerryBlender_Text_WantToBlendPokeblocksWithUs:
-	.string "Hai! Mau memblender beberapa\n"
-	.string "{POKEBLOCK} bersama kami?$"
+	.string "Hi, there! Did you want to blend some\n"
+	.string "{POKEBLOCK}S with us?$"
 
 BerryBlender_Text_Okay:
-	.string "Oke!$"
+	.string "Okay!$"
 
 BerryBlender_Text_ThatsTooBad:
-	.string "Sayang sekali…\p"
-	.string "Tapi kami selalu ada kapan pun\n"
-	.string "ingin memblender!$"
+	.string "That's too bad…\p"
+	.string "But we'll always be around whenever\n"
+	.string "you get the urge to blend!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks2:
-	.string "Tentu sudah tahu cara\n"
-	.string "memblender {POKEBLOCK}, kan?$"
+	.string "Of course, you do know how to\n"
+	.string "blend {POKEBLOCK}S, don't you?$"
 
 BerryBlender_Text_LetsBerryBlender2:
-	.string "Kalau begitu, ayo mulai!\p"
-	.string "Ayo BERRY BLENDER!$"
+	.string "Let's get started, then!\p"
+	.string "Let's BERRY BLENDER!$"
 
 BerryBlender_Text_ExplainBerryBlending2:
-	.string "Oke!\n"
-	.string "Biar kujelaskan!\p"
-	.string "Saat panah BLENDER yang berputar\n"
-	.string "mencapai penanda, tekan saja\l"
-	.string "Tombol A.\p"
-	.string "Hanya itu saja.\n"
-	.string "Mudah, kan?$"
+	.string "Okay!\n"
+	.string "Let me explain it to you!\p"
+	.string "When the spinning BLENDER's arrow\n"
+	.string "reaches your marker, just press\l"
+	.string "the A Button.\p"
+	.string "That's all it takes.\n"
+	.string "Pretty easy, don't you think?$"
 
 BerryBlender_Text_DontHaveAnyBerries2:
-	.string "Oh, tunggu sebentar…\n"
-	.string "Ternyata tak punya BERRIES.\p"
-	.string "Tak bisa membuat {POKEBLOCK} tanpa\n"
+	.string "Oh, but wait a second here…\n"
+	.string "You don't have any BERRIES.\p"
+	.string "You can't make any {POKEBLOCK}S without\n"
 	.string "BERRIES…\p"
-	.string "Kami selalu ada kapan pun sudah\n"
-	.string "punya BERRIES untuk diblender.$"
+	.string "We'll always be around whenever you\n"
+	.string "get hold of some BERRIES to blend.$"
 
 BerryBlender_Text_PokeblockCaseIsFull2:
-	.string "Oh, tunggu sebentar…\n"
-	.string "{POKEBLOCK} CASE-nya penuh.\p"
-	.string "Pakai beberapa {POKEBLOCK} dulu,\n"
-	.string "lalu kembalilah.$"
+	.string "Oh, but wait a second here…\n"
+	.string "Your {POKEBLOCK} CASE is full.\p"
+	.string "You should use some {POKEBLOCK}S and\n"
+	.string "then come back.$"
 
 BerryBlender_Text_DontHavePokeblockCase2:
-	.string "Oh, tunggu sebentar…\n"
-	.string "Ternyata tak punya {POKEBLOCK} CASE.\p"
-	.string "Ambil {POKEBLOCK} CASE dulu,\n"
-	.string "lalu kembalilah.$"
+	.string "Oh, but wait a second here…\n"
+	.string "You don't have a {POKEBLOCK} CASE.\p"
+	.string "You should get a {POKEBLOCK} CASE and\n"
+	.string "then come back.$"
 
 @ Unused
 BerryBlender_Text_MakePokeblocksWithOurGroup:
-	.string "Oh, halo! Kamu mau membuat\n"
-	.string "{POKEBLOCK} bersama kelompok kecil kami?$"
+	.string "Oh, hello! Did you want to make some\n"
+	.string "{POKEBLOCK}S with our little group?$"
 
 BerryBlender_Text_OhDear:
-	.string "Oh, astaga!$"
+	.string "Oh, dear!$"
 
 BerryBlender_Text_LeftUsInShock:
-	.string "Oh, astaga…\p"
-	.string "Kamu membuat kami terkejut!$"
+	.string "Oh, dear me…\p"
+	.string "You've left us in shock!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks3:
-	.string "Tentu kamu tahu cara membuat\n"
-	.string "{POKEBLOCK}, kan?$"
+	.string "Naturally, you know how to make\n"
+	.string "{POKEBLOCK}S, don't you?$"
 
 BerryBlender_Text_LetsBerryBlender3:
-	.string "Baiklah, Nak!\n"
-	.string "Ayo kita mulai!\p"
-	.string "Ayo BERRY BLENDER!$"
+	.string "Okay, dear!\n"
+	.string "Let's get started!\p"
+	.string "Let's BERRY BLENDER!$"
 
 BerryBlender_Text_ExplainBerryBlending3:
-	.string "Oh, astaga!\p"
-	.string "Kalau begitu, kujelaskan baik-baik.\p"
-	.string "Saat panah BLENDER berputar ke\n"
-	.string "penandamu, tekan Tombol A.\p"
-	.string "Hanya itu saja.\n"
-	.string "Mudah, kan?$"
+	.string "Oh, dear!\p"
+	.string "Then, I'll explain it to you nicely.\p"
+	.string "When the BLENDER's arrow spins to\n"
+	.string "your marker, press the A Button.\p"
+	.string "That's all it takes.\n"
+	.string "Isn't it simple?$"
 
 BerryBlender_Text_DontHaveAnyBerries3:
-	.string "Kamu nggak punya BERRIES,\n"
-	.string "kan?\p"
-	.string "Kalau kamu nggak punya BERRIES,\n"
-	.string "kamu nggak bisa membuat {POKEBLOCK}.\p"
-	.string "Kami selalu membuat {POKEBLOCK} di sini,\n"
-	.string "jadi ayo buat bersama saat kamu\l"
-	.string "dapat satu atau dua BERRY.$"
+	.string "You don't have any BERRIES,\n"
+	.string "do you?\p"
+	.string "If you don't have any BERRIES,\n"
+	.string "you can't make any {POKEBLOCK}S.\p"
+	.string "We'll always be making {POKEBLOCK}S here,\n"
+	.string "so let's make some together when\l"
+	.string "you get a BERRY or two.$"
 
 BerryBlender_Text_PokeblockCaseIsFull3:
-	.string "{POKEBLOCK} CASE-mu penuh,\n"
-	.string "sepertinya.\p"
-	.string "Kamu sebaiknya memakai {POKEBLOCK}\n"
-	.string "itu dulu, lalu kembali.$"
+	.string "Your {POKEBLOCK} CASE is full,\n"
+	.string "it looks like.\p"
+	.string "You should use some {POKEBLOCK}S up\n"
+	.string "and then come back.$"
 
 BerryBlender_Text_DontHavePokeblockCase3:
-	.string "Kamu belum dapat {POKEBLOCK} CASE\n"
-	.string "sepertinya.\p"
-	.string "Kamu harus dapat {POKEBLOCK} CASE dulu\n"
-	.string "sebelum kembali.$"
+	.string "You haven't gotten a {POKEBLOCK} CASE\n"
+	.string "yet, it looks like.\p"
+	.string "You need to get a {POKEBLOCK} CASE before\n"
+	.string "you come back.$"
 
 BerryBlender_Text_SetNewBlenderRecord:
-	.string "Oke! Hari ini aku akan membuat\n"
-	.string "rekor kecepatan BLENDER baru!$"
+	.string "Okay! Today's going to be the day that\n"
+	.string "I set a new BLENDER speed record!$"
 
 BerryBlender_Text_LookGoodAtBlendingJoinUs:
-	.string "Oh, astaga!\n"
-	.string "Kamu kelihatan pandai memblender.\l"
-	.string "Mau bergabung dengan kami?$"
+	.string "Oh, dear!\n"
+	.string "You look as if you're good at blending.\l"
+	.string "Would you like to join us?$"
 
 BerryBlender_Text_MakeDeliciousPokeblocks:
-	.string "Aku akan membuat {POKEBLOCK} lezat\n"
-	.string "dan membuat POKéMON-ku lebih imut.$"
+	.string "I'm going to make delicious {POKEBLOCK}S\n"
+	.string "and make my POKéMON cuter.$"
 
 BerryBlender_Text_SaveGameBeforeBerryBlenderLink:
-	.string "{POKEBLOCK} akan dibuat bersama teman\n"
-	.string "dari BERRIES di BERRY BLENDER.\p"
-	.string "Bolehkah menyimpan permainan sebelum\n"
-	.string "terhubung dengan temanmu?$"
+	.string "{POKEBLOCK}S will be made with your friends \n"
+	.string "from BERRIES in the BERRY BLENDER.\p"
+	.string "Is it okay to save the game before\n"
+	.string "linking with your friends?$"
 
 BerryBlender_Text_SearchingForFriends:
-	.string "Mencari temanmu…\n"
-	.string "… … Tombol B: Batal$"
+	.string "Searching for your friends…\n"
+	.string "… … B Button: Cancel$"
 
 BerryBlender_Text_Player1Arrived:
-	.string "{STR_VAR_1} tiba.$"
+	.string "{STR_VAR_1} arrived.$"
 
 BerryBlender_Text_Player1And2Arrived:
-	.string "{STR_VAR_1} dan {STR_VAR_2} tiba.$"
+	.string "{STR_VAR_1} and {STR_VAR_2} arrived.$"
 
 BerryBlender_Text_AllPlayersArrived:
-	.string "{STR_VAR_1}, {STR_VAR_2}, dan\n"
-	.string "{STR_VAR_3} tiba.$"
+	.string "{STR_VAR_1}, {STR_VAR_2}, and\n"
+	.string "{STR_VAR_3} arrived.$"
 
 BerryBlender_Text_NoBerriesLink:
-	.string "Kamu tak punya BERRIES.\n"
-	.string "BERRY BLENDER tak bisa dipakai.$"
+	.string "You have no BERRIES.\n"
+	.string "The BERRY BLENDER can't be used.$"
 
 BerryBlender_Text_PokeblockCaseIsFullLink:
-	.string "{POKEBLOCK} CASE-mu penuh.\n"
-	.string "BERRY BLENDER tak bisa dipakai.$"
+	.string "Your {POKEBLOCK} CASE is full.\n"
+	.string "The BERRY BLENDER can't be used.$"
 
 BerryBlender_Text_DontHavePokeblockCaseLink:
-	.string "Kamu tak punya {POKEBLOCK} CASE.\n"
-	.string "BERRY BLENDER tak bisa dipakai.$"
+	.string "You don't have a {POKEBLOCK} CASE.\n"
+	.string "The BERRY BLENDER can't be used.$"
 
 BerryBlender_Text_LoveMakingPokeblocks:
-	.string "Aku suka membuat {POKEBLOCK}.\p"
-	.string "Aku selalu membawa beberapa BERRIES.$"
+	.string "I love making {POKEBLOCK}S.\p"
+	.string "I always have some BERRIES with me.$"
 
 BerryBlender_Text_MakePokeblocksUsingBerryBlender:
-	.string "Kalau kau mau, kita bisa membuat\n"
-	.string "{POKEBLOCK} bersama memakai\l"
+	.string "If you'd like, we could make some\n"
+	.string "{POKEBLOCK}S together using the\l"
 	.string "BERRY BLENDER.$"
 
 BerryBlender_Text_DontHaveAnyBerriesHaveOne:
 	.string "Oh?\n"
-	.string "Kau tidak punya BERRIES?\p"
-	.string "Wah, itu tidak bisa dibiarkan, ya?\p"
-	.string "Kalau kau tidak keberatan sisa,\n"
-	.string "ambillah satu BERRY milikku.$"
+	.string "You don't have any BERRIES?\p"
+	.string "Well, that won't do at all now, will it?\p"
+	.string "If you don't mind leftovers, you can\n"
+	.string "have one of my BERRIES.$"
 
 BerryBlender_Text_UseItToMakePokeblocksTogether:
-	.string "Kita pakai untuk membuat {POKEBLOCK}\n"
-	.string "bersama dengan BERRY BLENDER.$"
+	.string "We'll use it to make {POKEBLOCK}S together\n"
+	.string "using the BERRY BLENDER.$"
 
 BerryBlender_Text_DontHaveAnyBerriesNoneToSpare:
 	.string "Oh?\n"
-	.string "Kau tidak punya BERRIES?\p"
-	.string "Jika aku punya sisa, dengan senang\n"
-	.string "hati akan kuberikan padamu…\p"
-	.string "Tapi hari ini aku tidak punya sisa.\n"
-	.string "Maaf, ya.$"
+	.string "You don't have any BERRIES?\p"
+	.string "If I had some left over, I'd gladly\n"
+	.string "give you one…\p"
+	.string "But, I don't have any to spare today.\n"
+	.string "Sorry about that.$"
 
 BerryBlender_EventScript_BerryBlender1::
 	lockall

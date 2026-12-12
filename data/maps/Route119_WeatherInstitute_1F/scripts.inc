@@ -69,65 +69,65 @@ Route119_WeatherInstitute_1F_EventScript_Grunt4::
 	end
 
 Route119_WeatherInstitute_1F_Text_Grunt1Intro:
-	.string "BOSS kami tertarik pada\n"
-	.string "riset yang mereka lakukan di sini,\l"
-	.string "jadi kami dikirim ke sini.\p"
-	.string "Kau berhenti ikut campur!$"
+	.string "The BOSS got interested in\n"
+	.string "the research they have going here,\l"
+	.string "so he sent us out.\p"
+	.string "You quit meddling!$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1Defeat:
-	.string "Sialan…\n"
-	.string "Dikalahkan anak kecil…$"
+	.string "Blast it…\n"
+	.string "Blasted by a kid…$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1PostBattle:
-	.string "BOSS kami tahu segalanya.\p"
-	.string "Tapi aku cuma kroco. Mana aku tahu\n"
-	.string "apa yang dia pikirkan?$"
+	.string "Our BOSS knows everything.\p"
+	.string "But I'm just a GRUNT. What would I know\n"
+	.string "about what he's thinking?$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Intro:
-	.string "Hah?\n"
-	.string "Kenapa ada anak kecil di sini?$"
+	.string "Huh?\n"
+	.string "What's a kid doing here?$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Defeat:
-	.string "Hah?\n"
-	.string "Aku kalah?!$"
+	.string "Huh?\n"
+	.string "I lost?!$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4PostBattle:
-	.string "Oh, tidak…\n"
-	.string "Aku akan dimarahi habis-habisan\nkarena kalah dari anak kecil…\p"
-	.string "Aku tidur saja di tempat tidur…$"
+	.string "Oh, no…\n"
+	.string "I'll catch an earful for losing to a kid…\p"
+	.string "I should just take a nap in the bed…$"
 
 Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs:
-	.string "Saat aku tidur, semua orang pergi\n"
-	.string "ke lantai atas!$"
+	.string "While I was sleeping, everyone went\n"
+	.string "upstairs!$"
 
 Route119_WeatherInstitute_1F_Text_WowYoureStrong:
-	.string "Wah, kamu kuat sekali!\p"
-	.string "Aku ingin jadi TRAINER POKéMON\n"
-	.string "seperti kamu!$"
+	.string "Wow, you're really strong!\p"
+	.string "I wish I could be a POKéMON TRAINER\n"
+	.string "like you!$"
 
 Route119_WeatherInstitute_1F_Text_ProfStudyingRain:
-	.string "PROFESSOR suka hujan.\n"
-	.string "Itu fakta.\p"
-	.string "Tapi kalau hujan terus, orang-orang\n"
-	.string "akan kesulitan. Itu fakta lain.\p"
-	.string "Karena itu, PROFESSOR meneliti\n"
-	.string "apakah hujan bisa dimanfaatkan.$"
+	.string "The PROFESSOR loves rain.\n"
+	.string "That's a fact.\p"
+	.string "But if it keeps raining, people will be in\n"
+	.string "trouble. That's another fact.\p"
+	.string "And thus, the PROFESSOR is studying\n"
+	.string "if the rain can be put to good use.$"
 
 Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather:
-	.string "Di lantai 2 INSTITUTE, kami\n"
-	.string "mempelajari pola cuaca di wilayah\l"
-	.string "HOENN.\p"
-	.string "Belakangan kami melihat kasus\n"
-	.string "kekeringan dan hujan lebat sesaat\l"
-	.string "di tempat-tempat tertentu…$"
+	.string "On the 2nd floor of the INSTITUTE,\n"
+	.string "we study the weather patterns over\l"
+	.string "the HOENN region.\p"
+	.string "We've been noticing temporary and\n"
+	.string "isolated cases of droughts and\l"
+	.string "heavy rain lately…$"
 
 Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo:
-	.string "Halo!\n"
-	.string "Kami terselamatkan berkat kau!\p"
-	.string "Yang tidak aku mengerti, apa yang\n"
-	.string "sebenarnya dilakukan para AQUA.$"
+	.string "Hello!\n"
+	.string "We've been saved by your actions!\p"
+	.string "What I don't understand is what on\n"
+	.string "earth the AQUAS were up to.$"
 
 Route119_WeatherInstitute_1F_Text_TakeRestInBed:
-	.string "Ada tempat tidur…\n"
-	.string "Ayo istirahat.$"
+	.string "There's a bed…\n"
+	.string "Let's take a rest.$"
 

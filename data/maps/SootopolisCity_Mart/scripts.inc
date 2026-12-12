@@ -53,23 +53,23 @@ SootopolisCity_Mart_EventScript_GentlemanNoLegendaries::
 	end
 
 SootopolisCity_Mart_Text_PPUpIsGreat:
-	.string "PP UP itu hebat!\p"
-	.string "Ia menaikkan POWER POINTS, PP,\n"
-	.string "dari jurus POKéMON.$"
+	.string "PP UP is great!\p"
+	.string "It raises the POWER POINTS, the PP,\n"
+	.string "of a POKéMON move.$"
 
 SootopolisCity_Mart_Text_TooScaryOutside:
-	.string "Apa…\n"
-	.string "Apa yang terjadi?\p"
-	.string "Aku ingin tahu sekali, tapi terlalu\n"
-	.string "menakutkan untuk keluar.$"
+	.string "What…\n"
+	.string "What is happening?\p"
+	.string "I really want to know, but it's too\n"
+	.string "scary to go outside.$"
 
 SootopolisCity_Mart_Text_FullRestoreItemOfDreams:
-	.string "Tahu FULL RESTORE?\p"
-	.string "Pemulihan HP penuh!\n"
-	.string "Menghilangkan semua masalah status!\p"
-	.string "Sungguh item impian!$"
+	.string "Do you know FULL RESTORE?\p"
+	.string "Full restoration of HP!\n"
+	.string "Eradication of all status problems!\p"
+	.string "It's truly an item of your dreams!$"
 
 SootopolisCity_Mart_Text_DidSomethingAwaken:
-	.string "Cuaca ini…\n"
-	.string "Apa sesuatu terbangun?$"
+	.string "This weather…\n"
+	.string "Did something awaken?$"
 

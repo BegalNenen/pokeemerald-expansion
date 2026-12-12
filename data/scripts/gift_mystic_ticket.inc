@@ -36,23 +36,23 @@ MysticTicket_Obtained:
 	end
 
 sText_MysticTicketForYou:
-	.string "Terima kasih telah memakai Sistem\n"
-	.string "MYSTERY GIFT.\p"
-	.string "Anda pasti {PLAYER}.\n"
-	.string "Ada tiket untuk Anda di sini.$"
+	.string "Thank you for using the MYSTERY\n"
+	.string "GIFT System.\p"
+	.string "You must be {PLAYER}.\n"
+	.string "There is a ticket here for you.$"
 
 sText_MysticTicketUseAtPort:
-	.string "Tampaknya tiket ini untuk dipakai\n"
-	.string "di pelabuhan LILYCOVE CITY.\p"
-	.string "Mengapa tidak Anda coba dan lihat\n"
-	.string "untuk apa tiket ini?$"
+	.string "It appears to be for use at the\n"
+	.string "LILYCOVE CITY port.\p"
+	.string "Why not give it a try and see what\n"
+	.string "it is about?$"
 
 sText_MysticTicketThankYou:
-	.string "Terima kasih telah memakai Sistem\n"
-	.string "MYSTERY GIFT.$"
+	.string "Thank you for using the MYSTERY\n"
+	.string "GIFT System.$"
 
 sText_MysticTicketBagFull:
-	.string "Oh, maafkan saya, {PLAYER}.\n"
-	.string "POCKET KEY ITEMS TAS Anda penuh.\p"
-	.string "Silakan simpan sesuatu di PC Anda,\n"
-	.string "lalu kembalilah untuk ini.$"
+	.string "Oh, I'm sorry, {PLAYER}.\n"
+	.string "Your BAG's KEY ITEMS POCKET is full.\p"
+	.string "Please store something on your PC,\n"
+	.string "then come back for this.$"

@@ -1,43 +1,43 @@
 Questionnaire_Text_FillOut::
-	.string "Ada kuesioner.\n"
-	.string "Mau mengisinya?$"
+	.string "There is a questionnaire.\n"
+	.string "Would you like to fill it out?$"
 
 Questionnaire_Text_ThankYou::
-	.string "Terima kasih sudah meluangkan waktu\n"
-	.string "untuk mengisi kuesioner kami.\p"
-	.string "Masukan itu akan dipakai sebagai\n"
-	.string "referensi di masa depan.$"
+	.string "Thank you for taking the time to\n"
+	.string "fill out our questionnaire.\p"
+	.string "Your feedback will be used for\n"
+	.string "future reference.$"
 
 Questionnaire_Text_YouKnowThoseWordsGift::
-	.string "Oh, halo!\n"
-	.string "Kau tahu kata-kata itu?\p"
-	.string "Artinya kau pasti tahu tentang\n"
-	.string "MYSTERY GIFT.\p"
-	.string "Mulai sekarang, kau akan\n"
-	.string "menerima MYSTERY GIFT!$"
+	.string "Oh, hello!\n"
+	.string "You know those words?\p"
+	.string "That means you must know about\n"
+	.string "the MYSTERY GIFT.\p"
+	.string "From now on, you should be\n"
+	.string "receiving MYSTERY GIFTS!$"
 
 Questionnaire_Text_YouCanAccessMysteryGift::
-	.string "Setelah kau menyimpan permainan,\n"
-	.string "kau bisa mengakses MYSTERY GIFT.$"
+	.string "Once you save your game, you can\n"
+	.string "access the MYSTERY GIFT.$"
 
 Questionnaire_Text_YouKnowThoseWordsEvent::
-	.string "Oh, halo!\n"
-	.string "Kau tahu kata-kata itu?\p"
-	.string "Artinya kau pasti tahu tentang\n"
-	.string "MYSTERY EVENT.$"
+	.string "Oh, hello!\n"
+	.string "You know those words?\p"
+	.string "That means you must know about\n"
+	.string "the MYSTERY EVENT.$"
 
 Questionnaire_Text_YouCanAccessMysteryEvent::
-	.string "Setelah kau menyimpan permainan,\n"
-	.string "kau bisa mengakses MYSTERY EVENT.$"
+	.string "Once you save your game, you can\n"
+	.string "access the MYSTERY EVENT.$"
 
 MysteryGift_Text_TheresATicketForYou::
-	.string "Terima kasih sudah memakai Sistem\n"
-	.string "MYSTERY EVENT.\p"
-	.string "Kau pasti {PLAYER}.\n"
-	.string "Ada tiket untukmu di sini.$"
+	.string "Thank you for using the MYSTERY\n"
+	.string "EVENT System.\p"
+	.string "You must be {PLAYER}.\n"
+	.string "There is a ticket here for you.$"
 
 MysteryGift_Text_TryUsingItAtLilycovePort::
-	.string "Tampaknya untuk dipakai di\n"
-	.string "pelabuhan LILYCOVE CITY.\p"
-	.string "Bagaimana kalau kau mencobanya dan\n"
-	.string "melihat isinya?$"
+	.string "It appears to be for use at\n"
+	.string "the LILYCOVE CITY port.\p"
+	.string "Why not give it a try and see what\n"
+	.string "it is about?$"

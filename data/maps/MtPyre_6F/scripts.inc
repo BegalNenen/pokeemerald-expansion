@@ -28,42 +28,42 @@ MtPyre_6F_EventScript_Cedric::
 	end
 
 MtPyre_6F_Text_ValerieIntro:
-	.string "Saat aku di sini…\n"
-	.string "Kekuatan aneh mengalir ke dalamku…$"
+	.string "When I'm here…\n"
+	.string "A curious power flows into me…$"
 
 MtPyre_6F_Text_ValerieDefeat:
-	.string "Kekuatannya memudar…$"
+	.string "The power is ebbing away…$"
 
 MtPyre_6F_Text_ValeriePostBattle:
-	.string "Mungkin kekuatan itu dari arwah\n"
-	.string "POKéMON yang tidur gelisah di sini…$"
+	.string "Perhaps the power is from the spirits\n"
+	.string "of POKéMON in fitful sleep here…$"
 
 MtPyre_6F_Text_ValerieRegister:
-	.string "Fufufu… Aku kalah, tapi…\n"
-	.string "Aku punya kemampuan kecil ini…\p"
-	.string "Tanpa menyentuh\n"
-	.string "POKéNAV-mu… Hiyah!$"
+	.string "Fufufu… I lost the match, but…\n"
+	.string "I have this little ability…\p"
+	.string "Without ever laying my hands on\n"
+	.string "your POKéNAV… Hiyah!$"
 
 MtPyre_6F_Text_ValerieRematchIntro:
-	.string "Di belakangmu…\n"
-	.string "Apa itu…$"
+	.string "Behind you…\n"
+	.string "What is it…$"
 
 MtPyre_6F_Text_ValerieRematchDefeat:
-	.string "Sesuatu memudar…$"
+	.string "Something faded away…$"
 
 MtPyre_6F_Text_ValeriePostRematch:
-	.string "POKéMON yang beristirahat di sini…\n"
-	.string "Kadang mereka bermain…$"
+	.string "The POKéMON at rest here…\n"
+	.string "Sometimes, they play…$"
 
 MtPyre_6F_Text_CedricIntro:
-	.string "Kau tersesat?\n"
-	.string "Jangan takut, aku di sini!$"
+	.string "Have you lost your bearings?\n"
+	.string "Have no fear for I am here!$"
 
 MtPyre_6F_Text_CedricDefeat:
-	.string "Bukannya kau tersesat?$"
+	.string "Weren't you lost?$"
 
 MtPyre_6F_Text_CedricPostBattle:
-	.string "Aku merasa TRAINER yang tersesat\n"
-	.string "akan panik dan mudah dikalahkan.\p"
-	.string "Itu curang dan takkan kuulang lagi…$"
+	.string "I had this feeling that a lost TRAINER\n"
+	.string "would be panicked and easy to beat.\p"
+	.string "It's dirty and I won't try it again…$"
 

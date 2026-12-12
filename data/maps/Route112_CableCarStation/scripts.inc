@@ -84,12 +84,12 @@ Route112_CableCarStation_Movement_ExitCableCar:
 	step_end
 
 Route112_CableCarStation_Text_CableCarReadyGetOn:
-	.string "CABLE CAR siap berangkat naik.\n"
-	.string "Apakah kau ingin naik?$"
+	.string "The CABLE CAR is ready to go up.\n"
+	.string "Would you like to be on it?$"
 
 Route112_CableCarStation_Text_StepThisWay:
-	.string "Silakan lewat sini.$"
+	.string "Please step this way.$"
 
 Route112_CableCarStation_Text_RideAnotherTime:
-	.string "Silakan naik bersama kami lain kali.$"
+	.string "Please ride with us another time.$"
 

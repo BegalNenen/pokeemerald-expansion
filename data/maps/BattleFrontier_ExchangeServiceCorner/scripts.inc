@@ -345,175 +345,175 @@ BattleFrontier_ExchangeServiceCorner_EventScript_Girl::
 	end
 
 BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
-	.string "Halo, ini EXCHANGE SERVICE\n"
+	.string "Hello, this is the EXCHANGE SERVICE\n"
 	.string "CORNER.\p"
-	.string "Kami menukar Poin Battle\n"
-	.string "Anda dengan hadiah menarik.\p"
-	.string "Silakan pilih hadiah dari daftar.$"
+	.string "We exchange the Battle Points you\n"
+	.string "have collected for lovely prizes.\p"
+	.string "Please choose a prize from this list.$"
 
 @ Unused
 BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize:
-	.string "Silakan pilih hadiah dari daftar.$"
+	.string "Please choose a prize from this list.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase:
-	.string "Anda memilih {STR_VAR_1}.\n"
-	.string "Benar begitu?$"
+	.string "You've chosen the {STR_VAR_1}.\n"
+	.string "Is that correct?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC:
-	.string "Terima kasih!\n"
-	.string "Kami kirim ke PC Anda di rumah.$"
+	.string "Thank you!\n"
+	.string "We'll send it to your PC at home.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize:
-	.string "Ini hadiah Anda!$"
+	.string "Here is your prize!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
-	.string "Maaf sekali…\n"
-	.string "Poin Battle Anda tidak cukup…$"
+	.string "I'm so sorry…\n"
+	.string "You don't have enough Battle Points…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_PCIsFull:
-	.string "Maaf sekali…\n"
-	.string "PC Anda tampaknya penuh…$"
+	.string "I'm so sorry…\n"
+	.string "Your PC appears to be full…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
-	.string "Maaf sekali…\n"
-	.string "Anda tidak punya ruang untuk itu…$"
+	.string "I'm so sorry…\n"
+	.string "You don't have space to hold it…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
-	.string "Terima kasih banyak.\p"
-	.string "Silakan datang lagi saat Poin\n"
-	.string "Battle Anda terkumpul.$"
+	.string "Thank you very much.\p"
+	.string "Please visit us when you have\n"
+	.string "saved up Battle Points.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
-	.string "Oh, bagus-bagus!\n"
-	.string "Aku ingin punya!\l"
-	.string "Bantal lucu!\l"
-	.string "DOLL boneka besar!\l"
-	.string "DOLL boneka kecil!\l"
-	.string "Aku ingin semuanya!$"
+	.string "Oh, they're so nice!\n"
+	.string "I wish I had them!\l"
+	.string "Cute cushions!\l"
+	.string "Big plush DOLLS!\l"
+	.string "Little plush DOLLS!\l"
+	.string "I wish I had them all!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
-	.string "Serahkan pada Ibu!\p"
-	.string "Apa pun yang kamu mau, akan Ibu\n"
-	.string "dapatkan untukmu, sayang!$"
+	.string "Leave it to your mommy!\p"
+	.string "If it's anything you want, I'll go\n"
+	.string "through anything to get it, honey!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
-	.string "Kalau dapat item di sini,\n"
-	.string "POKéMON-ku akan makin kuat.\p"
-	.string "Pasti begitu!\n"
-	.string "Tidak diragukan lagi!$"
+	.string "If I can get hold of the items here,\n"
+	.string "my POKéMON will get tougher.\p"
+	.string "You bet they will!\n"
+	.string "No question about it!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
 	.string "Hah?\n"
-	.string "Kenapa kamu menatap begitu?\p"
-	.string "Aku nggak suka kamu menatap\n"
-	.string "bonekaku seperti itu.\p"
-	.string "Kalau mau, ambil sendiri!\n"
-	.string "Benar kan, SMOOCHUM?$"
+	.string "What are you gawking at?\p"
+	.string "I don't like you staring at my plush\n"
+	.string "doll like that.\p"
+	.string "If you want it, go get one yourself!\n"
+	.string "Isn't that right, SMOOCHUM?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
-	.string "Sudah tahu?\p"
-	.string "Kalau rekor di fasilitas BATTLE\n"
-	.string "mana pun diperpanjang, Poin Battle\l"
-	.string "yang diberikan makin banyak.$"
+	.string "Did you know?\p"
+	.string "If you stretch your record at any of\n"
+	.string "the BATTLE facilities, they start\l"
+	.string "giving you more and more Battle Points.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc::
-	.string "Poster besar bergambar SMOOCHUM.$"
+	.string "A large poster with a SMOOCHUM print.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
-	.string "Bantal SMOOCHUM.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A SMOOCHUM cushion.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
-	.string "DOLL SMOOCHUM.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A SMOOCHUM DOLL.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
-	.string "DOLL TOGEPI.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A TOGEPI DOLL.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
-	.string "DOLL MEOWTH.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A MEOWTH DOLL.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
-	.string "DOLL CLEFAIRY.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A CLEFAIRY DOLL.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
-	.string "DOLL DITTO.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A DITTO DOLL.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
-	.string "DOLL CYNDAQUIL.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A CYNDAQUIL DOLL.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
-	.string "DOLL CHIKORITA.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A CHIKORITA DOLL.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
-	.string "DOLL TOTODILE.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A TOTODILE DOLL.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
-	.string "DOLL besar.\n"
-	.string "Letakkan di alas atau meja.$"
+	.string "A large DOLL.\n"
+	.string "Place it on a mat or a desk.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "Menaikkan stat ATTACK satu\n"
+	.string "Raises the stat ATTACK of one\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "Menaikkan stat SP. ATK satu\n"
+	.string "Raises the stat SP. ATK of one\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
-	.string "Menaikkan stat DEFENSE satu\n"
+	.string "Raises the stat DEFENSE of one\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
-	.string "Menaikkan stat SP. DEF satu\n"
+	.string "Raises the stat SP. DEF of one\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "Menaikkan stat SPEED satu\n"
+	.string "Raises the stat SPEED of one\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "Menaikkan HP satu POKéMON.$"
+	.string "Raises the HP of one POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "Item pegangan yang perlahan\n"
-	.string "memulihkan HP saat bertarung.$"
+	.string "A hold item that gradually restores\n"
+	.string "HP in battle.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::
-	.string "Item pegangan yang memulihkan\n"
-	.string "stat yang turun.$"
+	.string "A hold item that restores any\n"
+	.string "lowered stat.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
-	.string "Item pegangan yang kadang memberi\n"
-	.string "kesempatan menyerang duluan.$"
+	.string "A hold item that occasionally allows\n"
+	.string "the first strike.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "Item pegangan yang menyadarkan\n"
-	.string "POKéMON dari jatuh cinta.$"
+	.string "A hold item that snaps POKéMON out\n"
+	.string "of infatuation.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
-	.string "Item pegangan yang menatap tajam\n"
-	.string "untuk menurunkan accuracy.$"
+	.string "A hold item that casts a glare to\n"
+	.string "reduce accuracy.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
-	.string "Menaikkan kekuatan jurus, tapi\n"
-	.string "hanya jurus itu yang boleh.$"
+	.string "Raises a move's power, but permits\n"
+	.string "only that move.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc::
-	.string "Item pegangan yang bisa membuat\n"
-	.string "lawan tersentak saat kena pukul.$"
+	.string "A hold item that may cause flinching\n"
+	.string "when the foe is hit.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
-	.string "Item pegangan yang kadang\n"
-	.string "mencegah pingsan.$"
+	.string "A hold item that occasionally\n"
+	.string "prevents fainting.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
-	.string "Item pegangan yang menaikkan\n"
-	.string "rasio serangan kritis.$"
+	.string "A hold item that raises the\n"
+	.string "critical-hit rate.$"

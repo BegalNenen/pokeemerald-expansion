@@ -20,15 +20,15 @@ SootopolisCity_House2_EventScript_DontKnowAboutOrbs::
 
 SootopolisCity_House2_Text_DidYouKnowAboutMtPyreOrbs:
 	.string "MT. PYRE…\p"
-	.string "Di puncaknya ada dua orb yang\n"
-	.string "berdampingan. Sudah tahu?$"
+	.string "At its peak are two orbs placed side\n"
+	.string "by side. Did you know?$"
 
 SootopolisCity_House2_Text_YesTwoOrbsSideBySide:
-	.string "Ya, dua orb berdampingan…\p"
-	.string "Melihat keduanya bersama…\n"
-	.string "Rasanya menenangkan…$"
+	.string "Yes, two orbs side by side…\p"
+	.string "The sight of them together…\n"
+	.string "It is somehow soothing…$"
 
 SootopolisCity_House2_Text_OughtToVisitAndSee:
-	.string "Begitu ya?\n"
-	.string "Mungkin sebaiknya berkunjung dan\nmelihatnya…$"
+	.string "Is that so?\n"
+	.string "Perhaps you ought to visit and see…$"
 

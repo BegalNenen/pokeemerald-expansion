@@ -918,435 +918,435 @@ SlateportCity_EventScript_BerryCrushRankingsSign::
 	end
 
 SlateportCity_Text_EnergyGuruSellWhatYouNeed:
-	.string "Aku ENERGY GURU! Akan kubantu\n"
-	.string "menjual yang kau butuhkan!$"
+	.string "I'm the ENERGY GURU! I'll go for it and\n"
+	.string "sell you what you need!$"
 
 SlateportCity_Text_OhYourPokemon:
 	.string "Oh?\n"
-	.string "{STR_VAR_1}-mu…$"
+	.string "Your {STR_VAR_1}…$"
 
 SlateportCity_Text_PleaseGiveItThisEffortRibbon:
-	.string "Berusaha luar biasa!\p"
-	.string "Sebagai hadiahnya, berikan ini\n"
+	.string "Went for it stupendously!\p"
+	.string "As its reward, please give it this\n"
 	.string "EFFORT RIBBON.$"
 
 SlateportCity_Text_ReceivedEffortRibbon:
-	.string "{PLAYER} menerima EFFORT RIBBON.$"
+	.string "{PLAYER} received the EFFORT RIBBON.$"
 
 SlateportCity_Text_PutEffortRibbonOnMon:
-	.string "{PLAYER} memasangkan EFFORT RIBBON\n"
-	.string "pada {STR_VAR_1}.$"
+	.string "{PLAYER} put the EFFORT RIBBON\n"
+	.string "on {STR_VAR_1}.$"
 
 SlateportCity_Text_GoForItLittleHarder:
-	.string "Kau harus berusaha lebih keras.\p"
-	.string "Nanti kuberi POKéMON-mu\n"
-	.string "sesuatu yang bagus.$"
+	.string "You have to go for it a little harder.\p"
+	.string "If you do, I'll give your POKéMON\n"
+	.string "something nice.$"
 
 SlateportCity_Text_EffortRibbonLooksGoodOnIt:
-	.string "Oh! {STR_VAR_1}-mu, EFFORT\n"
-	.string "RIBBON itu cocok untuknya!$"
+	.string "Oh! Your {STR_VAR_1}, that EFFORT\n"
+	.string "RIBBON looks good on it!$"
 
 SlateportCity_Text_WonderIfLighthouseStartlesPokemon:
-	.string "Cahaya mercusuar mencapai\n"
-	.string "puluhan mil jauhnya.\p"
-	.string "Entah cahaya itu mengejutkan\n"
-	.string "POKéMON di laut.$"
+	.string "The light of the lighthouse reaches\n"
+	.string "dozens of miles away.\p"
+	.string "I wonder if it doesn't startle POKéMON\n"
+	.string "in the sea.$"
 
 SlateportCity_Text_SeaweedFullOfLife:
-	.string "Wah, lihat ini!\p"
-	.string "Rumput laut di sekitar sini\n"
-	.string "segar dan penuh kehidupan.\p"
-	.string "Bahkan kelihatannya bisa bangkit\n"
-	.string "dan menyerang!$"
+	.string "Ooh, look at this!\p"
+	.string "The seaweed you can get around these\n"
+	.string "parts is fresh and full of life.\p"
+	.string "Why, it looks like it can even rear up\n"
+	.string "and attack!$"
 
 SlateportCity_Text_HowTownIsBornAndGrows:
-	.string "Di tempat airnya bersih, hasil\n"
-	.string "panen melimpah berkumpul.\p"
-	.string "Dan di tempat orang berkumpul,\n"
-	.string "pasar segera terbentuk.\p"
-	.string "Begitulah kota lahir dan tumbuh.$"
+	.string "Where the water is clean, the fruits\n"
+	.string "of bountiful harvest gather.\p"
+	.string "And where people gather, a market\n"
+	.string "soon starts.\p"
+	.string "That is how a town is born and grows.$"
 
 SlateportCity_Text_SlateportWonderfulPlace:
-	.string "Belanja sambil menghirup\n"
-	.string "aroma lautan…\p"
-	.string "SLATEPORT tempat yang indah!$"
+	.string "Shopping where you can breathe the\n"
+	.string "scent of the ocean…\p"
+	.string "SLATEPORT is such a wonderful place!$"
 
 SlateportCity_Text_BuyBricksSoDecorWontGetDirty:
-	.string "Kalau DOLLS atau CUSHIONS ditaruh\n"
-	.string "di lantai, nanti kotor.\p"
-	.string "Aku mau beli BRICKS supaya\n"
-	.string "DOLLS dan CUSHIONS-ku nggak kotor\l"
-	.string "saat kutinggal di luar.$"
+	.string "If you put DOLLS or CUSHIONS on\n"
+	.string "the floor, they'll get dirty.\p"
+	.string "I'm going to buy some BRICKS so my\n"
+	.string "DOLLS and CUSHIONS won't get dirty\l"
+	.string "when I leave them out.$"
 
 SlateportCity_Text_GoingToCompeteInBattleTent:
-	.string "Wroooar! Aku juga mau ikut\n"
-	.string "bertanding di BATTLE TENT!\p"
-	.string "Tapi sebelumnya, aku harus\n"
-	.string "menangkap POKéMON dulu!$"
+	.string "Wroooar! I'm going to compete in\n"
+	.string "the BATTLE TENT, too!\p"
+	.string "But before that, I need to catch\n"
+	.string "some POKéMON!$"
 
 SlateportCity_Text_BushedHikingFromMauville:
-	.string "Huh… Aku capek sekali…\p"
-	.string "Aku jalan kaki dari MAUVILLE CITY.\n"
-	.string "Tapi kota ini besar sekali.\p"
-	.string "Seandainya tahu, aku naik BIKE\n"
-	.string "saja ke sini.$"
+	.string "Whew… I'm just bushed…\p"
+	.string "I hiked over from MAUVILLE CITY.\n"
+	.string "But, boy, this city's huge.\p"
+	.string "If I'd known this, I would've ridden\n"
+	.string "my BIKE here.$"
 
 SlateportCity_Text_EveryoneCallsHimCaptStern:
-	.string "STERN, yang membangun MUSEUM,\n"
-	.string "juga pemimpin tim penjelajah\l"
-	.string "bawah laut.\p"
-	.string "Jadi semua memanggilnya CAPT. STERN.$"
+	.string "STERN, the fellow who built the\n"
+	.string "MUSEUM, also happens to be the leader\l"
+	.string "of an undersea exploration team.\p"
+	.string "So, everyone calls him CAPT. STERN.$"
 
 SlateportCity_Text_WhatsLongLineOverThere:
-	.string "Apa itu di sana?\n"
-	.string "Antrean panjang itu…$"
+	.string "What is that over there?\n"
+	.string "That long line…$"
 
 SlateportCity_Text_VisitedMuseumOften:
-	.string "Waktu kecil, aku sering\n"
-	.string "mengunjungi MUSEUM.\p"
-	.string "Dulu aku bermimpi soal misteri\n"
-	.string "laut setelah melihat pamerannya.$"
+	.string "When I was a child, I visited\n"
+	.string "the MUSEUM often.\p"
+	.string "I used to dream about the mysteries of\n"
+	.string "the sea after seeing the exhibits.$"
 
 SlateportCity_Text_QuitPushing:
-	.string "Hei, jangan dorong-dorong!\n"
-	.string "Ini antrean, kau tidak lihat?$"
+	.string "Hey, there! Quit pushing!\n"
+	.string "This is the line, can't you see?$"
 
 SlateportCity_Text_AquaHasPolicy:
-	.string "TEAM AQUA punya kebijakan\n"
-	.string "berkumpul dan berpencar di\l"
-	.string "lokasi operasi.$"
+	.string "TEAM AQUA has a policy of\n"
+	.string "assembling and dispersing at\l"
+	.string "the operation site.$"
 
 SlateportCity_Text_BossIsBrilliant:
-	.string "BOSS kami hebat.\p"
-	.string "Apa yang dia inginkan dari\n"
-	.string "MUSEUM sekarang?$"
+	.string "Our BOSS is brilliant.\p"
+	.string "What would he want to do with\n"
+	.string "a MUSEUM now?$"
 
 SlateportCity_Text_WhatsNewSchemeIWonder:
-	.string "Kira-kira rencana barunya apa?\p"
-	.string "BOSS kami seram kalau marah, jadi\n"
-	.string "aku tidak boleh mengacaukannya…$"
+	.string "What's the new scheme, I wonder?\p"
+	.string "Our BOSS is scary when he's mad, so\n"
+	.string "I'd better not screw things up…$"
 
 SlateportCity_Text_ShouldTakeItAll:
-	.string "Kalau ada yang kami butuhkan di\n"
-	.string "MUSEUM, ambil semuanya saja!$"
+	.string "If there's something we need in\n"
+	.string "the MUSEUM, we should take it all!$"
 
 SlateportCity_Text_DontButtIn:
-	.string "Hei, kau di sana!\n"
-	.string "Jangan menyerobot!$"
+	.string "Hey, you there!\n"
+	.string "Don't butt in!$"
 
 SlateportCity_Text_RemindsMeOfLongLineForGames:
-	.string "Antrean panjang, ya?\p"
-	.string "Jadi ingat saat aku antre membeli\n"
-	.string "game yang laris manis…$"
+	.string "A long line, huh?\p"
+	.string "It reminds me of the times I lined up to\n"
+	.string "buy smash-hit games…$"
 
 SlateportCity_Text_WhyAreWeLiningUp:
-	.string "Kenapa kita antre dan membayar?\n"
-	.string "Kita masuk saja langsung!$"
+	.string "Why are we even lining up and paying?\n"
+	.string "We should just march in!$"
 
 SlateportCity_Text_WhatDoYouWant:
-	.string "Apa?\n"
-	.string "Kau mau apa?$"
+	.string "What?\n"
+	.string "What do you want?$"
 
 SlateportCity_Text_IllReadSignForYou:
-	.string "Kau mau baca papan ini?\n"
-	.string "Biar kubacakan untuk kau!$"
+	.string "You want to read this sign?\n"
+	.string "I'll read it for you!$"
 
 SlateportCity_Text_SaysSomethingLikeSeaIsEndless:
-	.string "Coba lihat…\p"
-	.string "Hmm… Sepertinya tertulis\n"
-	.string "“kehidupan di laut tak berujung.”\p"
-	.string "Ya, aku yakin itu yang\n"
-	.string "tertulis.$"
+	.string "Let's see…\p"
+	.string "Um… I think it says something like\n"
+	.string "“the life in the sea is endless.”\p"
+	.string "Yup, I'm pretty sure that's what\n"
+	.string "it says.$"
 
 SlateportCity_Text_ShouldveBroughtMyGameBoy:
-	.string "Hmm…\p"
-	.string "Harusnya kubawa Game Boy Advance\n"
-	.string "supaya aku tidak bosan antre…\p"
-	.string "Hmm…$"
+	.string "Grumble…\p"
+	.string "I should've brought my Game Boy\n"
+	.string "Advance so I wouldn't get bored in line…\p"
+	.string "Grumble…$"
 
 SlateportCity_Text_HotSpringsAfterOperation:
-	.string "Setelah operasi ini selesai,\n"
-	.string "kubawa kau ke pemandian air panas!\p"
-	.string "Itu kata pemimpin kami.\n"
-	.string "Aku sudah tidak sabar!$"
+	.string "When this operation's over, I'll take\n"
+	.string "you to a hot spring spa!\p"
+	.string "That's what our leader said.\n"
+	.string "I can't wait!$"
 
 SlateportCity_Text_SeaIsSoWet:
-	.string "Laut memang luas sekali…\p"
-	.string "Apa laut tercipta dari\n"
-	.string "air mata POKéMON?$"
+	.string "The sea is just so vast…\p"
+	.string "Could the sea have been made by\n"
+	.string "the tears shed by POKéMON?$"
 
 SlateportCity_Text_SinkOldBoats:
-	.string "Kau tahu kapal tua yang terlalu\n"
-	.string "reyot untuk berlayar diapakan?\p"
-	.string "Kapal itu ditenggelamkan di laut\n"
-	.string "jadi habitat POKéMON.$"
+	.string "Do you know what they do with old\n"
+	.string "ships that become too creaky to sail?\p"
+	.string "They sink them in the sea so they\n"
+	.string "become habitats for POKéMON.$"
 
 SlateportCity_Text_BuyTooMuch:
-	.string "Tiap ke sini, aku kalap dan\n"
-	.string "belanja terlalu banyak.$"
+	.string "Whenever I visit here, I get carried\n"
+	.string "away and buy too much.$"
 
 SlateportCity_Text_GetNameRaterToHelpYou:
-	.string "Kalau mau ganti nama panggilan\n"
-	.string "POKéMON, minta bantuan NAME\l"
-	.string "RATER.$"
+	.string "If you want to change your POKéMON's\n"
+	.string "nickname, you'll have to get the NAME\l"
+	.string "RATER to help you.$"
 
 SlateportCity_Text_CantChangeTradeMonName:
-	.string "POKéMON hasil tukar, nama\n"
-	.string "panggilannya tidak bisa diganti.\p"
-	.string "Nama panggilan itu berisi kasih\n"
-	.string "sayang TRAINER aslinya.$"
+	.string "Any POKéMON you get in a trade,\n"
+	.string "you can't change its nickname.\p"
+	.string "The original TRAINER's love for that\n"
+	.string "POKéMON is in the nickname.$"
 
 SlateportCity_Text_BattleTentBuiltRecently:
-	.string "Baru-baru ini BATTLE TENT dibangun\n"
-	.string "di SLATEPORT.\p"
-	.string "GYM seru, tapi BATTLE TENT juga\n"
-	.string "keren dengan caranya sendiri.\p"
-	.string "Kau harus cari POKéMON tangguh\n"
-	.string "untuk BATTLE TENT!$"
+	.string "Recently, a BATTLE TENT was built\n"
+	.string "in SLATEPORT.\p"
+	.string "GYMS are fun, but the BATTLE TENT's\n"
+	.string "awesome in its own way.\p"
+	.string "You should go find tough POKéMON\n"
+	.string "for the BATTLE TENT!$"
 
 SlateportCity_Text_CaptSternBeingInterviewed:
-	.string "Kuharap itu bintang terkenal\n"
-	.string "supaya aku bisa minta tanda tangan.\p"
-	.string "Tapi siapa yang diwawancarai itu?\n"
-	.string "Bukannya itu CAPT. STERN?$"
+	.string "I was hoping that it was a famous star\n"
+	.string "so I could get an autograph.\p"
+	.string "But who's that being interviewed?\n"
+	.string "Isn't that CAPT. STERN?$"
 
 SlateportCity_Text_InterviewerSoCool:
-	.string "Wartawati itu keren sekali\n"
-	.string "dan cantik.\p"
-	.string "Kalau sudah besar, aku mau jadi\n"
-	.string "wartawan internasional!$"
+	.string "That lady interviewer is so cool\n"
+	.string "and pretty.\p"
+	.string "When I grow up, I'm going to be\n"
+	.string "an international journalist!$"
 
 SlateportCity_Text_SternSaysDiscoveredSomething:
-	.string "Kata CAPT. STERN, mereka menemukan\n"
-	.string "sesuatu di dasar laut.\p"
-	.string "Kira-kira apa, ya?\n"
-	.string "Apa, ya?$"
+	.string "CAPT. STERN says they discovered\n"
+	.string "something at the bottom of the sea.\p"
+	.string "I wonder what it is?\n"
+	.string "What could it be?$"
 
 SlateportCity_Text_CaptainComeBackWithBigFish:
-	.string "Ada apa ini?\p"
-	.string "Apa KAPTEN pulang membawa ikan\n"
-	.string "besar dari dasar laut?$"
+	.string "What's going on here?\p"
+	.string "Did the good CAPTAIN come back with\n"
+	.string "a big fish from the ocean floor?$"
 
 SlateportCity_Text_AmIOnTV:
-	.string "Hei! Kamu lihat nggak?\n"
-	.string "Aku masuk TV nggak?$"
+	.string "Hey! Are you watching?\n"
+	.string "Am I on TV?$"
 
 SlateportCity_Text_CaptainsACelebrity:
-	.string "Wawancara TV! Di sini!\n"
-	.string "KAPTEN jadi selebritas!$"
+	.string "A TV interview! Here!\n"
+	.string "The CAPTAIN's a celebrity!$"
 
 SlateportCity_Text_BigSmileForCamera:
-	.string "TY: Oke, CAPT. STERN, senyum lebar\n"
-	.string "untuk kamera!$"
+	.string "TY: Okay, CAPT. STERN, a big smile\n"
+	.string "for the camera!$"
 
 SlateportCity_Text_MostInvaluableExperience:
-	.string "GABBY: Begitu, ya. Pengalaman itu\n"
-	.string "sangat berharga…$"
+	.string "GABBY: I see, I see. You've had a most\n"
+	.string "invaluable experience…$"
 
 SlateportCity_Text_SternMoveAheadWithExploration:
-	.string "CAPT. STERN: Ya, benar. Kami akan\n"
-	.string "melanjutkan penjelajahan kami.$"
+	.string "CAPT. STERN: Yes, indeed. We intend to\n"
+	.string "move ahead with our exploration.$"
 
 SlateportCity_Text_GabbyWonderfulThanksForInterview:
-	.string "GABBY: Hebat sekali, CAPT. STERN!\n"
-	.string "Terima kasih, di tengah kesibukan\l"
-	.string "mau berbicara dengan kami.\p"
-	.string "Kami harap bisa mewawancarai lagi\n"
-	.string "soal penemuan berikutnya!$"
+	.string "GABBY: That's wonderful, CAPT. STERN!\n"
+	.string "Thank you for taking the time from\l"
+	.string "your busy schedule to talk to us.\p"
+	.string "We hope we can interview you again\n"
+	.string "with news of more discoveries!$"
 
 SlateportCity_Text_SternWhewFirstInterview:
-	.string "CAPT. STERN: Huh…\p"
-	.string "Itu pertama kalinya aku direkam TV.\n"
-	.string "Deg-degan sekali.$"
+	.string "CAPT. STERN: Whew…\p"
+	.string "That was my first time to be filmed for\n"
+	.string "TV. That was nerve-wracking.$"
 
 SlateportCity_Text_OhPlayerWeMadeDiscovery:
 	.string "Oh! {PLAYER}{KUN}!\n"
-	.string "Kau kelihatan hebat!\p"
-	.string "Kami membuat penemuan besar di\n"
-	.string "penjelajahan dasar laut terakhir.\p"
-	.string "Kami menemukan gua bawah air di\n"
+	.string "You're looking great!\p"
+	.string "We made a huge discovery on our last\n"
+	.string "seafloor exploration.\p"
+	.string "We found an underwater cavern on\n"
 	.string "ROUTE 128.\p"
-	.string "Kami rasa itu habitat POKéMON yang\n"
-	.string "katanya sudah lama punah.$"
+	.string "We think it's the habitat of a POKéMON\n"
+	.string "that's said to have been long extinct.$"
 
 SlateportCity_Text_AquaWillAssumeControlOfSubmarine:
 	.string "Fufufu…\n"
-	.string "CAPT. STERN, ya.\p"
-	.string "Kami, TEAM AQUA, akan mengambil\n"
-	.string "alih kapal selammu!\p"
-	.string "Keberatanmu tidak ada artinya!\n"
-	.string "Kami harap kau bekerja sama penuh!\p"
+	.string "CAPT. STERN, I presume.\p"
+	.string "We of TEAM AQUA will assume\n"
+	.string "control of your submarine!\p"
+	.string "Your objections are meaningless!\n"
+	.string "We expect your total cooperation!\p"
 	.string "Fufufu…\n"
-	.string "Lihat dan pelajari rencana TEAM\l"
-	.string "AQUA!$"
+	.string "Just watch and learn what TEAM\l"
+	.string "AQUA has planned!$"
 
 SlateportCity_Text_SternWhatWasAllThat:
-	.string "CAPT. STERN: Ada apa tadi?\p"
-	.string "Kedengarannya seperti seseorang\n"
-	.string "memakai megafon…\p"
-	.string "Dari mana asalnya?$"
+	.string "CAPT. STERN: What was that all about?\p"
+	.string "It sounded like someone using\n"
+	.string "a megaphone…\p"
+	.string "Where did it come from?$"
 
 SlateportCity_Text_FromHarborTryingToTakeSub:
-	.string "Dari HARBOR!\p"
-	.string "Kapal selamnya!\n"
-	.string "Mereka mau mengambilnya!$"
+	.string "It's from the HARBOR!\p"
+	.string "The submarine!\n"
+	.string "They're trying to take it!$"
 
 SlateportCity_Text_PleaseComeWithMe:
 	.string "{PLAYER}{KUN}!\n"
-	.string "Tolong, ikut aku!$"
+	.string "Please, come with me!$"
 
 SlateportCity_Text_BattleTentSign:
 	.string "BATTLE TENT SLATEPORT SITE\n"
-	.string "“Temukan! POKéMON terhebat!”$"
+	.string "“Find it! The ultimate POKéMON!”$"
 
 SlateportCity_Text_SternsShipyardWantedSign:
 	.string "STERN'S SHIPYARD\p"
-	.string "“Dicari: Pelaut yang bisa berlayar\n"
-	.string "di semua arus.”$"
+	.string "“Wanted: A sailor capable of sailing\n"
+	.string "in all currents.”$"
 
 SlateportCity_Text_SternsShipyardNearsCompletion:
 	.string "STERN'S SHIPYARD\p"
-	.string "“Feri S.S. TIDAL hampir selesai\n"
-	.string "untuk melayani pelabuhan\l"
-	.string "SLATEPORT dan LILYCOVE.”$"
+	.string "“The ferry S.S. TIDAL nears\n"
+	.string "completion for serving the ports of\l"
+	.string "SLATEPORT and LILYCOVE.”$"
 
 SlateportCity_Text_SternsShipyardFerryComplete:
 	.string "STERN'S SHIPYARD\p"
-	.string "“Naik feri SLATEPORT-LILYCOVE\n"
-	.string "S.S. TIDAL dilayani di\l"
+	.string "“Boarding of the SLATEPORT-LILYCOVE\n"
+	.string "ferry S.S. TIDAL is handled at the\l"
 	.string "HARBOR.”$"
 
 SlateportCity_Text_PokemonFanClubSign:
 	.string "POKéMON FAN CLUB\n"
-	.string "“Memanggil semua penggemar POKéMON!”$"
+	.string "“Calling all fans of POKéMON!”$"
 
 SlateportCity_Text_OceanicMuseumSign:
-	.string "“Laut tak berujung menopang\n"
-	.string "semua kehidupan.”\p"
+	.string "“The endless sea sustains\n"
+	.string "all life.”\p"
 	.string "OCEANIC MUSEUM$"
 
 SlateportCity_Text_CitySign:
 	.string "SLATEPORT CITY\p"
-	.string "“Pelabuhan tempat orang dan POKéMON\n"
-	.string "bertemu.”$"
+	.string "“The port where people and POKéMON\n"
+	.string "cross paths.”$"
 
 SlateportCity_Text_MarketSign:
 	.string "SLATEPORT MARKET\n"
-	.string "“Item unik, tak ada di tempat lain!”$"
+	.string "“Unique items found nowhere else!”$"
 
 SlateportCity_Text_HarborFerryUnderConstruction:
 	.string "SLATEPORT HARBOR\p"
-	.string "“Feri S.S. TIDAL sedang dibangun\n"
-	.string "di SHIPYARD.\p"
-	.string "“Layanan dijadwalkan mulai\n"
-	.string "segera.”$"
+	.string "“The ferry S.S. TIDAL is under\n"
+	.string "construction in the SHIPYARD.\p"
+	.string "“Service is scheduled to begin\n"
+	.string "shortly.”$"
 
 SlateportCity_Text_HarborSign:
 	.string "SLATEPORT HARBOR\p"
-	.string "“Nikmati pelayaran menyenangkan\n"
-	.string "dengan feri S.S. TIDAL.”$"
+	.string "“Enjoy a delightful cruise on\n"
+	.string "the ferry S.S. TIDAL.”$"
 
 SlateportCity_Text_NameRatersHouseSign:
 	.string "NAME RATER'S HOUSE\n"
-	.string "“Nama panggilan POKéMON dinilai.”$"
+	.string "“POKéMON nicknames rated.”$"
 
 SlateportCity_Text_ExplainBerries:
-	.string "Kalau POKéMON liar terluka, ia\n"
-	.string "menyembuhkan diri dengan BERRIES.\p"
-	.string "Kamu tahu nggak?\p"
-	.string "Ada yang melihat itu lalu terpikir\n"
-	.string "membuat obat dari BERRIES.\p"
-	.string "Kamu tahu nggak?\p"
-	.string "Untuk jadi obat, BERRIES harus\n"
-	.string "dihancurkan jadi bubuk.\p"
-	.string "Kamu tahu nggak?\p"
-	.string "Kelihatannya kamu tertarik\n"
-	.string "pada BERRIES!\p"
-	.string "Aku punya sesuatu yang bagus\n"
-	.string "untuk orang sepertimu.$"
+	.string "If a wild POKéMON gets hurt, it heals\n"
+	.string "itself by chewing on BERRIES.\p"
+	.string "Did you know that?\p"
+	.string "Somebody saw that and got the idea\n"
+	.string "of making medicine from BERRIES.\p"
+	.string "Did you know that?\p"
+	.string "To turn BERRIES into medicine,\n"
+	.string "they must be crushed into powder.\p"
+	.string "Did you know that?\p"
+	.string "You seem to have an interest\n"
+	.string "in BERRIES!\p"
+	.string "I've got something good for someone\n"
+	.string "like you.$"
 
 SlateportCity_Text_ExplainBerryPowder:
-	.string "Baru-baru ini aku pasang mesin di\n"
-	.string "POKéMON CENTER untuk menghancurkan\nBERRIES.\p"
-	.string "Mesin BERRY CRUSH ada di\n"
-	.string "DIRECT CORNER di lantai atas.\p"
-	.string "Tahu nggak?\p"
-	.string "Bisa buatkan BERRY POWDER untukku\n"
-	.string "dengan mesin itu?\p"
-	.string "Aku bisa buatkan macam-macam obat\n"
-	.string "kalau kamu bawa banyak BERRY POWDER.$"
+	.string "I recently had machines installed at\n"
+	.string "POKéMON CENTERS for crushing BERRIES.\p"
+	.string "The BERRY CRUSH machines are at\n"
+	.string "the DIRECT CORNER upstairs.\p"
+	.string "Did you know?\p"
+	.string "Could you make BERRY POWDER for\n"
+	.string "me using those machines?\p"
+	.string "I can make you all sorts of medicine\n"
+	.string "if you bring me lots of BERRY POWDER.$"
 
 SlateportCity_Text_BroughtMeSomeBerryPowder:
-	.string "Kamu sudah bawa\n"
+	.string "Have you brought me some\n"
 	.string "BERRY POWDER?$"
 
 SlateportCity_Text_ExchangeWhatWithIt:
-	.string "Kamu mau menukarnya\n"
-	.string "dengan apa?$"
+	.string "What would you like to exchange\n"
+	.string "it with?$"
 
 SlateportCity_Text_ExchangeBerryPowderForItem:
-	.string "Oke, kamu mau tukar BERRY POWDER\n"
-	.string "kamu dengan satu {STR_VAR_1}?$"
+	.string "Okay, you want to exchange your\n"
+	.string "BERRY POWDER for one {STR_VAR_1}?$"
 
 SlateportCity_Text_DontHaveEnoughBerryPowder:
-	.string "Waduh. BERRY POWDER kamu nggak\n"
-	.string "cukup.$"
+	.string "Oh, dear. You don't have enough\n"
+	.string "BERRY POWDER.$"
 
 SlateportCity_Text_FineBerryPowderTradeSomethingElse:
-	.string "Ini BERRY POWDER yang bagus.\n"
-	.string "Akan jadi obat yang hebat.\p"
-	.string "Mau tukar BERRY POWDER kamu lagi\n"
-	.string "dengan yang lain?$"
+	.string "This is fine BERRY POWDER.\n"
+	.string "It will make excellent medicine.\p"
+	.string "Would you like to trade more of your\n"
+	.string "BERRY POWDER for something else?$"
 
 SlateportCity_Text_WhenYouGetMoreBringItToMe:
-	.string "Oke! Kalau dapat BERRY POWDER lagi,\n"
-	.string "bawa ke sini, ya!$"
+	.string "Okay! When you get some more\n"
+	.string "BERRY POWDER, bring it to me, please!$"
 
 SlateportCity_Text_ComeBackToTradeBerryPowder:
-	.string "Kembali lagi kalau mau tukar\n"
-	.string "BERRY POWDER kamu dengan obat.\p"
-	.string "Aku selalu buka bazar di sini.\p"
-	.string "Tahu nggak?$"
+	.string "Come back if you'd like to trade your\n"
+	.string "BERRY POWDER for some medicine.\p"
+	.string "I'm always running a bazaar here.\p"
+	.string "Did you know?$"
 
 SlateportCity_Text_YouDroveTeamAquaAway:
-	.string "SCOTT: Hah?\n"
-	.string "Rasanya aku pernah bertemu kau.\p"
-	.string "Apa aku sudah memperkenalkan diri?\n"
-	.string "Kalau belum, namaku SCOTT.\p"
-	.string "Aku baru lihat TEAM AQUA kabur dari\n"
-	.string "sini seperti tersengat.\p"
-	.string "Tebakanku--kau yang mengusir mereka?$"
+	.string "SCOTT: Huh?\n"
+	.string "I'm sure I met you somewhere before.\p"
+	.string "Have I introduced myself to you?\n"
+	.string "If not, my name's SCOTT.\p"
+	.string "I just saw TEAM AQUA run away from\n"
+	.string "here like they were stung.\p"
+	.string "Let me guess--you drove them away?$"
 
 SlateportCity_Text_MaybeThisTrainer:
 	.string "SCOTT: Hmm…\n"
-	.string "Mungkin saja, TRAINER ini…$"
+	.string "Maybe, just maybe, this TRAINER…$"
 
 SlateportCity_Text_LetsRegisterEachOther:
-	.string "SCOTT: Baiklah! Kurasa kau akan\n"
-	.string "jadi teman yang baik.\p"
-	.string "Jadi, ayo saling mendaftar di\n"
-	.string "POKéNAV kita.\p"
+	.string "SCOTT: All right! I think you're going\n"
+	.string "to become a good friend.\p"
+	.string "So, let's register each other in our\n"
+	.string "POKéNAVS.\p"
 	.string "… … … … … …$"
 
 SlateportCity_Text_RegisteredScott:
-	.string "Mendaftarkan SCOTT ini\n"
-	.string "di POKéNAV.$"
+	.string "Registered this SCOTT person\n"
+	.string "in the POKéNAV.$"
 
 SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou:
-	.string "SCOTT: Aku ingin ikut dengan kau,\n"
-	.string "tapi aku juga ingin melihat bakat\l"
-	.string "orang lain.\p"
-	.string "Jadi, aku akan berkeliling kota lain\n"
-	.string "sedikit lagi.\p"
-	.string "Sampai jumpa, {PLAYER}{KUN}!$"
+	.string "SCOTT: What I'd like to do is tag along\n"
+	.string "with you, but I do want to keep an eye\l"
+	.string "on the talents of other people, too.\p"
+	.string "So, I'll be off to roam other towns\n"
+	.string "a bit more.\p"
+	.string "Be seeing you, {PLAYER}{KUN}!$"
 
 SlateportCity_Text_TakingBattleTentChallenge:
-	.string "SCOTT: Oh, hei!\n"
-	.string "Bukannya itu {PLAYER}{KUN}!\p"
-	.string "{PLAYER}{KUN}, tebakanku--kau mau\n"
-	.string "ikut tantangan BATTLE TENT?\p"
-	.string "Ya! Itu ide bagus!\n"
-	.string "Itu ide yang sangat bagus!\p"
-	.string "Soalnya, TRAINER tangguh paling\n"
-	.string "cocok untuk BATTLE TENT!\p"
-	.string "Berusahalah sebaik mungkin!$"
+	.string "SCOTT: Oh, hey!\n"
+	.string "If it isn't {PLAYER}{KUN}!\p"
+	.string "{PLAYER}{KUN}, let me guess--you're going\n"
+	.string "to take the BATTLE TENT challenge?\p"
+	.string "Yeah! That's a good idea!\n"
+	.string "That's a really great idea!\p"
+	.string "After all, a tough TRAINER is\n"
+	.string "the perfect fit for the BATTLE TENT!\p"
+	.string "Give it your best effort!$"

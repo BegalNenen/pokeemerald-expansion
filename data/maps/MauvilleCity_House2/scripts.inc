@@ -42,25 +42,25 @@ MauvilleCity_House2_EventScript_DeclineTrade::
 	end
 
 MauvilleCity_House2_Text_BuyHarborMailAtSlateport:
-	.string "Kalau punya BIKE, mudah bersepeda\n"
-	.string "ke SLATEPORT untuk belanja.\p"
-	.string "Aku bisa beli HARBOR MAIL di\n"
-	.string "POKéMON MART di SLATEPORT…$"
+	.string "If I had a BIKE, it'd be easy to cycle to\n"
+	.string "SLATEPORT for some shopping.\p"
+	.string "I'd be able to buy HARBOR MAIL at the\n"
+	.string "POKéMON MART in SLATEPORT…$"
 
 MauvilleCity_House2_Text_TradeHarborMailForCoinCase:
-	.string "Oh! Kamu punya HARBOR MAIL?\n"
-	.string "Mau tukar dengan COIN CASE?$"
+	.string "Oh! You have HARBOR MAIL?\n"
+	.string "Will you trade it for a COIN CASE?$"
 
 MauvilleCity_House2_Text_IllTradeYouCoinCase:
-	.string "Oh, aku senang sekali!\n"
-	.string "Oke, aku tukar dengan COIN CASE!$"
+	.string "Oh, I'm so happy!\n"
+	.string "Okay, I'll trade you a COIN CASE!$"
 
 MauvilleCity_House2_Text_UseCoinCaseAtGameCorner:
-	.string "COIN CASE itu bisa dipakai\n"
-	.string "di GAME CORNER.$"
+	.string "That COIN CASE can be used\n"
+	.string "at the GAME CORNER.$"
 
 MauvilleCity_House2_Text_ThatsDisappointing:
-	.string "Oh, mengecewakan.\p"
-	.string "COIN CASE diperlukan untuk\n"
+	.string "Oh, that's disappointing.\p"
+	.string "A COIN CASE is needed for the\n"
 	.string "GAME CORNER.$"
 

@@ -61,30 +61,30 @@ ApricornTree_EventScript_CancelPickingApricorn::
 	end
 
 ApricornTree_Text_Intro:
-	.string "Ini Pohon Apricorn!$"
+	.string "It's an Apricorn Tree!$"
 
 ApricornTree_Text_Empty:
-	.string "Tak ada Apricorn…$"
+	.string "There are no Apricorns…$"
 
 ApricornTree_Text_WantToPick:
-	.string "…Ada {STR_VAR_2} {STR_VAR_1}!\n"
-	.string "Kamu mau memetik\l"
+	.string "…It's {STR_VAR_2} {STR_VAR_1}!\n"
+	.string "Do you want to pick the\l"
 	.string "{STR_VAR_1}?$"
 
 ApricornTree_Text_PickedTheApricorn:
-	.string "{PLAYER} mendapat\n"
+	.string "{PLAYER} obtained\n"
 	.string "{STR_VAR_2} {STR_VAR_1}.$"
 
 ApricornTree_Text_PutAwayApricorn:
-	.string "{PLAYER} menyimpan\n"
-	.string "{STR_VAR_1} di\l"
-	.string "POCKET {STR_VAR_3} di TAS.$"
+	.string "{PLAYER} put away the\n"
+	.string "{STR_VAR_1} in\l"
+	.string "the BAG's {STR_VAR_3} POCKET.$"
 
 ApricornTree_Text_PocketFull:
-	.string "POCKET {STR_VAR_3} TAS penuh.\p"
-	.string "{PLAYER} batal mengambil\n"
+	.string "The BAG's {STR_VAR_3} POCKET is full.\p"
+	.string "{PLAYER} gave up on the\n"
 	.string "{STR_VAR_1}…$"
 
 ApricornTree_Text_ApricornLeftUnpicked:
-	.string "{PLAYER} batal mengambil\n"
+	.string "{PLAYER} gave up on the\n"
 	.string "{STR_VAR_1}…$"

@@ -28,21 +28,21 @@ PacifidlogTown_PokemonCenter_1F_EventScript_OldMan::
 	end
 
 PacifidlogTown_PokemonCenter_1F_Text_WhatColorTrainerCard:
-	.string "Apa warna TRAINER CARD kamu?\n"
-	.string "Punyaku tembaga!$"
+	.string "What color is your TRAINER CARD?\n"
+	.string "Mine's copper!$"
 
 PacifidlogTown_PokemonCenter_1F_Text_OnColonyOfCorsola:
-	.string "PACIFIDLOG TOWN mengapung di atas\n"
-	.string "koloni CORSOLA.\p"
-	.string "Kalau kukatakan itu, mau percaya\n"
-	.string "padaku?$"
+	.string "PACIFIDLOG TOWN floats on top of\n"
+	.string "a colony of CORSOLA.\p"
+	.string "If I told you that, would you believe\n"
+	.string "me?$"
 
 PacifidlogTown_PokemonCenter_1F_Text_AncestorsLivedOnBoats:
-	.string "Leluhur orang-orang PACIFIDLOG\n"
-	.string "dikatakan lahir di kapal, lalu\l"
-	.string "hidup dan mati di atasnya, \l"
-	.string "begitu kata orang.\p"
-	.string "Kudengar mereka hidup seperti itu\n"
-	.string "karena mereka sedang mencari\l"
-	.string "sesuatu.$"
+	.string "The ancestors of the people in\n"
+	.string "PACIFIDLOG were said to have been\l"
+	.string "born on boats and then lived and died \l"
+	.string "aboard them.\p"
+	.string "I understand that they lived that way\n"
+	.string "because they were searching for\l"
+	.string "something.$"
 

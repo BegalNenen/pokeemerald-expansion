@@ -24,14 +24,14 @@ EverGrandeCity_EventScript_SetVisitedEverGrande::
 	end
 
 EverGrandeCity_Text_EnteringVictoryRoad:
-	.string "MEMASUKI VICTORY ROAD$"
+	.string "ENTERING VICTORY ROAD$"
 
 EverGrandeCity_Text_EnteringPokemonLeague:
-	.string "MEMASUKI POKéMON LEAGUE\n"
-	.string "GERBANG PUSAT$"
+	.string "ENTERING POKéMON LEAGUE\n"
+	.string "CENTER GATE$"
 
 EverGrandeCity_Text_CitySign:
 	.string "EVER GRANDE CITY\p"
-	.string "“Surga bunga, laut,\n"
-	.string "dan POKéMON.”$"
+	.string "“The paradise of flowers, the sea,\n"
+	.string "and POKéMON.”$"
 

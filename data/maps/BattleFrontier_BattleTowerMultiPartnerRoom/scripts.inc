@@ -277,1530 +277,1530 @@ BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_Partner8::
 	end
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner:
-	.string "Silakan cari partner dari\n"
-	.string "para TRAINER yang berkumpul di sini.$"
+	.string "Please find a partner from out of\n"
+	.string "the TRAINERS gathered here.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_QuitLookingForPartner:
-	.string "{PLAYER}, Anda belum menemukan partner\n"
-	.string "untuk tim tag Anda.\p"
-	.string "Anda ingin berhenti mencari dan\n"
-	.string "kembali ke loket pendaftaran?$"
+	.string "{PLAYER}, you have not found a partner\n"
+	.string "for your tag team.\p"
+	.string "Would you like to quit looking and\n"
+	.string "return to the reception counter?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner2:
-	.string "Kalau begitu, silakan cari partner\n"
-	.string "dari TRAINER yang berkumpul di sini.$"
+	.string "Then, please find a partner from\n"
+	.string "the TRAINERS gathered here.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ThankYouForChoosingPartner::
-	.string "Terima kasih sudah memilih partner.\p"
-	.string "Saya akan mengantar Anda ke\n"
+	.string "Thank you for choosing a partner.\p"
+	.string "I will now show you to your\n"
 	.string "MULTI BATTLE ROOM.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Intro::
-	.string "Aku murid no. {STR_VAR_2} dari {STR_VAR_1}.\n"
-	.string "Panggil saja aku {STR_VAR_3}!$"
+	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
+	.string "You can call me {STR_VAR_3}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon1::
-	.string "Atas saran {STR_VAR_1}, aku membawa\n"
-	.string "satu {STR_VAR_3} dengan {STR_VAR_2} dan$"
+	.string "On {STR_VAR_1}'s advice, I brought\n"
+	.string "one {STR_VAR_3} with {STR_VAR_2} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Tolong, izinkan aku bergabung\nsebagai partner tim tag.$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Please, let me join you as a tag team.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Accept::
-	.string "Terima kasih!\n"
-	.string "Aku akan mendaftar sekarang.$"
+	.string "Thank you!\n"
+	.string "I'll go register right now.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Reject::
-	.string "Aku sungguh ingin membentuk tim tag\n"
-	.string "bersama {PLAYER}…$"
+	.string "I really wanted to form a tag team\n"
+	.string "with you, {PLAYER}…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Intro::
-	.string "Aku murid no. {STR_VAR_2} dari {STR_VAR_1}.\n"
-	.string "Namaku {STR_VAR_3}.$"
+	.string "I am {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
+	.string "My name is {STR_VAR_3}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon1::
-	.string "Aku dapat saran dari {STR_VAR_1} dan memilih\n"
-	.string "satu {STR_VAR_3} dengan {STR_VAR_2} dan$"
+	.string "I got advice from {STR_VAR_1} and chose\n"
+	.string "one {STR_VAR_3} with {STR_VAR_2} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Tolong, mari bentuk tim tag!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Please, let's form a tag team!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Accept::
-	.string "Terima kasih banyak!\n"
-	.string "Aku akan cepat selesai mendaftar!$"
+	.string "Thank you very much!\n"
+	.string "I'll be done with registration quickly!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Reject::
-	.string "{PLAYER}, aku berharap bisa\n"
-	.string "jadi partner bersama…$"
+	.string "{PLAYER}, I was hoping that I could\n"
+	.string "partner up with you…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Intro::
-	.string "Um, namaku {STR_VAR_3}, dan aku\n"
-	.string "murid no. {STR_VAR_2} dari {STR_VAR_1}.\p"
-	.string "Hiks…\p"
-	.string "Maaf!\n"
-	.string "Ketegangan ini membuatku menangis…$"
+	.string "Um, my name's {STR_VAR_3}, and I'm\n"
+	.string "{STR_VAR_1}'s no. {STR_VAR_2} apprentice.\p"
+	.string "Snivel…\p"
+	.string "I'm sorry!\n"
+	.string "This tension is making me cry…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon1::
-	.string "{STR_VAR_3} menasihatiku, jadi aku punya\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "{STR_VAR_3} advised me, so I have\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Hiks…\n"
-	.string "Tolong, tolong jadi satu tim\ndenganku!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Snivel…\n"
+	.string "Please, please team up with me!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Accept::
-	.string "Oh, benarkah? Mau?\n"
-	.string "Luar biasa! Keren! Awoooh!\p"
-	.string "Oh… Maaf…\n"
-	.string "Aku sangat senang sampai menangis…\p"
-	.string "Aku akan segera mendaftar.\n"
-	.string "Tolong jangan pergi!$"
+	.string "Oh, really? You will?\n"
+	.string "Awesome! Wicked! Awoooh!\p"
+	.string "Oh… I'm sorry…\n"
+	.string "I'm so happy, I'm crying…\p"
+	.string "I'll go register right away.\n"
+	.string "Please don't go away!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Reject::
-	.string "Oh, t-tapi…\n"
-	.string "Huhuhu… Waaaaah!$"
+	.string "Oh, b-but…\n"
+	.string "Sob… Waaaaah!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Intro::
-	.string "Hai! Aku {STR_VAR_3}!\n"
-	.string "Aku murid no. {STR_VAR_2} dari {STR_VAR_1}!$"
+	.string "Hi, there! I'm {STR_VAR_3}!\n"
+	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon1::
-	.string "{STR_VAR_3} merekomendasikan timku.\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "{STR_VAR_3} recommended my crew.\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1},\n"
-	.string "itulah yang kupunya! Keren, kan?\p"
-	.string "Jadi, ayolah!\n"
-	.string "Mari bentuk tim tag!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1},\n"
+	.string "that's what I have! Cool, huh?\p"
+	.string "So come on!\n"
+	.string "Let's form a tag team!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Accept::
-	.string "Hore! Hebat!\n"
-	.string "Oke, aku akan mendaftar, ya?$"
+	.string "Yay! Great!\n"
+	.string "Okay, I'll go register, okay?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Reject::
-	.string "Yah, kenapa?\n"
-	.string "Aku ingin satu tim, {PLAYER}!$"
+	.string "Aww, why?\n"
+	.string "I wanted to team up, {PLAYER}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Intro::
-	.string "Aku {STR_VAR_3}, murid no. {STR_VAR_2}\n"
-	.string "dari {STR_VAR_1} yang terkenal!$"
+	.string "I'm {STR_VAR_3}, the no. {STR_VAR_2} apprentice\n"
+	.string "of the famous {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon1::
-	.string "Aku minta saran pada {STR_VAR_3}.\n"
-	.string "Satu {STR_VAR_2} pengguna {STR_VAR_1}$"
+	.string "I looked to {STR_VAR_3} for advice.\n"
+	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon2Ask::
-	.string "dan satu {STR_VAR_2} dengan {STR_VAR_1},\n"
-	.string "itulah pasanganku.\p"
-	.string "Tolong, maukah bergabung dalam\n"
-	.string "satu tim tag?$"
+	.string "and one {STR_VAR_2} with {STR_VAR_1},\n"
+	.string "that's my pair.\p"
+	.string "Please, will you join me in\n"
+	.string "a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Accept::
-	.string "Terima kasih!\n"
-	.string "Aku akan segera mendaftar!$"
+	.string "Thank you!\n"
+	.string "I'll register right away!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Reject::
-	.string "{PLAYER}, aku berharap bisa bergabung\n"
-	.string "dalam satu tim tag…$"
+	.string "{PLAYER}, I had been hoping to join\n"
+	.string "you in a tag team…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Intro::
-	.string "Um… Aku sungguh senang ada waktu\n"
-	.string "untuk bicara denganku.\p"
-	.string "Aku {STR_VAR_3}.\n"
-	.string "Aku murid no. {STR_VAR_2} dari {STR_VAR_1}…$"
+	.string "Um… I'm sincerely happy that you\n"
+	.string "would take the time to talk to me.\p"
+	.string "I'm {STR_VAR_3}.\n"
+	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon1::
-	.string "{STR_VAR_3} memberiku saran.\n"
-	.string "Aku sangat berterima kasih.\p"
-	.string "Aku punya tim berisi satu {STR_VAR_2}\n"
-	.string "dengan {STR_VAR_1} dan$"
+	.string "{STR_VAR_3} gave me advice.\n"
+	.string "I'm very grateful for it.\p"
+	.string "I have a team of one {STR_VAR_2}\n"
+	.string "with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\n"
-	.string "Aku tahu permintaanku besar…\p"
-	.string "Aku rasa takkan bersedia,\n"
-	.string "tapi bolehkah aku jadi partner?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\n"
+	.string "I know I'm asking a lot…\p"
+	.string "I don't think you'll be willing to,\n"
+	.string "but may I join you as a partner?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Accept::
-	.string "Benarkah? Aku tak percaya!\n"
-	.string "Aku tak percaya boleh bergabung!\l"
-	.string "Aku… Aku takkan mengecewakan!\p"
-	.string "Um… Kalau memang boleh, aku daftar\n"
-	.string "sekarang juga!$"
+	.string "Really? I can't believe it!\n"
+	.string "I can't believe you'll let me join you!\l"
+	.string "I… I won't let you down!\p"
+	.string "Um… If it's really okay, I'll go register\n"
+	.string "right this instant!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Reject::
 	.string "Oh…\n"
-	.string "Aku rasa aku memang tak cukup baik…$"
+	.string "I didn't think I was good enough…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Intro::
-	.string "Hai, aku {STR_VAR_3}.\n"
-	.string "Aku murid no. {STR_VAR_2} dari {STR_VAR_1}!$"
+	.string "Hi, I'm {STR_VAR_3}.\n"
+	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon1::
-	.string "{STR_VAR_3} bilang tim ini akan\n"
-	.string "bagus untuk dibentuk:\l"
-	.string "satu {STR_VAR_2} pengguna {STR_VAR_1}$"
+	.string "{STR_VAR_3} told me that it would be\n"
+	.string "good to make this team:\l"
+	.string "one {STR_VAR_1}-using {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon2Ask::
-	.string "dan satu {STR_VAR_2} yang tahu cara\n"
-	.string "memakai {STR_VAR_1}.\p"
-	.string "Lumayan, kan?\n"
-	.string "Mau satu tim denganku?$"
+	.string "and one {STR_VAR_2} that knows how\n"
+	.string "to use {STR_VAR_1}.\p"
+	.string "Not bad, huh?\n"
+	.string "Want me to team up with you?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Accept::
-	.string "Oke, senang bisa bergabung!\n"
-	.string "Semoga tak mengacaukan rencanaku!\l"
-	.string "Aku akan mendaftar sekarang.$"
+	.string "Okay, glad to join you!\n"
+	.string "I hope you won't mess things up for me!\l"
+	.string "I'll do my registration now.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Reject::
-	.string "Hah? Kenapa aku ditolak?\n"
-	.string "Penilaian karakternya buruk!$"
+	.string "Huh? Why did you turn me down?\n"
+	.string "You're no judge of character!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Intro::
-	.string "Aku {STR_VAR_3} dan aku TRIATHLETE.\n"
-	.string "Aku sibuk tiap hari dengan jogging,\l"
-	.string "latihan, dan rap.\p"
-	.string "Aku juga murid dari {STR_VAR_1}\n"
-	.string "no. {STR_VAR_2}.$"
+	.string "I'm {STR_VAR_3} and I'm a TRIATHLETE.\n"
+	.string "I'm busy every day what with jogging,\l"
+	.string "training, and rapping.\p"
+	.string "I also happen to be {STR_VAR_1}'s\n"
+	.string "no. {STR_VAR_2} apprentice.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon1::
-	.string "Inilah yang {STR_VAR_3} rekomendasikan.\n"
-	.string "Satu {STR_VAR_2} pengguna {STR_VAR_1}$"
+	.string "This is what {STR_VAR_3} recommended.\n"
+	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon2Ask::
-	.string "dan satu pengguna {STR_VAR_1}\n"
+	.string "and one {STR_VAR_1}-using\n"
 	.string "{STR_VAR_2}.\p"
-	.string "Aku berusaha keras membesarkan\n"
-	.string "mereka, meski aku sibuk.\p"
-	.string "Mari bentuk tim tag\n"
-	.string "dan mencobanya!$"
+	.string "I put a lot of effort into raising\n"
+	.string "them, even though I'm busy.\p"
+	.string "Let's form a tag team\n"
+	.string "and give it a go!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Accept::
-	.string "Makasih, itu baru semangat!\n"
-	.string "Tunggu selagi aku mendaftar, ya?$"
+	.string "Thanks, that's the spirit!\n"
+	.string "Hang tight while I go register, okay?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Reject::
-	.string "Aku meluangkan waktu dari jadwal\n"
-	.string "sibukku untuk ke sini! Ayolah!$"
+	.string "I took time from my busy schedule\n"
+	.string "to be here! Give me a break!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Intro::
-	.string "Hai!\n"
-	.string "Apa kabar?\p"
-	.string "Aku {STR_VAR_3}, murid dari {STR_VAR_1}\n"
-	.string "no. {STR_VAR_2}. Senang bertemu!$"
+	.string "Hi!\n"
+	.string "How's it going?\p"
+	.string "I'm {STR_VAR_3}, {STR_VAR_1}'s\n"
+	.string "no. {STR_VAR_2} apprentice. Glad to meet you!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon1::
-	.string "Dengar, dengar! Harus dengar soal\n"
-	.string "POKéMON rekomendasi {STR_VAR_3}.\l"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Listen, listen! You have to hear about\n"
+	.string "the POKéMON {STR_VAR_3} recommended.\l"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\n"
-	.string "Tentu saja kubesarkan dengan hebat!\p"
-	.string "Jadi, mau satu tim?\n"
-	.string "Aku yakin akan jadi kombinasi hebat!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\n"
+	.string "Of course I raised them superbly!\p"
+	.string "So, want to team up?\n"
+	.string "I'm sure it'll be a great combo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Accept::
-	.string "Hore, ini pasti menyenangkan!\n"
-	.string "Aku akan mendaftar!$"
+	.string "Yay, I think this will be fun!\n"
+	.string "I'll go register!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Reject::
-	.string "Oh, jahat sekali!\n"
-	.string "Aku datang dengan rekomendasi, tahu.$"
+	.string "Oh, you're mean!\n"
+	.string "I come recommended, you know.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Intro::
-	.string "Izinkan aku memperkenalkan diri.\n"
-	.string "Aku {STR_VAR_3}.\p"
-	.string "Aku bertugas sebagai murid dari {STR_VAR_1}\n"
-	.string "no. {STR_VAR_2}.$"
+	.string "Please let me introduce myself.\n"
+	.string "I am {STR_VAR_3}.\p"
+	.string "I serve as {STR_VAR_1}'s\n"
+	.string "no. {STR_VAR_2} apprentice.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon1::
-	.string "Aku mencari nasihat bijak dari\n"
-	.string "{STR_VAR_3} dan membesarkan timku\l"
-	.string "berisi satu {STR_VAR_2} dengan {STR_VAR_1}$"
+	.string "I sought the sage advice of\n"
+	.string "{STR_VAR_3} and raised my team\l"
+	.string "of one {STR_VAR_2} with {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon2Ask::
-	.string "dan satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Tolong setujui tim tag denganku!$"
+	.string "and one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Please agree to a tag team with me!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Accept::
-	.string "Oh… Aku gembira!\n"
-	.string "Aku janji akan berusaha sebaiknya!\p"
-	.string "Tentu aku akan mendaftarkan kita!\n"
-	.string "Tolong tunggu!$"
+	.string "Oh… I'm delighted!\n"
+	.string "I promise to give you my best!\p"
+	.string "Of course I will register us!\n"
+	.string "Please wait!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Reject::
-	.string "Aku berharap bisa bergabung,\n"
+	.string "I had been hoping to join you,\n"
 	.string "{PLAYER}…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Intro::
-	.string "Kyaa! Ada yang bicara denganku!\n"
-	.string "Aku… Aku sangat gembira!\p"
-	.string "Aku {STR_VAR_3}! Aku murid dari {STR_VAR_1}\n"
-	.string "no. {STR_VAR_2}!$"
+	.string "Eek! You spoke to me!\n"
+	.string "I… I'm overjoyed!\p"
+	.string "I'm {STR_VAR_3}! I'm {STR_VAR_1}'s\n"
+	.string "no. {STR_VAR_2} apprentice!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon1::
-	.string "Atas saran {STR_VAR_3}, kulatih\n"
-	.string "satu {STR_VAR_2} pengguna {STR_VAR_1}$"
+	.string "On {STR_VAR_3}'s advice, I trained\n"
+	.string "one {STR_VAR_1}-using {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon2Ask::
-	.string "dan satu pengguna {STR_VAR_1}\n"
+	.string "and one {STR_VAR_1}-using\n"
 	.string "{STR_VAR_2}.\p"
-	.string "Tolong, kabulkan permintaanku?\n"
-	.string "Aku ingin jadi partner tim tag!$"
+	.string "Please, can you grant me my wish?\n"
+	.string "I want to be your tag-team partner!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Accept::
-	.string "Kyaa! Aku… Aku merasa melayang!\n"
-	.string "Terima kasih banyak!\l"
-	.string "Aku akan segera mendaftarkan kita!$"
+	.string "Eek! I… I feel giddy!\n"
+	.string "Thank you so much!\l"
+	.string "I'll go register us right away!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Reject::
-	.string "Waaah! Tak ada rasa kasihan?\n"
-	.string "Tapi itu membuatnya makin keren…$"
+	.string "Waaah! Don't you feel any pity?\n"
+	.string "But that makes you cooler…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Intro::
-	.string "Yeehaw! Aku murid dari {STR_VAR_1}\n"
-	.string "no. {STR_VAR_2}!\p"
-	.string "Namaku {STR_VAR_3}, halo, halo!$"
+	.string "Yeehaw! I'm {STR_VAR_1}'s\n"
+	.string "no. {STR_VAR_2} apprentice!\p"
+	.string "{STR_VAR_3}'s my name, hello, hello!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon1::
-	.string "Mentorku {STR_VAR_3} merekomendasikan\n"
-	.string "satu {STR_VAR_2} ahli {STR_VAR_1}$"
+	.string "My mentor {STR_VAR_3} recommended\n"
+	.string "one {STR_VAR_1}-master {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon2Ask::
-	.string "dan satu ahli {STR_VAR_1}\n"
+	.string "and one {STR_VAR_1}-master\n"
 	.string "{STR_VAR_2}.\p"
-	.string "Bagus, kan?\n"
-	.string "Mau jadi partnerku, kan?$"
+	.string "Good stuff, huh?\n"
+	.string "You'll partner with me, won't you?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Accept::
-	.string "Oke, luar biasa!\n"
-	.string "Aku akan cepat menyelesaikan\npendaftaran!$"
+	.string "Okay, excellent!\n"
+	.string "I'll get the registration done quickly!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Reject::
 	.string "Gwaaah!\n"
-	.string "Penuh perhitungan sekali, {PLAYER}!$"
+	.string "You're a calculating one, {PLAYER}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Intro::
-	.string "Hei! Ada masalah besar! Ini\n"
-	.string "hari terakhir BATTLE TOWER!\p"
+	.string "Hey! There's big trouble! This is\n"
+	.string "the BATTLE TOWER's last day!\p"
 	.string "… … … … … …\n"
-	.string "Aku hanya bercanda!\p"
-	.string "Orang memanggilku {STR_VAR_3}, aku juga!\n"
-	.string "Aku murid ke-1.000 dari {STR_VAR_1}!\l"
-	.string "Sebenarnya, aku no. {STR_VAR_2}!$"
+	.string "I'm only joking!\p"
+	.string "People call me {STR_VAR_3} and I do, too!\n"
+	.string "I'm {STR_VAR_1}'s 1,000th apprentice!\l"
+	.string "Actually, I'm no. {STR_VAR_2}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon1::
-	.string "{STR_VAR_3} memberiku saran.\n"
-	.string "{STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "{STR_VAR_3} gave me some advice.\n"
+	.string "{STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon2Ask::
-	.string "{STR_VAR_2} dengan {STR_VAR_1}.\n"
-	.string "Aku punya sepuluh tiap jenis!\l"
-	.string "Sebenarnya, cuma satu tiap jenis!\p"
-	.string "Bagaimana?\n"
-	.string "Mau coba pertarungan tag denganku?$"
+	.string "{STR_VAR_2} with {STR_VAR_1}.\n"
+	.string "I've got ten of each kind!\l"
+	.string "Actually, just one of each!\p"
+	.string "How about it?\n"
+	.string "Want to try tag battles with me?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Accept::
 	.string "Yippee!\n"
-	.string "Aku akan beri POKéMON sebagai\nterima kasih!\p"
-	.string "Bercanda! Tapi aku sungguh akan\n"
-	.string "melakukan pendaftaran, ya?$"
+	.string "I'll give you a POKéMON as my thanks!\p"
+	.string "Just joking! But I will really go do\n"
+	.string "the registration, okay?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Reject::
-	.string "Oh, dingin sekali! Aku harus\n"
-	.string "menghancurkan BATTLE TOWER\nkarenanya!\p"
-	.string "Tentu saja takkan!$"
+	.string "Oh, that's so cold! I'll have to wreck\n"
+	.string "the BATTLE TOWER for that!\p"
+	.string "Of course I won't!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Intro::
-	.string "Hei, aku bergoyang dan berguling!\n"
-	.string "POKéMON, akulah pengendalinya!\p"
-	.string "Aku {STR_VAR_3}, SAILOR perap.\n"
-	.string "Jangan kira aku paus pemburu!\p"
-	.string "Aku murid no. {STR_VAR_2} dari {STR_VAR_1}.\n"
-	.string "Aku, jangan cepat diremehkan!$"
+	.string "Hey, there, I'm rockin' and a-rollin'!\n"
+	.string "POKéMON, I be controllin'!\p"
+	.string "I'm {STR_VAR_3} the rappin' SAILOR.\n"
+	.string "Don't be mistakin' me for no wailer!\p"
+	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
+	.string "Me, you shouldn't be quick to dismiss!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon1::
-	.string "Dengan saran {STR_VAR_3} aku\n"
-	.string "patuh, menyusun tim kebanggaanku!\l"
-	.string "Satu {STR_VAR_2} pengguna {STR_VAR_1}$"
+	.string "With the advice of {STR_VAR_3} I did\n"
+	.string "abide, put together my team of pride!\l"
+	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon2Ask::
-	.string "dan satu pengguna {STR_VAR_1}\n"
+	.string "and one {STR_VAR_1}-using\n"
 	.string "{STR_VAR_2}!\p"
-	.string "Pertemuan kita patut dirayakan,\n"
-	.string "dengan kemenangan tim tag!$"
+	.string "Our meeting we should commemorate,\n"
+	.string "with a tag-team victory to celebrate!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Accept::
-	.string "Hei, hei, aku suka gayanya!\n"
-	.string "Pendaftaran kita, aku yang urus!$"
+	.string "Hey, hey, I like your style!\n"
+	.string "Our registration, I will go file!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Reject::
-	.string "Oh, hei, {PLAYER}, itu dingin sekali!\n"
-	.string "Kalau boleh kubilang begitu!$"
+	.string "Oh, hey, {PLAYER}, now that's cold!\n"
+	.string "If I may be so bold!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Intro::
 	.string "Yippee-yahoo!\n"
-	.string "Oh, jangan lari! Aku cuma\nbersenang-senang!\p"
-	.string "Halo! Aku {STR_VAR_3}!\n"
-	.string "Aku murid no. {STR_VAR_2} dari {STR_VAR_1}!$"
+	.string "Oh, don't run! I was just having fun!\p"
+	.string "Howdy! I'm {STR_VAR_3}!\n"
+	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon1::
-	.string "{STR_VAR_3} memberitahuku harus apa.\n"
-	.string "Jadi satu {STR_VAR_2} pengguna {STR_VAR_1}$"
+	.string "{STR_VAR_3} told me what to do.\n"
+	.string "So one {STR_VAR_1}-using {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon2Ask::
-	.string "dan satu pengguna {STR_VAR_1}\n"
-	.string "{STR_VAR_2}, itulah pilihanku.\p"
-	.string "Jadi, bagaimana?\n"
-	.string "Ayolah, buat hariku bahagia!\p"
-	.string "Tolong, aku memohon!\n"
-	.string "Izinkan aku bergabung, jangan\nbuat sedih!$"
+	.string "and one {STR_VAR_1}-using\n"
+	.string "{STR_VAR_2}, I did choose.\p"
+	.string "So, what do you say?\n"
+	.string "Come on, make my day!\p"
+	.string "Please, I'm begging you!\n"
+	.string "Let me join you, don't leave me blue!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Accept::
-	.string "Yeahah! Keberuntungan bersamaku!\n"
-	.string "Itu sungguh membuatku senang!\p"
-	.string "Sebelum kita ikut bertarung,\n"
-	.string "aku akan segera mendaftar!$"
+	.string "Yeahah! Luck is with me!\n"
+	.string "It sure makes me happy!\p"
+	.string "Before we go join the fray,\n"
+	.string "I'll go register right away!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Reject::
-	.string "Menolakku?\n"
-	.string "{PLAYER}, itu membuatku cemberut!$"
+	.string "You're turning me down?\n"
+	.string "{PLAYER}, you're making me frown!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Intro::
-	.string "Uhuk!\p"
-	.string "Oh, maaf, aku sedang flu.\n"
-	.string "POKéMON-ku baik-baik saja, kok.\p"
-	.string "Namaku {STR_VAR_3}, murid dari {STR_VAR_1}\n"
-	.string "no. {STR_VAR_2}. Uhuk!$"
+	.string "Cough!\p"
+	.string "Oh, sorry, I have a cold.\n"
+	.string "My POKéMON are fine, though.\p"
+	.string "My name's {STR_VAR_3}, {STR_VAR_1}'s\n"
+	.string "no. {STR_VAR_2} apprentice. Cough!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon1::
-	.string "Aku meresapi saran {STR_VAR_3}\n"
-	.string "dan menyusun timku berisi\l"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "I took {STR_VAR_3}'s advice to heart\n"
+	.string "and put together my team of\l"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Aku melatih mereka setiap hari,\n"
-	.string "bahkan saat angin dan hujan.\p"
-	.string "Karena itulah aku flu,\n"
-	.string "kurasa.\p"
-	.string "Begitulah aku.\n"
-	.string "Mau jadi partner tag-ku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "I trained them every day,\n"
+	.string "even in wind and rain.\p"
+	.string "That's why I have this cold,\n"
+	.string "I think.\p"
+	.string "That's what I'm about.\n"
+	.string "Want to be my tag partner?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Accept::
-	.string "Makasih, aku menghargainya!\n"
-	.string "Uhuk, uhuk!\l"
-	.string "Tunggu selagi aku mendaftar.$"
+	.string "Thanks, I appreciate this!\n"
+	.string "Cough, cough!\l"
+	.string "Hang on while I go register.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Reject::
-	.string "Oh, tak mau?\n"
-	.string "{PLAYER}, kita akan jadi pasangan bagus.$"
+	.string "Oh, you won't?\n"
+	.string "{PLAYER}, I think we'd make a good pair.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Intro::
-	.string "Oh, halo!\n"
-	.string "Ini membuatku tegang.\p"
-	.string "Aku {STR_VAR_3}.\n"
-	.string "Aku murid no. {STR_VAR_2} dari {STR_VAR_1}.$"
+	.string "Oh, hello!\n"
+	.string "This is nerve-racking.\p"
+	.string "I'm {STR_VAR_3}.\n"
+	.string "I'm the no. {STR_VAR_2} apprentice of {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon1::
-	.string "{STR_VAR_3} bilang tim ini akan bagus--\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "{STR_VAR_3} said this team'll be good--\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Aku merasa malu soal ini,\n"
-	.string "tapi bolehkah aku bergabung?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "I'm feeling self-conscious about this,\n"
+	.string "but will you let me join you?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Accept::
-	.string "Oh, terima kasih!\n"
-	.string "Aku malu, tapi akan berusaha\nsebaiknya!\p"
-	.string "Aku akan menyelesaikan pendaftaran.$"
+	.string "Oh, gee, thank you!\n"
+	.string "I feel bashful, but I'll do my best!\p"
+	.string "I'll go get the registration done.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Reject::
-	.string "Oh, tolong jangan menolak!\n"
-	.string "Aku sudah cukup merasa malu…$"
+	.string "Oh, please don't say no!\n"
+	.string "I feel self-conscious enough already…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Intro::
-	.string "Aku {STR_VAR_3}, dan itu bukan bohong.\n"
-	.string "Aku murid no. {STR_VAR_2} dari {STR_VAR_1}.$"
+	.string "I am {STR_VAR_3}, and that's no lie.\n"
+	.string "I am {STR_VAR_1}'s no. {STR_VAR_2} apprentice.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon1::
-	.string "{STR_VAR_3} merekomendasikan timku.\p"
-	.string "Karena sarannya terdengar tulus,\n"
-	.string "aku memutuskan membawa\l"
-	.string "{STR_VAR_2} pengguna {STR_VAR_1}-ku dan$"
+	.string "{STR_VAR_3} recommended my team.\p"
+	.string "Since the advice sounded sincere,\n"
+	.string "I decided to bring with me\l"
+	.string "my {STR_VAR_1}-using {STR_VAR_2} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon2Ask::
-	.string "{STR_VAR_2} pengguna {STR_VAR_1}-ku.\p"
-	.string "Kalau bisa, aku ingin diterima\n"
-	.string "sebagai partner tim tag.$"
+	.string "my {STR_VAR_1}-using {STR_VAR_2}.\p"
+	.string "If possible, I would like you to accept\n"
+	.string "me as your tag-team partner.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Accept::
-	.string "Benarkah akan menerimaku?\n"
-	.string "Kalau ditolak, itu sangat buruk.\p"
-	.string "Tapi karena sudah setuju, ini baik.\n"
-	.string "Aku akan mendaftarkan kita berdua.$"
+	.string "You really will accept me?\n"
+	.string "It would be too terrible otherwise.\p"
+	.string "But since you've agreed, this is fine.\n"
+	.string "I shall go register the both of us.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Reject::
-	.string "Hm? Kenapa menolak?\n"
-	.string "Apakah ini semacam lelucon?$"
+	.string "Hm? Now why would you refuse?\n"
+	.string "Is this your idea of a joke?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassIntro::
-	.string "Aku {STR_VAR_1}, dan aku LASS!$"
+	.string "I'm {STR_VAR_1}, and I'm a LASS!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon1::
-	.string "Yang kupunya satu {STR_VAR_2}\n"
-	.string "yang memakai {STR_VAR_1} dan satu$"
+	.string "What I have are one {STR_VAR_2}\n"
+	.string "that uses {STR_VAR_1} and one$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon2Ask::
-	.string "{STR_VAR_2} yang memakai {STR_VAR_1}.\n"
-	.string "Itulah yang kubawa.\p"
-	.string "Kamu mau jadi partnerku?$"
+	.string "{STR_VAR_2} that uses {STR_VAR_1}.\n"
+	.string "Those are what I have with me.\p"
+	.string "Will you be my partner?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassAccept::
-	.string "Terima kasih!\n"
-	.string "Aku akan melakukan pendaftaran!$"
+	.string "Thank you!\n"
+	.string "I'll go do the registration!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassReject::
-	.string "Kamu nggak mau jadi partnerku?\n"
-	.string "Kamu akan menyesal nanti!$"
+	.string "You don't want to be my partner?\n"
+	.string "You'll regret it later!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterIntro::
-	.string "Halo!\p"
-	.string "Aku YOUNGSTER {STR_VAR_1}!$"
+	.string "Hello!\p"
+	.string "I'm YOUNGSTER {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterMon1::
-	.string "Mau tahu yang kupunya?\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Want to know what I have?\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Kamu akan jadi partner tim tag-ku,\n"
-	.string "kan?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "You'll be my tag-team partner,\n"
+	.string "won't you?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterAccept::
-	.string "Hore!\n"
-	.string "Aku akan mendaftar, ya?$"
+	.string "Yay!\n"
+	.string "I'll go and register, okay?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterReject::
-	.string "Yah! Kalau kamu membentuk tim tag\n"
-	.string "dengan POKéMON-ku, kita\ntak terkalahkan!$"
+	.string "Aww! If you'd form a tag team with\n"
+	.string "my POKéMON, we'd be unstoppable!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerIntro::
 	.string "Yahoo!\n"
-	.string "Aku HIKER {STR_VAR_1}!$"
+	.string "I'm HIKER {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerMon1::
-	.string "Tahu yang kubawa?\n"
-	.string "{STR_VAR_2} pengguna {STR_VAR_1}-ku dan$"
+	.string "Know what I have with me?\n"
+	.string "My {STR_VAR_1}-using {STR_VAR_2} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerMon2Ask::
-	.string "{STR_VAR_2} pengguna {STR_VAR_1}-ku!\p"
-	.string "Kedengarannya bagus, eh?\n"
-	.string "Kau mau membentuk tim tag?$"
+	.string "my {STR_VAR_1}-using {STR_VAR_2}!\p"
+	.string "Sounds good, eh?\n"
+	.string "Want to form a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerAccept::
 	.string "Yahoo!\n"
-	.string "Aku akan mendaftar kalau begitu.$"
+	.string "I'll go do the registering, then.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerReject::
-	.string "Aku ingin bertarung dengan kau\n"
-	.string "di sisiku.$"
+	.string "I would've liked to battle with you\n"
+	.string "at my side.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyIntro::
-	.string "Halo!\n"
-	.string "Aku {STR_VAR_1}, dan aku BEAUTY!$"
+	.string "Hello!\n"
+	.string "I'm {STR_VAR_1}, and I'm a BEAUTY!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyMon1::
-	.string "Kamu tahu yang kubesarkan?\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Do you know what I've been raising?\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Bagaimana menurutmu?\n"
-	.string "Mau membuat tim tag bersama?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "What do you think?\n"
+	.string "Want to make a tag team together?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyAccept::
-	.string "Luar biasa!\n"
-	.string "Aku akan menyelesaikan pendaftaran!$"
+	.string "Wonderful!\n"
+	.string "I'll get the registration done now!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyReject::
-	.string "Mengecewakan sekali!\p"
-	.string "Kita berdua--kita akan jadi\n"
-	.string "yang terbaik!$"
+	.string "How disappointing!\p"
+	.string "We two together--we would've been\n"
+	.string "the best!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanIntro::
 	.string "Yo!\p"
-	.string "Kau tahu siapa aku?\n"
-	.string "Aku {STR_VAR_1} sang FISHERMAN!$"
+	.string "You know who I am?\n"
+	.string "I'm {STR_VAR_1} the FISHERMAN!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon1::
-	.string "Aku membawa tim berisi satu\n"
-	.string "{STR_VAR_2} pengguna {STR_VAR_1} dan$"
+	.string "I've got with me a team of one\n"
+	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon2Ask::
-	.string "satu {STR_VAR_2} pengguna {STR_VAR_1}.\p"
-	.string "Jadi, bagaimana?\n"
-	.string "Kau mau bertarung di sisiku?$"
+	.string "one {STR_VAR_1}-using {STR_VAR_2}.\p"
+	.string "So, how about it?\n"
+	.string "Will you battle at my side?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanAccept::
-	.string "Bagus, bagus!\n"
-	.string "Serahkan padaku!\p"
-	.string "Aku akan mendaftarkan kita sekarang.$"
+	.string "Good, good!\n"
+	.string "Leave it up to me!\p"
+	.string "I'll go and register us now.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanReject::
-	.string "Padahal kita cocok sekali…$"
+	.string "We matched up perfectly, too…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyIntro::
-	.string "Senang berkenalan denganmu.\n"
-	.string "Aku {STR_VAR_1}, seorang LADY.$"
+	.string "Glad to make your acquaintance.\n"
+	.string "I am {STR_VAR_1}, a LADY.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon1::
-	.string "Aku ditemani tim berisi\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "I am accompanied by a team of\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Semoga aku memenuhi harapanmu.\n"
-	.string "Karena aku ingin kamu jadi\npartnerku.$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "I hope I meet your approval.\n"
+	.string "For I wish to have you as my partner.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyAccept::
-	.string "Aku berterima kasih dengan tulus.\n"
-	.string "Aku akan mengurus pendaftaran.$"
+	.string "I thank you sincerely.\n"
+	.string "I shall handle the registration.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyReject::
-	.string "Aku yakin kamu akan menyesal nggak\n"
-	.string "menjadikanku partner.$"
+	.string "I'm sure that you will regret not\n"
+	.string "having me as your partner.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFIntro::
-	.string "Aku TRIATHLETE {STR_VAR_1}!$"
+	.string "I'm TRIATHLETE {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon1::
-	.string "Yang kupunya…\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "What I have…\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\n"
-	.string "Itulah pasanganku!\p"
-	.string "Tolong?\n"
-	.string "Maukah membentuk tim tag denganku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\n"
+	.string "That's my pair!\p"
+	.string "Please?\n"
+	.string "Will you form a tag team with me?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFAccept::
-	.string "Wah, makasih!\n"
-	.string "Aku akan mendaftar di loket.$"
+	.string "Gee, thanks!\n"
+	.string "I'll go register at the counter.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFReject::
-	.string "Kita berdua, kita pasti akan\n"
-	.string "tangguh!$"
+	.string "We two together, we would've been\n"
+	.string "tough for certain!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherIntro::
-	.string "Hai!\n"
-	.string "Aku BUG CATCHER {STR_VAR_1}!$"
+	.string "Hiya!\n"
+	.string "I'm BUG CATCHER {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherMon1::
-	.string "Lihat yang kupunya!\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Check out what I have!\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Jadi, dengar!\n"
-	.string "Kamu mau membentuk tim tag?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "So, listen!\n"
+	.string "Do you want to form a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherAccept::
-	.string "Siap!\p"
-	.string "Aku akan mengurus pendaftaran\n"
-	.string "di loket.$"
+	.string "Gotcha!\p"
+	.string "I'll go do the registration stuff\n"
+	.string "at the counter.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherReject::
-	.string "Yah, POKéMON-ku hebat.\n"
-	.string "Semoga kamu nggak menyesal!$"
+	.string "Aww, my POKéMON are awesome.\n"
+	.string "I hope you won't regret this!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMIntro::
-	.string "Selamat siang!\n"
-	.string "Aku SCHOOL KID {STR_VAR_1}!$"
+	.string "Good day!\n"
+	.string "I'm SCHOOL KID {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon1::
-	.string "Yang kubesarkan adalah satu\n"
-	.string "{STR_VAR_2} yang memakai {STR_VAR_1}$"
+	.string "What I've been raising are one\n"
+	.string "{STR_VAR_2} that uses {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon2Ask::
-	.string "dan satu {STR_VAR_2} yang memakai\n"
+	.string "and one {STR_VAR_2} that uses\n"
 	.string "{STR_VAR_1}.\p"
-	.string "Lumayan, kan menurutmu?\n"
-	.string "Kamu mau membentuk tim tag?$"
+	.string "Not too bad, don't you think?\n"
+	.string "Would you care to form a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMAccept::
-	.string "Terima kasih banyak!\n"
-	.string "Aku akan menyelesaikan pendaftaran.$"
+	.string "Thank you very much!\n"
+	.string "I'll get done with the registration.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMReject::
-	.string "Sayang sekali…\p"
-	.string "Aku berharap bisa belajar\n"
-	.string "darimu sebagai partner…$"
+	.string "That's too bad…\p"
+	.string "I was hoping that I could learn\n"
+	.string "from you as your partner…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyIntro::
-	.string "Yo! Biar kuberi tahu siapa aku!\n"
-	.string "Aku RICH BOY {STR_VAR_1}!$"
+	.string "Yo! Let me tell you who I am!\n"
+	.string "I'm RICH BOY {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyMon1::
-	.string "Tebak yang kupunya!\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Guess what I got!\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Aku bersedia memberimu kesempatan\n"
-	.string "berada di tim tag denganku.$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "I'm willing to offer you the chance\n"
+	.string "to be in a tag team with me.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyAccept::
-	.string "Langkah cerdas!\p"
-	.string "Aku akan menyelesaikan proses\n"
-	.string "pendaftaran dengan cepat!$"
+	.string "Smart move!\p"
+	.string "I'll finish up the registration\n"
+	.string "process quick!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyReject::
-	.string "Kamu menolakku, dari semua orang?\n"
-	.string "Kamu pasti menyesali keputusan itu!$"
+	.string "You'd turn me of all people down?\n"
+	.string "You'll regret that decision for sure!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltIntro::
 	.string "Hiyah!\n"
-	.string "Aku BLACK BELT {STR_VAR_1}.$"
+	.string "I am BLACK BELT {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltMon1::
-	.string "Sebagai temanku, aku punya\n"
-	.string "satu {STR_VAR_2} memakai {STR_VAR_1}$"
+	.string "As my companions, I have\n"
+	.string "one {STR_VAR_2} using {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltMon2Ask::
-	.string "dan satu {STR_VAR_2} memakai\n"
+	.string "and one {STR_VAR_2} using\n"
 	.string "{STR_VAR_1}.\p"
-	.string "Tolong, kabulkan permintaanku!\n"
-	.string "Izinkan aku jadi partner tag-mu!$"
+	.string "Please, grant me my wish!\n"
+	.string "Allow me to be your tag partner!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltAccept::
 	.string "Hiyah!\n"
-	.string "Aku akan segera mendaftar!$"
+	.string "I will go register forthwith!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltReject::
-	.string "Begitu… Semoga ada kesempatan\n"
-	.string "saat kita bertemu lagi…$"
+	.string "I see… I hope for an opportunity\n"
+	.string "the next time we meet…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFIntro::
-	.string "Hai!\n"
-	.string "Aku {STR_VAR_1}, dan aku TUBER!$"
+	.string "Hi, there!\n"
+	.string "I'm {STR_VAR_1}, and I'm a TUBER!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFMon1::
-	.string "Akan kuberitahu yang kupunya.\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "I'll tell you what I have.\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\n"
-	.string "Bolehkah aku masuk tim tag-mu?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\n"
+	.string "May I please be on your tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFAccept::
-	.string "Terima kasih!\n"
-	.string "Aku akan mendaftarkan kita sekarang!$"
+	.string "Thank you!\n"
+	.string "I'll go register us now!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFReject::
-	.string "Kalau kita jadi partner, kita bisa\n"
-	.string "jadi sangat kuat!$"
+	.string "If we'd become partners, we could\n"
+	.string "have been so strong!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacIntro::
-	.string "Salam…\n"
-	.string "Aku HEX MANIAC {STR_VAR_1}…$"
+	.string "Greetings…\n"
+	.string "I am HEX MANIAC {STR_VAR_1}…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacMon1::
-	.string "Aku membawa satu pengguna {STR_VAR_1}\n"
-	.string "{STR_VAR_2} bersama satu$"
+	.string "I bear with me one {STR_VAR_1}-using\n"
+	.string "{STR_VAR_2} together with one$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacMon2Ask::
-	.string "{STR_VAR_2} pengguna {STR_VAR_1}…\p"
-	.string "Aku memohon padamu…\n"
-	.string "Bergabunglah dalam tim tag denganku…$"
+	.string "{STR_VAR_1}-using {STR_VAR_2}…\p"
+	.string "I beseech you…\n"
+	.string "Join me in a tag team…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacAccept::
-	.string "Aku berterima kasih padamu…\n"
-	.string "Aku akan mendaftarkan kita…$"
+	.string "I thank you…\n"
+	.string "I shall register us…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacReject::
-	.string "Aku sangat ingin bergabung denganmu…$"
+	.string "I so longed to join you…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMIntro::
-	.string "Apa kabar? Aku {STR_VAR_1},\n"
-	.string "dan aku POKéMON BREEDER!$"
+	.string "How do you do? I'm {STR_VAR_1},\n"
+	.string "and I'm a POKéMON BREEDER!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon1::
-	.string "Aku membesarkan beberapa yang bagus!\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "I'm raising a couple good ones!\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Bagaimana?\n"
-	.string "Mau membuat tim tag denganku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "How about it?\n"
+	.string "Feel like making a tag team with me?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMAccept::
-	.string "Terima kasih banyak!\p"
-	.string "Aku akan mengurus pendaftaran,\n"
-	.string "jadi tunggu di sini!$"
+	.string "Thank you kindly!\p"
+	.string "I'll go take care of the registration\n"
+	.string "stuff, so you wait right here!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMReject::
-	.string "Aku menantikan jadi\n"
-	.string "partner…$"
+	.string "I was looking forward to being\n"
+	.string "your partner…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFIntro::
-	.string "Wah, halo!\n"
-	.string "Aku TRIATHLETE {STR_VAR_1}!$"
+	.string "Well, hello!\n"
+	.string "I'm TRIATHLETE {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon1::
-	.string "Mau tahu yang berlari bersamaku?\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Want to know what I run with?\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Bagaimana?\n"
-	.string "Mau berada di tim tag denganku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Well?\n"
+	.string "Want to be in a tag team with me?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFAccept::
-	.string "Bagus sekali!\p"
-	.string "Aku akan cepat menyelesaikan\n"
-	.string "pendaftarannya!$"
+	.string "Good going!\p"
+	.string "I'll be quick and get the registration\n"
+	.string "all done!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFReject::
-	.string "Kita berdua, kita akan jadi\nyang teratas.\n"
-	.string "Sayang sekali…$"
+	.string "You and me, we would've been tops.\n"
+	.string "It's too bad…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMIntro::
-	.string "Hei! Namaku {STR_VAR_1}!\n"
-	.string "Aku TRIATHLETE!$"
+	.string "Hey, there! My name's {STR_VAR_1}!\n"
+	.string "I'm a TRIATHLETE!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon1::
-	.string "Aku berlari dengan tim\ntahan bantingku--\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "I go on runs with my durable team--\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Lumayan, kan?\n"
-	.string "Kita harus satu tim tag bersama!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Not too shabby, huh?\n"
+	.string "We should be in a tag team together!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMAccept::
-	.string "Baiklah!\n"
-	.string "Aku akan mendaftar dalam sekejap!$"
+	.string "All right!\n"
+	.string "I'll go register in a flash!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMReject::
-	.string "Aku sungguh ingin bertarung sebagai\n"
-	.string "partner tim tag…$"
+	.string "I really wanted to battle as your\n"
+	.string "tag-team partner…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlIntro::
-	.string "Aku BATTLE GIRL {STR_VAR_1}!$"
+	.string "I'm BATTLE GIRL {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlMon1::
-	.string "Aku melatih satu\n"
-	.string "{STR_VAR_2} pengguna {STR_VAR_1} dan$"
+	.string "I've been toughening up one\n"
+	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlMon2Ask::
-	.string "satu {STR_VAR_2} pengguna {STR_VAR_1}!\p"
-	.string "Kamu suka kombinasi itu?\n"
-	.string "Bagaimana kalau kita bergabung?$"
+	.string "one {STR_VAR_1}-using {STR_VAR_2}!\p"
+	.string "Do you like that combo?\n"
+	.string "How about you and me join up?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlAccept::
-	.string "Wah, makasih!\p"
-	.string "Aku akan menyelesaikan pendaftaran\n"
-	.string "sekarang juga!$"
+	.string "Why, thanks!\p"
+	.string "I'll get the registration done\n"
+	.string "right now!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlReject::
-	.string "Denganmu, kupikir kita bisa\nmembentuk\n"
-	.string "tim tag terhebat…$"
+	.string "With you, I thought we could form\n"
+	.string "the ultimate tag team…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMIntro::
-	.string "Aku TRIATHLETE {STR_VAR_1}!$"
+	.string "I'm TRIATHLETE {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon1::
-	.string "Aku berlari dengan satu {STR_VAR_2}\n"
-	.string "yang tahu cara memakai {STR_VAR_1}$"
+	.string "I've been running with one {STR_VAR_2}\n"
+	.string "that knows how to use {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon2Ask::
-	.string "dan satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Kita bisa berada di tim tag.\n"
-	.string "Bukankah itu hebat?$"
+	.string "and one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "We could be in a tag team.\n"
+	.string "Wouldn't that be great?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMAccept::
-	.string "Terima kasih!\p"
-	.string "Aku akan mendaftarkan kita, dan itu\n"
-	.string "sekarang juga!$"
+	.string "Thank you!\p"
+	.string "I'll go register us, and that's\n"
+	.string "right now!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMReject::
-	.string "Yah, sayang sekali. Kita akan jadi\n"
-	.string "tim tag tertangguh!$"
+	.string "Aww, that's too bad. We would've been\n"
+	.string "the toughest tag team around!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMIntro::
-	.string "Aku?\n"
-	.string "Aku TUBER {STR_VAR_1}!$"
+	.string "Me?\n"
+	.string "I'm TUBER {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon1::
-	.string "Apa yang kubawa?\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "What do I have with me?\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Hei?\n"
-	.string "Kamu akan satu tim denganku, kan?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Hey?\n"
+	.string "You'll team up with me, right?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMAccept::
-	.string "Oke!\p"
-	.string "Aku akan mendaftar!\n"
-	.string "Mari jadi hebat bersama!$"
+	.string "Okay!\p"
+	.string "I'll go register!\n"
+	.string "Let's be excellent together!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMReject::
-	.string "POKéMON-ku pasti tangguh…\n"
-	.string "Sayang kamu nggak mau satu tim.$"
+	.string "My POKéMON are tough for sure…\n"
+	.string "It's too bad you don't want to team up.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristIntro::
-	.string "Hore-hei!\n"
-	.string "Panggil aku GUITARIST {STR_VAR_1}!$"
+	.string "Yay-hey!\n"
+	.string "Call me GUITARIST {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristMon1::
-	.string "Lihat rombonganku!\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Check out my entourage!\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Hore-hei! Cukup liar, kan?\n"
-	.string "Kita harus duet dalam tim tag!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Yay-hey! Pretty wild, huh?\n"
+	.string "We'll have to do a duet in a tag team!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristAccept::
-	.string "Hore-hei! Tepat sekali!\n"
-	.string "Aku akan urus pendaftaran sekarang!$"
+	.string "Yay-hey! Right on!\n"
+	.string "I'll do that registration stuff now!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristReject::
-	.string "POKéMON-ku keras membatu!\n"
-	.string "Kau akan menyesal, kubilang!$"
+	.string "My POKéMON rock hard!\n"
+	.string "You'll be sorry, I tell you!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanIntro::
-	.string "Senang bertemu dengan kau.\n"
-	.string "Aku {STR_VAR_1}, seorang GENTLEMAN.$"
+	.string "Pleased to meet you.\n"
+	.string "I am {STR_VAR_1}, a GENTLEMAN.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanMon1::
-	.string "Aku ditemani yang tepercaya\n"
-	.string "{STR_VAR_2} pengguna {STR_VAR_1} dan$"
+	.string "I am accompanied by my trusted\n"
+	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanMon2Ask::
-	.string "satu {STR_VAR_2} pengguna {STR_VAR_1}.\p"
-	.string "Bolehkah kuminta kau bergabung dalam\n"
-	.string "kemitraan tim tag?$"
+	.string "one {STR_VAR_1}-using {STR_VAR_2}.\p"
+	.string "May I ask you to join me in a tag-team\n"
+	.string "partnership arrangement?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanAccept::
-	.string "Ah, terima kasih atas\nkepercayaanmu.\n"
-	.string "Aku akan menyelesaikan pendaftaran.$"
+	.string "Ah, I thank you for your trust.\n"
+	.string "I shall be done with the registration.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanReject::
-	.string "Itu sangat disayangkan…\p"
-	.string "Aku akan menantikan kesempatan\n"
-	.string "berikutnya…$"
+	.string "That is most unfortunate…\p"
+	.string "I shall look forward to the next\n"
+	.string "opportunity…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMIntro::
-	.string "Halo, aku {STR_VAR_1},\n"
-	.string "dan aku POKéFAN.$"
+	.string "Hello, I'm {STR_VAR_1},\n"
+	.string "and I'm a POKéFAN.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon1::
-	.string "Aku membawa satu {STR_VAR_2}\n"
-	.string "yang tahu jurus {STR_VAR_1} dan$"
+	.string "I have with me now one {STR_VAR_2}\n"
+	.string "that knows the move {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Suka yang terlihat?\n"
-	.string "Kenapa tak jadi partner tag-ku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Do you like what you see?\n"
+	.string "Why don't you be my tag partner?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMAccept::
-	.string "Terima kasih!\n"
-	.string "Aku akan mengurus pendaftaran!$"
+	.string "Thank you!\n"
+	.string "I'll look after the registration!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMReject::
-	.string "POKéMON-ku kelas atas…\n"
-	.string "Sayang tak bisa menghargainya.$"
+	.string "My POKéMON are top grade…\n"
+	.string "It's too bad you can't appreciate that.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMIntro::
 	.string "Hm!\n"
-	.string "Aku {STR_VAR_1}, dan EXPERT-lah aku!$"
+	.string "I am {STR_VAR_1}, and an EXPERT am I!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon1::
-	.string "POKéMON yang kulatih adalah\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "The POKéMON that I've toughened up are\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Bagaimana soal tim tag denganku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "What say you to a tag team with me?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMAccept::
 	.string "Hm!\n"
-	.string "Aku akan segera mendaftarkan kita!\l"
-	.string "Mari kita berdua berusaha sebaiknya!$"
+	.string "I shall register us right away!\l"
+	.string "Let us both do our best!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMReject::
-	.string "Aku berharap pilihan yang diambil\n"
-	.string "memang benar…$"
+	.string "I will hope that your choice is\n"
+	.string "indeed correct…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFIntro::
-	.string "Halo, halo.\n"
-	.string "Aku {STR_VAR_1}, dan aku EXPERT.$"
+	.string "Hello, hello.\n"
+	.string "I'm {STR_VAR_1}, and I'm an EXPERT.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon1::
-	.string "Aku membesarkan POKéMON-ku\ndengan tuntas.\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "I've raised my POKéMON thoroughly.\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}--\n"
-	.string "itulah yang kupunya.\p"
-	.string "Tak maukah satu tim denganku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}--\n"
+	.string "they're what I have.\p"
+	.string "Wouldn't you like to team up with me?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFAccept::
-	.string "Bagus, bagus.\n"
-	.string "Aku akan segera mengurus\npendaftaran.$"
+	.string "Good, good.\n"
+	.string "I'll see to the registration right away.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFReject::
-	.string "Mungkin kita bisa membentuk tim lain\n"
-	.string "kali saat bertemu.$"
+	.string "Perhaps we can form a team the next\n"
+	.string "time we meet.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerIntro::
-	.string "Aku DRAGON TAMER {STR_VAR_1}!$"
+	.string "I'm DRAGON TAMER {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerMon1::
-	.string "Tim yang kulatih adalah\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "The team I've been toughening up is\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Bagaimana?\n"
-	.string "Kau mau jadi partnerku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "How about it?\n"
+	.string "Want to be my partner?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerAccept::
-	.string "Oke, aku akan berusaha sebaiknya!\n"
-	.string "Aku akan mendaftar sekarang, ya?$"
+	.string "Okay, I'll give it my best!\n"
+	.string "I'll go register now, all right?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerReject::
-	.string "Kau tidak akan menemukan banyak\n"
-	.string "partner yang lebih tangguh dariku!$"
+	.string "You're not going to find many tougher\n"
+	.string "partners than me!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperIntro::
-	.string "Aku BIRD KEEPER {STR_VAR_1}!$"
+	.string "I'm BIRD KEEPER {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon1::
-	.string "POKéMON apa yang kupunya?\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "What POKéMON do I have?\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Tidakkah kau pikir kita akan jadi\n"
-	.string "tim tag yang lumayan?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Don't you think we'd make a decent\n"
+	.string "tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperAccept::
-	.string "Hebat, makasih!\n"
-	.string "Aku akan mengurus pendaftaran!$"
+	.string "Great, thanks!\n"
+	.string "I'll look after the registration!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperReject::
-	.string "POKéMON-ku dan aku kuat.\n"
-	.string "Mengecewakan sekali.$"
+	.string "My POKéMON and I are strong.\n"
+	.string "What a letdown.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyIntro::
-	.string "Aku NINJA BOY {STR_VAR_1}!$"
+	.string "I'm NINJA BOY {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon1::
-	.string "Tim POKéMON-ku terdiri dari satu\n"
-	.string "{STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "My POKéMON team consists of one\n"
+	.string "{STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Mari berada di tim tag bersama!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Let's be in a tag team together!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyAccept::
-	.string "Hore!\n"
-	.string "Biar aku mendaftar!$"
+	.string "Yay!\n"
+	.string "Let me go register!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyReject::
-	.string "Kamu akan menyesal nggak punya\n"
-	.string "POKéMON tangguhku di sisimu!$"
+	.string "You'll regret not having my tough\n"
+	.string "POKéMON on your side!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyIntro::
-	.string "Halo!\n"
-	.string "Aku PARASOL LADY {STR_VAR_1}!$"
+	.string "Hello!\n"
+	.string "I'm PARASOL LADY {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyMon1::
-	.string "Yang mengawalku sekarang {STR_VAR_2}-ku\n"
-	.string "yang memakai {STR_VAR_1} dan$"
+	.string "Escorting me now are my {STR_VAR_2}\n"
+	.string "that uses {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyMon2Ask::
-	.string "satu {STR_VAR_2} yang memakai\n"
+	.string "one {STR_VAR_2} that uses\n"
 	.string "{STR_VAR_1}.\p"
-	.string "Bagus, kan mereka?\n"
-	.string "Mau bergabung dalam tim tag?$"
+	.string "Aren't they nice?\n"
+	.string "Care to join us in a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyAccept::
-	.string "Makasih banyak!\p"
-	.string "Aku akan mendaftar di loket.\n"
-	.string "Mari jangan saling mengecewakan!$"
+	.string "Thanks a bunch!\p"
+	.string "I'll go register at the counter.\n"
+	.string "Let's not disappoint each other!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyReject::
-	.string "POKéMON-ku sangat kuat.\n"
-	.string "Mengecewakan sekali…$"
+	.string "My POKéMON are tremendously strong.\n"
+	.string "How disappointing…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacIntro::
-	.string "Halo.\n"
-	.string "Aku {STR_VAR_1}, dan aku BUG MANIAC!$"
+	.string "Hello.\n"
+	.string "I'm {STR_VAR_1}, and I'm a BUG MANIAC!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon1::
-	.string "Aku sudah menemukan POKéMON-ku, ya.\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "I have found my POKéMON, yes.\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}--\n"
-	.string "itulah yang kutemukan.\p"
-	.string "Bisakah kubuat kau tertarik\nmembentuk\n"
-	.string "satu tim tag?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}--\n"
+	.string "they are what I found.\p"
+	.string "Could I interest you in forming\n"
+	.string "a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacAccept::
-	.string "Oke!\n"
-	.string "Dimengerti!\p"
-	.string "Aku tidak akan lama mendaftar!$"
+	.string "Okay!\n"
+	.string "Understood!\p"
+	.string "I won't be long with the registration!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacReject::
-	.string "Dengan POKéMON yang kutemukan, kita\n"
-	.string "tidak akan kalah…$"
+	.string "With the POKéMON I found, we wouldn't\n"
+	.string "have lost…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorIntro::
-	.string "Ahoy!\n"
-	.string "Aku SAILOR {STR_VAR_1}!$"
+	.string "Ahoy, there!\n"
+	.string "I'm SAILOR {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon1::
-	.string "Biar kutunjukkan kebanggaan dan\nkegembiraanku!\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Let me show you my pride and joy!\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Tentu kau tidak akan menolakku.\n"
-	.string "Kita akan satu tim, kan?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Of course you're not going to turn\n"
+	.string "me down. We will team up, right?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorAccept::
-	.string "Aku tidak mengharapkan yang kurang!\n"
-	.string "Aku akan mendaftar sekarang.$"
+	.string "I didn't expect any less!\n"
+	.string "I'll go register now.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorReject::
-	.string "Kita akan menerjang lawan!\n"
-	.string "Sayang sekali!$"
+	.string "We would've stormed through\n"
+	.string "the opposition! Too bad!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorIntro::
-	.string "Hai, aku {STR_VAR_1}.\n"
-	.string "Aku COLLECTOR.$"
+	.string "Hi, I'm {STR_VAR_1}.\n"
+	.string "I'm a COLLECTOR.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon1::
-	.string "Permata dalam koleksiku adalah\n"
-	.string "{STR_VAR_2}-ku dengan {STR_VAR_1} dan$"
+	.string "The jewels in my collection are\n"
+	.string "my {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Keren, kan?\n"
-	.string "Kita harus satu tim bersama.$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Swell, huh?\n"
+	.string "We should be in a team together.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorAccept::
-	.string "Oh, ya!\p"
-	.string "Nah, jangan buang waktu.\n"
-	.string "Aku akan mendaftarkan kita berdua.$"
+	.string "Oh, yeah!\p"
+	.string "Well, let's not waste any time.\n"
+	.string "I'll go register the two of us.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorReject::
-	.string "Nah, itu menyebalkan.\n"
-	.string "POKéMON-ku tak dihargai.$"
+	.string "Well, that's upsetting.\n"
+	.string "You don't appreciate my POKéMON.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMIntro::
-	.string "Halo, aku {STR_VAR_1}.\n"
-	.string "Aku POKéMON RANGER.$"
+	.string "Howdy, I'm {STR_VAR_1}.\n"
+	.string "I'm a POKéMON RANGER.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon1::
-	.string "Yang menemaniku adalah satu\n"
-	.string "{STR_VAR_2} pengguna {STR_VAR_1} dan$"
+	.string "Keeping me company are one\n"
+	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Tak terpikir kita akan jadi tim tag\n"
-	.string "yang mengesankan?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Don't you think we'd make an impressive\n"
+	.string "tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMAccept::
-	.string "Itu hebat!\n"
-	.string "Aku akan urus pendaftaran sekarang.$"
+	.string "That's super!\n"
+	.string "I'll deal with the registration now.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMReject::
-	.string "Lain kali, pilih POKéMON-ku,\n"
-	.string "ya?$"
+	.string "Next time, choose my POKéMON,\n"
+	.string "will you?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFIntro::
-	.string "Namaku {STR_VAR_1}.\n"
-	.string "Aku POKéMON RANGER!$"
+	.string "My name's {STR_VAR_1}.\n"
+	.string "I'm a POKéMON RANGER!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon1::
-	.string "Biar kuceritakan timku. Aku punya\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Let me tell you about my team. I have\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Bagaimana kalau membentuk tim tag\n"
-	.string "dengan kelompok kecilku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "How would you like to form a tag team\n"
+	.string "with my little posse?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFAccept::
-	.string "Kita akan tampil sebaiknya!\n"
-	.string "Aku akan cepat menyelesaikan\npendaftaran!$"
+	.string "We'll be at our best!\n"
+	.string "I'll get the registration done quick!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFReject::
-	.string "Semoga POKéMON-ku dipilih\n"
-	.string "lain kali.$"
+	.string "I hope you'll choose my POKéMON\n"
+	.string "next time.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyIntro::
-	.string "Senang bertemu. Aku {STR_VAR_1}.\n"
-	.string "Aku menganggap diriku AROMA LADY.$"
+	.string "Pleased to meet you. I'm {STR_VAR_1}.\n"
+	.string "I consider myself an AROMA LADY.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyMon1::
-	.string "Aku bepergian dengan satu {STR_VAR_2}\n"
-	.string "yang memakai {STR_VAR_1} dan$"
+	.string "I travel with one {STR_VAR_2}\n"
+	.string "that uses {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyMon2Ask::
-	.string "satu {STR_VAR_2} yang memakai\n"
+	.string "one {STR_VAR_2} that uses\n"
 	.string "{STR_VAR_1}.\p"
-	.string "Semoga mereka menarik perhatianmu.\n"
-	.string "Kamu mau jadi partnerku?$"
+	.string "I hope they strike your fancy.\n"
+	.string "Would you care to be my partner?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyAccept::
-	.string "Aku terhormat kamu menerimaku.\n"
-	.string "Aku akan mendaftar saat ini juga.$"
+	.string "I'm honored by your acceptance.\n"
+	.string "I will go register right this instant.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyReject::
-	.string "Alangkah indahnya kalau kita bisa\n"
-	.string "membentuk tim tag lain kali bertemu.$"
+	.string "It would be wonderful if we could form\n"
+	.string "a tag team the next time we meet.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacIntro::
-	.string "Mau tahu siapa aku?\n"
-	.string "Aku {STR_VAR_1}, sang RUIN MANIAC!$"
+	.string "Want to know who I am?\n"
+	.string "I'm {STR_VAR_1}, the RUIN MANIAC!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon1::
-	.string "POKéMON yang kubawa adalah\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "The POKéMON that I have with me are\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Menarik, eh?\n"
-	.string "Bagaimana kalau kita jadi partner?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Intriguing, eh?\n"
+	.string "How about you and I partner up?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacAccept::
-	.string "Itu keputusan yang tepat!\n"
-	.string "Aku akan mengurus berkas\npendaftaran.$"
+	.string "That's a sound decision!\n"
+	.string "I'll go do the registration paperwork.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacReject::
 	.string "Hmm…\n"
-	.string "Kupikir POKéMON-ku tangguh…$"
+	.string "I think my POKéMON are tough…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMIntro::
-	.string "Aku COOLTRAINER {STR_VAR_1}!$"
+	.string "I'm COOLTRAINER {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMMon1::
-	.string "POKéMON yang kupunya sekarang satu\n"
-	.string "{STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "The POKéMON I have right now are one\n"
+	.string "{STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\n"
-	.string "Keren, kan?\p"
-	.string "Tak terpikir akan cukup keren\n"
-	.string "kalau kita membuat tim tag?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\n"
+	.string "Cool, huh?\p"
+	.string "Don't you think it'd be pretty cool\n"
+	.string "if we made a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMAccept::
-	.string "Keren!\n"
-	.string "Aku akan mendaftar dalam sekejap!$"
+	.string "Cool!\n"
+	.string "I'll go do the registration in a flash!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMReject::
-	.string "Kupikir kita akan jadi tim\n"
-	.string "terhebat yang pernah ada.$"
+	.string "I thought that we'd make just\n"
+	.string "the greatest team ever.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFIntro::
-	.string "Aku COOLTRAINER {STR_VAR_1}!$"
+	.string "I'm COOLTRAINER {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFMon1::
-	.string "Tim yang kubesarkan punya satu\n"
-	.string "{STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "The team I've been raising has one\n"
+	.string "{STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Kedengarannya oke?\n"
-	.string "Bagaimana kalau jadi partner tag?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Does that sound okay?\n"
+	.string "How about we become tag partners?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFAccept::
-	.string "Kedengarannya oke!\n"
-	.string "Sebaiknya aku melakukan pendaftaran.$"
+	.string "Sounds A-OK!\n"
+	.string "I'd better do the registration.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFReject::
-	.string "Aku berpikir kita akan jadi\n"
-	.string "satu tim yang tangguh…$"
+	.string "I was thinking how we would be\n"
+	.string "one tough team…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacIntro::
 	.string "Heyo!\n"
-	.string "Aku {STR_VAR_1}, sang POKéMANIAC!$"
+	.string "I'm {STR_VAR_1}, the POKéMANIAC!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon1::
-	.string "Apa yang dimiliki orang sepertiku?\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "What does a guy like me have?\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1},\n"
-	.string "itulah dia!\p"
-	.string "Mari lakukan!\n"
-	.string "Kita akan menginjak-injak\nsebagai tim tag!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1},\n"
+	.string "that's what!\p"
+	.string "Let's do it!\n"
+	.string "We'll stomp around as a tag team!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacAccept::
-	.string "Pilihan bagus!\n"
-	.string "Aku akan mendaftarkan kita berdua!$"
+	.string "Good call!\n"
+	.string "I'll register the both of us!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacReject::
-	.string "POKéMON-ku brutal!\n"
-	.string "Bukan salahku kalau kau menyesal!$"
+	.string "My POKéMON are brutal!\n"
+	.string "It's not my fault if you regret this!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerIntro::
-	.string "Yo!\n"
-	.string "Aku KINDLER {STR_VAR_1}!$"
+	.string "Yo, there!\n"
+	.string "I'm KINDLER {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon1::
-	.string "Kau tahu hasil latihanku?\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "You know what my training cooked up?\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Nah, bagaimana menurut kau?\n"
-	.string "Kau mau membentuk tim tag?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Well, what do you say?\n"
+	.string "Want to form a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerAccept::
-	.string "Baiklah!\n"
-	.string "Aku akan melanjutkan pendaftaran.$"
+	.string "All right!\n"
+	.string "I'll get on with the registration.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerReject::
-	.string "Janji kau akan jadi partnerku\n"
-	.string "lain kali kita bertemu.$"
+	.string "Promise you'll partner up with me\n"
+	.string "the next time we run into each other.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperIntro::
-	.string "Aku {STR_VAR_1}, dan aku CAMPER!$"
+	.string "I'm {STR_VAR_1}, and I'm a CAMPER!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperMon1::
-	.string "Aku membesarkan satu pengguna {STR_VAR_1}-\n"
-	.string "{STR_VAR_2} dan satu$"
+	.string "I've been raising one {STR_VAR_1}-\n"
+	.string "using {STR_VAR_2} and one$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperMon2Ask::
-	.string "{STR_VAR_2} pengguna {STR_VAR_1}.\p"
-	.string "Menurutmu seru nggak satu tim?\n"
-	.string "Aku yakin seru!$"
+	.string "{STR_VAR_1}-using {STR_VAR_2}.\p"
+	.string "Do you think it'd be fun to team up?\n"
+	.string "I bet it would be!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperAccept::
-	.string "Ya!\n"
-	.string "Aku pergi mendaftar!$"
+	.string "Yeah!\n"
+	.string "Off I go to register!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperReject::
-	.string "Lain kali, ya?\n"
-	.string "Aku ingin berada di timmu.$"
+	.string "Next time, okay?\n"
+	.string "I want to be on your team.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerIntro::
-	.string "Halo!\n"
-	.string "Aku {STR_VAR_1}, dan aku PICNICKER!$"
+	.string "Hello!\n"
+	.string "I'm {STR_VAR_1}, and I'm a PICNICKER!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon1::
-	.string "POKéMON yang kubawa adalah\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "The POKéMON I've been taking are\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Kamu tertarik bergabung denganku\n"
-	.string "dalam tim tag?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Are you interested in joining me\n"
+	.string "on a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerAccept::
-	.string "Wah, terima kasih!\n"
-	.string "Aku akan melakukan pendaftaran\nsekarang.$"
+	.string "Why, thank you!\n"
+	.string "I will do the registration now.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerReject::
-	.string "Senang kalau aku bisa bergabung\n"
-	.string "denganmu lain kali.$"
+	.string "It would be nice if I could join you\n"
+	.string "some other time.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMIntro::
-	.string "Aku PSYCHIC {STR_VAR_1}!$"
+	.string "I'm PSYCHIC {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon1::
-	.string "Duo yang kubesarkan adalah\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "The twosome I've been raising are\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Maukah membentuk tim tag\n"
-	.string "denganku?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Would you like to form a tag team\n"
+	.string "with me?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMAccept::
-	.string "Tentu saja!\n"
-	.string "Aku akan mengurus pendaftaran!$"
+	.string "Sure thing!\n"
+	.string "I'll take care of the registration!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMReject::
-	.string "Kalau bertemu lagi, saat itulah aku\n"
-	.string "ingin satu tim…$"
+	.string "If we meet again, that's when I'd like\n"
+	.string "to team up with you.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFIntro::
-	.string "Aku {STR_VAR_1}.\n"
-	.string "Aku PSYCHIC.$"
+	.string "I'm {STR_VAR_1}.\n"
+	.string "I'm a PSYCHIC.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon1::
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}--\n"
-	.string "mereka muridku.\p"
-	.string "Tak tertarikkah dengan gagasan\n"
-	.string "kemitraan tim tag?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}--\n"
+	.string "they're my disciples.\p"
+	.string "Doesn't the idea of forming a tag-team\n"
+	.string "partnership intrigue you?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFAccept::
-	.string "Terima kasih.\n"
-	.string "Aku akan mengurus pendaftaran.$"
+	.string "Thank you.\n"
+	.string "I'll go deal with the registration.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFReject::
-	.string "Semoga ada kesempatan lain\n"
-	.string "untuk menjalin aliansi.$"
+	.string "I hope there will be another chance\n"
+	.string "to forge an alliance.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFIntro::
-	.string "Aku SCHOOL KID {STR_VAR_1}!$"
+	.string "I'm SCHOOL KID {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon1::
-	.string "Satu {STR_VAR_2} pengguna {STR_VAR_1}$"
+	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon2Ask::
-	.string "dan satu pengguna {STR_VAR_1}\n"
-	.string "{STR_VAR_2} adalah pasangan POKéMON-ku.\p"
-	.string "Bolehkah aku jadi partnermu dalam\n"
-	.string "satu tim tag?$"
+	.string "and one {STR_VAR_1}-using\n"
+	.string "{STR_VAR_2} are my POKéMON pair.\p"
+	.string "May I please be your partner on\n"
+	.string "a tag team?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFAccept::
-	.string "Ooh, terima kasih!\n"
-	.string "Aku akan segera mendaftar di loket!$"
+	.string "Ooh, thank you!\n"
+	.string "I'll register at the counter right away!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFReject::
-	.string "Tolong?\n"
-	.string "Bolehkah aku bergabung lain kali?$"
+	.string "Please?\n"
+	.string "May I join you the next time?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFIntro::
-	.string "Hai! Namaku {STR_VAR_1}!\n"
-	.string "Aku POKéMON BREEDER!$"
+	.string "Hiya! The name's {STR_VAR_1}!\n"
+	.string "I'm a POKéMON BREEDER!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon1::
-	.string "POKéMON yang kubesarkan adalah satu\n"
-	.string "{STR_VAR_2} pengguna {STR_VAR_1} dan$"
+	.string "The POKéMON I've raised are one\n"
+	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon2Ask::
-	.string "satu {STR_VAR_2} pengguna {STR_VAR_1}.\p"
-	.string "Kedengarannya menarik?\n"
-	.string "Bagaimana kalau kita\nmembentuk tim tag?$"
+	.string "one {STR_VAR_1}-using {STR_VAR_2}.\p"
+	.string "Sound interesting?\n"
+	.string "How about we form a tag team, then?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFAccept::
-	.string "Baiklah!\n"
-	.string "Serahkan pendaftaran padaku!$"
+	.string "All righty!\n"
+	.string "You leave the registration to me!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFReject::
-	.string "Lain kali harus satu tim denganku,\n"
-	.string "ya?$"
+	.string "You have to team up with me next time,\n"
+	.string "all right?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFIntro::
-	.string "Aku {STR_VAR_1}, dan aku bangga bilang\n"
-	.string "bahwa aku POKéFAN.$"
+	.string "I'm {STR_VAR_1}, and I'm proud to say\n"
+	.string "that I am a POKéFAN.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon1::
-	.string "POKéMON tersayang yang kubesarkan\n"
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "The darling POKéMON I've raised are\n"
+	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}.\p"
-	.string "Mereka paling lucu, kan?\n"
-	.string "Kita harus membentuk tim!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
+	.string "Aren't they just the cutest?\n"
+	.string "We ought to make a team!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFAccept::
-	.string "Terima kasih, sayang!\n"
-	.string "Aku akan pergi mendaftar!$"
+	.string "Thank you, dear!\n"
+	.string "I'll be on my way to register!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFReject::
-	.string "POKéMON tersayangku yang terbaik,\n"
-	.string "asal tahu saja. Menyebalkan sekali!$"
+	.string "My darling POKéMON are the best,\n"
+	.string "I'll have you know. How annoying!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFIntro::
-	.string "Hai, aku PERENANG {STR_VAR_1}.$"
+	.string "Hi, I'm SWIMMER {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon1::
-	.string "Satu {STR_VAR_2} pengguna {STR_VAR_1}$"
+	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon2Ask::
-	.string "dan satu pengguna {STR_VAR_1}\n"
-	.string "{STR_VAR_2} adalah yang kulatih.\p"
-	.string "Kita berdua, mari buat tim tag.$"
+	.string "and one {STR_VAR_1}-using\n"
+	.string "{STR_VAR_2} are what I've trained.\p"
+	.string "You and me, let's make a tag team.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFAccept::
-	.string "Itu keren!\n"
-	.string "Aku akan mendaftarkan kita berdua.$"
+	.string "That's cool!\n"
+	.string "I'll register the two of us.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFReject::
-	.string "Kalau bertemu lagi, utang satu\n"
-	.string "tim tag padaku!$"
+	.string "If we meet again, you owe me\n"
+	.string "a tag team!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMIntro::
-	.string "Apa yang terjadi?\n"
-	.string "Aku {STR_VAR_1}, dan aku TRIATHLETE.$"
+	.string "What's happening?\n"
+	.string "I'm {STR_VAR_1}, and I'm a TRIATHLETE.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon1::
-	.string "Aku punya beberapa POKéMON lumayan.\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "I got a couple decent POKéMON.\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Seru kalau kita membuat tim tag\n"
-	.string "bersama, jadi bagaimana?$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "It'd be neat if we made a tag team\n"
+	.string "together, so how about it?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMAccept::
-	.string "Tepat sekali!\n"
-	.string "Tunggu selagi aku mendaftar, ya?$"
+	.string "Right on!\n"
+	.string "You wait while I register, okay?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMReject::
-	.string "Aku berharap boleh bergabung\n"
-	.string "lain kali, bagaimana?$"
+	.string "I expect you'll let me join you\n"
+	.string "next time, how's that?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFIntro::
-	.string "Aku TRIATHLETE {STR_VAR_1}!$"
+	.string "I'm the TRIATHLETE {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon1::
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon2Ask::
-	.string "satu {STR_VAR_2} lain yang tahu cara\n"
-	.string "memakai {STR_VAR_1}. Itulah pasanganku.\p"
-	.string "Bagaimana?\n"
-	.string "Kita akan jadi tim bagus, kurasa.$"
+	.string "another {STR_VAR_2} that knows how\n"
+	.string "to use {STR_VAR_1}. That's my pair.\p"
+	.string "What do you think?\n"
+	.string "We'd make a good team, I'd say.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFAccept::
-	.string "Aku suka jawaban itu!\n"
-	.string "Aku akan cepat menyelesaikan\npendaftaran!$"
+	.string "I like that answer!\n"
+	.string "I'll get done with registration fast!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFReject::
-	.string "Akan ada kesempatan lain membentuk\n"
-	.string "kemitraan, kan?$"
+	.string "You'll give me another chance to form\n"
+	.string "a partnership, won't you?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMIntro::
-	.string "Hai! Halo!\n"
-	.string "Aku {STR_VAR_1}, dan aku PERENANG!$"
+	.string "Hi, there! Hello!\n"
+	.string "I'm {STR_VAR_1}, and I'm a SWIMMER!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon1::
-	.string "Lihat yang kubesarkan!\n"
-	.string "Satu {STR_VAR_2} dengan {STR_VAR_1} dan$"
+	.string "Check out what I've been raising!\n"
+	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon2Ask::
-	.string "satu {STR_VAR_2} dengan {STR_VAR_1}!\p"
-	.string "Manis, kan?\n"
-	.string "Membentuk tim juga akan manis!$"
+	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
+	.string "Sweet, huh?\n"
+	.string "It'd be sweet to form a team, too!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMAccept::
-	.string "Terima kasih banyak!\n"
-	.string "Aku akan menyelesaikan urusan\npendaftaran!$"
+	.string "Much obliged!\n"
+	.string "I'll get this registration thing done!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMReject::
-	.string "Kalau bertemu lagi, harus satu tim\n"
-	.string "denganku. Akan dilakukan, kan?$"
+	.string "If we meet again, you have to team up\n"
+	.string "with me. You'll do that, right?$"
 

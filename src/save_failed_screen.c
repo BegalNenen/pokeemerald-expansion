@@ -450,14 +450,14 @@ void CB2_FlashNotDetectedScreen(void)
     InitWindows(textWin);
     DrawStdFrameWithCustomTileAndPalette(0, TRUE, 0x214, 0xE);
     static const u8 saveFailedMessage[] =_(
-        "{COLOR RED}ERROR! {COLOR DARK_GRAY}Memori flash tak terdeteksi!\n"
+        "{COLOR RED}ERROR! {COLOR DARK_GRAY}Flash memory not detected!\n"
         "\n"
-        "Jika bermain di emulator, atur\n"
-        "pengaturan tipe save menjadi\n"
-        "Flash 1Mb/128K lalu muat ulang ROM.\n"
+        "If playing on an emulator, set your\n"
+        "save type setting to\n"
+        "Flash 1Mb/128K and reload the ROM.\n"
         "\n"
-        "Jika bermain di hardware, cart-mu\n"
-        "tak punya chip flash yang bekerja.");
+        "If playing on hardware, your cart\n"
+        "does not have a working flash chip.");
     SaveFailedScreenTextPrint(saveFailedMessage, 1, 0);
     TransferPlttBuffer();
     *(u16*)PLTT = RGB(17, 18, 31);

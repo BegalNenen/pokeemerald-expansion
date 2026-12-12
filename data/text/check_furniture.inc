@@ -1,27 +1,27 @@
 Text_PictureBookShelf:
-	.string "Ada set buku bergambar POKéMON.$"
+	.string "There's a set of POKéMON picture books.$"
 
 Text_BookShelf:
-	.string "Isinya berbagai macam buku.$"
+	.string "It's filled with all sorts of books.$"
 
 Text_PokemonCenterBookShelf:
-	.string "Majalah POKéMON!\n"
+	.string "POKéMON magazines!\n"
 	.string "POKéMON PAL…\p"
 	.string "POKéMON HANDBOOK…\n"
 	.string "ADORABLE POKéMON…$"
 
 Text_Vase:
-	.string "Vas ini tampak mahal…\n"
-	.string "Mengintip ke dalam…\p"
-	.string "Tapi, kosong.$"
+	.string "This vase looks expensive…\n"
+	.string "Peered inside…\p"
+	.string "But, it was empty.$"
 
 Text_EmptyTrashCan:
-	.string "Kosong.$"
+	.string "It's empty.$"
 
 Text_ShopShelf:
-	.string "Rak-raknya penuh berbagai macam\n"
-	.string "barang POKéMON.$"
+	.string "The shelves brim with all sorts of\n"
+	.string "POKéMON merchandise.$"
 
 Text_Blueprint:
-	.string "Semacam cetak biru?\n"
-	.string "Terlalu rumit!$"
+	.string "A blueprint of some sort?\n"
+	.string "It's too complicated!$"

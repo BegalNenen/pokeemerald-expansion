@@ -12,32 +12,32 @@ MagmaHideout_3F_1R_EventScript_Grunt16::
 	end
 
 MagmaHideout_3F_1R_Text_Grunt9Intro:
-	.string "Apa salahku sampai dapat tugas\n"
-	.string "jaga ini?\p"
-	.string "Telinga kiriku kepanasan!$"
+	.string "What did I do to deserve this guard\n"
+	.string "posting?\p"
+	.string "My left ear is burning up!$"
 
 MagmaHideout_3F_1R_Text_Grunt9Defeat:
-	.string "Aku kepanasan sampai lemas…$"
+	.string "I'm getting heat exhaustion…$"
 
 MagmaHideout_3F_1R_Text_Grunt9PostBattle:
-	.string "Menurutmu aneh tidak, kami memakai\n"
-	.string "kerudung di gunung berapi penuh\nmagma ini?$"
+	.string "Do you think it's odd that we're wearing\n"
+	.string "hoods in this magma-filled volcano?$"
 
 MagmaHideout_3F_1R_Text_Grunt16Intro:
-	.string "Kami gabung agar bisa membantu\n"
-	.string "pemimpin kami mewujudkan visinya\nyang hebat.\p"
-	.string "Aku tidak peduli kau dari TEAM AQUA\n"
-	.string "atau cuma anak yang lewat.\p"
-	.string "Tidak ada yang mengganggu kami lalu\n"
-	.string "lolos begitu saja!$"
+	.string "We joined so we can help our leader\n"
+	.string "achieve his fantastic vision.\p"
+	.string "I don't care if you're with TEAM AQUA\n"
+	.string "or if you're just some kid passing by.\p"
+	.string "No one interferes with us and gets\n"
+	.string "away with it!$"
 
 MagmaHideout_3F_1R_Text_Grunt16Defeat:
-	.string "Oh, tidak!\n"
-	.string "Kau tidak bisa dipercaya\nsama sekali!$"
+	.string "Oh, no!\n"
+	.string "You're not to be trusted at all!$"
 
 MagmaHideout_3F_1R_Text_Grunt16PostBattle:
-	.string "Dengarkan aku.\n"
-	.string "TEAM MAGMA benar!\p"
-	.string "Jangan dengarkan TEAM AQUA.\n"
-	.string "Jangan percaya kebohongan mereka!$"
+	.string "Listen to me.\n"
+	.string "TEAM MAGMA is right!\p"
+	.string "Don't listen to TEAM AQUA.\n"
+	.string "Don't believe their lies!$"
 

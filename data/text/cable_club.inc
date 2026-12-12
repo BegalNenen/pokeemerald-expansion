@@ -1,487 +1,487 @@
 CableClub_Text_WelcomeWhichCableClubService:
-	.string "Selamat datang di POKéMON CABLE\n"
+	.string "Welcome to the POKéMON CABLE\n"
 	.string "CLUB.\p"
-	.string "Layanan mana yang ingin\n"
-	.string "digunakan?$"
+	.string "Which of our services do you wish\n"
+	.string "to use?$"
 
 CableClub_Text_WhichService:
-	.string "Layanan mana yang ingin\n"
-	.string "digunakan?$"
+	.string "Which of our services do you wish\n"
+	.string "to use?$"
 
 CableClub_Text_TradeUsingLinkCable::
-	.string "Tukar POKéMON dengan pemain lain\n"
-	.string "memakai kabel GBA Game Link.$"
+	.string "Trade POKéMON with another player\n"
+	.string "using a GBA Game Link cable.$"
 
 CableClub_Text_BattleUsingLinkCable::
-	.string "Bertarung melawan TRAINER lain\n"
-	.string "memakai kabel GBA Game Link.$"
+	.string "You may battle another TRAINER\n"
+	.string "using a GBA Game Link cable.$"
 
 CableClub_Text_RecordCornerUsingLinkCable::
-	.string "Pakai RECORD CORNER bersama orang\n"
-	.string "lain memakai kabel GBA Game Link.$"
+	.string "You can use the RECORD CORNER with\n"
+	.string "others using a GBA Game Link cable.$"
 
 @ Unused
 CableClub_Text_CloseThisMenu:
-	.string "Tutup menu ini.$"
+	.string "Close this menu.$"
 
 CableClub_Text_NeedTwoMonsForDoubleBattle:
-	.string "Untuk DOUBLE BATTLE, harus ada\n"
-	.string "setidaknya dua POKéMON.$"
+	.string "For a DOUBLE BATTLE, you must\n"
+	.string "have at least two POKéMON.$"
 
 CableClub_Text_NeedTwoMonsToTrade:
-	.string "Untuk bertukar, harus membawa\n"
-	.string "setidaknya dua POKéMON.$"
+	.string "For trading, you must have at\n"
+	.string "least two POKéMON with you.$"
 
 CableClub_Text_CantTradeEnigmaBerry:
-	.string "POKéMON pemegang {STR_VAR_1}\n"
-	.string "BERRY tak bisa ditukar.$"
+	.string "A POKéMON holding the {STR_VAR_1}\n"
+	.string "BERRY can't be traded.$"
 
 gText_PleaseWaitForLink::
-	.string "Mohon tunggu.\n"
-	.string "… … Tombol B: Batal$"
+	.string "Please wait.\n"
+	.string "… … B Button: Cancel$"
 
 gText_ConfirmLinkWhenPlayersReady::
-	.string "Saat semua pemain siap…\n"
-	.string "Tombol A: Konfirmasi\l"
-	.string "Tombol B: Batal$"
+	.string "When all players are ready…\n"
+	.string "A Button: Confirm\l"
+	.string "B Button: Cancel$"
 
 gText_ConfirmStartLinkWithXPlayers::
-	.string "Mulai koneksi dengan {STR_VAR_1} pemain.\n"
-	.string "Tombol A: Konfirmasi\l"
-	.string "Tombol B: Batal$"
+	.string "Start link with {STR_VAR_1} players.\n"
+	.string "A Button: Confirm\l"
+	.string "B Button: Cancel$"
 
 gText_AwaitingLinkup::
-	.string "Menunggu koneksi…\n"
-	.string "… … Tombol B: Batal$"
+	.string "Awaiting linkup…\n"
+	.string "… … B Button: Cancel$"
 
 @ Unused
 CableClub_Text_OkayToSaveProgress::
-	.string "Kemajuan harus disimpan sebelum\n"
-	.string "terhubung. Boleh disimpan?$"
+	.string "Your progress must be saved before\n"
+	.string "linking. Is it okay to save?$"
 
 CableClub_Text_PleaseEnter:
-	.string "Silakan masuk.$"
+	.string "Please enter.$"
 
 CableClub_Text_DirectYouToYourRoom:
-	.string "Akan kuantar ke ruangan sekarang.$"
+	.string "I'll direct you to your room now.$"
 
 Text_SomeoneIsNotReadyToLink:
-	.string "Ada yang belum siap terhubung.\p"
-	.string "Silakan kembali setelah semua\n"
-	.string "selesai bersiap.$"
+	.string "Someone is not ready to link.\p"
+	.string "Please come back after everyone\n"
+	.string "has made preparations.$"
 
 Text_LinkErrorPleaseReset:
-	.string "Maaf, ada kesalahan koneksi…\n"
-	.string "Silakan reset dan coba lagi.$"
+	.string "Sorry, we have a link error…\n"
+	.string "Please reset and try again.$"
 
 Text_PlayersMadeDifferentSelections:
-	.string "Mitra koneksi tampaknya membuat\n"
-	.string "pilihan yang berbeda.$"
+	.string "The link partners appear to have\n"
+	.string "made different selections.$"
 
 CableClub_Text_PleaseVisitAgain:
-	.string "Silakan datang lagi.$"
+	.string "Please do visit again.$"
 
 CableClub_Text_IncorrectNumberOfParticipants:
-	.string "Jumlah pesertanya\n"
-	.string "tak tepat.$"
+	.string "The number of participants is\n"
+	.string "incorrect.$"
 
 CableClub_Text_CantSingleBattleWithXPlayers:
-	.string "Mode SINGLE BATTLE tak bisa\n"
-	.string "dimainkan {STR_VAR_1} pemain.$"
+	.string "The SINGLE BATTLE Mode can't be\n"
+	.string "played by {STR_VAR_1} players.$"
 
 CableClub_Text_CantDoubleBattleWithXPlayers:
-	.string "Mode DOUBLE BATTLE tak bisa\n"
-	.string "dimainkan {STR_VAR_1} pemain.$"
+	.string "The DOUBLE BATTLE Mode can't be\n"
+	.string "played by {STR_VAR_1} players.$"
 
 CableClub_Text_NeedFourPlayers:
-	.string "Harus ada empat pemain untuk\n"
-	.string "memainkan Mode Battle ini.$"
+	.string "There must be four players to play\n"
+	.string "this Battle Mode.$"
 
 CableClub_Text_PleaseConfirmNumberAndRestart:
-	.string "Silakan periksa jumlah pemain\n"
-	.string "lalu mulai lagi.$"
+	.string "Please confirm the number of\n"
+	.string "players and start again.$"
 
 Text_TerminateLinkConfirmation:
-	.string "Koneksi akan diputus bila keluar\n"
-	.string "ruangan. Tak apa-apa?$"
+	.string "The link will be terminated if you\n"
+	.string "leave the room. Is that okay?$"
 
 Text_TerminateLinkPleaseWait:
-	.string "Memutus koneksi…\n"
-	.string "Akan diantar keluar dari\l"
-	.string "ruangan. Mohon tunggu.$"
+	.string "Terminating link…\n"
+	.string "You will be escorted out of\l"
+	.string "the room. Please wait.$"
 
 CableClub_Text_TooBusyToNotice:
-	.string "TRAINER ini terlalu sibuk untuk\n"
-	.string "memperhatikan…$"
+	.string "This TRAINER is too busy to\n"
+	.string "notice…$"
 
 CableClub_Text_GotToLookAtTrainerCard:
-	.string "Asyik! TRAINER CARD {STR_VAR_1}\n"
-	.string "sudah kulihat!$"
+	.string "Score! Got to look at {STR_VAR_1}'s\n"
+	.string "TRAINER CARD!$"
 
 CableClub_Text_GotToLookAtColoredTrainerCard:
-	.string "Asyik! TRAINER CARD {STR_VAR_1}\n"
-	.string "sudah kulihat!\p"
-	.string "Ini kartu {STR_VAR_2}!$"
+	.string "Score! Got to look at {STR_VAR_1}'s\n"
+	.string "TRAINER CARD!\p"
+	.string "It's a {STR_VAR_2} card!$"
 
 BattleColosseum_2P_Text_TakePlaceStartBattle:
-	.string "Silakan ambil posisi dan mulai\n"
-	.string "pertarungannya.$"
+	.string "Please take your place and start\n"
+	.string "your battle.$"
 
 TradeCenter_Text_TakeSeatStartTrade:
-	.string "Silakan duduk dan mulai\n"
-	.string "pertukarannya.$"
+	.string "Please take your seat and start\n"
+	.string "your trade.$"
 
 RecordCorner_Text_ThanksForComing:
-	.string "Terima kasih sudah datang.$"
+	.string "Thanks for coming.$"
 
 CableClub_Text_TrainerCardDataOverwritten:
-	.string "Data TRAINER CARD akan\n"
-	.string "ditulis ulang.$"
+	.string "The TRAINER CARD data will\n"
+	.string "be overwritten.$"
 
 CableClub_Text_HopeToSeeYouAgain:
-	.string "Kuharap kita bertemu lagi!$"
+	.string "I hope to see you again!$"
 
 CableClub_Text_NotSetUpForFarAwayRegion:
-	.string "Aku sangat menyesal.\p"
-	.string "Kami belum bisa bertukar dengan\n"
-	.string "TRAINER jauh di wilayah lain\l"
-	.string "untuk saat ini…$"
+	.string "I'm awfully sorry.\p"
+	.string "We're not set up to conduct trades\n"
+	.string "with TRAINERS far away in another\l"
+	.string "region yet…$"
 
 CableClub_Text_OtherTrainerNotReady:
-	.string "TRAINER lain belum siap.$"
+	.string "The other TRAINER is not ready.$"
 
 CableClub_Text_YouHaveAMonThatCantBeTaken:
-	.string "Ada setidaknya satu POKéMON\n"
-	.string "yang tak bisa dibawa.$"
+	.string "You have at least one POKéMON\n"
+	.string "that can't be taken.$"
 
 RecordCorner_Text_TakeSeatAndWait:
-	.string "Silakan duduk dan tunggu.$"
+	.string "Please take your seat and wait.$"
 
 RecordCorner_Text_PlayerSentOverOneX:
-	.string "{STR_VAR_1} mengirim satu\n"
+	.string "{STR_VAR_1} sent over one\n"
 	.string "{STR_VAR_2}.$"
 
 CableClub_Text_CantMixWithJapaneseGame:
-	.string "Maaf, ada kesalahan transmisi.\p"
-	.string "Rekor tak bisa digabung dengan  \n"
-	.string "game Ruby atau Sapphire Jepang.\p"
-	.string "Juga, rekor tak bisa digabung\n"
-	.string "dengan Emerald Jepang dan Ruby\l"
-	.string "atau Sapphire luar negeri sekaligus.$"
+	.string "Sorry, there is a transmission error.\p"
+	.string "You may not mix records with  \n"
+	.string "Japanese Ruby or Sapphire games.\p"
+	.string "Also, you can't mix records with\n"
+	.string "Japanese Emerald and overseas Ruby\l"
+	.string "or Sapphire games at the same time.$"
 
 CableClub_Text_AdapterNotConnected:
-	.string "Wireless Adapter tak\n"
-	.string "terpasang dengan benar.$"
+	.string "The Wireless Adapter is not\n"
+	.string "connected properly.$"
 
 CableClub_Text_ParticipantsStepUpToCounter:
-	.string "Peserta diminta maju ke\n"
-	.string "loket penerimaan.$"
+	.string "Participants are asked to step up\n"
+	.string "to the reception counter.$"
 
 @ Unused
 CableClub_Text_Hello:
-	.string "Halo!$"
+	.string "Hello!$"
 
 @ Unused
 CableClub_Text_PleaseWait:
-	.string "Mohon tunggu.$"
+	.string "Please wait.$"
 
 CableClub_Text_YouMayTradeHere::
-	.string "Di sini bisa bertukar POKéMON\n"
-	.string "dengan TRAINER lain.$"
+	.string "You may trade your POKéMON here\n"
+	.string "with another TRAINER.$"
 
 CableClub_Text_YouMayBattleHere::
-	.string "Di sini bisa bertarung melawan\n"
-	.string "teman.$"
+	.string "You may battle with your friends\n"
+	.string "here.$"
 
 CableClub_Text_CanMakeBerryPowder::
-	.string "Dua sampai lima TRAINER bisa\n"
-	.string "membuat BERRY POWDER bersama.$"
+	.string "Two to five TRAINERS can make\n"
+	.string "BERRY POWDER together.$"
 
 CableClub_Text_CanMixRecords::
-	.string "Rekor dua sampai empat pemain\n"
-	.string "bisa digabungkan.$"
+	.string "The records of two to four players\n"
+	.string "can be mixed together.$"
 
 @ Unused
 CableClub_Text_GuideToVariousServices:
-	.string "Panduan berbagai layanan\n"
-	.string "WIRELESS CLUB.$"
+	.string "A guide to the WIRELESS CLUB's\n"
+	.string "various services.$"
 
 CableClub_Text_CancelSelectedItem::
-	.string "Membatalkan item MENU terpilih.$"
+	.string "Cancels the selected MENU item.$"
 
 @ Unused
 CableClub_Text_WhichBattleMode:
-	.string "Mode battle mana yang dipilih?$"
+	.string "Which battle mode would you like?$"
 
 @ Unused
 CableClub_Text_ReturnsToPreviousStep:
-	.string "Kembali ke langkah sebelumnya.$"
+	.string "Returns to the previous step.$"
 
 CableClub_Text_NeedBerryForBerryCrush:
-	.string "Untuk memakai layanan BERRY CRUSH,\n"
-	.string "harus punya setidaknya satu BERRY.$"
+	.string "To use the BERRY CRUSH service,\n"
+	.string "you must have at least one BERRY.$"
 
 CableClub_Text_NeedTwoMonsForUnionRoom:
-	.string "Untuk masuk UNION ROOM, harus\n"
-	.string "punya setidaknya dua POKéMON.$"
+	.string "To enter the UNION ROOM, you must\n"
+	.string "have at least two POKéMON.$"
 
 CableClub_Text_NoEnigmaBerryInUnionRoom:
-	.string "POKéMON pemegang BERRY {STR_VAR_1}\n"
-	.string "tak boleh masuk UNION ROOM.$"
+	.string "No POKéMON holding the {STR_VAR_1}\n"
+	.string "BERRY may enter the UNION ROOM.$"
 
 CableClub_Text_UnionRoomAdapterNotConnected:
-	.string "Ini UNION ROOM POKéMON\n"
-	.string "WIRELESS CLUB.\p"
-	.string "Sayangnya, Wireless Adapter\n"
-	.string "tak terpasang dengan benar.\p"
-	.string "Silakan datang lagi.$"
+	.string "This is the POKéMON WIRELESS CLUB\n"
+	.string "UNION ROOM.\p"
+	.string "Unfortunately, your Wireless\n"
+	.string "Adapter is not connected properly.\p"
+	.string "Please do come again.$"
 
 @ Unused
 CableClub_Text_OhExcuseMe:
 	.string "Oh…\n"
-	.string "Permisi!$"
+	.string "Excuse me!$"
 
 CableClub_Text_PlayerIsWaiting:
-	.string "Tampaknya {STR_VAR_1} sedang\n"
-	.string "bermain sekarang.\l"
-	.string "Semangat!$"
+	.string "It appears as if {STR_VAR_1} is playing\n"
+	.string "right now.\l"
+	.string "Go for it!$"
 
 MossdeepCity_GameCorner_1F_Text_DescribeWhichGame:
-	.string "Aku bisa menjelaskan aturan game,\n"
-	.string "kalau mau.\p"
-	.string "Game mana yang kujelaskan?$"
+	.string "I can explain game rules to you,\n"
+	.string "if you'd like.\p"
+	.string "Which game should I describe?$"
 
 MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo:
 	.string "“POKéMON JUMP”\p"
-	.string "Buat POKéMON melompati tali\n"
-	.string "VINE WHIP dengan Tombol A.\p"
-	.string "Hanya POKéMON mini sekitar 28 inci\n"
-	.string "atau kurang yang boleh ikut.\p"
-	.string "Yang hanya berenang, menggali,\n"
-	.string "terbang tak pandai melompat.\p"
-	.string "Akibatnya, POKéMON itu tak boleh\n"
-	.string "ikut.\p"
-	.string "Hal baik terjadi bila semua\n"
-	.string "melompat tepat waktu.$"
+	.string "Make your POKéMON skip the VINE WHIP\n"
+	.string "rope with the A Button.\p"
+	.string "Only mini POKéMON around 28 inches\n"
+	.string "or less may participate.\p"
+	.string "POKéMON that only swim, burrow,\n"
+	.string "or fly are not good at jumping.\p"
+	.string "As a result, those POKéMON may not\n"
+	.string "participate.\p"
+	.string "Good things happen if everyone\n"
+	.string "jumps in time.$"
 
 MossdeepCity_GameCorner_1F_Text_DodrioBerryPickingInfo:
 	.string "“DODRIO BERRY-PICKING”\p"
-	.string "Perintahkan tiga kepala DODRIO\n"
-	.string "menangkap BERRY yang jatuh.\p"
-	.string "Tekan kanan, atas, atau kiri pada\n"
-	.string "{PLUS} Tombol Arah untuk bergerak.\p"
-	.string "Untuk bermain game ini, harus\n"
-	.string "punya DODRIO.$"
+	.string "Command DODRIO's three heads to\n"
+	.string "catch falling BERRIES.\p"
+	.string "Press right, up, or left on the\n"
+	.string "{PLUS} Control Pad to move the heads.\p"
+	.string "To play this game, you must have\n"
+	.string "a DODRIO.$"
 
 MossdeepCity_GameCorner_1F_Text_TalkToOldManToPlay:
-	.string "Kalau mau bermain game,\n"
-	.string "beri tahu kakek di sebelahku.$"
+	.string "If you want to play a game,\n"
+	.string "please tell the old man beside me.$"
 
 MossdeepCity_GameCorner_1F_Text_WelcomeCanYouWait:
-	.string "Hai, selamat datang!\n"
-	.string "Kau ke sini untuk bermain game\l"
-	.string "dengan Komunikasi Nirkabel?\p"
-	.string "Bisa tunggu sebentar?$"
+	.string "Hi, welcome!\n"
+	.string "Are you here to play games using\l"
+	.string "Wireless Communication?\p"
+	.string "Can you wait just a little bit?$"
 
 MossdeepCity_GameCorner_1F_Text_ComeAgain:
-	.string "Baiklah, datang lagi ya!$"
+	.string "All right, come again!$"
 
 MossdeepCity_GameCorner_1F_Text_AdapterNotConnected:
-	.string "Wireless Adapter tidak terpasang.\n"
-	.string "Kembali bila sudah terpasang!$"
+	.string "The Wireless Adapter isn't connected.\n"
+	.string "Come back when it's hooked up!$"
 
 MossdeepCity_GameCorner_1F_Text_PlayWhichGame:
-	.string "Baiklah, game mana yang ingin\n"
-	.string "kau mainkan?$"
+	.string "All right, which game did you want\n"
+	.string "to play?$"
 
 MossdeepCity_GameCorner_1F_Text_EnterWhichPokemon:
-	.string "POKéMON mana yang ingin\n"
-	.string "kau ikutkan?$"
+	.string "Which POKéMON would you like to\n"
+	.string "enter?$"
 
 MossdeepCity_GameCorner_1F_Text_AllGoodToGo:
-	.string "Oke, kau sudah siap.\n"
-	.string "Jangan sampai kalah dari yang lain!$"
+	.string "Okay, you're all good to go.\n"
+	.string "Don't let the others beat you!$"
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain:
-	.string "Kau mau pergi sekarang?\n"
-	.string "Datang lagi ya!$"
+	.string "Are you leaving now?\n"
+	.string "Do come again!$"
 
 MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon:
-	.string "Tampaknya kau tidak punya\n"
-	.string "POKéMON yang bisa diikutkan…\p"
-	.string "Mau kujelaskan POKéMON seperti\n"
-	.string "apa yang bisa ikut?$"
+	.string "It doesn't look like you have any\n"
+	.string "POKéMON that you can enter…\p"
+	.string "Would you like me to explain what\n"
+	.string "kinds of POKéMON can enter?$"
 
 MossdeepCity_GameCorner_1F_Text_ShortJumpingPokemonAllowed:
-	.string "“POKéMON JUMP” terbuka untuk\n"
-	.string "POKéMON sekitar 28 inci ke bawah.\p"
-	.string "Yang tidak bisa kau ikutkan adalah\n"
-	.string "POKéMON yang tidak bisa melompat.\p"
-	.string "Kau tahu, seperti POKéMON yang\n"
-	.string "hanya berenang, menggali, terbang.\p"
-	.string "Hanya itu yang perlu kau tahu.$"
+	.string "“POKéMON JUMP” is open to POKéMON\n"
+	.string "around 28 inches or less.\p"
+	.string "What you can't enter are those\n"
+	.string "POKéMON that can't jump.\p"
+	.string "You know, like POKéMON that only\n"
+	.string "swim, burrow, or fly.\p"
+	.string "That's all you need to know.$"
 
 MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed:
-	.string "DODRIO BERRY-PICKING game yang \n"
-	.string "hanya boleh diikuti DODRIO.$"
+	.string "DODRIO BERRY-PICKING is a game that \n"
+	.string "only DODRIO may enter.$"
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_RetryPlease:
-	.string "Bisa ulangi dari awal lagi,\n"
-	.string "tolong?$"
+	.string "Could you retry this from the start\n"
+	.string "again, please?$"
 
 CableClub_Text_WelcomeWhichDirectCornerRoom:
-	.string "Selamat datang di DIRECT CORNER\n"
-	.string "POKéMON WIRELESS CLUB.\p"
-	.string "Di sini bisa berinteraksi langsung\n"
-	.string "dengan teman.\p"
-	.string "Ruangan mana yang ingin\n"
-	.string "dimasuki?$"
+	.string "Welcome to the POKéMON WIRELESS\n"
+	.string "CLUB DIRECT CORNER.\p"
+	.string "You may interact directly with\n"
+	.string "your friends here.\p"
+	.string "Which room would you like to\n"
+	.string "enter?$"
 
 CableClub_Text_TradePokemon:
-	.string "Mau bertukar POKéMON?$"
+	.string "Would you like to trade POKéMON?$"
 
 CableClub_Text_PlayWhichBattleMode:
-	.string "Mode Battle mana yang ingin\n"
-	.string "dimainkan?$"
+	.string "Which Battle Mode would you like\n"
+	.string "to play?$"
 
 CableClub_Text_AccessRecordCorner:
-	.string "Mau mengakses\n"
-	.string "RECORD CORNER?$"
+	.string "Would you like to access\n"
+	.string "the RECORD CORNER?$"
 
 CableClub_Text_UseBerryCrush:
-	.string "Mau memakai Sistem\n"
-	.string "BERRY CRUSH?$"
+	.string "Would you like to use the\n"
+	.string "BERRY CRUSH System?$"
 
 CableClub_Text_ExplainBattleModes:
-	.string "Ada tiga Mode Battle.\p"
-	.string "SINGLE BATTLE untuk dua TRAINER\n"
-	.string "dengan satu POKéMON atau lebih.\p"
-	.string "Setiap TRAINER bisa memakai satu\n"
-	.string "POKéMON bertarung sekaligus.\p"
-	.string "DOUBLE BATTLE untuk dua TRAINER\n"
-	.string "dengan dua POKéMON atau lebih.\p"
-	.string "Setiap TRAINER mengeluarkan dua\n"
-	.string "POKéMON bertarung sekaligus.\p"
-	.string "MULTI BATTLE untuk empat TRAINER\n"
-	.string "dengan satu POKéMON atau lebih.\p"
-	.string "Setiap TRAINER bisa memakai satu\n"
-	.string "POKéMON bertarung sekaligus.$"
+	.string "There are three Battle Modes.\p"
+	.string "SINGLE BATTLE is for two TRAINERS\n"
+	.string "with one or more POKéMON each.\p"
+	.string "Each TRAINER can have one POKéMON\n"
+	.string "in battle at a time.\p"
+	.string "DOUBLE BATTLE is for two TRAINERS\n"
+	.string "with two or more POKéMON each.\p"
+	.string "Each TRAINER will send out two\n"
+	.string "POKéMON in battle at a time.\p"
+	.string "MULTI BATTLE is for four TRAINERS\n"
+	.string "with one or more POKéMON each.\p"
+	.string "Each TRAINER can have one POKéMON\n"
+	.string "in battle at a time.$"
 
 CableClub_Text_ChooseGroupLeaderOfTwo:
-	.string "Silakan tentukan siapa dari\n"
-	.string "kalian berdua jadi LEADER.\p"
-	.string "Pemain lain lalu harus memilih\n"
+	.string "Please decide which of you two\n"
+	.string "will become the LEADER.\p"
+	.string "The other player must then choose\n"
 	.string "“JOIN GROUP.”$"
 
 CableClub_Text_ChooseGroupLeaderOfFour:
-	.string "Silakan tentukan siapa dari\n"
-	.string "kalian berempat jadi GROUP LEADER.\p"
-	.string "Pemain lain lalu harus memilih\n"
+	.string "Please decide which of you four\n"
+	.string "will become the GROUP LEADER.\p"
+	.string "The other players must then choose\n"
 	.string "“JOIN GROUP.”$"
 
 CableClub_Text_ChooseGroupLeader:
-	.string "Silakan tentukan siapa yang\n"
-	.string "menjadi GROUP LEADER.\p"
-	.string "Pemain lain lalu harus memilih\n"
+	.string "Please decide which of you will\n"
+	.string "become the GROUP LEADER.\p"
+	.string "The other players must then choose\n"
 	.string "“JOIN GROUP.”$"
 
 CableClub_Text_WelcomeUnionRoomEnter:
-	.string "Selamat datang di UNION ROOM\n"
-	.string "POKéMON WIRELESS CLUB.\p"
-	.string "Di sini bisa berinteraksi langsung\n"
-	.string "dengan TRAINER lain, sebagian\l"
-	.string "mungkin belum dikenal.\p"
-	.string "Mau masuk ROOM?$"
+	.string "Welcome to the POKéMON WIRELESS\n"
+	.string "CLUB UNION ROOM.\p"
+	.string "You may interact directly with\n"
+	.string "other TRAINERS here, some of\l"
+	.string "whom you may not even know.\p"
+	.string "Would you like to enter the ROOM?$"
 
 CableClub_Text_UnionRoomInfo:
-	.string "TRAINER di UNION ROOM adalah\n"
-	.string "pemain di sekitar yang juga\l"
-	.string "sudah masuk ROOM.\p"
-	.string "Bisa melakukan berbagai hal\n"
-	.string "di sini, seperti saling menyapa.\p"
-	.string "Bisa mengikutkan dua POKéMON\n"
-	.string "Lv. 30, battle satu lawan satu.\p"
-	.string "Bisa ikut obrolan dengan\n"
-	.string "dua sampai lima orang.\p"
-	.string "Atau, bisa mendaftarkan POKéMON\n"
-	.string "untuk ditukar.\p"
-	.string "Mau masuk ROOM?$"
+	.string "The TRAINERS in the UNION ROOM\n"
+	.string "will be those players around you\l"
+	.string "who have also entered the ROOM.\p"
+	.string "You may do all sorts of things\n"
+	.string "here, such as exchanging greetings.\p"
+	.string "You may enter two POKéMON up to\n"
+	.string "Lv. 30 for a one-on-one battle.\p"
+	.string "You may take part in a chat with\n"
+	.string "two to five people.\p"
+	.string "Or, you may register a POKéMON for\n"
+	.string "trade.\p"
+	.string "Would you like to enter the ROOM?$"
 
 CableClub_Text_EnjoyUnionRoom:
-	.string "Kuharap waktu di UNION ROOM\n"
-	.string "menyenangkan.$"
+	.string "I hope you enjoy your time in\n"
+	.string "the UNION ROOM.$"
 
 CableClub_Text_FirstTimeRightThisWay:
-	.string "Halo!\n"
-	.string "Nama saya TEALA.\p"
-	.string "Ini pasti pertama kalinya Anda\n"
-	.string "naik ke sini.\p"
-	.string "Saya akan tunjukkan cara kerja\n"
-	.string "Sistem Komunikasi Nirkabel.\p"
-	.string "Pertama, saya perlu menunjukkan\n"
-	.string "lantai POKéMON CENTER ini.\p"
-	.string "Silakan lewat sini.$"
+	.string "Hello!\n"
+	.string "My name is TEALA.\p"
+	.string "This must be your first time\n"
+	.string "up here.\p"
+	.string "I'll show you how the Wireless\n"
+	.string "Communication System works.\p"
+	.string "First, I need to show you this\n"
+	.string "floor of our POKéMON CENTER.\p"
+	.string "Right this way, please.$"
 
 CableClub_Text_ExplainWirelessClubFirstTime:
-	.string "Di lantai atas, ada dua\n"
-	.string "ruangan.\p"
-	.string "Pertama, ruangan di kiri.\n"
-	.string "Itu UNION ROOM.\p"
-	.string "Anda bisa terhubung dengan TRAINER\n"
-	.string "di sekitar yang juga sudah masuk\l"
-	.string "UNION ROOM.\p"
-	.string "Bersama mereka, Anda bisa mengobrol,\n"
-	.string "bertarung, dan bertukar.\p"
-	.string "Kedua, ruangan di kanan adalah\n"
-	.string "DIRECT CORNER.\p"
-	.string "Anda bisa bertukar atau bertarung\n"
-	.string "POKéMON dengan teman di sini.\p"
-	.string "Jika Wireless Adapter tidak\n"
-	.string "terpasang, Anda tetap bisa terhubung\l"
-	.string "memakai kabel GBA Game Link.\p"
-	.string "Jika begitu, Anda harus pergi\n"
-	.string "ke DIRECT CORNER.\p"
-	.string "Semoga Anda menikmati Sistem \n"
-	.string "Komunikasi Nirkabel.$"
+	.string "On the top floor, there are two\n"
+	.string "rooms.\p"
+	.string "First, the room on the left.\n"
+	.string "It's the UNION ROOM.\p"
+	.string "You may link up with TRAINERS\n"
+	.string "around you who have also entered\l"
+	.string "the UNION ROOM.\p"
+	.string "With them, you may do things like\n"
+	.string "chat, battle, and trade.\p"
+	.string "Second, the room on the right is\n"
+	.string "the DIRECT CORNER.\p"
+	.string "You may trade or battle POKéMON\n"
+	.string "with your friends in this room.\p"
+	.string "If the Wireless Adapter isn't\n"
+	.string "connected, you may still link up\l"
+	.string "using a GBA Game Link cable.\p"
+	.string "If that is the case, you must go\n"
+	.string "to the DIRECT CORNER.\p"
+	.string "I hope you enjoy the Wireless \n"
+	.string "Communication System.$"
 
 CableClub_Text_AskAboutLinking:
-	.string "Halo, {PLAYER}!\p"
-	.string "Ini saya, TEALA, petugas\n"
-	.string "POKéMON CENTER lantai 2.\p"
-	.string "Ada yang perlu Anda tanyakan\n"
-	.string "soal koneksi?$"
+	.string "Hello, {PLAYER}!\p"
+	.string "It's me, TEALA, the POKéMON\n"
+	.string "CENTER 2F attendant.\p"
+	.string "Is there something you needed to\n"
+	.string "ask me about linking?$"
 
 CableClub_Text_ExplainWirelessClub:
-	.string "Biar saya jelaskan cara kerja\n"
-	.string "POKéMON WIRELESS CLUB.\p"
-	.string "Di lantai atas ini, ada\n"
-	.string "dua ruangan.\p"
-	.string "Pertama, ruangan di kiri.\n"
-	.string "Itu UNION ROOM.\p"
-	.string "Anda bisa terhubung dengan TRAINER\n"
-	.string "di sekitar yang juga sudah masuk\l"
-	.string "UNION ROOM.\p"
-	.string "Bersama mereka, Anda bisa mengobrol,\n"
-	.string "bertarung, dan bertukar.\p"
-	.string "Kedua, ruangan di kanan adalah\n"
-	.string "DIRECT CORNER.\p"
-	.string "Anda bisa bertukar atau bertarung\n"
-	.string "POKéMON dengan teman di sini.\p"
-	.string "Kadang, Anda mungkin tidak bisa\n"
-	.string "menemukan teman di UNION ROOM\l"
-	.string "atau DIRECT CORNER.\p"
-	.string "Jika begitu, silakan mendekat\n"
-	.string "ke teman Anda.\p"
-	.string "Jika Wireless Adapter tidak\n"
-	.string "terpasang, Anda tetap bisa terhubung\l"
-	.string "memakai kabel GBA Game Link.\p"
-	.string "Jika begitu, Anda harus pergi\n"
-	.string "ke DIRECT CORNER.\p"
-	.string "Semoga Anda menikmati Sistem \n"
-	.string "Komunikasi Nirkabel.$"
+	.string "Let me explain how the POKéMON\n"
+	.string "WIRELESS CLUB works.\p"
+	.string "On this, the top floor, there are\n"
+	.string "two rooms.\p"
+	.string "First, the room on the left.\n"
+	.string "It's the UNION ROOM.\p"
+	.string "You may link up with TRAINERS\n"
+	.string "around you who have also entered\l"
+	.string "the UNION ROOM.\p"
+	.string "With them, you may do things like\n"
+	.string "chat, battle, and trade.\p"
+	.string "Second, the room on the right is\n"
+	.string "the DIRECT CORNER.\p"
+	.string "You may trade or battle POKéMON\n"
+	.string "with your friends in this room.\p"
+	.string "Sometimes, you may not be able to\n"
+	.string "find your friends in the UNION ROOM\l"
+	.string "or the DIRECT CORNER.\p"
+	.string "In that case, please move closer\n"
+	.string "to your friends.\p"
+	.string "If the Wireless Adapter isn't\n"
+	.string "connected, you may still link up\l"
+	.string "using a GBA Game Link cable.\p"
+	.string "If that is the case, you must go\n"
+	.string "to the DIRECT CORNER.\p"
+	.string "I hope you enjoy the Wireless \n"
+	.string "Communication System.$"
 
 CableClub_Text_HopeYouEnjoyWirelessSystem:
-	.string "Kuharap Anda menikmati Sistem\n"
-	.string "Komunikasi Nirkabel.$"
+	.string "I hope you enjoy the Wireless\n"
+	.string "Communication System.$"

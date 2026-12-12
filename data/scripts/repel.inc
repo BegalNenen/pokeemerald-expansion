@@ -137,16 +137,16 @@ EventScript_UseSpray::
 
 
 Text_SprayWoreOff::
-	.string "Efek {STR_VAR_1} telah habis…$"
+	.string "{STR_VAR_1}'s effect wore off…$"
 
 Text_SprayWoreOffAskUseAnother::
-	.string "Efek {STR_VAR_1} telah habis!\n"
-	.string "Pakai lagi?$"
+	.string "{STR_VAR_1}'s effect wore off!\n"
+	.string "Use another?$"
 
 Text_SprayWoreOffAskUseX::
-	.string "Efek {STR_VAR_1} telah habis…\n"
-	.string "Pakai {STR_VAR_2}?$"
+	.string "{STR_VAR_1}'s effect wore off…\n"
+	.string "Use a {STR_VAR_2}?$"
 
 Text_SprayWoreOffUseX::
-	.string "{PLAYER} memakai\n"
+	.string "{PLAYER} used the\n"
 	.string "{STR_VAR_2}.$"
