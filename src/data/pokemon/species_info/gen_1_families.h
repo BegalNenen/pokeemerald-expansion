@@ -10113,7 +10113,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             "Saat dua Graveler beradu demi\n"
             "dravite, makanan favoritnya,\n"
             "muncul kilatan dan bunyi keras.\n"
-            "Disebut \"kembang api bumi.\""),
+            "Disebut “kembang api bumi.”"),
         .pokemonScale = 256,
         .pokemonOffset = 2,
         .trainerScale = 256,

@@ -119,7 +119,7 @@ VerdanturfTown_WandasHouse_Text_WallyGoneThatFar:
 	.string "PAMAN: Benarkah?\n"
 	.string "WALLY pergi sejauh itu\l"
 	.string "sendirian…\p"
-	.string "Yah, harus kuakui kehebatannya—\n"
+	.string "Yah, harus kuakui kehebatannya-\n"
 	.string "ia anak adik laki-lakiku.$"
 
 VerdanturfTown_WandasHouse_Text_MeetWanda:

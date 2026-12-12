@@ -5298,7 +5298,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .description = COMPOUND_STRING(
             "Duri seperti tombak dan wataknya\n"
             "yang buas membuatnya dijuluki\n"
-            "\"Iblis Laut\".\n"
+            "“Iblis Laut”.\n"
             "Ia menyeruput racun sebagai nutrisi."),
         .pokemonScale = 257,
         .pokemonOffset = 10,

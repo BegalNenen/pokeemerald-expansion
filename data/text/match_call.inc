@@ -1313,7 +1313,7 @@ MatchCall_PersonalizedText59::
 	.string "sama seperti BRAWLY?\p"
 	.string "Tahu kan, berkeringat atau bau,\n"
 	.string "dan suka memanggil orang\l"
-	.string "\"ombak besar,\" semacam itu.\p"
+	.string "“ombak besar,” semacam itu.\p"
 	.string "Tapi rasa iri ini nggak pantas,\n"
 	.string "kan?\p"
 	.string "Lupakan obrolan ini pernah ada,\n"

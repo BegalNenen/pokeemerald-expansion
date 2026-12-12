@@ -2182,7 +2182,7 @@
 2289|Pada akhirnya…\p
 2290|Seperti jas cocok sempurna untukku,\n
 2291|angin sejuk cocok untuk laut.\p
-2292|Dan BERRY cocok untukmu bak \"T\"…\p
+2292|Dan BERRY cocok untukmu bak “T”…\p
 2293|Mengapa begitu?$
 2294|Pada akhirnya…\p
 2295|Karena kau seorang TRAINER!$
@@ -3814,7 +3814,7 @@
 4904|sama seperti BRAWLY?\p
 4905|Tahu kan, berkeringat atau bau,\n
 4906|dan suka memanggil orang\l
-4907|\"ombak besar,\" semacam itu.\p
+4907|“ombak besar,” semacam itu.\p
 4908|Tapi rasa iri ini nggak pantas,\n
 4909|kan?\p
 4910|Lupakan obrolan ini pernah ada,\n
@@ -5434,12 +5434,12 @@
 6726|Saatnya POKéMON NEWS.\p
 6727|Pria paling populer di SLATEPORT,\n
 6728|ENERGY GURU, masuk berita lagi!\p
-6729|Ia berjanji, \"Akan kulakukan habis-\n
-6730|habisan dalam {STR_VAR_1} hari ini!\"\p
+6729|Ia berjanji, “Akan kulakukan habis-\n
+6730|habisan dalam {STR_VAR_1} hari ini!“\p
 6731|Meski menolak menjelaskan apa yang\n
 6732|akan dilakukannya habis-habisan,\l
-6733|ENERGY GURU berpesan, \"Tabunglah\l
-6734|uangmu. Itu akan bagus…\"\p
+6733|ENERGY GURU berpesan, “Tabunglah\l
+6734|uangmu. Itu akan bagus…“\p
 6735|Sepertinya perjalanan ke SLATEPORT\n
 6736|sangat layak dilakukan hari itu.\p
 6737|Itulah berita di POKéMON NEWS.$
@@ -24395,7 +24395,7 @@
 35995|PAMAN: Benarkah?\n
 35996|WALLY pergi sejauh itu\l
 35997|sendirian…\p
-35998|Yah, harus kuakui kehebatannya—\n
+35998|Yah, harus kuakui kehebatannya-\n
 35999|ia anak adik laki-lakiku.$
 36000|WANDA: Kamu?\n
 36001|Oh, iya, aku paham!\p
@@ -26007,7 +26007,7 @@
 38446|Oh? TAS-mu penuh!\n
 38447|Temui aku kalau ada ruang.$
 38448|Hmm… Salah!\n
-38449|Jawaban benarnya \"{STR_VAR_3}\"!$
+38449|Jawaban benarnya “{STR_VAR_3}”!$
 38450|Sayang sekali!\p
 38451|Aku yang menyimpan hadiah kuis\n
 38452|{STR_VAR_1} sekarang!$
@@ -36360,7 +36360,7 @@
 54686|Saat dua Graveler beradu demi\n
 54687|dravite, makanan favoritnya,\n
 54688|muncul kilatan dan bunyi keras.\n
-54689|Disebut \"kembang api bumi.\"
+54689|Disebut “kembang api bumi.”
 54692|Ia menembakkan batu bermuatan\n
 54693|listrik. Meski tembakannya tak\n
 54694|begitu akurat, serempetan saja\n
@@ -37396,7 +37396,7 @@
 55947|Gugus Duri
 55948|Duri seperti tombak dan wataknya\n
 55949|yang buas membuatnya dijuluki\n
-55950|\"Iblis Laut\".\n
+55950|“Iblis Laut”.\n
 55951|Ia menyeruput racun sebagai nutrisi.
 55953|Jamur
 55954|Shuckle bersembunyi di bawah batu,\n

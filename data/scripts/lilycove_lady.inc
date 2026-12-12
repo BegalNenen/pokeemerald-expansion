@@ -654,7 +654,7 @@ LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp:
 
 LilycoveCity_PokemonCenter_1F_Text_WrongTheCorrectAnswerIs:
 	.string "Hmm… Salah!\n"
-	.string "Jawaban benarnya \"{STR_VAR_3}\"!$"
+	.string "Jawaban benarnya “{STR_VAR_3}”!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize:
 	.string "Sayang sekali!\p"

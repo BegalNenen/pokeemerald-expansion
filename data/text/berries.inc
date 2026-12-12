@@ -76,7 +76,7 @@ LilycoveCity_Text_BerrySuitsYou:
 	.string "Pada akhirnya…\p"
 	.string "Seperti jas cocok sempurna untukku,\n"
 	.string "angin sejuk cocok untuk laut.\p"
-	.string "Dan BERRY cocok untukmu bak \"T\"…\p"
+	.string "Dan BERRY cocok untukmu bak “T”…\p"
 	.string "Mengapa begitu?$"
 
 LilycoveCity_Text_BecauseYoureTrainer:
